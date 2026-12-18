@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getAllBooks, withBase, type BookSummary } from '../../../lib/data';
+
+export function getStaticPaths() {
+  const books = getAllBooks();
+  return books.map((book) => ({
+    params: { grade: book.grade_slug, book: book.book_slug },
+    props: { book },
+  }));
+}
+
+interface Props {
+  book: BookSummary;
+}
+
+const { book } = Astro.props;
+const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
+---
+
+<BaseLayout
+  title={`${book.title} Cevapları — HızlıCevap`}
+  description={`${book.title} tüm sayfaların kısa, öz ve doğru cevap anahtarı. Aradığınız sayfa numarasını seçip hemen ulaşın.`}
+>
+  <nav class="breadcrumb">
+    <a href={withBase('/')}>Ana Sayfa</a>
+    <span>/</span>
+    <a href={withBase(`/${book.grade_slug}/`)}>{book.grade_label}</a>
+    <span>/</span>
+    <span>{book.subject} ({book.publisher})</span>
+  </nav>
+
+  <section class="card">
+    <h1>{book.title} Cevapları</h1>
+    <p class="muted">
+      Toplam <strong>{book.answer_page_count}</strong> etkinlik sayfası cevaplandı. Aşağıdan sayfa numaranızı seçin veya doğrudan yazın:
+    </p>
+
+    <form id="jump-form" class="jump-form">
+      <input
+        id="page-input"
+        type="number"
+        min="1"
+        placeholder="Sayfa no yaz... (ör: 14)"
+        required
+      />
+      <button type="submit" class="btn btn-primary">Sayfaya Git</button>
+    </form>
+    <p id="jump-error" class="jump-error" hidden></p>
+  </section>
+
+  <section class="card">
+    <h2>Cevaplı Sayfalar</h2>
+    <div class="page-grid">
+      {book.pages.map((p) => (
+        <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${p}/`)} class="page-tile">
+          Sayfa {p}
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script define:vars={{ validPages: book.pages, baseBookUrl }}>
+  const form = document.getElementById('jump-form');
+  const input = document.getElementById('page-input');
+  const errEl = document.getElementById('jump-error');
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const num = Number(input.value);
+    if (validPages.includes(num)) {
+      window.location.href = `${baseBookUrl}/sayfa-${num}/`;
+    } else {
+      errEl.hidden = false;
+      errEl.textContent = `Sayfa ${num} için cevap bulunamadı (bu sayfada etkinlik olmayabilir).`;
+    }
+  });
+</script>
+
+<style>
+  .jump-form {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+    max-width: 360px;
+  }
+
+  .jump-form input {
+    flex: 1;
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 0.95rem;
+  }
+
+  .jump-error {
+    color: #dc2626;
+    font-size: 0.86rem;
+    margin: 8px 0 0;
+  }
+
+  .page-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+    gap: 8px;
+  }
+
+  .page-tile {
+    text-align: center;
+    padding: 11px 8px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  .page-tile:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+    text-decoration: none;
+  }
+</style>

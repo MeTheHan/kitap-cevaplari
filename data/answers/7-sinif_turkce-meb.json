@@ -1,0 +1,78 @@
+{
+  "book_id": "7-sinif_turkce-meb",
+  "grade": 7,
+  "grade_slug": "7-sinif",
+  "grade_label": "7. Sınıf",
+  "subject_slug": "turkce",
+  "subject": "Türkçe",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "turkce-meb",
+  "title": "7. Sınıf Türkçe Ders Kitabı (MEB Yayınları)",
+  "pdf_hash": "sample-demo-hash-7-turkce",
+  "updated_at": "2026-12-18T14:30:00+00:00",
+  "pages": {
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "matching",
+          "items": [
+            { "label": "1. Sözcük (Özveri)", "answer": "Bir amaç uğruna kendi çıkarlarından vazgeçme, fedakârlık." },
+            { "label": "2. Sözcük (Uyum)", "answer": "Bir bütünün parçaları arasındaki uygunluk, ahenk." },
+            { "label": "3. Sözcük (İmge)", "answer": "Zihinde tasarlanan ve gerçekleşmesi özlenen şey, hayal." }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            { "label": "1.", "answer": "Metnin ana fikri, zorluklar karşısında dayanışmanın her engeli aşabileceğidir." },
+            { "label": "2.", "answer": "Olay küçük bir sahil kasabasında, sonbahar mevsiminde geçmektedir." },
+            { "label": "3.", "answer": "Kahraman, komşularının desteği sayesinde yeniden umut kazanır." }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "3. Etkinlik (Fiillerin Anlam Özellikleri)",
+          "type": "table",
+          "items": [],
+          "table_headers": ["Fiil", "İş (Kılış)", "Durum", "Oluş"],
+          "table_rows": [
+            ["Okumak", "✓", "", ""],
+            ["Uyumak", "", "✓", ""],
+            ["Sararmak", "", "", "✓"],
+            ["Taşımak", "✓", "", ""],
+            ["Paslanmak", "", "", "✓"]
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            { "label": "1. Boşluk", "answer": "iş (kılış)" },
+            { "label": "2. Boşluk", "answer": "durum" },
+            { "label": "3. Boşluk", "answer": "oluş" }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    }
+  }
+}

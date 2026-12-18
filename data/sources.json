@@ -1,0 +1,11 @@
+{
+  "description": "MEB / OGM Materyal ders kitabı PDF bağlantıları. Yeni kitap eklemek için listeye URL ve standart dosya adı ekleyin.",
+  "sources": [
+    {
+      "enabled": false,
+      "filename": "7-sinif_turkce_meb.pdf",
+      "url": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/ornek.pdf",
+      "note": "Gerçek MEB/EBA PDF linkini buraya yazıp enabled: true yapın."
+    }
+  ]
+}

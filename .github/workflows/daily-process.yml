@@ -1,0 +1,53 @@
+name: Daily Free PDF Answer Queue
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 04:00'te (UTC 01:00) ücretsiz kota kadar sayfa işler
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "Bu çalıştırmada işlenecek maksimum sayfa sayısı"
+        required: false
+        default: "200"
+
+permissions:
+  contents: write
+
+jobs:
+  process-books:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Sync MEB PDFs (sources.json)
+        run: python pipeline/meb_sync.py
+
+      - name: Process new or remaining pages
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+          MAX_PAGES_PER_RUN: ${{ github.event.inputs.max_pages || '200' }}
+          REQUEST_DELAY_SECONDS: "4.5"
+        run: python pipeline/process_pdfs.py
+
+      - name: Commit generated answers
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "Yeni değişiklik yok."
+          else
+            git commit -m "chore: günlük yeni kitap cevapları güncellendi"
+            git push
+          fi

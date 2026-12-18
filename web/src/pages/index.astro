@@ -1,0 +1,229 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ALL_GRADES, getAllBooks, withBase } from '../lib/data';
+
+const books = getAllBooks();
+const middleGrades = ALL_GRADES.filter((g) => g.level === 'Ortaokul');
+const highGrades = ALL_GRADES.filter((g) => g.level === 'Lise');
+
+const searchableBooks = books.map((b) => ({
+  title: b.title,
+  url: withBase(`/${b.grade_slug}/${b.book_slug}/`),
+  pagesCount: b.answer_page_count,
+  grade: b.grade_label,
+}));
+---
+
+<BaseLayout
+  title="HızlıCevap — Ortaokul ve Lise Ders Kitabı Cevapları"
+  description="5, 6, 7, 8, 9, 10, 11 ve 12. sınıf MEB ve özel yayın ders kitaplarının sayfa sayfa kısa, öz ve doğru cevapları."
+>
+  <section class="hero card">
+    <h1>Ders Kitabı Cevapları</h1>
+    <p class="muted">
+      Ortaokul (5–8) ve Lise (9–12) ders kitaplarının sayfa sayfa kısa, öz ve doğru cevapları.
+      Gereksiz uzatma yok, doğrudan kitaba geçirilecek net cevaplar.
+    </p>
+    <div class="search-box">
+      <input
+        id="book-search"
+        type="search"
+        placeholder="Kitap veya ders ara... (ör: 7. sınıf türkçe, 9. sınıf matematik)"
+        autocomplete="off"
+      />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Ortaokul (5 – 8. Sınıf)</h2>
+    <div class="grade-grid">
+      {middleGrades.map((g) => {
+        const count = books.filter((b) => b.grade === g.grade).length;
+        return (
+          <a href={withBase(`/${g.slug}/`)} class="grade-card">
+            <strong>{g.label}</strong>
+            <span>{count} kitap</span>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Lise (9 – 12. Sınıf)</h2>
+    <div class="grade-grid">
+      {highGrades.map((g) => {
+        const count = books.filter((b) => b.grade === g.grade).length;
+        return (
+          <a href={withBase(`/${g.slug}/`)} class="grade-card">
+            <strong>{g.label}</strong>
+            <span>{count} kitap</span>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Yayındaki Kitaplar</h2>
+    {books.length === 0 ? (
+      <p class="muted">Henüz işlenmiş kitap yok. pdfs/ klasörüne PDF ekleyip pipeline'ı çalıştırın.</p>
+    ) : (
+      <div class="book-list">
+        {books.map((book) => (
+          <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)} class="book-row">
+            <div>
+              <strong>{book.title}</strong>
+              <div class="muted">{book.answer_page_count} cevaplı sayfa</div>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        ))}
+      </div>
+    )}
+  </section>
+</BaseLayout>
+
+<script define:vars={{ searchableBooks }}>
+  const input = document.getElementById('book-search');
+  const resultsEl = document.getElementById('search-results');
+
+  input?.addEventListener('input', () => {
+    const q = input.value.trim().toLocaleLowerCase('tr');
+    if (!q) {
+      resultsEl.hidden = true;
+      resultsEl.innerHTML = '';
+      return;
+    }
+    const matches = searchableBooks.filter((b) =>
+      b.title.toLocaleLowerCase('tr').includes(q)
+    );
+    resultsEl.hidden = false;
+    if (matches.length === 0) {
+      resultsEl.innerHTML = '<div class="search-empty">Eşleşen kitap bulunamadı.</div>';
+      return;
+    }
+    resultsEl.innerHTML = matches
+      .slice(0, 8)
+      .map(
+        (b) =>
+          `<a class="search-item" href="${b.url}"><strong>${b.title}</strong><span>${b.pagesCount} sayfa</span></a>`
+      )
+      .join('');
+  });
+</script>
+
+<style>
+  .hero {
+    background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+  }
+
+  .search-box {
+    margin-top: 14px;
+    position: relative;
+  }
+
+  #book-search {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 0.96rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    background: #fff;
+  }
+
+  #book-search:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  }
+
+  .search-results {
+    margin-top: 8px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .search-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  .search-item:last-child {
+    border-bottom: none;
+  }
+
+  .search-item:hover {
+    background: var(--primary-soft);
+    text-decoration: none;
+  }
+
+  .search-item span,
+  .search-empty {
+    font-size: 0.85rem;
+    color: var(--muted);
+    padding: 10px 14px;
+  }
+
+  .grade-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 10px;
+  }
+
+  .grade-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  .grade-card:hover {
+    background: var(--primary-soft);
+    border-color: #bfdbfe;
+    text-decoration: none;
+  }
+
+  .grade-card span {
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+
+  .book-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .book-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+  }
+
+  .book-row:hover {
+    background: var(--primary-soft);
+    border-color: #bfdbfe;
+    text-decoration: none;
+  }
+
+  .arrow {
+    font-weight: 700;
+    color: var(--primary);
+  }
+</style>

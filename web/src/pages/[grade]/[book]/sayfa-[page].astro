@@ -1,0 +1,149 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import AnswerBlock from '../../../components/AnswerBlock.astro';
+import {
+  getAllBooks,
+  getBookDetail,
+  withBase,
+  type BookSummary,
+  type PageAnswer,
+} from '../../../lib/data';
+
+export function getStaticPaths() {
+  const books = getAllBooks();
+  const paths: Array<{
+    params: { grade: string; book: string; page: string };
+    props: {
+      book: BookSummary;
+      pageData: PageAnswer;
+      prevPage: number | null;
+      nextPage: number | null;
+    };
+  }> = [];
+
+  for (const book of books) {
+    const detail = getBookDetail(book.book_id);
+    if (!detail) continue;
+
+    const sortedPages = book.pages;
+    for (let i = 0; i < sortedPages.length; i++) {
+      const p = sortedPages[i];
+      const pageData = detail.pages[String(p)];
+      if (!pageData) continue;
+
+      paths.push({
+        params: {
+          grade: book.grade_slug,
+          book: book.book_slug,
+          page: String(p),
+        },
+        props: {
+          book,
+          pageData,
+          prevPage: i > 0 ? sortedPages[i - 1] : null,
+          nextPage: i < sortedPages.length - 1 ? sortedPages[i + 1] : null,
+        },
+      });
+    }
+  }
+
+  return paths;
+}
+
+interface Props {
+  book: BookSummary;
+  pageData: PageAnswer;
+  prevPage: number | null;
+  nextPage: number | null;
+}
+
+const { book, pageData, prevPage, nextPage } = Astro.props;
+const pageTitle = `${book.grade_label} ${book.subject} Ders Kitabı Sayfa ${pageData.page} Cevapları (${book.publisher})`;
+const pageDesc = `${book.title} sayfa ${pageData.page} etkinlik ve soru cevapları. Kısa, öz ve doğrudan kitaba geçirilecek doğru cevap anahtarı.`;
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: withBase('/') },
+    { '@type': 'ListItem', position: 2, name: book.grade_label, item: withBase(`/${book.grade_slug}/`) },
+    { '@type': 'ListItem', position: 3, name: book.title, item: withBase(`/${book.grade_slug}/${book.book_slug}/`) },
+    { '@type': 'ListItem', position: 4, name: `Sayfa ${pageData.page}` },
+  ],
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={breadcrumbJsonLd}>
+  <nav class="breadcrumb">
+    <a href={withBase('/')}>Ana Sayfa</a>
+    <span>/</span>
+    <a href={withBase(`/${book.grade_slug}/`)}>{book.grade_label}</a>
+    <span>/</span>
+    <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)}>{book.subject} ({book.publisher})</a>
+    <span>/</span>
+    <span>Sayfa {pageData.page}</span>
+  </nav>
+
+  <section class="card page-header">
+    <h1>{pageTitle}</h1>
+    <p class="muted">
+      Doğrudan kitaba geçirilebilecek kısa ve öz cevaplar. Tüm sayfalar için{' '}
+      <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)}>kitap dizinine dön</a>.
+    </p>
+  </section>
+
+  {pageData.activities.map((activity) => (
+    <AnswerBlock activity={activity} />
+  ))}
+
+  <nav class="pager" aria-label="Sayfa Geçişi">
+    {prevPage !== null ? (
+      <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${prevPage}/`)} class="btn">
+        ← Önceki (Sayfa {prevPage})
+      </a>
+    ) : (
+      <span></span>
+    )}
+
+    {nextPage !== null ? (
+      <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${nextPage}/`)} class="btn btn-primary">
+        Sonraki (Sayfa {nextPage}) →
+      </a>
+    ) : (
+      <span></span>
+    )}
+  </nav>
+</BaseLayout>
+
+<script>
+  document.querySelectorAll('.copy-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const text = btn.getAttribute('data-copy') || '';
+      try {
+        await navigator.clipboard.writeText(text);
+        const old = btn.textContent;
+        btn.textContent = 'Kopyalandı ✓';
+        setTimeout(() => {
+          btn.textContent = old;
+        }, 1500);
+      } catch {
+        // Clipboard erişimi yoksa sessizce geç
+      }
+    });
+  });
+</script>
+
+<style>
+  .page-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+</style>

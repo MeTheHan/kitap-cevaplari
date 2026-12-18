@@ -1,0 +1,216 @@
+---
+import { ALL_GRADES, withBase } from '../lib/data';
+
+interface Props {
+  title: string;
+  description: string;
+  jsonLd?: Record<string, unknown>;
+}
+
+const { title, description, jsonLd } = Astro.props;
+---
+
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <style is:global>
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --primary: #2563eb;
+        --primary-dark: #1d4ed8;
+        --primary-soft: #eff6ff;
+        --success: #16a34a;
+        --radius: 12px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.55;
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .container {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+
+      header.site-header {
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        min-height: 58px;
+        flex-wrap: wrap;
+        padding: 8px 0;
+      }
+
+      .brand {
+        font-weight: 800;
+        font-size: 1.15rem;
+        color: var(--text);
+        letter-spacing: -0.02em;
+      }
+
+      .brand span {
+        color: var(--primary);
+      }
+
+      .grade-nav {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+
+      .grade-pill {
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--muted);
+        padding: 4px 9px;
+        border-radius: 999px;
+        background: var(--bg);
+        border: 1px solid var(--border);
+      }
+
+      .grade-pill:hover {
+        background: var(--primary-soft);
+        color: var(--primary);
+        border-color: #bfdbfe;
+        text-decoration: none;
+      }
+
+      main {
+        padding: 24px 0 48px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 18px;
+        margin-bottom: 16px;
+      }
+
+      .breadcrumb {
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin-bottom: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+      }
+
+      h1 {
+        font-size: 1.55rem;
+        line-height: 1.25;
+        margin: 0 0 10px;
+        letter-spacing: -0.02em;
+      }
+
+      h2 {
+        font-size: 1.15rem;
+        margin: 0 0 12px;
+      }
+
+      .muted {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 9px 14px;
+        border-radius: 9px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--text);
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        background: var(--bg);
+        text-decoration: none;
+      }
+
+      .btn-primary {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #fff;
+      }
+
+      .btn-primary:hover {
+        background: var(--primary-dark);
+      }
+
+      footer.site-footer {
+        border-top: 1px solid var(--border);
+        background: var(--surface);
+        padding: 20px 0;
+        font-size: 0.84rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href={withBase('/')} class="brand">Hızlı<span>Cevap</span></a>
+        <nav class="grade-nav" aria-label="Sınıf Kademeleri">
+          {ALL_GRADES.map((g) => (
+            <a href={withBase(`/${g.slug}/`)} class="grade-pill">{g.grade}. Sınıf</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <strong>HızlıCevap</strong> — Ortaokul ve Lise Ders Kitabı Kısa & Öz Cevap Anahtarı.
+        Bu sitede telifli kitap görselleri veya okuma metinleri paylaşılmaz; yalnızca özgün cevap rehberleri sunulur.
+      </div>
+    </footer>
+  </body>
+</html>

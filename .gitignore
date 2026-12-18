@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Env
+.env
+
+# PDFs (büyük dosyalar repo boyutunu şişirmesin; istenirse elle veya otomasyonla çekilir)
+pdfs/*.pdf
+
+# Web
+web/node_modules/
+web/dist/
+web/.astro/

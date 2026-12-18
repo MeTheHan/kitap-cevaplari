@@ -1,0 +1,187 @@
+---
+import type { ActivityBlock } from '../lib/data';
+
+interface Props {
+  activity: ActivityBlock;
+}
+
+const { activity } = Astro.props;
+const isCompactGrid = activity.type === 'multiple_choice' || activity.type === 'true_false';
+const isTable = activity.type === 'table' && (activity.table_headers?.length || 0) > 0;
+
+// Tek tıkla kopyalanacak düz metin
+let plainText = `${activity.title}\n`;
+if (isTable && activity.table_headers && activity.table_rows) {
+  plainText += activity.table_headers.join(' | ') + '\n';
+  plainText += activity.table_rows.map((r) => r.join(' | ')).join('\n');
+} else {
+  plainText += (activity.items || []).map((i) => `${i.label} ${i.answer}`).join('\n');
+}
+---
+
+<section class="card activity-card">
+  <div class="activity-head">
+    <h2>{activity.title}</h2>
+    <button type="button" class="copy-btn" data-copy={plainText}>Kopyala</button>
+  </div>
+
+  {activity.note && <p class="activity-note">{activity.note}</p>}
+
+  {isTable ? (
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            {activity.table_headers?.map((h) => <th>{h}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {activity.table_rows?.map((row) => (
+            <tr>
+              {row.map((cell) => <td>{cell}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ) : isCompactGrid ? (
+    <div class="compact-grid">
+      {activity.items.map((item) => (
+        <div class="compact-chip">
+          <span class="chip-label">{item.label}</span>
+          <strong class="chip-val">{item.answer}</strong>
+        </div>
+      ))}
+    </div>
+  ) : (
+    <ul class="answer-list">
+      {activity.items.map((item) => (
+        <li>
+          <span class="item-label">{item.label}</span>
+          <span class="item-answer">{item.answer}</span>
+        </li>
+      ))}
+    </ul>
+  )}
+</section>
+
+<style>
+  .activity-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+  }
+
+  .activity-head h2 {
+    margin: 0;
+    font-size: 1.08rem;
+  }
+
+  .copy-btn {
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+
+  .copy-btn:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-color: #bfdbfe;
+  }
+
+  .activity-note {
+    font-size: 0.85rem;
+    color: var(--muted);
+    background: var(--bg);
+    padding: 6px 10px;
+    border-radius: 7px;
+    margin: 0 0 12px;
+  }
+
+  .answer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .answer-list li {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    padding: 8px 10px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border-left: 3px solid var(--primary);
+  }
+
+  .item-label {
+    font-weight: 700;
+    color: var(--primary-dark);
+    white-space: nowrap;
+  }
+
+  .item-answer {
+    color: var(--text);
+  }
+
+  .compact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 8px;
+  }
+
+  .compact-chip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+
+  .chip-label {
+    font-size: 0.88rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .chip-val {
+    color: var(--primary-dark);
+    font-size: 0.96rem;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+
+  th,
+  td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+  }
+
+  th {
+    background: #f1f5f9;
+    font-weight: 700;
+  }
+</style>

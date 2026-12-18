@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { ALL_GRADES, getBooksByGrade, withBase } from '../../lib/data';
+
+export function getStaticPaths() {
+  return ALL_GRADES.map((g) => ({
+    params: { grade: g.slug },
+    props: { gradeInfo: g },
+  }));
+}
+
+const { gradeInfo } = Astro.props;
+const books = getBooksByGrade(gradeInfo.slug);
+---
+
+<BaseLayout
+  title={`${gradeInfo.label} Ders Kitabı Cevapları — HızlıCevap`}
+  description={`${gradeInfo.label} MEB ve özel yayın ders kitaplarının sayfa sayfa kısa ve doğru cevapları.`}
+>
+  <nav class="breadcrumb">
+    <a href={withBase('/')}>Ana Sayfa</a>
+    <span>/</span>
+    <span>{gradeInfo.label}</span>
+  </nav>
+
+  <section class="card">
+    <h1>{gradeInfo.label} Ders Kitabı Cevapları</h1>
+    <p class="muted">{gradeInfo.level} kademesindeki yayında olan tüm ders kitapları:</p>
+
+    {books.length === 0 ? (
+      <p class="muted" style="margin-top: 16px;">
+        Bu sınıf için henüz işlenmiş kitap bulunmuyor. <code>pdfs/{gradeInfo.slug}_ders_meb.pdf</code> ekleyerek otomatik oluşturabilirsiniz.
+      </p>
+    ) : (
+      <div class="book-list" style="margin-top: 16px;">
+        {books.map((book) => (
+          <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)} class="book-row">
+            <div>
+              <strong>{book.subject} Ders Kitabı</strong>
+              <div class="muted">{book.publisher} • {book.answer_page_count} cevaplı sayfa</div>
+            </div>
+            <span class="btn">Sayfaları Gör →</span>
+          </a>
+        ))}
+      </div>
+    )}
+  </section>
+</BaseLayout>
+
+<style>
+  .book-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .book-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+  }
+
+  .book-row:hover {
+    background: var(--primary-soft);
+    border-color: #bfdbfe;
+    text-decoration: none;
+  }
+</style>
