@@ -30,6 +30,7 @@ from config import (
     DATA_DIR,
     MANIFEST_PATH,
     PDF_DIR,
+    SOURCES_PATH,
     SYSTEM_PROMPT,
     PageAnswerResult,
     get_gemini_model,
@@ -163,6 +164,10 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
     PDF_DIR.mkdir(parents=True, exist_ok=True)
     ANSWERS_DIR.mkdir(parents=True, exist_ok=True)
     manifest: dict = load_json(MANIFEST_PATH, {"books": {}})
+    sources_data = load_json(SOURCES_PATH, {"sources": []})
+    sources_by_file = {
+        s["filename"]: s for s in sources_data.get("sources", []) if "filename" in s
+    }
 
     pdf_files = sorted(PDF_DIR.glob("*.pdf"))
     if not pdf_files:
@@ -177,11 +182,28 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
         if quota_exhausted or pages_used_this_run >= max_pages:
             break
 
-        try:
-            meta = parse_pdf_filename(pdf_path.name)
-        except ValueError as err:
-            print(f"[ATLANDI] {err}")
-            continue
+        source_meta = sources_by_file.get(pdf_path.name)
+        if source_meta:
+            meta = {
+                "grade": source_meta["grade"],
+                "grade_slug": source_meta["grade_slug"],
+                "grade_label": source_meta["grade_label"],
+                "subject_slug": source_meta["subject_slug"],
+                "subject": source_meta["subject"],
+                "publisher_slug": source_meta.get("publisher_slug", "meb"),
+                "publisher": source_meta.get("publisher", "MEB Yayınları"),
+                "book_slug": source_meta["book_slug"],
+                "book_id": source_meta["book_id"],
+                "title": source_meta["title"],
+                "pdf_url": source_meta.get("pdf_url", ""),
+            }
+        else:
+            try:
+                meta = parse_pdf_filename(pdf_path.name)
+                meta["pdf_url"] = ""
+            except ValueError as err:
+                print(f"[ATLANDI] {err}")
+                continue
 
         book_id = meta["book_id"]
         current_hash = sha256_file(pdf_path)
@@ -201,6 +223,7 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
             entry = {
                 "filename": pdf_path.name,
                 "pdf_hash": current_hash,
+                "pdf_url": meta.get("pdf_url", ""),
                 "total_pdf_pages": total_pdf_pages,
                 "processed_pdf_pages": [],
                 "completed": False,

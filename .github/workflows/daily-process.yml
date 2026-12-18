@@ -29,8 +29,8 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r pipeline/requirements.txt
 
-      - name: Sync MEB PDFs (sources.json)
-        run: python pipeline/meb_sync.py
+      - name: Sync TYMM MEB PDFs (Ortaokul & Lise)
+        run: python pipeline/meb_sync.py --max-download 3
 
       - name: Process new or remaining pages
         env:
