@@ -1,0 +1,26 @@
+name: "Hatalı Cevap Bildir"
+description: "Bir kitap sayfasındaki yanlış veya eksik cevabı hızlıca bildirin."
+title: "[Hatalı Cevap] "
+labels: ["hatali-cevap"]
+body:
+  - type: input
+    id: book
+    attributes:
+      label: Kitap Adı ve Sınıf
+      placeholder: "Örn: 7. Sınıf Türkçe Ders Kitabı (MEB)"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Sayfa ve Etkinlik Numarası
+      placeholder: "Örn: Sayfa 45 - 2. Etkinlik, 3. Soru"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Doğru Cevap / Açıklama
+      placeholder: "Mevcut cevap neden yanlış ve doğrusu ne olmalı?"
+    validations:
+      required: true

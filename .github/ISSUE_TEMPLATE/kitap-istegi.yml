@@ -1,0 +1,34 @@
+name: "Eksik Kitap İsteği"
+description: "Sitede bulunmayan bir ortaokul veya lise ders kitabının eklenmesini isteyin."
+title: "[Kitap İsteği] "
+labels: ["kitap-istegi"]
+body:
+  - type: dropdown
+    id: grade
+    attributes:
+      label: Sınıf Kademesi
+      options:
+        - "5. Sınıf"
+        - "6. Sınıf"
+        - "7. Sınıf"
+        - "8. Sınıf"
+        - "9. Sınıf"
+        - "10. Sınıf"
+        - "11. Sınıf"
+        - "12. Sınıf"
+    validations:
+      required: true
+  - type: input
+    id: book_name
+    attributes:
+      label: Ders ve Yayınevi
+      placeholder: "Örn: Matematik - MEB Yayınları (2. Kitap)"
+    validations:
+      required: true
+  - type: input
+    id: pdf_url
+    attributes:
+      label: Resmi MEB / TYMM Linki (Opsiyonel)
+      placeholder: "https://tymm.meb.gov.tr/..."
+    validations:
+      required: false
