@@ -1,3 +1,22 @@
 {
-  "books": {}
+  "books": {
+    "5-sinif_ortaokul-turkce-meb-33": {
+      "filename": "5-sinif_ortaokul-turkce_meb-33.pdf",
+      "pdf_hash": "8aacc07e89d8ac70c154e39b3ddee91c577eecd1c695848d4ba5502d8bcf62bf",
+      "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/turkce-5sinif-ders-kitabi-1kitap_20261022_081334_211.pdf",
+      "total_pdf_pages": 178,
+      "processed_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "completed": false,
+      "updated_at": "2026-12-18T17:40:28.737102+00:00"
+    }
+  }
 }
