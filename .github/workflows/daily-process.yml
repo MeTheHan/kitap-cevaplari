@@ -29,13 +29,13 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r pipeline/requirements.txt
 
-      - name: Sync TYMM MEB PDFs (Ortaokul & Lise)
-        run: python pipeline/meb_sync.py --max-download 3
+      - name: Sync TYMM MEB PDF (next unfinished book)
+        run: python pipeline/meb_sync.py --skip-discover --max-download 1
 
       - name: Process new or remaining pages
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
           MAX_PAGES_PER_RUN: ${{ github.event.inputs.max_pages || '200' }}
           REQUEST_DELAY_SECONDS: "4.5"
         run: python pipeline/process_pdfs.py

@@ -306,6 +306,10 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
                         wait_s = 20 * retries
                         print(f"  [HIZ LİMİTİ] {wait_s}sn bekleniyor...")
                         time.sleep(wait_s)
+                    elif "404" in msg or "401" in msg or "403" in msg or "API_KEY_INVALID" in msg:
+                        print(f"  [KRİTİK API HATASI] Durduruluyor: {exc}")
+                        quota_exhausted = True
+                        break
                     else:
                         print(f"  [HATA] PDF sayfa {pdf_page_num}: {exc}")
                         break
