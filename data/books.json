@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:21:01.818441+00:00",
+  "generated_at": "2026-12-20T06:02:55.656169+00:00",
   "total_books": 3,
   "books": [
     {
@@ -13,7 +13,7 @@
       "publisher": "MEB Yayınları",
       "book_slug": "ortaokul-turkce-meb-33",
       "title": "Türkçe 5.Sınıf Ders Kitabı (1.Kitap)",
-      "answer_page_count": 110,
+      "answer_page_count": 113,
       "pages": [
         12,
         13,
@@ -35,6 +35,7 @@
         33,
         34,
         38,
+        39,
         40,
         41,
         42,
@@ -96,6 +97,7 @@
         128,
         129,
         130,
+        131,
         132,
         133,
         137,
@@ -109,6 +111,7 @@
         146,
         147,
         148,
+        149,
         150,
         151,
         155,
@@ -126,7 +129,7 @@
         172,
         173
       ],
-      "updated_at": "2026-12-19T06:20:30.936459+00:00"
+      "updated_at": "2026-12-20T06:02:51.144792+00:00"
     },
     {
       "book_id": "7-sinif_turkce-meb",

@@ -5368,7 +5368,200 @@
           "note": ""
         }
       ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "4. Etkinlik a)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Sosyal Etkinlikler",
+            "Eğlenme Amaçlı Etkinlikler",
+            "Kültürel Etkinlikler"
+          ],
+          "table_rows": [
+            [
+              "1. Piknik yapmak",
+              "1. Sinemaya gitmek",
+              "1. Müzeyi ziyaret etmek"
+            ],
+            [
+              "2. Aile ziyareti",
+              "2. Oyun parkına gitmek",
+              "2. Tiyatroya gitmek"
+            ],
+            [
+              "3. Doğa yürüyüşü",
+              "3. Konsere gitmek",
+              "3. Sergi gekmek"
+            ]
+          ],
+          "note": "Örnek cevaplar"
+        },
+        {
+          "title": "4. Etkinlik b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Haftada bir gün yapıyoruz."
+            },
+            {
+              "label": "2.",
+              "answer": "Doğa yürüyüşü yapıyor, temiz hava alıp sohbet ediyoruz."
+            },
+            {
+              "label": "3.",
+              "answer": "Evet, yürüyüş sırasında yanımıza alacağımız eşyaları taşımakla sorumluyum."
+            },
+            {
+              "label": "4.",
+              "answer": "Huzurlu, mutlu ve enerjik hissediyorum."
+            },
+            {
+              "label": "5.",
+              "answer": "Ailemle doğada baş başa vakit geçirmemi ve stresten uzaklaşmamı sağladığı için."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik c)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Hazırlık",
+              "answer": "Geçen yıl bayramda köyümüzdeki akrabalarımızı ziyaretimizi ve büyüklerimizle geçirdiğimiz neşeli anları anlatan kısa bir konuşma metni hazırlayabilirim."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik ç)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Topluluk önünde konuşurken heyecanlanmakta zorlandım."
+            },
+            {
+              "label": "2.",
+              "answer": "Heyecanlı ve mutlu hissettim, bu durum ses tonumun biraz titremesine yol açtı."
+            },
+            {
+              "label": "3.",
+              "answer": "Samimi anlatımımı ve anılarımı akıcı bir şekilde aktarışımı beğenmiş olabilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Göz teması kurmaya daha çok dikkat etmeli ve heyecanımı kontrol etmeliyim."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "131": {
+      "page": 131,
+      "pdf_page": 132,
+      "activities": [
+        {
+          "title": "11. Etkinlik - Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Örnek Konuşma: Hayvan sevgisi üzerine hazırlık yapılarak ve isimlerin tür özellikleri (özel/cins, tekil/çoğul, somut/soyut) doğru kullanılarak yapılan doğaçlama konuşma."
+            },
+            {
+              "label": "b)",
+              "answer": "Kavram haritası etkileşimli içeriği yönergelere göre tamamlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "149": {
+      "page": 149,
+      "pdf_page": 150,
+      "activities": [
+        {
+          "title": "9. Etkinlik (a ve b maddeleri)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a ve b)",
+              "answer": "Öğrencinin kendi en mutlu olduğu yere ve kişisel deneyimlerine göre yapacağı bireysel konuşma etkinliğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik (c Maddesi - Akran Değerlendirme Ölçeği)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Konuşma amacı, süresi ve dinleyici özelliklerine uygun konuşma yöntemini belirledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Konuşma öncesinde konuşma türünü, amacını ve süresini göz önünde bulundurarak planlama yaptı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Ses tonunu herkesin duyabileceği şekilde ayarladı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Konuşmasında gözlem ve deneyimlerine yer verdi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Konuşması ve yüz ifadeleri birbirleriyle uyumluydu.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Konuşmasının içeriğiyle baş, el, kol ve bacaklarının hareketleri uyumluydu.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "note": "Örnek değerlendirmedir, öğrencinin gözlemine göre değişebilir."
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-19T06:20:30.936459+00:00"
+  "updated_at": "2026-12-20T06:02:51.144792+00:00"
 }
