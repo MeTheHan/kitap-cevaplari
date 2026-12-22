@@ -11,7 +11,7 @@
   "title": "Türkçe 5.Sınıf Ders Kitabı (2.Kitap)",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/turkce-5sinif-ders-kitabi-2kitap_20261021_221648_843.pdf",
   "pdf_hash": "106b1e0136da23064d9cc87b7bcd3fb2106dadd8c3f6cd9403ebf64ec50a8df8",
-  "updated_at": "2026-12-21T07:20:21.000249+00:00",
+  "updated_at": "2026-12-22T07:31:25.200466+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -4549,6 +4549,890 @@
             {
               "label": "3.",
               "answer": "Öğrencinin kendi durumuna göre dolduracağı alan (Örnek: Söz varlığını zenginleştirmek)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "3. Etkinlik (b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "İnsanları kırmadan, eleştirmeden ve onları düşünmeye sevk ederek daha sağlıklı ve kalıcı iletişim kurmamızı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "table",
+          "items": [
+            {
+              "label": "Örnek Cevap",
+              "answer": "İnsanlar hatalarını fark edip düşünebilir ve gülümseyerek ders çıkarabilirler."
+            }
+          ],
+          "table_headers": [
+            "Fıkralarını İlk Anlattığında Yaşanan Durum",
+            "Fıkralarını Anlattıktan Sonra Yaşanan Durum"
+          ],
+          "table_rows": [
+            [
+              "İnsanlar önce şaşırır, alınabilir veya düşünebilirler.",
+              "Hatalarını fark edip gülümserler ve ders çıkarırlar."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Mizah, eleştiri, halk bilgesi, hoşgörü, öğüt."
+            },
+            {
+              "label": "b)",
+              "answer": "Metnin ana fikrini ve Nasreddin Hoca'nın kişiliğini en iyi yansıtan kavramlar olduğu için."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "3. Etkinlik a)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Gözünüz aydın / Yeni bir yere taşınıldığında veya güzel bir haber alındığında kullanılır."
+            },
+            {
+              "label": "2.",
+              "answer": "Geçmiş olsun / Hasta olan veya bir kaza geçiren kişilere söylenir."
+            },
+            {
+              "label": "3.",
+              "answer": "Eline sağlık / Yemek yapan veya bir emek harcayan kişilere teşekkür etmek için kullanılır."
+            },
+            {
+              "label": "4.",
+              "answer": "Güle güle oturun / Yeni evlenen veya ev alan kişilere iyi dileklerde bulunurken söylenir."
+            },
+            {
+              "label": "5.",
+              "answer": "Su gibi aziz ol / Büyüklerin, kendilerine su veren veya iyilik yapan küçüklere hayır dua ederken kullandığı ifadedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Ayşe",
+              "answer": "Geçmiş olsun."
+            },
+            {
+              "label": "Hakan",
+              "answer": "Su gibi aziz ol."
+            },
+            {
+              "label": "Sultan",
+              "answer": "Eline sağlık."
+            },
+            {
+              "label": "Murat",
+              "answer": "Gözünüz aydın."
+            },
+            {
+              "label": "Cem (Boşta kalan ifade için)",
+              "answer": "- Yeni eviniz hayırlı olsun.\n- Güle güle oturun."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Doğrudan Zaman veya Öncelik-Sonralık Bildiren Kelime/Kelime Grupları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1950 yılında"
+            },
+            {
+              "label": "2.",
+              "answer": "henüz altı yaşında"
+            },
+            {
+              "label": "3.",
+              "answer": "İlkokulu tamamladıktan sonra"
+            },
+            {
+              "label": "4.",
+              "answer": "Çocukluk yılları boyunca"
+            },
+            {
+              "label": "5.",
+              "answer": "1970-1972 yılları arasında"
+            },
+            {
+              "label": "6.",
+              "answer": "Babasının sağlığında"
+            },
+            {
+              "label": "7.",
+              "answer": "1996'da babasının vefatından sonra"
+            },
+            {
+              "label": "8.",
+              "answer": "Ustalığı süresince"
+            },
+            {
+              "label": "9.",
+              "answer": "2015 yılında"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Akış Şeması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1950",
+              "answer": "Afyonkarahisar'da dünyaya geldi."
+            },
+            {
+              "label": "1956",
+              "answer": "Henüz altı yaşında babasının dükkânında çalışmaya başladı."
+            },
+            {
+              "label": "İlkokulu tamamladıktan sonra",
+              "answer": "Tamamen keçeciliğe yönelmeyi seçti."
+            },
+            {
+              "label": "1970",
+              "answer": "Askerlik hizmetini Ankara ve İzmir'de tamamladı."
+            },
+            {
+              "label": "1972",
+              "answer": "Tekrar mesleğinin başına geçmiş, hızla ilerleyip ustalık seviyesine ulaşmıştır."
+            },
+            {
+              "label": "Babasının vefatından sonra",
+              "answer": "1996 yılında babasının vefatından sonra tek başına keçecilik sanatını icra etmeye devam etmiştir."
+            },
+            {
+              "label": "2015",
+              "answer": "UNESCO tarafından \"Yaşayan İnsan Hazineleri\" listesine alınarak onurlandırılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "Yine Uyguluyorsunuz - Millî Bayram Metin Yazma Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Giriş Cümlesi",
+              "answer": "Millî bayramlar, bir milletin birlik ve beraberliğini pekiştiren en önemli coşkulu günlerdir."
+            },
+            {
+              "label": "Örnekler",
+              "answer": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nda sokaklar bayraklarla süslenir, çocuklar stadyumlarda gösteriler yapar."
+            },
+            {
+              "label": "Sonuç Cümlesi",
+              "answer": "Bu özel günler, geçmişimizi unutmăyıp geleceğe güvenle bakmamızı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "82": {
+      "page": 82,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "KUKLA"
+            },
+            {
+              "label": "2.",
+              "answer": "KERPİÇ"
+            },
+            {
+              "label": "3.",
+              "answer": "ÇARKÇI"
+            },
+            {
+              "label": "4.",
+              "answer": "SEDİR"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "Çocukların okuma sevgisinden, aile içi huzur ve mutluluktan duyduğu memnuniyeti dile getirirdi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Civcivlerle oynayarak, kardeşlerle paylaşım yaparak neşe ve huzur içinde geçmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Merhametli, yoksulları düşünen, aile bağları güçlü ve okumaya değer veren kişilerdir."
+            },
+            {
+              "label": "3.",
+              "answer": "Kötü kişilere kızarlar, acıklı yerlerde ağlarlar ve büyük bir dikkatle dinlerler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "geçinmek",
+              "answer": "Uzlaşmak, anlaşmak."
+            },
+            {
+              "label": "mahsus",
+              "answer": "Birine, bir şeye ait olan; öze, has."
+            },
+            {
+              "label": "hayır",
+              "answer": "\"Yok, öyle değil, olmaz\" anlamlarında onamama, inkâr bildiren bir söz."
+            },
+            {
+              "label": "engin",
+              "answer": "Ucu bucağı görünmeyecek kadar geniş, çok geniş."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "Gözden ırak olan gönülden de ırak olur.",
+              "answer": "★"
+            },
+            {
+              "label": "Gönülsüz yenen aş, ya karın ağrıttır ya baş.",
+              "answer": "▲"
+            },
+            {
+              "label": "Çobanın gönlü olursa tekeden yağ çıkarır.",
+              "answer": "▲"
+            },
+            {
+              "label": "Göz görmeyince gönül katlanır.",
+              "answer": "★"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 91,
+      "activities": [
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "İnsanlara karşı hoşgörülü ve alçakgönüllü olunması gerektiği mesajı verilmektedir."
+            },
+            {
+              "label": "b)",
+              "answer": "Başkası olsa da yüksek, gözün enginde gerek, kibirle yürüyerek yolu incitme gönül ifadelerinden."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Çiçeklerle hoş geçin, balı incitme gönül"
+            },
+            {
+              "label": "b)",
+              "answer": "Bir küçük meyve için dalı incitme gönül"
+            },
+            {
+              "label": "c)",
+              "answer": "Sevmekten geri kalma, yapan ol, yıkan olma..."
+            },
+            {
+              "label": "d)",
+              "answer": "Başın olsa da yüksek, gözün enginde gerek..."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "93": {
+      "page": 93,
+      "pdf_page": 94,
+      "activities": [
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Metin",
+              "answer": "Köyde yaşayan çocukların arkadaşlık ilişkileri daha gelişmiştir çünkü doğayla iç içe, daha samimi ve güven dolu bir ortamda birlikte vakit geçirirler."
+            },
+            {
+              "label": "2. Metin",
+              "answer": "Kentte yaşayan çocukların arkadaşlık ilişkileri daha gelişmiştir çünkü farklı sosyal etkinliklere katılarak iletişim becerilerini ve ortak ilgi alanlarını geliştirme imkânı bulurlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": "Öğrenci kendi cümleleriyle yazabilir, örnek cevap niteliğindedir."
+        }
+      ]
+    },
+    "97": {
+      "page": 97,
+      "pdf_page": 98,
+      "activities": [
+        {
+          "title": "2. Etkinlik (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3. Kelime",
+              "answer": "Öğrencinin kendi belirleyeceği kelime, metindeki anlamı, sözlük anlamı ve çağrışım yaptığı kelimeler."
+            },
+            {
+              "label": "4. Kelime",
+              "answer": "Öğrencinin kendi belirleyeceği kelime, metindeki anlamı, sözlük anlamı ve çağrışım yaptığı kelimeler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sıcakkanlılıkla, misafirperverlikle ve yardımlaşarak karşılamaktadırlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Çocukların oyunlarına rehberlik eden, onları koruyup kollayan bir ağabey rolü üstlenmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Çok üzülmüşler, ayrılmak istememişler ve arkasından büyük bir boşluk hissetmişlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bahri amca",
+              "answer": "Güler yüzlü, hoşgörülü, çocuk sever ve paylaşımcı."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "100": {
+      "page": 100,
+      "pdf_page": 101,
+      "activities": [
+        {
+          "title": "9. Etkinlik a)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sonuç",
+              "answer": "Çıkış 3"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek",
+              "answer": "Ben yarın sinemaya gideceğim. Sen de bizimle gelebilir misin? O, bu akşam ödevlerini bitirdi. Biz projeyi tamamladık. Siz buraya ne zaman geldiniz? Onlar parkta futbol oynuyorlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "Yazma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Selam Aybala. Ben Alper. Türkiye'den katılıyorum. Bizde yemekten önce eller yıkanır, sofra birlikte kurulur. Yemek sırasında ağız şapırdatmadan ve sessiz çiğnenir. Yemekten sonra ise eller yıkanır ve sofradakilere 'ellerinize sağlık' denir. Yardıma ihtiyacın olursa her zaman sorabilirsin. Görüşmek üzere."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "114": {
+      "page": 114,
+      "pdf_page": 115,
+      "activities": [
+        {
+          "title": "Keşif Yolculuğu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Düzenli beslenmeli, yeterli su içmeli, spor yapmalı ve zararlı alışkanlıklardan uzak durmalıyız."
+            },
+            {
+              "label": "2.",
+              "answer": "Doğa yürüyüşleri, kampçılık ve bisiklet turları gibi etkinlikler hakkında yapılan araştırmalar paylaşılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "119": {
+      "page": 119,
+      "pdf_page": 120,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Cümle",
+              "answer": "Karşılaştırma"
+            },
+            {
+              "label": "2. Cümle",
+              "answer": "Tanımlama"
+            },
+            {
+              "label": "3. Cümle",
+              "answer": "Örnekleme (Boşta kalan: Benzetme)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik a)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Doğa yürüyüşü, _doğal_ güzelliklerle dolu..."
+            },
+            {
+              "label": "2.",
+              "answer": "...sabahın _erken_ saatlerinde başlar."
+            },
+            {
+              "label": "3.",
+              "answer": "...unutulmaz bir _macera_ başlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ormanda uzun yürüyüşler yapmayı severiz."
+            },
+            {
+              "label": "2.",
+              "answer": "Taze ekmek kokusu tüm evi sardı."
+            },
+            {
+              "label": "3.",
+              "answer": "Mavi deniz insanı huzurla doldurur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "127": {
+      "page": 127,
+      "pdf_page": 128,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Not",
+              "answer": "Öğrencinin okuduğu metne göre kişisel olarak dolduracağı kelime haritası etkinliğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sağlıksız beslenmektedir; genellikle sebze yemeklerini sevmez, hazır ve paketli gıdaları tercih eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Ispanağın faydalarından ve vücut için ne kadar gerekli olduğundan bahsetmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Projeyi hazırlarken öğrendiği sağlıklı beslenme bilgileri, yemekler hakkındaki olumsuz önyargılarını kırmasını ve fikrini değiştirmesini sağlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "131": {
+      "page": 131,
+      "pdf_page": 132,
+      "activities": [
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Tolga ıspanak gibi bazı sağlıklı yemekleri sevmezken makarna gibi lezzetli ve atıştırmalık türü yiyecekleri sevmektedir. Alışkanlıkları ve tat öncelikleri nedeniyle bazı yemekleri reddetmektedir."
+            },
+            {
+              "label": "b)",
+              "answer": "Tolga'nın yemek seçme davranışı olumsuzdur çünkü dengeli ve sağlıklı beslenmesini engeller, büyüme ve gelişimini olumsuz etkiler."
+            },
+            {
+              "label": "c)",
+              "answer": "Öğretmen ona baskı yapmak yerine yaparak yaşayarak öğrenme ortamı sunmuştur. Yerinde bir yaklaşımdır; ben olsaydım yemeklerin içerdiği vitaminleri eğlenceli deneylerle gösterirdim."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "134": {
+      "page": 134,
+      "pdf_page": 135,
+      "activities": [
+        {
+          "title": "3. Etkinlik (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "Öğrencinin kendi cümleleriyle sözlü açıklama yapması beklenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Ender Aras Gümüşay, okçuluğa televizyonda okçuluk müsabakalarını izleyerek ve bu spora ilgi duyarak başlamıştır."
+            },
+            {
+              "label": "b)",
+              "answer": "Spor yapmak hem fiziksel sağlığımızı korumamızı sağlar hem de disiplinli ve odaklanmış bir yaşam sürmemize katkıda bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Spor, insan hayatını olumlu yönde dönüştüren ve bireye disiplin katan önemli bir uğraştır."
+            },
+            {
+              "label": "1. Kanıt:",
+              "answer": "Ender'in düzenli antrenmanlarla hem bedensel olarak güçlenmesi hem de odaklanma becerisini artırması."
+            },
+            {
+              "label": "2. Kanıt:",
+              "answer": "Okçuluğun sadece bir spor değil, aynı zamanda sabır ve zihinsel kontrol gerektiren bir yaşam tarzı olması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "135": {
+      "page": 135,
+      "pdf_page": 136,
+      "activities": [
+        {
+          "title": "6. Etkinlik a)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Önemli ve Önemsiz Bilgiler",
+              "answer": "Önemli bilgiler metnin ana düşüncesini destekleyen temel olaylar ve bilgilerdir; önemsiz bilgiler ise detay niteliğindeki ayrıntılardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İlişkiler",
+              "answer": "Önemli bilgiler sebep-sonuç ve mantıksal bir bütünlük içinde birbirini tamamlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik c)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Özet",
+              "answer": "Öğrencinin kendi cümleleriyle metnin ana hatlarını deftere yazması beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik a)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Amaç",
+              "answer": "Bu ifadeler olayların önem sırasını ve zaman akışını belirtmek amacıyla kullanılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İlişki",
+              "answer": "İfadeler olayların sıralamasını ve birbirini takip eden aşamalarını gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik c)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bağlantı",
+              "answer": "Geleneksel okçuluk ile modern okçuluğun zaman içindeki değişimini ve ortak noktalarını gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "145": {
+      "page": 145,
+      "pdf_page": 146,
+      "activities": [
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Karekod okutularak video izlenmiştir."
+            },
+            {
+              "label": "b)",
+              "answer": "Çoklu ortam ögeleri (görsel ve işitsel unsurlar) tartışılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "10. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b) Uykusunu Alan İnsanların Ortak Özellikleri",
+              "answer": "Dinç olurlar, odaklanma süreleri uzundur, gün içinde enerjik hissederler."
+            },
+            {
+              "label": "b) Uykusunu Alamayan İnsanların Ortak Özellikleri",
+              "answer": "Yorgun olurlar, dikkat eksikliği yaşarlar, gün içinde esner ve uykulu hissederler."
+            },
+            {
+              "label": "b) Farklılıkları",
+              "answer": "Uykusunu alanlar öğrenme ve hafıza süreçlerinde daha başarılıyken, alamayanlar öğrenme güçlüğü çeker ve bağışıklıkları zayıflar."
+            },
+            {
+              "label": "c)",
+              "answer": "Örneğin, yetersiz uyku bağışıklık sistemini zayıflatarak hastalıklara yakalanma riskini artırır."
             }
           ],
           "table_headers": [],
