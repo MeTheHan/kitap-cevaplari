@@ -11,7 +11,7 @@
   "title": "Türkçe 5.Sınıf Ders Kitabı (2.Kitap)",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/turkce-5sinif-ders-kitabi-2kitap_20261021_221648_843.pdf",
   "pdf_hash": "106b1e0136da23064d9cc87b7bcd3fb2106dadd8c3f6cd9403ebf64ec50a8df8",
-  "updated_at": "2026-12-22T07:31:25.200466+00:00",
+  "updated_at": "2026-12-23T07:00:55.245244+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -5437,6 +5437,372 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Cümleler",
+            "Karşılaştırılanlar",
+            "Karşılaştırma Yönü"
+          ],
+          "table_rows": [
+            [
+              "Nasreddin Hoca fıkralarını daha çok beğenirim.",
+              "Nasreddin Hoca fıkraları ve diğerleri",
+              "Beğenme"
+            ],
+            [
+              "Çay içmeyi severim fakat kahveden de vazgeçemem.",
+              "Çay ve kahve",
+              "İçme isteği"
+            ],
+            [
+              "Türkiye, geleneklerine en bağlı ülkelerdendir.",
+              "Türkiye ve diğer ülkeler",
+              "Geleneklere bağlılık"
+            ],
+            [
+              "O, ebru sanatını seviyor ama bence çömlekçilik daha eğlenceli.",
+              "Ebru sanatı ve çömlekçilik",
+              "Eğlencelilik"
+            ],
+            [
+              "Sergide çini sanatı, minyatür kadar ilgi görmedi.",
+              "Çini sanatı ve minyatür",
+              "İlgi görme"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1. Cümle",
+              "answer": "Sosyal Farkındalık"
+            },
+            {
+              "label": "2. Cümle",
+              "answer": "İletişim"
+            },
+            {
+              "label": "3. Cümle",
+              "answer": "Çıkarım Yapma"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "göz bebeği",
+              "answer": "Üzerine çok düşülen, çok sevilen kimse."
+            },
+            {
+              "label": "kadife",
+              "answer": "Tüylü, yumuşak kumaş türü."
+            },
+            {
+              "label": "büfe",
+              "answer": "İçinde yemek takımlarının, bardakların konulduğu mobilya."
+            },
+            {
+              "label": "konsol",
+              "answer": "Üzerine eşya konulan, çekmeceli ve dolaplı uzun mobilya."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "1. Etkinlik (c Maddesi)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "göz bebeği",
+              "answer": "1. cümle (Bilge, çalışkanlığı ve yardımseverliği ile kısa zamanda herkesin göz bebeği olmuştu.)"
+            },
+            {
+              "label": "kadife",
+              "answer": "2. cümle (Yeni aldığı kırmızı kadife elbiseyi herkes çok beğendi.)"
+            },
+            {
+              "label": "büfe",
+              "answer": "1. cümle (Anneannem büfedeki fincanlara dokunmamıza asla izin vermezdi.)"
+            },
+            {
+              "label": "konsol",
+              "answer": "2. cümle (Çerçevelettiği aile fotoğraflarını konsolun üstüne koymuştu.)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik (a Maddesi)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evin gözbebeği olan odanın (misafir odasının) dilinden yazılmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Köşesinde büfe, içinde fotoğraflar, kanepe, üç koltuk, kadife perdeler, yumuşak tüylü halı, guguk kuşlu saat, süslü orta sehpası ve konsol üzerinde vazo bulunmaktadır."
+            },
+            {
+              "label": "3.",
+              "answer": "Çaylar kahveler içildiği, yüzlerde sevinç eksilmediği ve her yaştan misafiri olduğu için hiç sıkılmamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "2. Etkinlik - a) Bağlamsal Anlam",
+          "type": "qa",
+          "items": [
+            {
+              "label": "sığınmak",
+              "answer": "Tehlikeli bir durumdan korunmak için güvenli bir yere sığınmak."
+            },
+            {
+              "label": "mutlu",
+              "answer": "Huzurlu ve sevinçli hissetmek."
+            },
+            {
+              "label": "yuva",
+              "answer": "Ailenin birlikte yaşadığı ev, sıcak yuva."
+            },
+            {
+              "label": "mekân",
+              "answer": "Bulunulan yer, çevre."
+            },
+            {
+              "label": "hayal",
+              "answer": "Zihinde canlandırılan düşünce, düş."
+            },
+            {
+              "label": "sofra",
+              "answer": "Yemek yenilen yer, sofra etrafında toplanmak."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik - b) Sözlük Anlamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "sığınmak",
+              "answer": "Tehlikeli bir yer veya durumdan korunmak için güvenli bir yere gitmek."
+            },
+            {
+              "label": "mutlu",
+              "answer": "Bütün özlemlerine eksiksiz ve sürekli olarak erişmenin verdiği kıvanç duygusunu duyan."
+            },
+            {
+              "label": "yuva",
+              "answer": "Kuşların ve bazı hayvanların yumurtlamak veya yavrulamak için yaptıkları barınak; insanların yaşadığı ev."
+            },
+            {
+              "label": "mekân",
+              "answer": "Yer, bulundukları yer."
+            },
+            {
+              "label": "hayal",
+              "answer": "Zihinde tasarlanan, canlandırılan ve gerçekleşmesi istenen şey, düş."
+            },
+            {
+              "label": "sofra",
+              "answer": "Yemek yenilen yer veya üzerine yemek konulan örtü, masa."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik - c) Çağrıştırılanlar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek Kelime (Yuva)",
+              "answer": "Sıcaklık, aile, sevgi, güven, ev."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "143": {
+      "page": 143,
+      "pdf_page": 144,
+      "activities": [
+        {
+          "title": "a. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "sağlıklı beslenmeye ve hareketli bir yaşama"
+            },
+            {
+              "label": "2.",
+              "answer": "düzenli beslenip spor yapmamız"
+            },
+            {
+              "label": "3.",
+              "answer": "hareketsiz kalmamamız"
+            },
+            {
+              "label": "4.",
+              "answer": "fiziksel aktiviteye önem vermemiz"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "b. Paragraf Yazma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek Cevap",
+              "answer": "Sağlıklı bir yaşam sürmek için dengeli beslenmeli ve hayatımızdan hareketi eksik etmemeliyiz. Özellikle günümüzde teknolojinin yaygınlaşmasıyla artan hareketsizlik obeziteyi tetiklemektedir. Bu durumun önüne geçmek ancak bilinçli beslenme ve sporla mümkündür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek Cevap",
+              "answer": "Afişte \"Sağlıklı yaşa, kilonu unut.\" sloganı kullanılabilir, kalp ve hareketli insan figürleriyle sağlıklı yaşam vurgulanabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "150": {
+      "page": 150,
+      "pdf_page": 151,
+      "activities": [
+        {
+          "title": "Yazma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yazma Çalışması",
+              "answer": "Öğrencinin yönergelere uygun olarak sağlıklı beslenmenin önemini anlatan bir e-posta iletisi yazması beklenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Konuşma a)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sunum Hazırlığı",
+              "answer": "Öğrencinin yönergelere ve kamu spotuna dayanarak sağlıklı yaşam ilkelerini anlatan bir sunum hazırlaması beklenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Konuşma b)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Sunumunda sağlıklı beslenmenin zararlarına yer verdi.",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı"
+            ],
+            [
+              "Sunumda kamu spotundaki bilgileri kullandı.",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı"
+            ],
+            [
+              "Sağlıklı beslenmenin önemini çoklu ortam ögeleri kullanarak gösterdi.",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı"
+            ],
+            [
+              "Temadan öğrendiği kelime ve kelime gruplarını konuşmasında kullandı.",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı"
+            ],
+            [
+              "Konuşmasını beden dilini kullanarak destekledi.",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı"
+            ],
+            [
+              "Ses tonunu herkesin işitebileceği şekilde ayarladı.",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı",
+              "Öğrenci yanıtı"
+            ]
+          ],
           "note": ""
         }
       ]
