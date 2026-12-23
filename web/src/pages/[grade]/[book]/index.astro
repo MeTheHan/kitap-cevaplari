@@ -21,40 +21,49 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
 <BaseLayout
   title={`${book.title} Cevapları — HızlıCevap`}
   description={`${book.title} tüm sayfaların kısa, öz ve doğru cevap anahtarı. Aradığınız sayfa numarasını seçip hemen ulaşın.`}
+  activeGrade={book.grade_slug}
 >
   <nav class="breadcrumb">
     <a href={withBase('/')}>Ana Sayfa</a>
     <span>/</span>
     <a href={withBase(`/${book.grade_slug}/`)}>{book.grade_label}</a>
     <span>/</span>
-    <span>{book.subject} ({book.publisher})</span>
+    <span>{book.title}</span>
   </nav>
 
-  <section class="card">
-    <h1>{book.title} Cevapları</h1>
-    <p class="muted">
-      Toplam <strong>{book.answer_page_count}</strong> etkinlik sayfası cevaplandı. Aşağıdan sayfa numaranızı seçin veya doğrudan yazın:
+  <section class="panel">
+    <div class="section-kicker">
+      <span>{book.grade_label} • {book.publisher}</span>
+      <span>{book.answer_page_count} cevaplı sayfa</span>
+    </div>
+    <h1>{book.title}</h1>
+    <p class="muted" style="margin: 0 0 16px;">
+      Sayfa numarasını yazıp Enter'a bas veya aşağıdaki dizinden seç.
     </p>
 
     <form id="jump-form" class="jump-form">
       <input
         id="page-input"
         type="number"
+        inputmode="numeric"
         min="1"
-        placeholder="Sayfa no yaz... (ör: 14)"
+        placeholder={`Sayfa no... (${book.pages[0]}–${book.pages[book.pages.length - 1]})`}
         required
       />
-      <button type="submit" class="btn btn-primary">Sayfaya Git</button>
+      <button type="submit" class="btn btn-primary">Git</button>
     </form>
     <p id="jump-error" class="jump-error" hidden></p>
   </section>
 
-  <section class="card">
-    <h2>Cevaplı Sayfalar</h2>
+  <section class="panel">
+    <div class="section-kicker">
+      <span>Sayfa Dizini</span>
+      <span>Sadece etkinlik / soru içeren sayfalar</span>
+    </div>
     <div class="page-grid">
       {book.pages.map((p) => (
-        <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${p}/`)} class="page-tile">
-          Sayfa {p}
+        <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${p}/`)} class="page-tile mono">
+          {p}
         </a>
       ))}
     </div>
@@ -73,7 +82,7 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
       window.location.href = `${baseBookUrl}/sayfa-${num}/`;
     } else {
       errEl.hidden = false;
-      errEl.textContent = `Sayfa ${num} için cevap bulunamadı (bu sayfada etkinlik olmayabilir).`;
+      errEl.textContent = `Sayfa ${num} için etkinlik/soru cevabı bulunamadı (yalnızca konu anlatımı olabilir).`;
     }
   });
 </script>
@@ -82,45 +91,54 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
   .jump-form {
     display: flex;
     gap: 8px;
-    margin-top: 14px;
-    max-width: 360px;
+    max-width: 340px;
   }
 
   .jump-form input {
     flex: 1;
     padding: 9px 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 9px;
-    font-size: 0.95rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    background: var(--bg);
+    color: var(--text);
+    outline: none;
+  }
+
+  .jump-form input:focus {
+    border-color: var(--accent);
+    background: var(--surface);
   }
 
   .jump-error {
     color: #dc2626;
-    font-size: 0.86rem;
+    font-size: 0.84rem;
     margin: 8px 0 0;
   }
 
   .page-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
-    gap: 8px;
+    grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+    gap: 7px;
   }
 
   .page-tile {
     text-align: center;
-    padding: 11px 8px;
+    padding: 10px 6px;
     border: 1px solid var(--border);
-    border-radius: 9px;
+    border-radius: 7px;
     font-weight: 600;
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     background: var(--bg);
     color: var(--text);
+    transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
   }
 
   .page-tile:hover {
-    background: var(--primary);
-    border-color: var(--primary);
-    color: #fff;
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
     text-decoration: none;
   }
 </style>

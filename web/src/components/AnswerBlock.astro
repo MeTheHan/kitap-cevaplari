@@ -9,7 +9,15 @@ const { activity } = Astro.props;
 const isCompactGrid = activity.type === 'multiple_choice' || activity.type === 'true_false';
 const isTable = activity.type === 'table' && (activity.table_headers?.length || 0) > 0;
 
-// Tek tıkla kopyalanacak düz metin
+const typeLabels: Record<ActivityBlock['type'], string> = {
+  qa: 'Soru-Cevap',
+  fill_blank: 'Boşluk Doldurma',
+  table: 'Tablo',
+  matching: 'Eşleştirme',
+  multiple_choice: 'Test',
+  true_false: 'Doğru / Yanlış',
+};
+
 let plainText = `${activity.title}\n`;
 if (isTable && activity.table_headers && activity.table_rows) {
   plainText += activity.table_headers.join(' | ') + '\n';
@@ -19,10 +27,19 @@ if (isTable && activity.table_headers && activity.table_rows) {
 }
 ---
 
-<section class="card activity-card">
+<section class="panel activity-panel">
   <div class="activity-head">
-    <h2>{activity.title}</h2>
-    <button type="button" class="copy-btn" data-copy={plainText}>Kopyala</button>
+    <div class="activity-title-group">
+      <h2>{activity.title}</h2>
+      <span class="type-tag mono">{typeLabels[activity.type] || 'Etkinlik'}</span>
+    </div>
+    <button type="button" class="copy-btn" data-copy={plainText}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+      </svg>
+      <span>Kopyala</span>
+    </button>
   </div>
 
   {activity.note && <p class="activity-note">{activity.note}</p>}
@@ -47,120 +64,166 @@ if (isTable && activity.table_headers && activity.table_rows) {
   ) : isCompactGrid ? (
     <div class="compact-grid">
       {activity.items.map((item) => (
-        <div class="compact-chip">
-          <span class="chip-label">{item.label}</span>
-          <strong class="chip-val">{item.answer}</strong>
+        <div class="compact-cell">
+          <span class="cell-label mono">{item.label}</span>
+          <strong class="cell-val mono">{item.answer}</strong>
         </div>
       ))}
     </div>
   ) : (
-    <ul class="answer-list">
+    <ol class="answer-rows">
       {activity.items.map((item) => (
-        <li>
-          <span class="item-label">{item.label}</span>
-          <span class="item-answer">{item.answer}</span>
+        <li class="answer-row">
+          <span class="row-label mono">{item.label}</span>
+          <span class="row-text">{item.answer}</span>
         </li>
       ))}
-    </ul>
+    </ol>
   )}
 </section>
 
 <style>
+  .activity-panel {
+    padding: 0;
+    overflow: hidden;
+  }
+
   .activity-head {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 12px;
+    gap: 12px;
+    padding: 14px 18px;
     border-bottom: 1px solid var(--border);
-    padding-bottom: 10px;
+    background: var(--surface);
+  }
+
+  .activity-title-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
   }
 
   .activity-head h2 {
     margin: 0;
-    font-size: 1.08rem;
+    font-size: 0.98rem;
+    font-weight: 700;
+  }
+
+  .type-tag {
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    background: var(--surface-subtle);
+    padding: 2px 7px;
+    border-radius: 5px;
+    border: 1px solid var(--border);
   }
 
   .copy-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
     border: 1px solid var(--border);
-    background: var(--bg);
-    color: var(--muted);
-    font-size: 0.78rem;
+    background: var(--surface);
+    color: var(--text-secondary);
+    font-family: var(--font-sans);
+    font-size: 0.76rem;
     font-weight: 600;
-    padding: 4px 10px;
+    padding: 5px 10px;
     border-radius: 7px;
     cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  }
+
+  .copy-btn svg {
+    width: 13px;
+    height: 13px;
   }
 
   .copy-btn:hover {
-    background: var(--primary-soft);
-    color: var(--primary);
-    border-color: #bfdbfe;
+    background: var(--surface-subtle);
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .copy-btn.copied {
+    color: var(--wa);
+    border-color: var(--wa-border);
+    background: var(--wa-soft);
   }
 
   .activity-note {
-    font-size: 0.85rem;
-    color: var(--muted);
-    background: var(--bg);
-    padding: 6px 10px;
-    border-radius: 7px;
-    margin: 0 0 12px;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    background: var(--surface-subtle);
+    padding: 9px 18px;
+    border-bottom: 1px solid var(--border);
+    margin: 0;
   }
 
-  .answer-list {
+  .answer-rows {
     list-style: none;
     padding: 0;
     margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
   }
 
-  .answer-list li {
-    display: flex;
-    gap: 8px;
+  .answer-row {
+    display: grid;
+    grid-template-columns: minmax(44px, auto) 1fr;
+    gap: 12px;
     align-items: baseline;
-    padding: 8px 10px;
-    background: #f8fafc;
-    border-radius: 8px;
-    border-left: 3px solid var(--primary);
+    padding: 13px 18px;
+    border-bottom: 1px solid var(--border);
   }
 
-  .item-label {
-    font-weight: 700;
-    color: var(--primary-dark);
+  .answer-row:last-child {
+    border-bottom: none;
+  }
+
+  .row-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent);
     white-space: nowrap;
   }
 
-  .item-answer {
+  .row-text {
+    font-size: 0.96rem;
     color: var(--text);
+    line-height: 1.6;
   }
 
   .compact-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
     gap: 8px;
+    padding: 16px 18px;
   }
 
-  .compact-chip {
+  .compact-cell {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 8px 12px;
-    background: #f8fafc;
+    padding: 9px 12px;
+    background: var(--bg);
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: 7px;
   }
 
-  .chip-label {
-    font-size: 0.88rem;
+  .cell-label {
+    font-size: 0.82rem;
     color: var(--muted);
-    font-weight: 600;
   }
 
-  .chip-val {
-    color: var(--primary-dark);
-    font-size: 0.96rem;
+  .cell-val {
+    color: var(--text);
+    font-size: 0.94rem;
+    font-weight: 600;
   }
 
   .table-wrap {
@@ -170,18 +233,44 @@ if (isTable && activity.table_headers && activity.table_rows) {
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
   }
 
   th,
   td {
-    border: 1px solid var(--border);
-    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    padding: 10px 14px;
     text-align: left;
   }
 
+  th:last-child,
+  td:last-child {
+    border-right: none;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
   th {
-    background: #f1f5f9;
+    background: var(--surface-subtle);
     font-weight: 700;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+  }
+
+  @media (max-width: 600px) {
+    .activity-head {
+      padding: 12px 14px;
+    }
+    .answer-row {
+      padding: 12px 14px;
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+    .compact-grid {
+      padding: 14px;
+    }
   }
 </style>

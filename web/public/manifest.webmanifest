@@ -1,0 +1,31 @@
+{
+  "name": "HızlıCevap — Ders Kitabı Cevapları",
+  "short_name": "HızlıCevap",
+  "description": "Lise ve Ortaokul MEB ders kitapları için hızlı, kısa ve doğru sayfa sayfa cevap anahtarı.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F7F4",
+  "theme_color": "#14161A",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

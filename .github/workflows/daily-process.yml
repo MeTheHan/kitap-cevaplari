@@ -71,5 +71,6 @@ jobs:
             echo "Yeni değişiklik yok."
           else
             git commit -m "chore: yeni kitap cevapları güncellendi (turbo batch)"
+            git pull --rebase origin main
             git push
           fi

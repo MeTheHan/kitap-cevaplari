@@ -58,9 +58,20 @@ interface Props {
 }
 
 const { book, pageData, prevPage, nextPage } = Astro.props;
-const pageTitle = `${book.grade_label} ${book.subject} Ders Kitabı Sayfa ${pageData.page} Cevapları (${book.publisher})`;
+const pageTitle = `${book.title} — Sayfa ${pageData.page} Cevapları`;
 const pageDesc = `${book.title} sayfa ${pageData.page} etkinlik ve soru cevapları. Kısa, öz ve doğrudan kitaba geçirilecek doğru cevap anahtarı.`;
 const reportUrl = `https://github.com/MeTheHan/kitap-cevaplari/issues/new?template=hatali-cevap.yml&title=${encodeURIComponent(`[Hatalı Cevap] ${book.title} - Sayfa ${pageData.page}`)}&book=${encodeURIComponent(book.title)}&page=${encodeURIComponent(`Sayfa ${pageData.page}`)}`;
+const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
+const currentPageUrl = withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${pageData.page}/`);
+
+const historyRecord = {
+  bookId: book.book_id,
+  title: book.title,
+  gradeLabel: book.grade_label,
+  page: pageData.page,
+  url: currentPageUrl,
+  bookUrl: withBase(`/${book.grade_slug}/${book.book_slug}/`),
+};
 
 const breadcrumbJsonLd = {
   '@context': 'https://schema.org',
@@ -74,23 +85,51 @@ const breadcrumbJsonLd = {
 };
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={breadcrumbJsonLd}>
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  activeGrade={book.grade_slug}
+  jsonLd={breadcrumbJsonLd}
+>
   <nav class="breadcrumb">
     <a href={withBase('/')}>Ana Sayfa</a>
     <span>/</span>
     <a href={withBase(`/${book.grade_slug}/`)}>{book.grade_label}</a>
     <span>/</span>
-    <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)}>{book.subject} ({book.publisher})</a>
+    <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)}>{book.title}</a>
     <span>/</span>
-    <span>Sayfa {pageData.page}</span>
+    <span class="mono">Sayfa {pageData.page}</span>
   </nav>
 
-  <section class="card page-header">
-    <h1>{pageTitle}</h1>
-    <p class="muted">
-      Doğrudan kitaba geçirilebilecek kısa ve öz cevaplar. Tüm sayfalar için{' '}
-      <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)}>kitap dizinine dön</a>.
-    </p>
+  <section class="panel page-header">
+    <div class="header-meta">
+      <span class="page-badge mono">SAYFA {pageData.page}</span>
+      <span class="muted">{book.grade_label} • {book.publisher}</span>
+    </div>
+    <h1>{book.title}</h1>
+
+    <div class="action-bar">
+      <a id="wa-share-btn" class="btn btn-wa" href="#" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path d="M12.03 2C6.51 2 2.04 6.47 2.04 11.99c0 1.76.46 3.48 1.33 4.99L2 22l5.16-1.35a9.95 9.95 0 0 0 4.87 1.25h.01c5.52 0 9.99-4.47 9.99-9.99 0-2.67-1.04-5.18-2.93-7.07A9.93 9.93 0 0 0 12.03 2Zm5.82 14.17c-.25.7-1.43 1.33-1.98 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.12.08.72-.17 1.42Z" />
+        </svg>
+        <span>WhatsApp'ta Paylaş</span>
+      </a>
+
+      <button type="button" id="copy-link-btn" class="btn">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+        </svg>
+        <span>Linki Kopyala</span>
+      </button>
+
+      <select id="quick-page-select" class="page-select mono" aria-label="Başka sayfaya geç">
+        {book.pages.map((p) => (
+          <option value={p} selected={p === pageData.page}>Sayfa {p}</option>
+        ))}
+      </select>
+    </div>
   </section>
 
   {pageData.activities.map((activity) => (
@@ -100,15 +139,17 @@ const breadcrumbJsonLd = {
   <nav class="pager" aria-label="Sayfa Geçişi">
     {prevPage !== null ? (
       <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${prevPage}/`)} class="btn">
-        ← Önceki (Sayfa {prevPage})
+        ← Sayfa {prevPage}
       </a>
     ) : (
       <span></span>
     )}
 
+    <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)} class="btn">Tüm Sayfalar</a>
+
     {nextPage !== null ? (
       <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${nextPage}/`)} class="btn btn-primary">
-        Sonraki (Sayfa {nextPage}) →
+        Sayfa {nextPage} →
       </a>
     ) : (
       <span></span>
@@ -116,32 +157,107 @@ const breadcrumbJsonLd = {
   </nav>
 
   <div class="report-bar">
-    <span>Bir cevapta hata mı gördün?</span>
-    <a href={reportUrl} target="_blank" rel="noopener noreferrer">Hatalı Cevap Bildir</a>
+    <span>Bir cevapta hata mı fark ettin?</span>
+    <a href={reportUrl} target="_blank" rel="noopener noreferrer">Hatalı Cevap Bildir →</a>
   </div>
 </BaseLayout>
 
-<script>
+<script define:vars={{ historyRecord, baseBookUrl, shareTitle: pageTitle }}>
+  // 1) Son bakılan kitap & sayfa geçmişini kaydet
+  try {
+    const key = 'hc_recent_pages';
+    const existing = JSON.parse(localStorage.getItem(key) || '[]');
+    const filtered = existing.filter((item) => item.bookId !== historyRecord.bookId);
+    filtered.unshift({ ...historyRecord, ts: Date.now() });
+    localStorage.setItem(key, JSON.stringify(filtered.slice(0, 6)));
+  } catch (e) {}
+
+  // 2) WhatsApp paylaşım linki (tam mevcut URL ile)
+  const waBtn = document.getElementById('wa-share-btn');
+  if (waBtn) {
+    const text = `${shareTitle}\n${window.location.href}`;
+    waBtn.setAttribute('href', `https://wa.me/?text=${encodeURIComponent(text)}`);
+  }
+
+  // 3) Sayfa linkini kopyala
+  const copyLinkBtn = document.getElementById('copy-link-btn');
+  copyLinkBtn?.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      const span = copyLinkBtn.querySelector('span');
+      if (span) {
+        const old = span.textContent;
+        span.textContent = 'Kopyalandı ✓';
+        setTimeout(() => (span.textContent = old), 1500);
+      }
+    } catch (e) {}
+  });
+
+  // 4) Hızlı sayfa seçici
+  const pageSelect = document.getElementById('quick-page-select');
+  pageSelect?.addEventListener('change', () => {
+    window.location.href = `${baseBookUrl}/sayfa-${pageSelect.value}/`;
+  });
+
+  // 5) Etkinlik kopyalama butonları
   document.querySelectorAll('.copy-btn').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const text = btn.getAttribute('data-copy') || '';
       try {
         await navigator.clipboard.writeText(text);
-        const old = btn.textContent;
-        btn.textContent = 'Kopyalandı ✓';
+        const span = btn.querySelector('span');
+        btn.classList.add('copied');
+        if (span) span.textContent = 'Kopyalandı';
         setTimeout(() => {
-          btn.textContent = old;
+          btn.classList.remove('copied');
+          if (span) span.textContent = 'Kopyala';
         }, 1500);
-      } catch {
-        // Clipboard erişimi yoksa sessizce geç
-      }
+      } catch (e) {}
     });
   });
 </script>
 
 <style>
+  .header-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+
+  .page-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    background: var(--text);
+    color: var(--bg);
+    padding: 3px 8px;
+    border-radius: 5px;
+  }
+
   .page-header h1 {
-    font-size: 1.4rem;
+    font-size: 1.32rem;
+    margin-bottom: 14px;
+  }
+
+  .action-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .page-select {
+    margin-left: auto;
+    height: 38px;
+    padding: 0 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 0.84rem;
+    cursor: pointer;
   }
 
   .pager {
@@ -149,25 +265,33 @@ const breadcrumbJsonLd = {
     justify-content: space-between;
     align-items: center;
     gap: 10px;
-    margin-top: 20px;
+    margin-top: 22px;
     flex-wrap: wrap;
   }
 
   .report-bar {
-    margin-top: 22px;
+    margin-top: 20px;
     padding: 12px 16px;
-    border: 1px dashed var(--border);
-    border-radius: 10px;
+    border: 1px dashed var(--border-strong);
+    border-radius: 9px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 10px;
     flex-wrap: wrap;
-    font-size: 0.88rem;
+    font-size: 0.85rem;
     color: var(--muted);
   }
 
   .report-bar a {
     font-weight: 600;
+    color: var(--text);
+  }
+
+  @media (max-width: 600px) {
+    .page-select {
+      margin-left: 0;
+      width: 100%;
+    }
   }
 </style>

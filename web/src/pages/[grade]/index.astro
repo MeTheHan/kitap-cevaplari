@@ -15,7 +15,8 @@ const books = getBooksByGrade(gradeInfo.slug);
 
 <BaseLayout
   title={`${gradeInfo.label} Ders Kitabı Cevapları — HızlıCevap`}
-  description={`${gradeInfo.label} MEB ve özel yayın ders kitaplarının sayfa sayfa kısa ve doğru cevapları.`}
+  description={`${gradeInfo.label} MEB ders kitaplarının sayfa sayfa kısa, öz ve doğru cevap anahtarı.`}
+  activeGrade={gradeInfo.slug}
 >
   <nav class="breadcrumb">
     <a href={withBase('/')}>Ana Sayfa</a>
@@ -23,23 +24,34 @@ const books = getBooksByGrade(gradeInfo.slug);
     <span>{gradeInfo.label}</span>
   </nav>
 
-  <section class="card">
-    <h1>{gradeInfo.label} Ders Kitabı Cevapları</h1>
-    <p class="muted">{gradeInfo.level} kademesindeki yayında olan tüm ders kitapları:</p>
+  <section class="panel">
+    <div class="section-kicker">
+      <span>{gradeInfo.level}</span>
+      <span>{books.length} kitap yayında</span>
+    </div>
+    <h1>{gradeInfo.label} Ders Kitapları</h1>
+    <p class="muted" style="margin: 0;">
+      Aradığın kitabı seç ve doğrudan sayfa numarasına geç.
+    </p>
 
     {books.length === 0 ? (
-      <p class="muted" style="margin-top: 16px;">
-        Bu sınıf için henüz işlenmiş kitap bulunmuyor. <code>pdfs/{gradeInfo.slug}_ders_meb.pdf</code> ekleyerek otomatik oluşturabilirsiniz.
-      </p>
+      <div class="empty-box">
+        <p class="muted" style="margin: 0;">
+          {gradeInfo.label} kitapları otomatik kuyrukta işleniyor. Çok yakında burada listelenecek.
+        </p>
+      </div>
     ) : (
-      <div class="book-list" style="margin-top: 16px;">
+      <div class="book-list">
         {books.map((book) => (
           <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)} class="book-row">
-            <div>
-              <strong>{book.subject} Ders Kitabı</strong>
-              <div class="muted">{book.publisher} • {book.answer_page_count} cevaplı sayfa</div>
+            <div class="book-info">
+              <strong>{book.title}</strong>
+              <span class="book-meta">{book.publisher}</span>
             </div>
-            <span class="btn">Sayfaları Gör →</span>
+            <div class="book-right">
+              <span class="page-count mono">{book.answer_page_count} sayfa</span>
+              <span class="row-arrow" aria-hidden="true">→</span>
+            </div>
           </a>
         ))}
       </div>
@@ -48,27 +60,67 @@ const books = getBooksByGrade(gradeInfo.slug);
 </BaseLayout>
 
 <style>
+  .empty-box {
+    margin-top: 18px;
+    padding: 18px;
+    border: 1px dashed var(--border-strong);
+    border-radius: 8px;
+    background: var(--bg);
+  }
+
   .book-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    margin-top: 18px;
+    border-top: 1px solid var(--border);
   }
 
   .book-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-    padding: 14px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
+    gap: 14px;
+    padding: 14px 4px;
+    border-bottom: 1px solid var(--border);
     color: var(--text);
+    transition: background 0.12s ease, padding 0.12s ease;
   }
 
   .book-row:hover {
-    background: var(--primary-soft);
-    border-color: #bfdbfe;
+    background: var(--bg);
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 7px;
     text-decoration: none;
+  }
+
+  .book-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .book-meta {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  .book-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .page-count {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    background: var(--surface-subtle);
+    padding: 3px 8px;
+    border-radius: 5px;
+    border: 1px solid var(--border);
+  }
+
+  .row-arrow {
+    color: var(--muted);
+    font-weight: 600;
   }
 </style>

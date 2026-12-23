@@ -44,19 +44,20 @@ GRADE_TARGETS = [
 
 # Öncelikli (en çok aranan) dersler kuyrukta en öne alınır
 PRIORITY_SUBJECTS = [
-    "turkce",
-    "matematik",
-    "fen-bilimleri",
-    "ingilizce",
-    "sosyal-bilgiler",
-    "inkilap",
     "edebiyat",
+    "matematik",
     "fizik",
     "kimya",
     "biyoloji",
     "tarih",
     "cografya",
+    "ingilizce",
+    "felsefe",
     "din-kulturu",
+    "turkce",
+    "fen-bilimleri",
+    "sosyal-bilgiler",
+    "inkilap",
 ]
 
 SKIP_KEYWORDS = [
@@ -103,14 +104,16 @@ def extract_pdf_url(session: requests.Session, detail_path: str) -> str | None:
     return urljoin(BASE_URL, matches[0])
 
 
-def priority_key(item: dict) -> tuple[int, int, str]:
+def priority_key(item: dict) -> tuple[int, int, int, str]:
+    # Lise (9-12) öncelikli (0), Ortaokul (5-8) ikinci sırada (1)
+    level_prio = 0 if item["grade"] >= 9 else 1
     sub = item["subject_slug"]
-    prio = len(PRIORITY_SUBJECTS)
+    sub_prio = len(PRIORITY_SUBJECTS)
     for i, key in enumerate(PRIORITY_SUBJECTS):
         if key in sub:
-            prio = i
+            sub_prio = i
             break
-    return (prio, item["grade"], item["title"])
+    return (level_prio, sub_prio, item["grade"], item["title"])
 
 
 def discover_tymm_books() -> list[dict]:

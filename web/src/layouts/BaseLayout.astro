@@ -4,10 +4,14 @@ import { ALL_GRADES, withBase } from '../lib/data';
 interface Props {
   title: string;
   description: string;
+  activeGrade?: string;
   jsonLd?: Record<string, unknown>;
 }
 
-const { title, description, jsonLd } = Astro.props;
+const { title, description, activeGrade, jsonLd } = Astro.props;
+const highGrades = ALL_GRADES.filter((g) => g.level === 'Lise');
+const middleGrades = ALL_GRADES.filter((g) => g.level === 'Ortaokul');
+const swUrl = withBase('/sw.js');
 ---
 
 <!doctype html>
@@ -18,35 +22,90 @@ const { title, description, jsonLd } = Astro.props;
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F6F5F0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E1013" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="HızlıCevap" />
+    <link rel="icon" type="image/svg+xml" href={withBase('/icon.svg')} />
+    <link rel="apple-touch-icon" href={withBase('/icon-192.png')} />
+    <link rel="manifest" href={withBase('/manifest.webmanifest')} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('hc_theme');
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+    </script>
     <style is:global>
       :root {
-        --bg: #f8fafc;
+        --bg: #f6f5f0;
         --surface: #ffffff;
-        --border: #e2e8f0;
-        --text: #0f172a;
-        --muted: #475569;
-        --primary: #2563eb;
-        --primary-dark: #1d4ed8;
-        --primary-soft: #eff6ff;
-        --success: #16a34a;
-        --radius: 12px;
+        --surface-subtle: #efeee8;
+        --border: #e5e2d9;
+        --border-strong: #cfcbb9;
+        --text: #161614;
+        --text-secondary: #4a4944;
+        --muted: #76746c;
+        --accent: #1e4fd6;
+        --accent-hover: #173ea8;
+        --accent-soft: rgba(30, 79, 214, 0.08);
+        --wa: #15803d;
+        --wa-soft: rgba(21, 128, 61, 0.09);
+        --wa-border: rgba(21, 128, 61, 0.28);
+        --radius: 10px;
+        --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+
+      [data-theme='dark'] {
+        --bg: #0e1013;
+        --surface: #15181d;
+        --surface-subtle: #1c2028;
+        --border: #252a34;
+        --border-strong: #353c4a;
+        --text: #eeede8;
+        --text-secondary: #b6bac3;
+        --muted: #828794;
+        --accent: #6ea1ff;
+        --accent-hover: #93b8ff;
+        --accent-soft: rgba(110, 161, 255, 0.12);
+        --wa: #34d399;
+        --wa-soft: rgba(52, 211, 153, 0.11);
+        --wa-border: rgba(52, 211, 153, 0.3);
       }
 
       * {
         box-sizing: border-box;
       }
 
+      html {
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
       body {
         margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+        font-family: var(--font-sans);
         background: var(--bg);
         color: var(--text);
         line-height: 1.55;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
       }
 
       a {
-        color: var(--primary);
+        color: var(--accent);
         text-decoration: none;
       }
 
@@ -54,149 +113,353 @@ const { title, description, jsonLd } = Astro.props;
         text-decoration: underline;
       }
 
+      .mono {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+      }
+
       .container {
-        max-width: 920px;
+        width: 100%;
+        max-width: 860px;
         margin: 0 auto;
         padding: 0 16px;
       }
 
+      /* Header */
       header.site-header {
         background: var(--surface);
         border-bottom: 1px solid var(--border);
         position: sticky;
         top: 0;
-        z-index: 20;
+        z-index: 30;
       }
 
-      .header-inner {
+      .header-top {
         display: flex;
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        min-height: 58px;
-        flex-wrap: wrap;
-        padding: 8px 0;
+        height: 54px;
       }
 
       .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
         font-weight: 800;
-        font-size: 1.15rem;
+        font-size: 1.05rem;
         color: var(--text);
-        letter-spacing: -0.02em;
+        letter-spacing: -0.025em;
       }
 
-      .brand span {
-        color: var(--primary);
-      }
-
-      .grade-nav {
-        display: flex;
-        gap: 6px;
-        flex-wrap: wrap;
-      }
-
-      .grade-pill {
-        font-size: 0.82rem;
-        font-weight: 600;
-        color: var(--muted);
-        padding: 4px 9px;
-        border-radius: 999px;
-        background: var(--bg);
-        border: 1px solid var(--border);
-      }
-
-      .grade-pill:hover {
-        background: var(--primary-soft);
-        color: var(--primary);
-        border-color: #bfdbfe;
+      .brand:hover {
         text-decoration: none;
       }
 
-      main {
-        padding: 24px 0 48px;
+      .brand-mark {
+        width: 24px;
+        height: 24px;
+        border-radius: 6px;
+        flex-shrink: 0;
       }
 
-      .card {
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .icon-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        height: 34px;
+        padding: 0 10px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--text-secondary);
+        font-family: var(--font-sans);
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+      }
+
+      .icon-btn:hover {
+        background: var(--surface-subtle);
+        border-color: var(--border-strong);
+        color: var(--text);
+      }
+
+      .icon-btn svg {
+        width: 15px;
+        height: 15px;
+        flex-shrink: 0;
+      }
+
+      #pwa-install-btn[hidden] {
+        display: none;
+      }
+
+      .theme-icon-sun {
+        display: none;
+      }
+      [data-theme='dark'] .theme-icon-sun {
+        display: block;
+      }
+      [data-theme='dark'] .theme-icon-moon {
+        display: none;
+      }
+
+      /* Secondary compact grade strip */
+      .grade-strip-wrap {
+        border-top: 1px solid var(--border);
+        background: var(--bg);
+      }
+
+      .grade-strip {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        padding: 7px 0;
+      }
+
+      .grade-strip::-webkit-scrollbar {
+        display: none;
+      }
+
+      .strip-sep {
+        width: 1px;
+        height: 14px;
+        background: var(--border-strong);
+        margin: 0 4px;
+        flex-shrink: 0;
+      }
+
+      .grade-tab {
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        padding: 4px 10px;
+        border-radius: 6px;
+        white-space: nowrap;
+        border: 1px solid transparent;
+        transition: background 0.12s ease, color 0.12s ease;
+      }
+
+      .grade-tab:hover {
+        background: var(--surface);
+        border-color: var(--border);
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      .grade-tab.is-active {
+        background: var(--text);
+        color: var(--bg);
+        font-weight: 600;
+      }
+
+      main {
+        flex: 1;
+        padding: 24px 0 56px;
+      }
+
+      .panel {
         background: var(--surface);
         border: 1px solid var(--border);
         border-radius: var(--radius);
-        padding: 18px;
+        padding: 20px;
         margin-bottom: 16px;
       }
 
       .breadcrumb {
-        font-size: 0.85rem;
+        font-size: 0.82rem;
         color: var(--muted);
-        margin-bottom: 14px;
+        margin-bottom: 16px;
         display: flex;
         flex-wrap: wrap;
         gap: 6px;
         align-items: center;
       }
 
+      .breadcrumb a {
+        color: var(--text-secondary);
+      }
+
+      .breadcrumb a:hover {
+        color: var(--text);
+      }
+
       h1 {
-        font-size: 1.55rem;
+        font-size: 1.5rem;
         line-height: 1.25;
-        margin: 0 0 10px;
-        letter-spacing: -0.02em;
+        margin: 0 0 6px;
+        letter-spacing: -0.025em;
+        font-weight: 800;
       }
 
       h2 {
-        font-size: 1.15rem;
+        font-size: 1rem;
         margin: 0 0 12px;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+      }
+
+      .section-kicker {
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
       }
 
       .muted {
         color: var(--muted);
-        font-size: 0.92rem;
+        font-size: 0.9rem;
       }
 
       .btn {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        gap: 6px;
+        gap: 7px;
         padding: 9px 14px;
-        border-radius: 9px;
+        border-radius: 8px;
+        font-family: var(--font-sans);
         font-weight: 600;
-        font-size: 0.9rem;
+        font-size: 0.88rem;
         border: 1px solid var(--border);
         background: var(--surface);
         color: var(--text);
         cursor: pointer;
+        transition: background 0.14s ease, border-color 0.14s ease;
       }
 
       .btn:hover {
-        background: var(--bg);
+        background: var(--surface-subtle);
+        border-color: var(--border-strong);
         text-decoration: none;
       }
 
       .btn-primary {
-        background: var(--primary);
-        border-color: var(--primary);
-        color: #fff;
+        background: var(--text);
+        border-color: var(--text);
+        color: var(--bg);
       }
 
       .btn-primary:hover {
-        background: var(--primary-dark);
+        opacity: 0.88;
+        background: var(--text);
+        color: var(--bg);
+      }
+
+      .btn-wa {
+        background: var(--wa-soft);
+        border-color: var(--wa-border);
+        color: var(--wa);
+      }
+
+      .btn-wa:hover {
+        background: var(--wa);
+        border-color: var(--wa);
+        color: #ffffff;
       }
 
       footer.site-footer {
         border-top: 1px solid var(--border);
         background: var(--surface);
         padding: 20px 0;
-        font-size: 0.84rem;
+        font-size: 0.82rem;
         color: var(--muted);
+      }
+
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      @media (max-width: 600px) {
+        .panel {
+          padding: 16px;
+        }
+        h1 {
+          font-size: 1.32rem;
+        }
+        .install-label {
+          display: none;
+        }
       }
     </style>
   </head>
   <body>
     <header class="site-header">
-      <div class="container header-inner">
-        <a href={withBase('/')} class="brand">Hızlı<span>Cevap</span></a>
-        <nav class="grade-nav" aria-label="Sınıf Kademeleri">
-          {ALL_GRADES.map((g) => (
-            <a href={withBase(`/${g.slug}/`)} class="grade-pill">{g.grade}. Sınıf</a>
+      <div class="container header-top">
+        <a href={withBase('/')} class="brand">
+          <img src={withBase('/icon.svg')} alt="" class="brand-mark" width="24" height="24" />
+          <span>HızlıCevap</span>
+        </a>
+
+        <div class="header-actions">
+          <button type="button" id="pwa-install-btn" class="icon-btn" hidden title="Telefonuna veya bilgisayarına uygulama olarak kur">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span class="install-label">Uygulamayı Kur</span>
+          </button>
+
+          <button type="button" id="theme-toggle" class="icon-btn" aria-label="Tema Değiştir" title="Karanlık / Aydınlık Mod">
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="grade-strip-wrap">
+        <nav class="container grade-strip" aria-label="Sınıf Kademeleri">
+          {highGrades.map((g) => (
+            <a
+              href={withBase(`/${g.slug}/`)}
+              class={`grade-tab ${activeGrade === g.slug ? 'is-active' : ''}`}
+            >
+              {g.grade}. Sınıf
+            </a>
+          ))}
+          <span class="strip-sep" aria-hidden="true"></span>
+          {middleGrades.map((g) => (
+            <a
+              href={withBase(`/${g.slug}/`)}
+              class={`grade-tab ${activeGrade === g.slug ? 'is-active' : ''}`}
+            >
+              {g.grade}. Sınıf
+            </a>
           ))}
         </nav>
       </div>
@@ -207,10 +470,46 @@ const { title, description, jsonLd } = Astro.props;
     </main>
 
     <footer class="site-footer">
-      <div class="container">
-        <strong>HızlıCevap</strong> — Ortaokul ve Lise Ders Kitabı Kısa & Öz Cevap Anahtarı.
-        Bu sitede telifli kitap görselleri veya okuma metinleri paylaşılmaz; yalnızca özgün cevap rehberleri sunulur.
+      <div class="container footer-inner">
+        <span><strong>HızlıCevap</strong> — Lise & Ortaokul MEB Cevap Anahtarı</span>
+        <span>Görselsiz, reklamsız, özgün çalışma rehberi.</span>
       </div>
     </footer>
+
+    <script define:vars={{ swUrl }}>
+      // Dark mode toggle
+      const toggleBtn = document.getElementById('theme-toggle');
+      toggleBtn?.addEventListener('click', () => {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const next = isDark ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('hc_theme', next);
+        } catch (e) {}
+      });
+
+      // PWA Service Worker & Install Prompt
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register(swUrl).catch(() => {});
+        });
+      }
+
+      let deferredPrompt = null;
+      const installBtn = document.getElementById('pwa-install-btn');
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredPrompt = e;
+        if (installBtn) installBtn.hidden = false;
+      });
+
+      installBtn?.addEventListener('click', async () => {
+        if (!deferredPrompt) return;
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        installBtn.hidden = true;
+      });
+    </script>
   </body>
 </html>
