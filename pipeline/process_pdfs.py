@@ -1,11 +1,12 @@
 """
-PDF -> Kısa & Öz Cevap Anahtarı Üretim Motoru ($0 Gemini Free Tier + SHA-256 Önbellek)
+PDF -> Kısa & Öz Cevap Anahtarı Üretim Motoru (Turbo Batch + %100 Gemini Kalitesi + SHA-256 Önbellek)
 
 Özellikler:
+- Tek Gemini isteğinde 5 sayfayı birden (batch) işler -> aynı ücretsiz kotayla 5x daha fazla sayfa!
+- Sıkıştırılmış net JPEG (dpi=115, quality=82) kullanır -> ~5x daha küçük payload, daha hızlı yanıt.
 - Her PDF'in SHA-256 hash'ini hesaplar. PDF değişmediyse 0 API çağrısı ile atlar.
 - Sayfa bazında ilerlemeyi anında kaydeder; kota dolsa veya durdurulsa kaldığı sayfadan devam eder.
-- Önceki sayfayı bağlam (okuma metni vb.) olarak birlikte gönderir, sadece hedef sayfayı cevaplar.
-- Çıktıları doğrudan web sitesinin okuyacağı data/answers/<book_id>.json ve data/books.json'a yazar.
+- Batch başarısız olursa otomatik olarak tekil sayfa moduna düşer; hiçbir sayfa kaybolmaz.
 """
 
 from __future__ import annotations
@@ -27,12 +28,11 @@ from google.genai import types
 from config import (
     ANSWERS_DIR,
     BOOKS_INDEX_PATH,
-    DATA_DIR,
     MANIFEST_PATH,
     PDF_DIR,
     SOURCES_PATH,
     SYSTEM_PROMPT,
-    PageAnswerResult,
+    BatchPageAnswerResult,
     get_gemini_model,
     parse_pdf_filename,
 )
@@ -59,16 +59,16 @@ def save_json(path: Path, data) -> None:
     tmp.replace(path)
 
 
-def render_page_png(doc: fitz.Document, page_index: int, dpi: int = 130) -> bytes:
+def render_page_jpeg(doc: fitz.Document, page_index: int, dpi: int = 115, quality: int = 82) -> bytes:
     page = doc.load_page(page_index)
     pix = page.get_pixmap(dpi=dpi)
-    return pix.tobytes("png")
+    return pix.tobytes("jpeg", jpg_quality=quality)
 
 
 def should_preskip_page(doc: fitz.Document, page_index: int) -> bool:
     """Kapak / boş sayfa gibi aşikar sayfaları API harcamadan ele."""
     if page_index == 0:
-        return True  # Kapak sayfası
+        return True
     page = doc.load_page(page_index)
     text = page.get_text("text").strip()
     images = page.get_images()
@@ -89,6 +89,8 @@ def rebuild_books_index() -> None:
         if not data or "book_id" not in data:
             continue
         pages = sorted(int(p) for p in data.get("pages", {}).keys())
+        if not pages:
+            continue
         books.append(
             {
                 "book_id": data["book_id"],
@@ -118,24 +120,26 @@ def rebuild_books_index() -> None:
     )
 
 
-def call_gemini_page(
+def call_gemini_batch(
     client: genai.Client,
     model: str,
-    target_png: bytes,
-    prev_png: bytes | None,
-    pdf_page_num: int,
+    target_pages: list[tuple[int, bytes]],
+    context_img: bytes | None,
     book_title: str,
-) -> PageAnswerResult:
+) -> BatchPageAnswerResult:
     contents = []
-    if prev_png is not None:
-        contents.append("ÖNCEKİ SAYFA (Sadece okuma metni/bağlam için, bunu cevaplama):")
-        contents.append(types.Part.from_bytes(data=prev_png, mime_type="image/png"))
+    if context_img is not None:
+        contents.append("BAĞLAM SAYFASI (Sadece okuma metni/bağlam için, bunu cevaplama ve listeye ekleme):")
+        contents.append(types.Part.from_bytes(data=context_img, mime_type="image/jpeg"))
 
+    page_nums = [p for p, _ in target_pages]
     contents.append(
-        f"HEDEF SAYFA (Kitap: {book_title}, PDF Sayfa: {pdf_page_num}). "
-        "Sadece bu sayfadaki soru/etkinlikleri kısa, öz ve doğru şekilde cevapla:"
+        f"Kitap: {book_title}. Aşağıdaki {len(target_pages)} HEDEF SAYFAYI (PDF sayfa numaraları: {page_nums}) "
+        "sırayla incele ve her biri için pdf_page alanını tam eşleştirerek kısa, öz, %100 doğru JSON cevap döndür:"
     )
-    contents.append(types.Part.from_bytes(data=target_png, mime_type="image/png"))
+    for pdf_page_num, img_bytes in target_pages:
+        contents.append(f"--- HEDEF SAYFA (pdf_page={pdf_page_num}) ---")
+        contents.append(types.Part.from_bytes(data=img_bytes, mime_type="image/jpeg"))
 
     response = client.models.generate_content(
         model=model,
@@ -143,14 +147,19 @@ def call_gemini_page(
         config=types.GenerateContentConfig(
             system_instruction=SYSTEM_PROMPT,
             response_mime_type="application/json",
-            response_schema=PageAnswerResult,
+            response_schema=BatchPageAnswerResult,
             temperature=0.1,
         ),
     )
-    return PageAnswerResult.model_validate_json(response.text)
+    return BatchPageAnswerResult.model_validate_json(response.text)
 
 
-def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> None:
+def process_all_pdfs(
+    max_requests: int,
+    batch_size: int,
+    delay: float,
+    dry_run: bool = False,
+) -> None:
     load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
@@ -175,11 +184,12 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
         rebuild_books_index()
         return
 
-    pages_used_this_run = 0
+    requests_used = 0
+    pages_processed = 0
     quota_exhausted = False
 
     for pdf_path in pdf_files:
-        if quota_exhausted or pages_used_this_run >= max_pages:
+        if quota_exhausted or requests_used >= max_requests:
             break
 
         source_meta = sources_by_file.get(pdf_path.name)
@@ -209,7 +219,6 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
         current_hash = sha256_file(pdf_path)
         entry = manifest["books"].get(book_id)
 
-        # Hash aynıysa ve kitap tamamen bittiyse 0 maliyetle atla!
         if entry and entry.get("pdf_hash") == current_hash and entry.get("completed") is True:
             print(f"[ÖNBELLEK - ATLANDI] {meta['title']} (PDF değişmemiş, zaten tamamlandı)")
             continue
@@ -217,7 +226,6 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
         doc = fitz.open(pdf_path)
         total_pdf_pages = len(doc)
 
-        # Yeni PDF yüklendiyse (hash değiştiyse) kaydı sıfırla
         if not entry or entry.get("pdf_hash") != current_hash:
             print(f"[YENİ / GÜNCELLENMİŞ PDF] {meta['title']} ({total_pdf_pages} sayfa)")
             entry = {
@@ -246,52 +254,81 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
         processed_set = set(entry["processed_pdf_pages"])
         book_file = ANSWERS_DIR / f"{book_id}.json"
 
+        # İşlenecek sayfaları topla, kapak/boş sayfaları 0 API çağrısıyla ele
+        pending_indices: list[int] = []
         for idx in range(total_pdf_pages):
             pdf_page_num = idx + 1
             if pdf_page_num in processed_set:
                 continue
-
-            if pages_used_this_run >= max_pages:
-                print(f"[KOTA LİMİTİ] Bu çalıştırma için {max_pages} sayfa limitine ulaşıldı. Yarın kaldığı yerden devam edecek.")
-                break
-
             if should_preskip_page(doc, idx):
                 processed_set.add(pdf_page_num)
-                entry["processed_pdf_pages"] = sorted(processed_set)
                 continue
+            pending_indices.append(idx)
+
+        entry["processed_pdf_pages"] = sorted(processed_set)
+        if not dry_run:
+            save_json(MANIFEST_PATH, manifest)
+
+        # Sayfaları batch_size'lık gruplar halinde işle
+        for b_start in range(0, len(pending_indices), batch_size):
+            if quota_exhausted or requests_used >= max_requests:
+                if requests_used >= max_requests:
+                    print(f"[KOTA LİMİTİ] Bu çalıştırma için {max_requests} API isteği limitine ulaşıldı.")
+                break
+
+            batch_indices = pending_indices[b_start : b_start + batch_size]
+            batch_nums = [i + 1 for i in batch_indices]
 
             if dry_run:
-                print(f"  [DRY-RUN] {book_id} PDF sayfa {pdf_page_num} işlenecek.")
-                pages_used_this_run += 1
+                print(f"  [DRY-RUN] {book_id} batch PDF sayfaları {batch_nums} işlenecek.")
+                requests_used += 1
+                pages_processed += len(batch_indices)
                 continue
 
-            target_png = render_page_png(doc, idx)
-            prev_png = render_page_png(doc, idx - 1) if idx > 0 else None
+            context_idx = batch_indices[0] - 1
+            context_img = render_page_jpeg(doc, context_idx) if context_idx >= 0 else None
+            target_payload = [(i + 1, render_page_jpeg(doc, i)) for i in batch_indices]
 
             retries = 0
+            batch_ok = False
             while retries < 3:
                 try:
-                    result = call_gemini_page(client, model, target_png, prev_png, pdf_page_num, meta["title"])
-                    pages_used_this_run += 1
+                    batch_res = call_gemini_batch(client, model, target_payload, context_img, meta["title"])
+                    requests_used += 1
+                    batch_ok = True
 
-                    if result.has_questions and result.activities:
-                        display_page = result.book_page_number or pdf_page_num
-                        book_data["pages"][str(display_page)] = {
-                            "page": display_page,
-                            "pdf_page": pdf_page_num,
-                            "activities": [a.model_dump() for a in result.activities],
-                        }
-                        book_data["updated_at"] = datetime.now(timezone.utc).isoformat()
+                    by_pdf_page = {p.pdf_page: p for p in batch_res.pages}
+                    answered_in_batch = 0
+
+                    for pdf_page_num in batch_nums:
+                        res = by_pdf_page.get(pdf_page_num)
+                        if res is None:
+                            # Model bu sayfayı atladıysa işlenmiş sayma, sonraki turda tekil/tekrar denenir
+                            continue
+                        if res.has_questions and res.activities:
+                            display_page = res.book_page_number or pdf_page_num
+                            book_data["pages"][str(display_page)] = {
+                                "page": display_page,
+                                "pdf_page": pdf_page_num,
+                                "activities": [a.model_dump() for a in res.activities],
+                            }
+                            answered_in_batch += 1
+                        processed_set.add(pdf_page_num)
+                        pages_processed += 1
+
+                    now_iso = datetime.now(timezone.utc).isoformat()
+                    if answered_in_batch > 0:
+                        book_data["updated_at"] = now_iso
                         save_json(book_file, book_data)
-                        print(f"  [CEVAPLANDI] Sayfa {display_page} ({len(result.activities)} etkinlik)")
-                    else:
-                        print(f"  [SORU YOK] PDF sayfa {pdf_page_num}")
 
-                    processed_set.add(pdf_page_num)
                     entry["processed_pdf_pages"] = sorted(processed_set)
-                    entry["updated_at"] = datetime.now(timezone.utc).isoformat()
+                    entry["updated_at"] = now_iso
                     save_json(MANIFEST_PATH, manifest)
-
+                    print(
+                        f"  [BATCH OK] PDF {batch_nums[0]}–{batch_nums[-1]} -> "
+                        f"{answered_in_batch}/{len(batch_nums)} sayfada cevap bulundu "
+                        f"(istek #{requests_used})"
+                    )
                     time.sleep(delay)
                     break
 
@@ -311,11 +348,40 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
                         quota_exhausted = True
                         break
                     else:
-                        print(f"  [HATA] PDF sayfa {pdf_page_num}: {exc}")
+                        print(f"  [BATCH HATA] PDF {batch_nums}: {exc}")
                         break
 
-            if quota_exhausted:
-                break
+            # Batch JSON/şema hatası verdiyse tek tek sayfa kurtarma denemesi (kalite & kayıpsızlık için)
+            if not batch_ok and not quota_exhausted and len(batch_indices) > 1:
+                print(f"  [KURTARMA] PDF {batch_nums} tekil sayfa olarak deneniyor...")
+                for single_idx in batch_indices:
+                    if quota_exhausted or requests_used >= max_requests:
+                        break
+                    p_num = single_idx + 1
+                    try:
+                        c_img = render_page_jpeg(doc, single_idx - 1) if single_idx > 0 else None
+                        s_res = call_gemini_batch(
+                            client, model, [(p_num, render_page_jpeg(doc, single_idx))], c_img, meta["title"]
+                        )
+                        requests_used += 1
+                        if s_res.pages:
+                            res = s_res.pages[0]
+                            if res.has_questions and res.activities:
+                                d_page = res.book_page_number or p_num
+                                book_data["pages"][str(d_page)] = {
+                                    "page": d_page,
+                                    "pdf_page": p_num,
+                                    "activities": [a.model_dump() for a in res.activities],
+                                }
+                                book_data["updated_at"] = datetime.now(timezone.utc).isoformat()
+                                save_json(book_file, book_data)
+                            processed_set.add(p_num)
+                            pages_processed += 1
+                            entry["processed_pdf_pages"] = sorted(processed_set)
+                            save_json(MANIFEST_PATH, manifest)
+                        time.sleep(delay)
+                    except Exception as single_exc:
+                        print(f"    [TEKİL HATA] Sayfa {p_num}: {single_exc}")
 
         if not dry_run and len(processed_set) >= total_pdf_pages:
             entry["completed"] = True
@@ -327,27 +393,38 @@ def process_all_pdfs(max_pages: int, delay: float, dry_run: bool = False) -> Non
 
     if not dry_run:
         rebuild_books_index()
-        print(f"\nÖzet: Bu çalıştırmada {pages_used_this_run} sayfa API ile işlendi. Katalog güncellendi.")
+        print(
+            f"\nÖzet: {requests_used} API isteği ile {pages_processed} sayfa işlendi "
+            f"(batch={batch_size}). Katalog güncellendi."
+        )
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="MEB/Ders Kitabı PDF -> Cevap Motoru")
+    parser = argparse.ArgumentParser(description="MEB/Ders Kitabı PDF -> Cevap Motoru (Turbo Batch)")
     parser.add_argument(
+        "--max-requests",
         "--max-pages",
+        dest="max_requests",
         type=int,
-        default=int(os.getenv("MAX_PAGES_PER_RUN", "200")),
-        help="Tek çalıştırmada işlenecek maksimum sayfa sayısı (varsayılan: 200)",
+        default=int(os.getenv("MAX_REQUESTS_PER_RUN", os.getenv("MAX_PAGES_PER_RUN", "180"))),
+        help="Tek çalıştırmada yapılacak maksimum API isteği sayısı (batch=5 ile 180 istek = ~900 sayfa)",
+    )
+    parser.add_argument(
+        "--batch-size",
+        type=int,
+        default=int(os.getenv("BATCH_SIZE", "5")),
+        help="Tek API isteğinde gönderilecek sayfa sayısı (varsayılan: 5)",
     )
     parser.add_argument(
         "--delay",
         type=float,
-        default=float(os.getenv("REQUEST_DELAY_SECONDS", "4.5")),
+        default=float(os.getenv("REQUEST_DELAY_SECONDS", "4.2")),
         help="İstekler arası bekleme süresi (saniye)",
     )
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="API çağırmadan hangi sayfaların işleneceğini göster",
+        help="API çağırmadan hangi batch'lerin işleneceğini göster",
     )
     parser.add_argument(
         "--rebuild-index",
@@ -361,7 +438,12 @@ def main() -> None:
         print("data/books.json yeniden oluşturuldu.")
         return
 
-    process_all_pdfs(max_pages=args.max_pages, delay=args.delay, dry_run=args.dry_run)
+    process_all_pdfs(
+        max_requests=args.max_requests,
+        batch_size=max(1, args.batch_size),
+        delay=args.delay,
+        dry_run=args.dry_run,
+    )
 
 
 if __name__ == "__main__":

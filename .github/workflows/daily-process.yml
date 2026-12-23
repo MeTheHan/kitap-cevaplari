@@ -2,17 +2,29 @@ name: Daily Free PDF Answer Queue
 
 on:
   schedule:
-    # Her gün Türkiye saatiyle 04:00'te (UTC 01:00) ücretsiz kota kadar sayfa işler
-    - cron: "0 1 * * *"
+    # Her 6 saatte bir otomatik çalışır (günde 4 kez) — tamamlanmamış kitapları hızla bitirir
+    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
-      max_pages:
-        description: "Bu çalıştırmada işlenecek maksimum sayfa sayısı"
+      max_requests:
+        description: "Bu çalıştırmada yapılacak maksimum API isteği (batch=5 ile 180 istek = ~900 sayfa)"
         required: false
-        default: "200"
+        default: "180"
+      batch_size:
+        description: "Tek istekte işlenecek sayfa sayısı (önerilen: 5)"
+        required: false
+        default: "5"
+      max_download:
+        description: "İndirilecek maksimum tamamlanmamış kitap sayısı"
+        required: false
+        default: "4"
 
 permissions:
   contents: write
+
+concurrency:
+  group: "pdf-answer-queue"
+  cancel-in-progress: false
 
 jobs:
   process-books:
@@ -29,15 +41,25 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r pipeline/requirements.txt
 
-      - name: Sync TYMM MEB PDF (next unfinished book)
-        run: python pipeline/meb_sync.py --skip-discover --max-download 1
+      - name: Cache downloaded MEB PDFs
+        uses: actions/cache@v4
+        with:
+          path: pdfs/*.pdf
+          key: meb-pdfs-${{ hashFiles('data/sources.json') }}-${{ github.run_id }}
+          restore-keys: |
+            meb-pdfs-${{ hashFiles('data/sources.json') }}-
+            meb-pdfs-
 
-      - name: Process new or remaining pages
+      - name: Sync TYMM MEB PDFs (next unfinished books)
+        run: python pipeline/meb_sync.py --skip-discover --max-download ${{ github.event.inputs.max_download || '4' }}
+
+      - name: Process pages in 5-page Gemini batches
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
-          MAX_PAGES_PER_RUN: ${{ github.event.inputs.max_pages || '200' }}
-          REQUEST_DELAY_SECONDS: "4.5"
+          MAX_REQUESTS_PER_RUN: ${{ github.event.inputs.max_requests || '180' }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '5' }}
+          REQUEST_DELAY_SECONDS: "4.2"
         run: python pipeline/process_pdfs.py
 
       - name: Commit generated answers
@@ -48,6 +70,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "Yeni değişiklik yok."
           else
-            git commit -m "chore: günlük yeni kitap cevapları güncellendi"
+            git commit -m "chore: yeni kitap cevapları güncellendi (turbo batch)"
             git push
           fi

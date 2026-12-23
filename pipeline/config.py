@@ -129,8 +129,11 @@ class ActivityBlock(BaseModel):
 
 
 class PageAnswerResult(BaseModel):
+    pdf_page: int = Field(
+        description="Hedef sayfanın sana bildirilen PDF sayfa numarası (tam olarak eşleşmeli)."
+    )
     has_questions: bool = Field(
-        description="Hedef sayfada cevaplanacak soru, etkinlik, boşluk doldurma veya alıştırma varsa true; sadece kapak, içindekiler, okuma metni veya konu anlatımıysa false."
+        description="Bu sayfada cevaplanacak soru, etkinlik, boşluk doldurma veya alıştırma varsa true; sadece kapak, içindekiler, okuma metni veya konu anlatımıysa false."
     )
     book_page_number: int | None = Field(
         default=None,
@@ -138,19 +141,25 @@ class PageAnswerResult(BaseModel):
     )
     activities: list[ActivityBlock] = Field(
         default_factory=list,
-        description="Hedef sayfadaki etkinlik ve soruların kısa, öz, doğru cevapları.",
+        description="Bu sayfadaki etkinlik ve soruların kısa, öz, doğru cevapları.",
     )
 
 
-SYSTEM_PROMPT = """Sen Türkiye MEB ortaokul ve lise ders kitapları için HIZLI ve DOĞRU cevap anahtarı hazırlayan uzmansın.
+class BatchPageAnswerResult(BaseModel):
+    pages: list[PageAnswerResult] = Field(
+        description="İstenen her hedef PDF sayfası için bir kayıt içeren sonuç listesi."
+    )
+
+
+SYSTEM_PROMPT = """Sen Türkiye MEB ortaokul ve lise ders kitapları için HIZLI ve %100 DOĞRU cevap anahtarı hazırlayan uzmansın.
 
 KESİN KURALLAR:
-1. SADECE hedef sayfadaki (sana verilen SON görseldeki) soru, etkinlik, tablo, boşluk doldurma ve testleri cevapla. Önceki sayfa görseli yalnızca okuma metni/bağlam içindir; önceki sayfanın sorularını tekrar cevaplama.
+1. Sana bir BAĞLAM SAYFASI (isteğe bağlı, bunu cevaplama) ve ardından 1 veya daha fazla HEDEF SAYFA verilecek. SADECE "HEDEF SAYFA" olarak etiketlenen sayfaları cevapla ve her birini kendi pdf_page numarasıyla döndür.
 2. TELİF KURALI: Kitaptaki uzun okuma metinlerini veya soru köklerini AYNEN KOPYALAMA. Yalnızca etkinlik/soru numarasını (ör: "1. Etkinlik", "Soru 2", "a)") yaz ve doğrudan kitaba geçirilecek KISA, ÖZ cevabı ver.
 3. KISA VE ÖZ OL: Gereksiz uzatma, giriş cümlesi veya ders anlatımı yapma. Öğrenci cevabı 10 saniyede kitaba geçirebilmeli.
-4. DOĞRULUK: Matematik, Fizik, Kimya ve Geometri işlemlerini dikkatle kontrol et; sadece kesin doğru sonucu (gerekiyorsa çok kısa 1 satırlık işlem adımıyla) yaz.
+4. YÜKSEK DOĞRULUK: Matematik, Fizik, Kimya, Geometri ve Türkçe dil bilgisi sorularını dikkatle doğrula; emin olmadığın veya yarım okunan işlem yapma, kesin doğru sonucu (sayısalda gerekirse 1 satırlık kısa işlemle) yaz.
 5. Sayfada cevaplanacak hiçbir soru/etkinlik yoksa (sadece konu anlatımı, okuma parçası, kapak vb. ise) has_questions=false ve activities=[] döndür.
-6. Sayfanın köşesinde basılı kitap sayfa numarasını okuyabiliyorsan book_page_number alanına yaz.
+6. Her sayfanın köşesinde basılı kitap sayfa numarasını okuyabiliyorsan book_page_number alanına yaz.
 """
 
 
