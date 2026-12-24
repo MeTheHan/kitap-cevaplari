@@ -11,7 +11,7 @@
   "title": "Matematik 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/matematik-10sinif-ders-kitabi_20261008_124008_508.pdf",
   "pdf_hash": "08aad1e8e3843f9c6bc723d7949e42d34299d51fb9992266657fca2287d2ec31",
-  "updated_at": "2026-12-24T14:20:03.705674+00:00",
+  "updated_at": "2026-12-24T23:15:00.947323+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -11420,6 +11420,1659 @@
             {
               "label": "c)",
               "answer": "Koşullar, algoritmanın hangi adımlarının çalışacağını belirleyerek doğru karar verilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "342": {
+      "page": 342,
+      "pdf_page": 342,
+      "activities": [
+        {
+          "title": "15. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Akış Şeması 1'de döngü kontrolü koşul sembolüyle, Akış Şeması 2'de ise döngü sembolüyle sağlanmıştır."
+            },
+            {
+              "label": "b)",
+              "answer": "1'den 100'e kadar olan tek sayıların toplamı, sayaç değişkeni 1'den başlayıp her adımda 2 artırılarak ve bu değerler toplanarak belirlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "344": {
+      "page": 344,
+      "pdf_page": 344,
+      "activities": [
+        {
+          "title": "Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Mantık bağlaçları koşulların birleştirilmesini ve niceleyiciler ise değişkenlerin kapsamını ve sınırlarını belirlemeyi sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "346": {
+      "page": 346,
+      "pdf_page": 346,
+      "activities": [
+        {
+          "title": "10. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "11,09"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "347": {
+      "page": 347,
+      "pdf_page": 347,
+      "activities": [
+        {
+          "title": "12. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "n kişi yan yana n! farklı şekilde sıralanabilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Öğrenci yorumuna bırakılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "348": {
+      "page": 348,
+      "pdf_page": 348,
+      "activities": [
+        {
+          "title": "12. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Akışta karar yapısı (eğer-değilse) ve döngü bağlaçlarına ihtiyaç duyulmuştur."
+            },
+            {
+              "label": "4.",
+              "answer": "Faktöriyel hesabı yapılarak belirlenmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "5! = 120 olarak bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "349": {
+      "page": 349,
+      "pdf_page": 349,
+      "activities": [
+        {
+          "title": "11. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Sayı 10'a bölünerek basamak sayısı birer birer artırılır, bölüm 0 olana kadar devam edilir."
+            },
+            {
+              "label": "b)",
+              "answer": "Öğrenci yorumuna ve çizimine bırakılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "350": {
+      "page": 350,
+      "pdf_page": 350,
+      "activities": [
+        {
+          "title": "11. Sıra Sizde (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "c)",
+              "answer": "48765 sayısı için basamak sayısı 5 olarak bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "351": {
+      "page": 351,
+      "pdf_page": 351,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Öğrenci çizimine bırakılmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Öğrenci çizimine bırakılmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Akış şeması 1 için boşluklara döngü ve karar yapıları, Akış şeması 2 için başlangıç atama değerleri yerleştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "352": {
+      "page": 352,
+      "pdf_page": 352,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "720"
+            },
+            {
+              "label": "b)",
+              "answer": "120"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "1140"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "16"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "353": {
+      "page": 353,
+      "pdf_page": 353,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "220"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Öğrenci çizimi (Algoritma ve akış şeması)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "354": {
+      "page": 354,
+      "pdf_page": 354,
+      "activities": [
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "ax + b = 0 denkleminin çözülmesi (-b/a)"
+            },
+            {
+              "label": "b)",
+              "answer": "Sözde kod, doğal dil ve akış şeması ile algoritma tasarımı"
+            },
+            {
+              "label": "c)",
+              "answer": "Karar yapıları ve mantıksal bağlaçlar koşul kontrolü için gereklidir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Koşul ifadeleri akışın yönünü belirlemede mantıksal bağlaçlarla ilişkilidir."
+            },
+            {
+              "label": "d)",
+              "answer": "f(x) = 2x + 4 için kök -2 olarak bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "355": {
+      "page": 355,
+      "pdf_page": 355,
+      "activities": [
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Akış şeması çizimi"
+            },
+            {
+              "label": "b)",
+              "answer": "6 ve 28 mükemmel sayıdır; 15 ve 30 mükemmel sayı değildir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "362": {
+      "page": 362,
+      "pdf_page": 362,
+      "activities": [
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Apsisler farkı -3 - 5 = -8, ordinatlar farkı -1 - 5 = -6. Uzaklık = Karekök((-8)^2 + (-6)^2) = 10 birim. Ölçekle çarpılarak 10 x 4 = 40 km bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "365": {
+      "page": 365,
+      "pdf_page": 365,
+      "activities": [
+        {
+          "title": "1. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Seçilen iki ilin koordinatları ile yapılan hesaplama ile harita programının ölçtüğü değerler, arazi koşullarının kıvrımlı olması ve dünya şekli nedeniyle küçük farklılıklar gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "A(6,3) ile C(x,0) arası uzaklık karedkök((6-x)^2 + 3^2), B(13,4) ile C(x,0) arası uzaklık karekök((13-x)^2 + 4^2) eşittir. Eşit hızla aynı anda vardıklarından uzaklıklar eşittir. x = 9 bulunur. AC=5 cm, BC=5 cm. Toplam 10 cm = 100.000 cm = 1000 metre yürümüşlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "366": {
+      "page": 366,
+      "pdf_page": 366,
+      "activities": [
+        {
+          "title": "2. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Benzer üçgenlerin kenarları arasındaki oranlar kullanılarak içten veya dıştan bölen noktanın koordinatları bulunabilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Oranlama mantığıyla apsis ve ordinatlar ayrı ayrı içten ve dıştan bölme formülleriyle genelleştirilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Varsayımlar ile elde edilen formüller benzer üçgen bağıntılarıyla tutarlıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "C(x, y) = ((x1 + k*x2)/(1 + k), (y1 + k*y2)/(1 + k)) şeklinde ifade edilir."
+            },
+            {
+              "label": "5.",
+              "answer": "Bir sonraki sayfadaki harita üzerinde uygulama yapılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "367": {
+      "page": 367,
+      "pdf_page": 367,
+      "activities": [
+        {
+          "title": "5. Soru Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "C",
+              "answer": "(2, 0)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Bulunan koordinatlar ve oranlar doğrulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "M(x, y) = ((x1 + x2)/2, (y1 + y2)/2)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Orta nokta formülü test edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "368": {
+      "page": 368,
+      "pdf_page": 368,
+      "activities": [
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "G((x1 + x2 + x3)/3, (y1 + y2 + y3)/3)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Üçgenin ağırlık merkezi formülü test edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "369": {
+      "page": 369,
+      "pdf_page": 369,
+      "activities": [
+        {
+          "title": "3. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "(4, 1)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "371": {
+      "page": 371,
+      "pdf_page": 371,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "(2, 0)"
+            },
+            {
+              "label": "2.",
+              "answer": "k = -3 veya k = 5"
+            },
+            {
+              "label": "3.",
+              "answer": "(-6, 18)"
+            },
+            {
+              "label": "4.",
+              "answer": "(-8, 5)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "372": {
+      "page": 372,
+      "pdf_page": 372,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Eğim = Dikey değişim / Yatay değişim (C nin ordinatı - A nın ordinatı / A nın apsisi - B nin apsisi). Dik üçgende açının tanjantına eşittir."
+            },
+            {
+              "label": "2. a)",
+              "answer": "C nin ordinatı ile B nin ordinatı farkı / C nin apsisi ile B nin apsisi farkı şeklinde hesaplanır."
+            },
+            {
+              "label": "2. b)",
+              "answer": "Evet, sabittir. y - y1 / x - x1 oranı her noktada eğimi verir (y = mx + n)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "373": {
+      "page": 373,
+      "pdf_page": 373,
+      "activities": [
+        {
+          "title": "3. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dikey değişim: y2 - y1, Yatay değişim: x2 - x1, Eğim (m) = (y2 - y1) / (x2 - x1)"
+            },
+            {
+              "label": "2. a) Şekil 1",
+              "answer": "m = 2/3"
+            },
+            {
+              "label": "2. a) Şekil 2",
+              "answer": "m = -2/3"
+            },
+            {
+              "label": "2. a) Şekil 3",
+              "answer": "m = 0"
+            },
+            {
+              "label": "2. a) Şekil 4",
+              "answer": "Tanımsız (Eğim yok, dik doğru)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "374": {
+      "page": 374,
+      "pdf_page": 374,
+      "activities": [
+        {
+          "title": "Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2. b)",
+              "answer": "Doğrunun eğimi, eğim açısının tanjantına eşittir (m = tanα)."
+            },
+            {
+              "label": "2. c)",
+              "answer": "Eğim açısı dar açı ise eğim pozitif (+), geniş açı ise negatif (-) olur."
+            },
+            {
+              "label": "3. a)",
+              "answer": "y = 2x + 4"
+            },
+            {
+              "label": "3. b)",
+              "answer": "Örn. B(1, 6)"
+            },
+            {
+              "label": "3. c)",
+              "answer": "y - 4 = 2(x - 0) => y = 2x + 4 denklemi sağlanır."
+            },
+            {
+              "label": "3. ç)",
+              "answer": "C(-2, 0); y = 2(-2) + 4 = 0, sağlanır."
+            },
+            {
+              "label": "3. d)",
+              "answer": "10 = 2(3) + 4 => 10 = 10 olduğundan K(3, 10) doğrunun üzerindedir."
+            },
+            {
+              "label": "3. e)",
+              "answer": "M için y = 2(4) + 4 = 12 (y=12), N için -2 = 2x + 4 => 2x = -6 => x = -3"
+            },
+            {
+              "label": "3. f)",
+              "answer": "Çizilen doğru denklemi verilenle aynıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "375": {
+      "page": 375,
+      "pdf_page": 375,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "A(3, 2) ve B(11, 8), mesafe 10 km, süre 12 dakika."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "376": {
+      "page": 376,
+      "pdf_page": 376,
+      "activities": [
+        {
+          "title": "4. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d1 ve d2 paralel, d3 farklı kesen, d4 d1/d2 ile aynı (çakışık)."
+            },
+            {
+              "label": "2.",
+              "answer": "Paralel doğruların eğim açıları ve eğimleri eşittir."
+            },
+            {
+              "label": "3.",
+              "answer": "Apsisleri aynı olan noktalar ortak x değerine sahiptir; ordinatları aynı olanlar y değerine sahiptir."
+            },
+            {
+              "label": "4.",
+              "answer": "Dik kesişen iki doğrunun eğimleri çarpımı -1'dir (m . a = -1)."
+            },
+            {
+              "label": "5.",
+              "answer": "Eğimler çarpımı 2 . (-1/2) = -1 olduğundan dik kesişirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "377": {
+      "page": 377,
+      "pdf_page": 377,
+      "activities": [
+        {
+          "title": "5. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "y = -1"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "382": {
+      "page": 382,
+      "pdf_page": 382,
+      "activities": [
+        {
+          "title": "6. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "y = 0,6x + 331,3"
+            },
+            {
+              "label": "b)",
+              "answer": "5000 metre yükseklikte sıcaklık -32,5 °C ve ses hızı 311,8 m/sn olur."
+            },
+            {
+              "label": "c)",
+              "answer": "Grafik çizimi (Eksenleri (0, 331,3) ve (-552,16, 0) noktalarında kesen doğru)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "384": {
+      "page": 384,
+      "pdf_page": 384,
+      "activities": [
+        {
+          "title": "Alıştırmalar - 1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "x = 4"
+            },
+            {
+              "label": "b)",
+              "answer": "3 metre yükselecektir."
+            },
+            {
+              "label": "c)",
+              "answer": "y = -0,125x - 3"
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik çizimi"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Alıştırmalar - 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 2",
+              "answer": "y = 0,8x + 1,4"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "385": {
+      "page": 385,
+      "pdf_page": 385,
+      "activities": [
+        {
+          "title": "Alıştırmalar - 3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "y = 0,9x + 3"
+            },
+            {
+              "label": "b)",
+              "answer": "Grafik çizimi"
+            },
+            {
+              "label": "c)",
+              "answer": "35,4° ile 40,8° arasında olmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Alıştırmalar - 4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "y = 12x + 30"
+            },
+            {
+              "label": "b)",
+              "answer": "570 kalori"
+            },
+            {
+              "label": "c)",
+              "answer": "10 dakika"
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik çizimi"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "386": {
+      "page": 386,
+      "pdf_page": 386,
+      "activities": [
+        {
+          "title": "6. Tema Ölçme ve Değerlendirme Soruları - 1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 1",
+              "answer": "y = 1"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Tema Ölçme ve Değerlendirme Soruları - 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 2",
+              "answer": "B(1, 4)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Tema Ölçme ve Değerlendirme Soruları - 3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 3",
+              "answer": "x = 1, y = 2"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Tema Ölçme ve Değerlendirme Soruları - 4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "a = 11, b = 3"
+            },
+            {
+              "label": "b)",
+              "answer": "y = 3x - 11"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "387": {
+      "page": 387,
+      "pdf_page": 387,
+      "activities": [
+        {
+          "title": "Soru 5",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "(2, 0)"
+            },
+            {
+              "label": "b)",
+              "answer": "y = -1"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Soru 6",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "y = x/2 - 1"
+            },
+            {
+              "label": "b)",
+              "answer": "(2, 0)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "388": {
+      "page": 388,
+      "pdf_page": 388,
+      "activities": [
+        {
+          "title": "Soru 7",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "y = 2x + 6"
+            },
+            {
+              "label": "b)",
+              "answer": "y = -x/2"
+            },
+            {
+              "label": "c)",
+              "answer": "Akrebin eğim açısı 150°, yelkovanın eğim açısı 60°"
+            },
+            {
+              "label": "ç)",
+              "answer": "Saat 11.00"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Soru 7 - Tablo",
+          "type": "table",
+          "items": [
+            {
+              "label": "18.14",
+              "answer": "Negatif (-)"
+            },
+            {
+              "label": "15.52",
+              "answer": "Pozitif (+)"
+            },
+            {
+              "label": "11.40",
+              "answer": "Negatif (-)"
+            },
+            {
+              "label": "20.20",
+              "answer": "Tanımsız / Sıfır (Dikey doğru)"
+            }
+          ],
+          "table_headers": [
+            "Saatin Gösterdiği Zaman",
+            "Doğrunun Eğim İşareti"
+          ],
+          "table_rows": [
+            [
+              "18.14",
+              "Negatif (-)"
+            ],
+            [
+              "15.52",
+              "Pozitif (+)"
+            ],
+            [
+              "11.40",
+              "Negatif (-)"
+            ],
+            [
+              "20.20",
+              "Tanımsız / Sıfır"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Soru 8",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "y = 0,6x"
+            },
+            {
+              "label": "b)",
+              "answer": "300 kg"
+            },
+            {
+              "label": "c)",
+              "answer": "400 kg"
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik çizimi (Orijinden geçen ve eğimi 0,6 olan doğru)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "389": {
+      "page": 389,
+      "pdf_page": 389,
+      "activities": [
+        {
+          "title": "Soru 9",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "y = 20x + 100"
+            },
+            {
+              "label": "b)",
+              "answer": "1100 TL"
+            },
+            {
+              "label": "c)",
+              "answer": "25 ürün"
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik çizimi ((0, 100) noktasından başlayan ve eğimi 20 olan doğru)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Soru 10",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "B) y = 2x + 5"
+            },
+            {
+              "label": "b)",
+              "answer": "25 metre"
+            },
+            {
+              "label": "c)",
+              "answer": "8 saniye"
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik çizimi ((0, 5) noktasından başlayan ve eğimi 2 olan doğru)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "392": {
+      "page": 392,
+      "pdf_page": 392,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme 1",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ö"
+            },
+            {
+              "label": "2.",
+              "answer": "T"
+            },
+            {
+              "label": "3.",
+              "answer": "D"
+            },
+            {
+              "label": "4.",
+              "answer": "Ö"
+            },
+            {
+              "label": "5.",
+              "answer": "T"
+            },
+            {
+              "label": "6.",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Ön Değerlendirme 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 2",
+              "answer": "64 / 300 = 16 / 75"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Ön Değerlendirme 3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 3",
+              "answer": "1/2"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "393": {
+      "page": 393,
+      "pdf_page": 393,
+      "activities": [
+        {
+          "title": "1. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Birinci topun rengi ikinci topun seçilme olasılığını etkiler."
+            },
+            {
+              "label": "2. a)",
+              "answer": "Tablo doldurulmuştur."
+            },
+            {
+              "label": "2. b)",
+              "answer": "KB, BB, MB, YB"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "394": {
+      "page": 394,
+      "pdf_page": 394,
+      "activities": [
+        {
+          "title": "1. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "1/4"
+            },
+            {
+              "label": "4.",
+              "answer": "KK, KB, KM, KY, BK, BB, BM, BY, MK, MB, MM, MY, YK, YB, YM, YY"
+            },
+            {
+              "label": "5.",
+              "answer": "KB, BB, MB, YB"
+            },
+            {
+              "label": "6.",
+              "answer": "P(A|B) = P(A ve B) / P(B)"
+            },
+            {
+              "label": "7.",
+              "answer": "1/4"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "398": {
+      "page": 398,
+      "pdf_page": 398,
+      "activities": [
+        {
+          "title": "1. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "10 / 18 = 5 / 9"
+            },
+            {
+              "label": "2.",
+              "answer": "18 / 28 = 9 / 14"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1 / 2"
+            },
+            {
+              "label": "2.",
+              "answer": "1 / 2"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "96 / 192 = 1 / 2"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "399": {
+      "page": 399,
+      "pdf_page": 399,
+      "activities": [
+        {
+          "title": "2. Uygulama",
+          "type": "table",
+          "items": [
+            {
+              "label": "1. Satır",
+              "answer": "Bağımsız Olay"
+            },
+            {
+              "label": "2. Satır",
+              "answer": "Bağımlı Olay"
+            }
+          ],
+          "table_headers": [
+            "Olasılık Cümlesi",
+            "A Olayı",
+            "B Olayı",
+            "Bağımlı Olay",
+            "Bağımsız Olay"
+          ],
+          "table_rows": [
+            [
+              "Bir torbada renkleri dışında özdeş 3 kırmızı ve 4 yeşil top vardır. Geri koymamak şartıyla ardarda çekilen iki toptan birincinin kırmızı, ikincinin yeşil olmasının olasılığı...",
+              "Birinci toptan kırmızı çekilmesi",
+              "İkinci toptan yeşil çekilmesi",
+              "✓",
+              ""
+            ],
+            [
+              "Bir kutuda 1'den 10'a kadar numaralandırılmış özdeş on adet kart vardır. Geri koymak şartıyla art arda seçilen iki kartın birincisinin asal sayı ile numaralandırılmış kart, ikincisinin tek sayı ile numaralandırılmış kart olmasının olasılığı...",
+              "Birinci kartın asal sayı olması",
+              "İkinci kartın tek sayı olması",
+              "",
+              "✓"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "402": {
+      "page": 402,
+      "pdf_page": 402,
+      "activities": [
+        {
+          "title": "4. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "(3/5) . (3/5) . (2/5) = 18/125"
+            },
+            {
+              "label": "b)",
+              "answer": "1 - (2/5)^3 = 117/125"
+            },
+            {
+              "label": "c)",
+              "answer": "2/3"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "7/50"
+            },
+            {
+              "label": "b)",
+              "answer": "3/20"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "403": {
+      "page": 403,
+      "pdf_page": 403,
+      "activities": [
+        {
+          "title": "Alıştırmalar 1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "3/8"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Alıştırmalar 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "1/3"
+            },
+            {
+              "label": "b)",
+              "answer": "48/100"
+            },
+            {
+              "label": "c)",
+              "answer": "4/9"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Alıştırmalar 3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "3/5"
+            },
+            {
+              "label": "b)",
+              "answer": "7/20"
+            },
+            {
+              "label": "c)",
+              "answer": "3/7"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Alıştırmalar 4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "2/7"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "404": {
+      "page": 404,
+      "pdf_page": 404,
+      "activities": [
+        {
+          "title": "4. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1/10"
+            },
+            {
+              "label": "2.",
+              "answer": "8/17"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "406": {
+      "page": 406,
+      "pdf_page": 406,
+      "activities": [
+        {
+          "title": "6. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "3/4"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "407": {
+      "page": 407,
+      "pdf_page": 407,
+      "activities": [
+        {
+          "title": "6. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "9/10"
+            },
+            {
+              "label": "b)",
+              "answer": "99/100"
+            },
+            {
+              "label": "c)",
+              "answer": "Alev sensörü ile gaz sensörünün birlikte kullanıldığı sistem tercih edilmelidir çünkü tespiti %80'den yüksektir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "408": {
+      "page": 408,
+      "pdf_page": 408,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "3/7"
+            },
+            {
+              "label": "2.",
+              "answer": "3/4"
+            },
+            {
+              "label": "3.",
+              "answer": "2/3"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "409": {
+      "page": 409,
+      "pdf_page": 409,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4. a)",
+              "answer": "1/25"
+            },
+            {
+              "label": "4. b)",
+              "answer": "2/5"
+            },
+            {
+              "label": "5.",
+              "answer": "9/10"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "410": {
+      "page": 410,
+      "pdf_page": 410,
+      "activities": [
+        {
+          "title": "7. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "11/20"
+            },
+            {
+              "label": "2.",
+              "answer": "1/3"
+            },
+            {
+              "label": "3.",
+              "answer": "5/12"
+            },
+            {
+              "label": "4.",
+              "answer": "5/14"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "411": {
+      "page": 411,
+      "pdf_page": 411,
+      "activities": [
+        {
+          "title": "7. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "3/5"
+            },
+            {
+              "label": "6.",
+              "answer": "B"
+            },
+            {
+              "label": "7.",
+              "answer": "D"
+            },
+            {
+              "label": "8.",
+              "answer": "C"
             }
           ],
           "table_headers": [],

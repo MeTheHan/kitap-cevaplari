@@ -11,7 +11,7 @@
   "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi-10sinif-ders-kitabi_20261012_224944_785.pdf",
   "pdf_hash": "f091f855b18b9d6cd8b2f03430099afb5850d812c21748de53112d75a113a190",
-  "updated_at": "2026-12-24T14:10:10.897243+00:00",
+  "updated_at": "2026-12-24T23:03:55.560567+00:00",
   "pages": {
     "15": {
       "page": 15,
@@ -8072,6 +8072,512 @@
             {
               "label": "b)",
               "answer": "Modelin maliyeti ve binaların taşıma kapasitesi göz önünde bulundurularak simülasyon testleriyle geliştirilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "1. Ünite Ölçme ve Değerlendirme",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Zaman",
+            "Konum"
+          ],
+          "table_rows": [
+            [
+              "0. s",
+              "-100 m"
+            ],
+            [
+              "20. s",
+              "0"
+            ],
+            [
+              "50. s",
+              "300 m"
+            ],
+            [
+              "100. s",
+              "300 m"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "132": {
+      "page": 132,
+      "pdf_page": 132,
+      "activities": [
+        {
+          "title": "2.18. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "E1 = E2 = E3 (Kinetik enerjiler eşittir, E_k = 1/2 m v^2)"
+            },
+            {
+              "label": "b)",
+              "answer": "Şekil 2 için 0.5 x, Şekil 3 için 4 x"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "10 m/s"
+            },
+            {
+              "label": "b)",
+              "answer": "5 m/s"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "157": {
+      "page": 157,
+      "pdf_page": 157,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Su, rüzgâr, buhar ve gaz. Su akarsularla, rüzgâr hava akımıyla, termik/nükleer ise yüksek basınçlı buharla türbini döndürür."
+            },
+            {
+              "label": "b)",
+              "answer": "Hidroelektrikte suyun potansiyel enerjisi kullanılır ve yenilenebilirdir. Termik santrallerde ise fosil yakıtlar kullanılır, hızlı enerji üretimi sağlar ancak çevre kirliliği oluşturur."
+            },
+            {
+              "label": "c)",
+              "answer": "E"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "158": {
+      "page": 158,
+      "pdf_page": 158,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Grafik: 0-80 m arası F=90 N, 80-100 m arası F=50 N, 100-120 m arası F=0 N olacak şekilde basamaklı F-x grafiği çizilir."
+            },
+            {
+              "label": "b)",
+              "answer": "W = (90 N . 80 m) + (50 N . 20 m) + (0 N . 20 m) = 7200 + 1000 + 0 = 8200 J"
+            },
+            {
+              "label": "c)",
+              "answer": "Yapılan iş artar. Kuvvet ile yer değiştirme doğru orantılıdır; uygulanan kuvvetin etki ettiği yolla çarpımı yapılan işi verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "2. asansör daha güçlüdür çünkü aynı yükü daha kısa sürede (40 s) daha üst kata (60. kat) çıkarmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "pdf_page": 167,
+      "activities": [
+        {
+          "title": "3.1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Vana kapandığında su akışı durur; anahtar açıldığında devre akımı kesilir ve lamba söner."
+            },
+            {
+              "label": "2.",
+              "answer": "Daralma, suyun akışına karşı direnç oluşturarak akış hızını ve miktarını azaltır."
+            },
+            {
+              "label": "3.",
+              "answer": "Devre tamamlanır, iletken tel üzerinden elektrik akımı geçer ve lamba ışık verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Soru (Tablo)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Su Tesisatındaki Eleman",
+            "Elektrik Devresinde Eşleştirdiğiniz Eleman",
+            "Elektrik Devresindeki Tahmini Görevi",
+            "Benzer Yönleri",
+            "Farklı Yönleri"
+          ],
+          "table_rows": [
+            [
+              "Pompa",
+              "Üreteç",
+              "Devreye enerji/potansiyel fark sağlamak",
+              "İticilik/kuvvet sağlaması",
+              "Biri su diğeri elektrik taşır"
+            ],
+            [
+              "Boru",
+              "İletken tel",
+              "Akışın geçiş yolunu oluşturmak",
+              "Madde veya yük iletmesi",
+              "Biri açık diğeri kapalı devre olabilir"
+            ],
+            [
+              "Vana",
+              "Anahtar",
+              "Akışı durdurup başlatmak",
+              "Kontrol mekanizması olması",
+              "Biri mekanik diğeri elektriksel"
+            ],
+            [
+              "Kireçlenme sebebiyle daralmış boru",
+              "Direnç",
+              "Akışa zorluk göstermek",
+              "Akış miktarını azaltmak",
+              "Biri yapısal bozulma diğeri devre elemanı"
+            ],
+            [
+              "Borudan akan su",
+              "Elektrik akımı",
+              "Yüklerin hareketi",
+              "Akışkan hareketi içermesi",
+              "Biri kütle diğeri yük hareketi"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "209": {
+      "page": 209,
+      "pdf_page": 209,
+      "activities": [
+        {
+          "title": "5. ve 6. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Öğrenci tasarımı deney çizimleri yapılır."
+            },
+            {
+              "label": "6.",
+              "answer": "Seri bağlama: Üreteçlerin aynı işaretli kutuplarının ard arda eklenmesi. Paralel bağlama: Benzer kutupların kendi arasında birleştirilmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Soru (Tablo)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kurulan Devreler",
+            "Lambadan Geçen Akım Değeri (A)",
+            "Lambanın Uçları Arasındaki Potansiyel Fark (V)"
+          ],
+          "table_rows": [
+            [
+              "Bir pil ile",
+              "I",
+              "V"
+            ],
+            [
+              "İki pil ile seri düz",
+              "2I",
+              "2V"
+            ],
+            [
+              "İki pil ile seri ters",
+              "0",
+              "0"
+            ],
+            [
+              "İki pil ile paralel",
+              "I",
+              "V"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "8. ve 9. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Daha yüksek potansiyel fark için seri, pil ömrünün uzun olması istenen durumlarda ise paralel bağlama avantajlıdır."
+            },
+            {
+              "label": "9.",
+              "answer": "Grup sunumu hazırlığı yapılacaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "225": {
+      "page": 225,
+      "pdf_page": 225,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Benzerlik: Her ikisinde de akışı sağlayan bir kaynak (pompa/pil) ve akışı kontrol eden mekanizma (vana/anahtar) vardır. Farklılık: Su parkında su devridaim yaparken basit elektrik devresinde yükler tükenmez, devre kapalıyken döngüsel olarak hareket eder."
+            },
+            {
+              "label": "b)",
+              "answer": "Potansiyel Fark: Suyu yukarı çıkaran pompa yüksekliğinin veya basıncın oluşturduğu itici kuvvet gibidir. Elektrik Akımı: Kaydıraktan akan su miktarı (birim zamandaki yük miktarı) gibidir. Direnç: Kaydırağın sürtünmesi veya yapısı nedeniyle akışa gösterilen zorluktur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "226": {
+      "page": 226,
+      "pdf_page": 226,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Musluktan akan suyun akış hızı ve açık kalma süresi artırıldığında kaplarda biriken su miktarı (toplam su) artar."
+            },
+            {
+              "label": "b)",
+              "answer": "Musluktan akan suyun hızı akım şiddetini (I), suyun akış süresi zamanı (t), kapta biriken su ise toplam elektrik yükünü (q = I.t) modellenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "259": {
+      "page": 259,
+      "pdf_page": 259,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Enine dalgalar (su dalgaları, ışık), Boyuna dalgalar (ses dalgaları)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Gruplandırma Şekli",
+            "Görsel Numaraları",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "Titreşim Doğrultusuna Göre",
+              "Enine ve Boyuna dalgalar",
+              "Parçacıkların titreşim yönünün yayılma doğrultusuna dik veya paralel olması."
+            ],
+            [
+              "Taşıdığı Enerjiye Göre",
+              "Mekanik ve Elektromanyetik dalgalar",
+              "Yayılmak için mesnetli/maddi bir ortama ihtiyaç duyup duymamaları."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Seçilen Araç:",
+              "answer": "Kavram Haritası"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Y - Dalgalar taşıdığı enerjiye göre mekanik ve elektromanyetik olarak sınıflandırılır."
+            },
+            {
+              "label": "2.",
+              "answer": "D"
+            },
+            {
+              "label": "3.",
+              "answer": "Y - Bebek görüntülenmesinde ses dalgaları (ultrason) veya manyetik rezonans kullanılır."
+            },
+            {
+              "label": "4.",
+              "answer": "D"
+            },
+            {
+              "label": "5.",
+              "answer": "D"
+            },
+            {
+              "label": "6.",
+              "answer": "Y - Ses dalgaları mekanik dalgadır."
+            },
+            {
+              "label": "7.",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "263": {
+      "page": 263,
+      "pdf_page": 263,
+      "activities": [
+        {
+          "title": "4.9. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfade",
+            "Dalga Türü",
+            "Titreşim Doğrultusu"
+          ],
+          "table_rows": [
+            [
+              "Odanın lamba açılarak aydınlatılması",
+              "Elektromanyetik Dalga",
+              "Enine"
+            ],
+            [
+              "Bahçedeki çocuğa seslenilmesi",
+              "Mekanik Dalga",
+              "Boyuna"
+            ],
+            [
+              "Havuzda yüzülürken suyun hareketlendirilmesi",
+              "Mekanik Dalga",
+              "Hem Enine Hem Boyuna"
+            ],
+            [
+              "Zemin hareketinden dolayı binanın titreşimi",
+              "Mekanik Dalga",
+              "Hem Enine Hem Boyuna"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "272": {
+      "page": 272,
+      "pdf_page": 272,
+      "activities": [
+        {
+          "title": "4.11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Su dalgalarının yayılma sürati suyun derinliğine bağlıdır. Bölgelerdeki derinliklerin farklı olması dalgaların süratlerinin farklı olmasındandır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4.12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Mekanik Dalga: Ses dalgaları, şimşek sesi. Elektromanyetik Dalga: Işık, cep telefonu ve uydu sinyalleri. Farkı: Mekanik dalgaların yayılması için maddesel ortam gerekirken, elektromanyetik dalgalar boşlukta da yayılabilir."
             }
           ],
           "table_headers": [],
