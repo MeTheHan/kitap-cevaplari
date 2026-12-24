@@ -1,0 +1,2331 @@
+{
+  "grade": 10,
+  "grade_slug": "10-sinif",
+  "grade_label": "10. Sınıf",
+  "subject_slug": "matematik",
+  "subject": "Matematik",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "matematik-meb-76",
+  "book_id": "10-sinif_matematik-meb-76",
+  "title": "Matematik 10.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/matematik-10sinif-ders-kitabi_20261008_124008_508.pdf",
+  "pdf_hash": "08aad1e8e3843f9c6bc723d7949e42d34299d51fb9992266657fca2287d2ec31",
+  "updated_at": "2026-12-24T06:02:09.332363+00:00",
+  "pages": {
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "|AB| kenarının uzunluğunu, m(ABC) ise ABC açısının ölçüsünü belirtir."
+            },
+            {
+              "label": "2.",
+              "answer": "Tüm iç açılarının ölçüleri eşittir ve her biri 60°'dir."
+            },
+            {
+              "label": "3.",
+              "answer": "Bulunabilir; ikizkenar üçgende taban açıları eşit olduğundan diğer açılar hesaplanabilir."
+            },
+            {
+              "label": "4.",
+              "answer": "En uzun kenarın karşısında en büyük açı, en kısa kenarın karşısında en küçük açı bulunur."
+            },
+            {
+              "label": "5. a)",
+              "answer": "Doğrudır, iç açılar toplamı 180° olduğundan birden fazla geniş açı olamaz."
+            },
+            {
+              "label": "5. b)",
+              "answer": "Yanlıştır, her üçgende geniş açı olmak zorunda değildir."
+            },
+            {
+              "label": "5. c)",
+              "answer": "Yanlıştır, eşkenar üçgenin tüm iç açıları dar açıdır (60°)."
+            },
+            {
+              "label": "6.",
+              "answer": "Bir kenar uzunluğu diğer iki kenarın uzunlukları toplamından küçük, farkının mutlak değerinden büyük olmalıdır. Çizilebilir (3+5>7)."
+            },
+            {
+              "label": "7.",
+              "answer": "Karşılıklı kenar uzunlukları ve açıları eşit olan üçgenlere eş üçgenler denir (KKK, KAK, AKA)."
+            },
+            {
+              "label": "8.",
+              "answer": "Karşılıklı açıları eşit ve kenarları orantılı üçgenlere benzer üçgenler denir. Orantı sabitine benzerlik oranı denir."
+            },
+            {
+              "label": "9.",
+              "answer": "Benzerdirler (A-A-A benzerliği). Kenar uzunlukları da eşitse eş olurlar."
+            },
+            {
+              "label": "10.",
+              "answer": "Dik üçgenlerde geçerlidir. Örnek: Merdiven dayama, inşaat ölçümleri."
+            },
+            {
+              "label": "11.",
+              "answer": "Yükseklik tepeden tabana dikmedir; kenarortay kenarı iki eş parçaya böler; açıortay açıyı ortadan ikiye böler."
+            },
+            {
+              "label": "12.",
+              "answer": "Eşkenar üçgende tepe noktasından indirilen dikme aynı zamanda kenarortay ve açıortaydır."
+            },
+            {
+              "label": "13.",
+              "answer": "Ağırlık merkezi, üçgenin kenarortaylarının kesim noktasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Benzer üçgenlerde kenarlar arasındaki oranlar veya Pisagor bağıntısı kullanılarak bulunabilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Uzun halatın uzunluğunun direğin boyuna oranı ile |BA|'nın kısa halatın uzunluğuna oranı eşittir (benzerlik oranı)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "1. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kenar uzunlukları 3-4-5 üçgeninin katları olan üç farklı dik üçgen çizilir (Örn: 3-4-5, 6-8-10, 9-12-15)."
+            },
+            {
+              "label": "2.",
+              "answer": "Benzer üçgenlerin karşılıklı kenar uzunlukları oranı sabittir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Oran",
+            "1. Grup alfa için",
+            "2. Grup alfa için",
+            "3. Grup alfa için"
+          ],
+          "table_rows": [
+            [
+              "Karşı dik kenar / Hipotenüs",
+              "3/5",
+              "6/10",
+              "9/15"
+            ],
+            [
+              "Komşu dik kenar / Hipotenüs",
+              "4/5",
+              "8/10",
+              "12/15"
+            ],
+            [
+              "Karşı dik kenar / Komşu dik kenar",
+              "3/4",
+              "6/8",
+              "9/12"
+            ],
+            [
+              "Komşu dik kenar / Karşı dik kenar",
+              "4/3",
+              "8/6",
+              "12/9"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. ve 5. Etkinlikler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Benzer üçgenlerde aynı açıya ait trigonometrik oranlar eşittir."
+            },
+            {
+              "label": "5.",
+              "answer": "Grupların bulduğu oranların eş olduğu görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Genelleme",
+              "answer": "Bir dik üçgende dar açının trigonometrik oranları üçgenin büyüklüğüne bağlı olmayıp sadece açının ölçüsüne bağlıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "sin b = 4/5, sin c = 3/5, cos b = 3/5, cos c = 4/5, sin e = 5/13, sin f = 12/13, cos e = 12/13, cos f = 5/13, sin n = 8/17, sin l = 15/17, cos n = 15/17, cos l = 8/17"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "x",
+              "answer": "16"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "1. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "100 metre"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "",
+            "1. Grup",
+            "2. Grup",
+            "3. Grup"
+          ],
+          "table_rows": [
+            [
+              "sin α",
+              "3/5",
+              "5/13",
+              "b/a"
+            ],
+            [
+              "sin β",
+              "4/5",
+              "12/13",
+              "c/a"
+            ],
+            [
+              "cos α",
+              "4/5",
+              "12/13",
+              "c/a"
+            ],
+            [
+              "cos β",
+              "3/5",
+              "5/13",
+              "b/a"
+            ],
+            [
+              "tan α",
+              "3/4",
+              "5/12",
+              "b/c"
+            ],
+            [
+              "tan β",
+              "4/3",
+              "12/5",
+              "c/b"
+            ],
+            [
+              "cot α",
+              "4/3",
+              "12/5",
+              "c/b"
+            ],
+            [
+              "cot β",
+              "3/4",
+              "5/12",
+              "b/c"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "sin²α + cos²α = 1"
+            },
+            {
+              "label": "b)",
+              "answer": "tanα · cotα = 1"
+            },
+            {
+              "label": "c)",
+              "answer": "sinα = cosβ veya tanα = cotβ"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "3,8 m"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "2. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "12"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "1. Grup Uygulaması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3. Adım",
+              "answer": "m(ABH) = 30°, m(BAH) = 60°"
+            },
+            {
+              "label": "4. Adım",
+              "answer": "|AB| = 2 cm, |BH| = 1 cm, |HA| = √3 cm"
+            },
+            {
+              "label": "5. Adım",
+              "answer": "sin(BAH) = √3/2, cos(BAH) = 1/2, tan(BAH) = √3, cot(BAH) = 1/√3"
+            },
+            {
+              "label": "6. Adım",
+              "answer": "sin(ABH) = 1/2, cos(ABH) = √3/2, tan(ABH) = 1/√3, cot(ABH) = √3"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Grup Uygulaması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2. Adım",
+              "answer": "m(ABC) = 45°, m(ACB) = 45°"
+            },
+            {
+              "label": "3. Adım",
+              "answer": "|BC| = 3√2 cm"
+            },
+            {
+              "label": "4. Adım",
+              "answer": "sin(BCA) = 1/√2, cos(BCA) = 1/√2, tan(BCA) = 1, cot(BCA) = 1"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Açı Ölçüsü",
+            "Sinüs Değeri",
+            "Kosinüs Değeri",
+            "Tanjant Değeri",
+            "Kotanjant Değeri"
+          ],
+          "table_rows": [
+            [
+              "30°",
+              "1/2",
+              "√3/2",
+              "1/√3",
+              "√3"
+            ],
+            [
+              "60°",
+              "√3/2",
+              "1/2",
+              "√3",
+              "1/√3"
+            ],
+            [
+              "45°",
+              "1/√2",
+              "1/√2",
+              "1",
+              "1"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "9"
+            },
+            {
+              "label": "b)",
+              "answer": "10"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "4. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hipotenüsü 1 birim olan dik üçgende dik kenarların oranları trigonometrik oranları verir."
+            },
+            {
+              "label": "2. a)",
+              "answer": "|AB| = cos x, |BC| = sin x"
+            },
+            {
+              "label": "2. b)",
+              "answer": "tan x = sin x / cos x, cot x = cos x / sin x"
+            },
+            {
+              "label": "2. c)",
+              "answer": "Bir açının sinüsü karşı dik kenar bölü hipotenüs, kosinüsü komşu dik kenar bölü hipotenüstür."
+            },
+            {
+              "label": "3.",
+              "answer": "Açılar sırasıyla: alpha için tan = 1 / sqrt(3), cot = sqrt(3). beta ve theta değerleri oranlara göre doldurulur."
+            },
+            {
+              "label": "4.",
+              "answer": "Her dar açının trigonometrik oranları birim üçgendeki kenar uzunluklarıyla ifade edilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "5. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5. a)",
+              "answer": "Eğim (%) = (sin alpha / cos alpha) * 100 = tan alpha * 100"
+            },
+            {
+              "label": "5. b)",
+              "answer": "%30,6"
+            },
+            {
+              "label": "1.",
+              "answer": "Birim çember veya dik üçgen yardımıyla geniş açıların trigonometrik oranları bulunabilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Birim çember üzerindeki bir noktanın apsisi açının kosinüsünü, ordinatı sinüsünü verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "4.",
+          "type": "table",
+          "items": [
+            {
+              "label": "L noktası",
+              "answer": "(sqrt(2)/2, sqrt(2)/2)"
+            },
+            {
+              "label": "N noktası",
+              "answer": "(1/2, sqrt(3)/2)"
+            }
+          ],
+          "table_headers": [
+            "Nokta",
+            "Trigonometrik Oranların Değeri"
+          ],
+          "table_rows": [
+            [
+              "L (sqrt(2)/2, sqrt(2)/2)",
+              "cos 45° = sqrt(2)/2, sin 45° = sqrt(2)/2"
+            ],
+            [
+              "N (1/2, sqrt(3)/2)",
+              "cos 60° = 1/2, sin 60° = sqrt(3)/2"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "6.",
+          "type": "table",
+          "items": [
+            {
+              "label": "L noktası",
+              "answer": "(-sqrt(2)/2, sqrt(2)/2)"
+            },
+            {
+              "label": "N noktası",
+              "answer": "(-sqrt(3)/2, 1/2)"
+            }
+          ],
+          "table_headers": [
+            "Nokta",
+            "Trigonometrik Oranların Değeri"
+          ],
+          "table_rows": [
+            [
+              "L (-sqrt(2)/2, sqrt(2)/2)",
+              "cos 135° = -sqrt(2)/2, sin 135° = sqrt(2)/2"
+            ],
+            [
+              "N (-sqrt(3)/2, 1/2)",
+              "cos 150° = -sqrt(3)/2, sin 150° = 1/2"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "8.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Problem",
+              "answer": "W = 60 * 4 * cos(120°) = 240 * (-1/2) = -120 joule. Sisteme enerji çekilmiştir (negatif iş)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "AD = 1 / sin x, AC = 1 / tan x, AB = 1 / (tan x * sin x)"
+            },
+            {
+              "label": "b)",
+              "answer": "|AD|^2 + |BC|^2 = 1 + cot^2 x = csc^2 x"
+            },
+            {
+              "label": "c)",
+              "answer": "1"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "4. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "B noktası pozitif yönde 70°, C noktası pozitif yönde 150° (veya negatif yönde 210°)."
+            },
+            {
+              "label": "b)",
+              "answer": "Pozitif yönde 80° veya negatif yönde 280°."
+            },
+            {
+              "label": "c)",
+              "answer": "Negatif yönde 80° veya pozitif yönde 280°."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "5. Sıra Sizde",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Açı Ölçüsü",
+            "Açının Yönü",
+            "Açıların Diğer Kollarının Birim Çemberi Kestiği Nokta",
+            "Birim Çemberde Gösterimi"
+          ],
+          "table_rows": [
+            [
+              "70°",
+              "Pozitif",
+              "K",
+              "1. Bölgede K noktası, 70°"
+            ],
+            [
+              "130°",
+              "Pozitif",
+              "R",
+              "2. Bölgede R noktası, 130°"
+            ],
+            [
+              "-40°",
+              "Negatif",
+              "M",
+              "4. Bölgede M noktası, -40°"
+            ],
+            [
+              "-150°",
+              "Negatif",
+              "N",
+              "3. Bölgede N noktası, -150°"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "sin(KAB) = 4/5"
+            },
+            {
+              "label": "2.",
+              "answer": "3 metre"
+            },
+            {
+              "label": "3.",
+              "answer": "79,2 metre"
+            },
+            {
+              "label": "4.",
+              "answer": "25 metre"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "[AE] açıortaydır."
+            },
+            {
+              "label": "2.",
+              "answer": "[DE] kenar orta dikmedir."
+            },
+            {
+              "label": "3.",
+              "answer": "[AE] kenarortaydır."
+            },
+            {
+              "label": "4.",
+              "answer": "Yükseklik oluşturulamamıştır. Bir köşeden karşı kenara dikme indirerek elde edilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "7. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Öğrenci tartışması ve varsayım oluşturma."
+            },
+            {
+              "label": "2.",
+              "answer": "Genelleme: İç açıortay teoremi (kenarların oranları parçaların oranlarına eşittir)."
+            },
+            {
+              "label": "3.",
+              "answer": "|AB|=8, |AC|=6, |BC|=7, |BD|=4, |CD|=3, |AB|/|AC|=8/6=4/3, |BD|/|CD|=4/3"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "Soru 6",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "(12, 0) noktası"
+            },
+            {
+              "label": "b)",
+              "answer": "9 birim sağa"
+            },
+            {
+              "label": "c)",
+              "answer": "15 birim"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "6. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "cot(alpha)"
+            },
+            {
+              "label": "b)",
+              "answer": "tan(beta)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Bir üçgenin iç açıortayları bir noktada kesişir. Bu nokta, üçgenin iç teğet çemberinin merkezidir ve kenarlara eşit uzaklıktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Haritada üç caddenin her birine eşit uzaklıkta olan nokta, üçgenin iç açıortaylarının kesim noktasıdır (iç teğet çemberin merkezi)."
+            },
+            {
+              "label": "b)",
+              "answer": "Haritadaki caddeleri temsil eden doğruların oluşturduğu üçgenin herhangi iki iç açısının açıortayı çizilir; bu açıortayların kesim noktası aranan noktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "10. Uygulama - Tablo",
+          "type": "table",
+          "items": [
+            {
+              "label": "Tablo",
+              "answer": "Öğrenci yazılım verilerine göre tabloyu doldurur (Örn: |AB|/|AC| = |BD|/|CD| oranının sağlandığı görülür)."
+            }
+          ],
+          "table_headers": [
+            "|AB|",
+            "|AC|",
+            "|BC|",
+            "|BD|",
+            "|CD|",
+            "|AB| / |AC|",
+            "|BD| / |CD|"
+          ],
+          "table_rows": [
+            [
+              "7",
+              "10",
+              "6",
+              "14",
+              "20",
+              "7/10",
+              "14/20 = 7/10"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "x = 10 birim"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "8. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "7 km"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "7. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "13 cm"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "9. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "45°"
+            },
+            {
+              "label": "b)",
+              "answer": "C noktası AEF üçgeninin dış teğet çemberlerinin birinin merkezidir."
+            },
+            {
+              "label": "c)",
+              "answer": "Ç(ABCD) = 2 · Ç(AEF)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "8. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "10. ışın"
+            },
+            {
+              "label": "b)",
+              "answer": "9. ışın"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "3. Adım Tablosu",
+          "type": "table",
+          "items": [
+            {
+              "label": "Oranlar",
+              "answer": "|EG|/|BG| = 1/2, |DG|/|CG| = 1/2"
+            }
+          ],
+          "table_headers": [
+            "|BG|",
+            "|EG|",
+            "|CG|",
+            "|DG|",
+            "|CD|",
+            "|EG|/|BG|",
+            "|DG|/|CG|"
+          ],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "9. Etkinlik Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "A, B ve D noktalarından asılmış cisimler denge durumundadır çünkü asıldıkları noktadan geçen düşey doğru ağırlık merkezinden (G₁, G₂, G₄) geçmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "9. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "50 birim"
+            },
+            {
+              "label": "b)",
+              "answer": "210 birim"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "13. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Grup tartışması, açık uçlu."
+            },
+            {
+              "label": "2.",
+              "answer": "Üçgende kenar orta dikmeler bir noktada kesişir."
+            },
+            {
+              "label": "3.",
+              "answer": "Tablodaki |OA|, |OB|, |OC| uzunlukları birbirine eşittir."
+            },
+            {
+              "label": "4.",
+              "answer": "Üç kenarın orta dikmesi aynı noktada kesişir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "13. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Kenar orta dikmelerin kesim noktası üçgenin çevrel çemberinin merkezidir."
+            },
+            {
+              "label": "6. a)",
+              "answer": "A, B ve C noktalarının kenar orta dikmelerinin kesim noktası bulunur."
+            },
+            {
+              "label": "6. b)",
+              "answer": "Harita katlandığında oluşan kat izlerinin (kenar orta dikmelerin) kesim noktası aranan noktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "11. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "180 cm"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "10. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Eşkenar üçgende iç teğet çemberin merkezi (I) ile çevrel çemberin merkezi (O) aynı noktadır."
+            },
+            {
+              "label": "b)",
+              "answer": "R = 2r ve r = a(küpkök3)/6 veya R = a/(doksan derece vb. yerine sade ifade) R=2r bağıntısından R = a*kök(3)/3, r = a*kök(3)/6"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "14. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Üç kenara ait yükseklikler bir noktada kesişir."
+            },
+            {
+              "label": "2.",
+              "answer": "Üçgenin yükseklikleri daima tek bir ortak noktada kesişir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "14. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Yükseklikler aynı noktada kesişir."
+            },
+            {
+              "label": "5.",
+              "answer": "Bir üçgenin üç yüksekliği bir noktada kesişir."
+            },
+            {
+              "label": "7.",
+              "answer": "Kenar orta dikme veya yükseklik (kenar orta dikme yardımıyla orta dikme doğrusu)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Tablo",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Üçgen Türü",
+            "Yüksekliklerin Kesim Noktası"
+          ],
+          "table_rows": [
+            [
+              "Dar Açılı Üçgen",
+              "İçinde"
+            ],
+            [
+              "Dik Açılı Üçgen",
+              "Üzerinde"
+            ],
+            [
+              "Geniş Açılı Üçgen",
+              "Dışında"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "11. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "A",
+              "answer": "FBC üçgeni"
+            },
+            {
+              "label": "B",
+              "answer": "FAC üçgeni"
+            },
+            {
+              "label": "C",
+              "answer": "FAB üçgeni"
+            },
+            {
+              "label": "D",
+              "answer": "ABC üçgeni"
+            },
+            {
+              "label": "E",
+              "answer": "HBC üçgeni"
+            },
+            {
+              "label": "F",
+              "answer": "HAC üçgeni"
+            },
+            {
+              "label": "H",
+              "answer": "HAB üçgeni"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 58,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "II"
+            },
+            {
+              "label": "a)",
+              "answer": "b, c, e, f"
+            },
+            {
+              "label": "b)",
+              "answer": "a, d, f"
+            },
+            {
+              "label": "3.",
+              "answer": "120°"
+            },
+            {
+              "label": "4.",
+              "answer": "120 metre"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yelkenlerin taban ve yükseklik değerleri kullanılarak alanları hesaplanabilir ve birim maliyet bulunabilir."
+            },
+            {
+              "label": "2.",
+              "answer": "27 000 TL"
+            },
+            {
+              "label": "3.",
+              "answer": "Görsel 2'deki yelkenlerin alanları oranı taban uzunlukları oranına eşit olduğundan her birinin maliyeti alanları orantısıyla hesaplanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Yükseklikler eşit olduğundan taban uzunlukları alanlarla orantılı olacak şekilde 1x, 3x ve 2x oranında ayrılır."
+            },
+            {
+              "label": "b)",
+              "answer": "Oturma alanı 1200 m², spor alanı 3600 m², yeşil alan 2400 m²"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "13. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Çocuklara sırasıyla 15, 18, 15, 12 dekar düşmüştür."
+            },
+            {
+              "label": "b)",
+              "answer": "Diğer çocukların yaşları 30, 30 ve 36'dır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "12. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "2700 TL"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "80 TL"
+            },
+            {
+              "label": "b)",
+              "answer": "2840 TL"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "13. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Mavi bölge 42000 metrekare, turuncu bölge 56000 metrekaredir."
+            },
+            {
+              "label": "b)",
+              "answer": "Mavi bölgedeki müşteri sayısı 3000, turuncu bölgedeki müşteri sayısı 4000 kişidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "17. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Paralel doğrular arasında ortak tabana sahip iki farklı üçgenin yükseklikleri eşit olduğundan alanları da eşittir."
+            },
+            {
+              "label": "2.",
+              "answer": "Öğrenci çizimine göre değişkenlik gösterir."
+            },
+            {
+              "label": "3.",
+              "answer": "Paralel doğrular arasında ortak tabana sahip üçgenlerin alanları eşittir."
+            },
+            {
+              "label": "4.",
+              "answer": "Varsayımlar ile genelleme birbiriyle uyumludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "17. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Paralel doğrular arasında ortak tabana sahip olan üçgenlerin alanları eşittir."
+            },
+            {
+              "label": "6.",
+              "answer": "İki panonun da taban uzunlukları ve yükseklikleri eşit olduğundan alanları eşittir; dolayısıyla fiyat farkı oluşmaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "14. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çözüm",
+              "answer": "Öğrencinin kendi oluşturduğu problem ve çözümü."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "18. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Paralel doğrular arasında ortak tabana sahip iki farklı üçgenin ortak olmayan bölgelerinin alanları eşittir."
+            },
+            {
+              "label": "2.",
+              "answer": "Öğrencinin çizim değerlerine göre tablo doldurulur."
+            },
+            {
+              "label": "3.",
+              "answer": "Ortak tabana sahip üçgenlerin kesişmeyen parçalarının alanları eşittir."
+            },
+            {
+              "label": "4.",
+              "answer": "Varsayımlar genellemeyi doğrular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "18. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Paralel doğrular arasında ortak tabana sahip iki farklı üçgenin ortak olmayan bölgelerinin alanları eşittir."
+            },
+            {
+              "label": "6.",
+              "answer": "Turuncu boyalı bölgelerin alanları toplamı 1080 santimetrekaredir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "15. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "120 000 / 30 000 = 4 (Kilometrekareye 4 yıldız düşer)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "19. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sonuç",
+              "answer": "Alanlar oranı benzerlik oranının karesine eşittir (k^2)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Benzer üçgenlerde benzerlik oranının karesi, alanlar oranına eşittir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Soru Tablo 1",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Taban Uzunluğu",
+            "Yükseklik",
+            "Alan"
+          ],
+          "table_rows": [
+            [
+              "6",
+              "4",
+              "12"
+            ],
+            [
+              "12",
+              "8",
+              "48"
+            ],
+            [
+              "6",
+              "4",
+              "12"
+            ],
+            [
+              "18",
+              "12",
+              "108"
+            ],
+            [
+              "6",
+              "4",
+              "12"
+            ],
+            [
+              "24",
+              "16",
+              "192"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Soru Tablo 2",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Taban Uzunlukları Oranı",
+            "Yükseklikler Oranı",
+            "Alanlar Oranı"
+          ],
+          "table_rows": [
+            [
+              "2",
+              "2",
+              "4"
+            ],
+            [
+              "3",
+              "3",
+              "9"
+            ],
+            [
+              "4",
+              "4",
+              "16"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Benzer iki üçgenin alanları oranı, benzerlik oranının karesine eşittir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Varsayımlar ile elde edilen genelleme birbiriyle uyumludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Benzer iki üçgenin benzerlik oranı k ise alanları oranı k^2 dir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Benzerlik oranının karesi alanlar oranını vereceğinden, harcanacak boya miktarı alanların oranıyla doğru orantılı olarak hesaplanır."
+            },
+            {
+              "label": "b)",
+              "answer": "Benzerlik oranı 1/20 ise alanlar oranı (1/20)^2 = 1/400 olur. 300 g * 400 = 120.000 g = 120 kg boyaya ihtiyaç vardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "17. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Görsel 2'deki üçgen ile Görsel 1'deki üçgen benzerdir. Benzerlik oranı veya alanlar arasındaki oran kullanılarak tüm alan hesaplanabilir."
+            },
+            {
+              "label": "b)",
+              "answer": "27 cm^2 (Her iki çözüm yöntemi de aynı sonucu verir)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "16. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "18 m²"
+            },
+            {
+              "label": "b)",
+              "answer": "243 litre"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "20. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bir dik üçgende karşı kenar hipotenüs ile sinüsün çarpımına eşittir. h_a = b \\cdot \\sin(C) veya h_a = c \\cdot \\sin(B) yazılabilir."
+            },
+            {
+              "label": "1. adım",
+              "answer": "h_a = c \\cdot \\sin(B)"
+            },
+            {
+              "label": "2. adım",
+              "answer": "Alan(ABC) = (a \\cdot h_a) / 2"
+            },
+            {
+              "label": "3. adım",
+              "answer": "Alan(ABC) = (1/2) \\cdot a \\cdot c \\cdot \\sin(B)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "20. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Bir üçgenin alanı, iki kenar uzunluğu ile bu kenarlar arasındaki açının sinüs değerinin çarpımının yarısına eşittir."
+            },
+            {
+              "label": "4.",
+              "answer": "Varsayımlar ile elde edilen genelleme birbiriyle uyumludur."
+            },
+            {
+              "label": "5.",
+              "answer": "Alan(ABC) = (1/2) * b * c * sin(A) = (1/2) * a * c * sin(B) = (1/2) * a * b * sin(C)"
+            },
+            {
+              "label": "6.",
+              "answer": "Alan = (1/2) * 200 * 200 * sin(30°) = 20000 * (1/2) = 10000 m²"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "18. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "2 dekar fazla"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "17. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "12 cm"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "1. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "3 metre"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "72 cm^2"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "100 cm"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "12 m^2"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "77": {
+      "page": 77,
+      "pdf_page": 77,
+      "activities": [
+        {
+          "title": "21. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "120 metre"
+            },
+            {
+              "label": "3.",
+              "answer": "120 metre"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "22. Uygulama - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "KL = 6 br, KM = 8 br"
+            },
+            {
+              "label": "b)",
+              "answer": "KL = 6 br, KM = 8 br"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "8 birim"
+            },
+            {
+              "label": "b)",
+              "answer": "8 birim"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "AB = 42 br, AC = 37 br"
+            },
+            {
+              "label": "b)",
+              "answer": "AB = 42 br, AC = 37 br"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "82": {
+      "page": 82,
+      "pdf_page": 82,
+      "activities": [
+        {
+          "title": "24. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. a)",
+              "answer": "İki kenar ve arasındaki açının sinüs/kosinüs bağıntısı yardımıyla üçüncü kenar uzunluğu bulunabilir."
+            },
+            {
+              "label": "1. b)",
+              "answer": "Evet, benzer şekilde dik üçgenler oluşturularak çözüm yapılabilir."
+            },
+            {
+              "label": "2.",
+              "answer": "BK = 1200 . cos(60°) + 1500 = 600 + 1500 = 2100 km"
+            },
+            {
+              "label": "3.",
+              "answer": "AK = 1200 . sin(60°) = 1200 . (√3 / 2) = 600√3 km"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "24. Uygulama Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "2100 km"
+            },
+            {
+              "label": "5.",
+              "answer": "Bulunan 2100 km değeri 2300 - 2400 km aralığında değildir."
+            },
+            {
+              "label": "6.",
+              "answer": "2100 km"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "20. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Üçgenin iki kenar uzunluğu ve bu kenarlar arasındaki açının ölçüsü bilindiğinde, üçgenin üçüncü kenar uzunluğunu bulmak için kosinüs teoremi kullanılabilir."
+            },
+            {
+              "label": "b)",
+              "answer": "c² = 60² + (50√3)² - 2 · 60 · 50√3 · cos(30°) => c² = 3600 + 7500 - 6000√3 · (√3/2) => c² = 11100 - 9000 = 2100 => c = 10√21 mil."
+            },
+            {
+              "label": "c)",
+              "answer": "Görsel üzerinde dik üçgen oluşturularak da (Pisagor yardımıyla) aynı sonuç bulunabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "25. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Üçgende uzunluklar arasında bağıntı kurabilmek için dik üçgen elde etmemiz gerekir, bu yüzden uygun bir köşeden dikme indirilebilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Pisagor teoremi ve trigonometrik oranlar kullanılarak benzer bağıntılar yazılabilir."
+            },
+            {
+              "label": "3. a)",
+              "answer": "Pisagor bağıntılarını (dik üçgen kurallarını) uygulayabilmek amacıyla dikme indirilir."
+            },
+            {
+              "label": "3. b)",
+              "answer": "Evet, herhangi bir köşeden indirilebilir. Farklı köşelerden indirilmesi sadece kullanılan kenar ve açı isimlerini değiştirir, teoremin sonucunu değiştirmez."
+            },
+            {
+              "label": "2. adım",
+              "answer": "|HC| = b - x"
+            },
+            {
+              "label": "3. adım",
+              "answer": "h² = c² - x²"
+            },
+            {
+              "label": "4. adım",
+              "answer": "h² = a² - (b - x)²"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "Teorem İspatı Adımları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5. adım",
+              "answer": "c² - x² = a² - (b - x)²"
+            },
+            {
+              "label": "6. adım",
+              "answer": "cos(A) = x / c => x = c · cos(A)"
+            },
+            {
+              "label": "7. adım",
+              "answer": "a² = b² + c² - 2 · b · c · cos(A)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "22. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çözüm",
+              "answer": "x = √10 metre"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "21. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Kosinüs teoremi uygulanarak uzaklık yaklaşık 38 cm bulunur."
+            },
+            {
+              "label": "b)",
+              "answer": "İki kenar ve aralarındaki açının ölçüsü bilindiği için kosinüs teoremi kullanılmıştır."
+            },
+            {
+              "label": "c)",
+              "answer": "İki kenar ve aradaki açı biliniyorsa kosinüs teoremi; karşılıklı kenar ve açı çiftleri biliniyorsa sinüs teoremi kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "Alıştırmalar - 1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "DC = 12 metre"
+            },
+            {
+              "label": "b)",
+              "answer": "CE = 10 metre"
+            },
+            {
+              "label": "c)",
+              "answer": "Toplam duvar uzunluğu 22 m, ödenecek ücret 88.000 TL, süre ise 88 saattir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Alıştırmalar - 2",
+          "type": "table",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "B ve C açıları, a kenarı (veya benzeri veriler) - Sinüs Teoremi"
+            },
+            {
+              "label": "b)",
+              "answer": "A açısı, b ve c kenarları - Kosinüs Teoremi"
+            }
+          ],
+          "table_headers": [
+            "Açılar",
+            "Kenarlar",
+            "Teorem"
+          ],
+          "table_rows": [
+            [
+              "B, C veya A, B",
+              "a kenarı (birlikte diğer yardımcı kenarlar)",
+              "Sinüs veya Kosinüs Teoremi"
+            ],
+            [
+              "A açısı",
+              "b ve c kenarları",
+              "Kosinüs Teoremi"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    }
+  }
+}
