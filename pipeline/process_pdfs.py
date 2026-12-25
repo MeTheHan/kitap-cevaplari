@@ -251,6 +251,22 @@ def call_gemini_batch(
     return BatchPageAnswerResult.model_validate_json(response.text)
 
 
+def load_api_keys() -> list[str]:
+    """GEMINI_API_KEYS (virgül/satırla ayrılmış) ve GEMINI_API_KEY / _2.._5 değişkenlerinden benzersiz anahtarları toplar."""
+    keys: list[str] = []
+    multi = os.getenv("GEMINI_API_KEYS", "").strip()
+    if multi:
+        for part in re.split(r"[\s,;]+", multi):
+            k = part.strip()
+            if k and k != "your_free_gemini_api_key_here" and k not in keys:
+                keys.append(k)
+    for var_name in ["GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3", "GEMINI_API_KEY_4", "GEMINI_API_KEY_5"]:
+        val = os.getenv(var_name, "").strip()
+        if val and val != "your_free_gemini_api_key_here" and val not in keys:
+            keys.append(val)
+    return keys
+
+
 def process_all_pdfs(
     max_requests: int,
     batch_size: int,
@@ -263,16 +279,17 @@ def process_all_pdfs(
 
     load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
-    api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    if not dry_run and (not api_key or api_key == "your_free_gemini_api_key_here"):
-        print("HATA: GEMINI_API_KEY tanımlı değil. .env dosyasını veya ortam değişkenini ayarlayın.")
+    api_keys = load_api_keys()
+    if not dry_run and not api_keys:
+        print("HATA: GEMINI_API_KEY veya GEMINI_API_KEYS tanımlı değil.")
         sys.exit(1)
 
     models = get_gemini_models()
-    model_idx = 0
-    print(f"Aktif Gemini model sırası: {models} | batch_size={batch_size} | dpi=140")
-
-    client = None if dry_run else genai.Client(api_key=api_key)
+    # Önce TÜM anahtarlarda tam Flash, ardından tüm anahtarlarda yedek model (kalite öncelikli sıra!)
+    combos = [(m, idx, k) for m in models for idx, k in enumerate(api_keys, start=1)] if not dry_run else []
+    combo_idx = 0
+    clients_by_key = {k: genai.Client(api_key=k) for k in api_keys} if not dry_run else {}
+    print(f"Aktif modeller: {models} | API anahtar sayısı: {len(api_keys)} | batch_size={batch_size} | dpi=140")
 
     PDF_DIR.mkdir(parents=True, exist_ok=True)
     ANSWERS_DIR.mkdir(parents=True, exist_ok=True)
@@ -293,48 +310,48 @@ def process_all_pdfs(
     quota_exhausted = False
 
     def invoke_with_fallback(target_payload, context_img, book_title, extra_instruction=""):
-        nonlocal model_idx, requests_used, quota_exhausted
-        while model_idx < len(models):
-            current_model = models[model_idx]
+        nonlocal combo_idx, requests_used, quota_exhausted
+        while combo_idx < len(combos):
+            current_model, key_num, current_key = combos[combo_idx]
+            client = clients_by_key[current_key]
+            tag = f"{current_model}#Key{key_num}"
             retries = 0
-            while retries < 3:
+            while retries < 2:
                 try:
                     res = call_gemini_batch(
                         client, types, current_model, target_payload, context_img, book_title, extra_instruction
                     )
                     requests_used += 1
-                    return res, current_model
+                    return res, tag
                 except Exception as exc:
                     msg = str(exc)
                     if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
                         retries += 1
                         if retries >= 2:
-                            if model_idx + 1 < len(models):
-                                print(f"  [MODEL GEÇİŞİ] {current_model} kotası doldu -> {models[model_idx + 1]} geçiliyor...")
-                                model_idx += 1
+                            if combo_idx + 1 < len(combos):
+                                nxt_m, nxt_k, _ = combos[combo_idx + 1]
+                                print(f"  [ROTASYON] {tag} kotası doldu -> {nxt_m}#Key{nxt_k} geçiliyor...")
+                                combo_idx += 1
                                 break
-                            print("  [GÜNLÜK KOTA DOLDU] Tüm modellerin kotası doldu; ilerleme kaydedildi.")
+                            print("  [GÜNLÜK KOTA DOLDU] Tüm anahtar ve modellerin kotası doldu; ilerleme kaydedildi.")
                             quota_exhausted = True
-                            return None, current_model
-                        wait_s = 18 * retries
-                        print(f"  [HIZ LİMİTİ - {current_model}] {wait_s}sn bekleniyor...")
+                            return None, tag
+                        wait_s = 15 * retries
+                        print(f"  [HIZ LİMİTİ - {tag}] {wait_s}sn bekleniyor...")
                         time.sleep(wait_s)
-                    elif "404" in msg or "NOT_FOUND" in msg:
-                        if model_idx + 1 < len(models):
-                            print(f"  [MODEL YOK] {current_model} bulunamadı -> {models[model_idx + 1]} geçiliyor...")
-                            model_idx += 1
+                    elif "404" in msg or "NOT_FOUND" in msg or "401" in msg or "403" in msg or "API_KEY_INVALID" in msg:
+                        if combo_idx + 1 < len(combos):
+                            nxt_m, nxt_k, _ = combos[combo_idx + 1]
+                            print(f"  [ANAHTAR/MODEL ATLANDI] {tag} hatası -> {nxt_m}#Key{nxt_k} geçiliyor...")
+                            combo_idx += 1
                             break
-                        print(f"  [KRİTİK API HATASI] Durduruluyor: {exc}")
+                        print(f"  [KRİTİK API HATASI] Tüm anahtarlar tükendi: {exc}")
                         quota_exhausted = True
-                        return None, current_model
-                    elif "401" in msg or "403" in msg or "API_KEY_INVALID" in msg:
-                        print(f"  [KRİTİK API HATASI] Durduruluyor: {exc}")
-                        quota_exhausted = True
-                        return None, current_model
+                        return None, tag
                     else:
-                        print(f"  [API HATA - {current_model}] {exc}")
-                        return None, current_model
-        return None, models[-1]
+                        print(f"  [API HATA - {tag}] {exc}")
+                        return None, tag
+        return None, "none"
 
     for pdf_path in pdf_files:
         if quota_exhausted or requests_used >= max_requests:
