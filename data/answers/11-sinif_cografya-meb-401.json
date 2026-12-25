@@ -1,0 +1,4935 @@
+{
+  "grade": 11,
+  "grade_slug": "11-sinif",
+  "grade_label": "11. Sınıf",
+  "subject_slug": "cografya",
+  "subject": "Coğrafya",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "cografya-meb-401",
+  "book_id": "11-sinif_cografya-meb-401",
+  "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi-11sinif-ders-kitabi_20261004_192901_442.pdf",
+  "pdf_hash": "933c8e8493dcfd8527b73fb6b4c19037f889b7de5e8d7a64903abd1407baecda",
+  "updated_at": "2026-12-25T14:09:11.086792+00:00",
+  "pages": {
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "BAŞLARKEN",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Afetler Coğrafyası"
+            },
+            {
+              "label": "2.",
+              "answer": "Toprak Coğrafyası"
+            },
+            {
+              "label": "3.",
+              "answer": "Nüfus Coğrafyası"
+            },
+            {
+              "label": "4.",
+              "answer": "Klimatoloji"
+            },
+            {
+              "label": "5.",
+              "answer": "Yerleşme Coğrafyası"
+            },
+            {
+              "label": "6.",
+              "answer": "Ekonomik Coğrafya"
+            },
+            {
+              "label": "7.",
+              "answer": "Klimatoloji"
+            },
+            {
+              "label": "8.",
+              "answer": "Hidrografya"
+            },
+            {
+              "label": "9.",
+              "answer": "Jeomorfoloji"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "KONUYA BAŞLARKEN",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yeraltı suyu kullanımı kontrollü hale getirilmeli, yapay zeka ile obruk duyarlılık haritaları üretilerek riskli alanlar belirlenmelidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Örnek cevap: Yaşanılan çevrede sanayi atıklarının suları kirletmesi, aşırı kentleşme ve tarım arazilerinin amaç dışı kullanılması mekânsal sorunlara örnektir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Mekân",
+            "Mekânın Konumsal Özellikleri",
+            "Mekânsal Sorunun Çevresiyle Doğal ve Beşerî Bağlantıları",
+            "Mekânsal Sorunun Çevre Üzerindeki Etkisi"
+          ],
+          "table_rows": [
+            [
+              "Iğdır",
+              "Türkiye'nin doğusunda dağlarla çevrili, çukur alan",
+              "Sıcaklık terselmesi, iklim ve topoğrafya",
+              "Hava kirliliği ve insan sağlığına olumsuz etki"
+            ],
+            [
+              "Bursa Ovası",
+              "Marmara Denizi'nin güneyinde tarım havzası",
+              "Sanayi-tarım-yerleşim baskısı, göç",
+              "Tarım alanlarının azalması, ekolojik dengenin bozulması"
+            ],
+            [
+              "Kerç Boğazı",
+              "Karadeniz ile Azak Denizi'ni bağlayan su yolu",
+              "Deniz trafiği ve fırtına",
+              "Su altı ve kıyı ekosisteminin zarar görmesi, hava ve çevre kirliliği"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Coğrafya bilimi mekânsal sorunların dağılışını, nedenlerini ve olası etkilerini analiz ederek çözüm için yer seçimi, planlama ve risk yönetimi konularında rehberlik eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Coğrafya; mekânsal veri, haritalama ve bölge sentezi sağlayarak şehir planlama, çevre mühendisliği ve sosyoloji gibi disiplinlerin çalışmalarına mekânsal perspektif katar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Olayları ve olguları konum bilgisi, dağılış, bağlantı ve örüntü ilkeleriyle, haritalama ve mekânsal analiz yöntemlerini kullanarak bütüncül incelemesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "2. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Mekânsal Sorunlar",
+            "Sorunun Çözümüne Coğrafya Biliminin Katkısı"
+          ],
+          "table_rows": [
+            [
+              "I. Makale (Kuraklık)",
+              "Kuraklık risk alanlarının tespiti, iklim verilerinin analizi ve tarımsal geçim kaynaklarının mekânsal planlaması."
+            ],
+            [
+              "II. Makale (Sünger Şehirler)",
+              "Kentsel alanlarda su döngüsünün korunması, geçirgen yüzeylerin mekânsal analizi ve ekosistem odaklı drenaj planlaması."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Konut yetersizliği, Gecekondulaşma, Yeşil alanların azlığı, Atıklar, Altyapı sorunları, Sel"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Doğal özellikler: Tropikal iklim, muson yağmurları ve alçak rakım. Beşerî özellikler: Hızlı nüfus artışı, göçler ve plansız kentleşme."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Sel risk haritalarının hazırlanması, CBS destekli altyapı çözümlemeleri, eski drenaj sistemlerinin modernize edilmesi ve mangrov ormanlarının korunması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Toplu taşıma sistemlerinin geliştirilmesi, alternatif çevre dostu yolların planlanması ve coğrafi bilgi sistemleri ile trafik yoğunluğunun yönetilmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "İnşaat mühendisliği, şehir ve bölge planlama, çevre mühendisliği, demografi ve meteoroloji."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Tüketim alışkanlıklarının değişmesi ve artması, Sanayi ve tarımsal atıkların doğaya bilinçsizce bırakılması, Geri dönüşüm sistemlerinin yetersizliği, Çöp ayrıştırma alışkanlığının yaygın olmaması"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Toprak ve su kirliliği, kötü koku, halk sağlığı sorunları, tarım alanlarının zarar görmesi ve ekosistemin bozulması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Sürdürülebilir atık yönetimi, düzenli depolama tesislerinin kurulması, biyogaz tesisleri ile enerji üretimi ve CBS tabanlı haritalandırma."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "table",
+          "items": [
+            {
+              "label": "Tanım",
+              "answer": "Beşerî veya doğal süreçler sonucunda ortaya çıkan, insan yaşamını ve çevreyi olumsuz etkileyen mekânsal problemlendir."
+            },
+            {
+              "label": "Özellikler",
+              "answer": "Sürdürülebilirliği engeller, yerel veya küresel ölçekte etkilidir, insan faaliyetleri sonucunda artış gösterir."
+            },
+            {
+              "label": "Örnek",
+              "answer": "Hızlı kentleşme, altyapı yetersizliği, trafik ve düzensiz atık depolama."
+            }
+          ],
+          "table_headers": [
+            "Kriter",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Tanım",
+              "Beşerî veya doğal süreçler sonucunda ortaya çıkan, insan yaşamını ve çevreyi olumsuz etkileyen mekânsal problemlendir."
+            ],
+            [
+              "Özellikler",
+              "Sürdürülebilirliği engeller, yerel veya küresel ölçekte etkilidir, insan faaliyetleri sonucunda artış gösterir."
+            ],
+            [
+              "Örnek",
+              "Hızlı kentleşme, altyapı yetersizliği, trafik ve düzensiz atık depolama."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Çiftçilerin beyanına dayalı rekolte tespit çalışmalarının zaman, iş gücü kaybı ve ekonomik olmaması."
+            },
+            {
+              "label": "11.",
+              "answer": "Uzaktan algılama ve CBS teknolojileriyle arazi varlığının hızlı ve doğru haritalanmasını sağlamıştır."
+            },
+            {
+              "label": "12.",
+              "answer": "Tarım arazilerinin dağılımının ve rekoltenin doğru planlanarak tarımsal verimliliğin artırılmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "Doğal: Deniz suyu sıcaklığının artması, akıntının azalması. Beşerî: Evsel ve sanayi atıklarının fazlalığı."
+            },
+            {
+              "label": "14.",
+              "answer": "Müsilajın yoğunlaştığı alanları haritalayarak riskli bölgeleri belirler ve önlem alınmasını sağlar."
+            },
+            {
+              "label": "15.",
+              "answer": "Biyoloji, Çevre Mühendisliği, Oşinografi ve Kimya."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İhtiyaç Duyulan Veri",
+            "İhtiyaç Duyulan Alan",
+            "Sağladığı Üstünlükleri"
+          ],
+          "table_rows": [
+            [
+              "Hava ve yol durumu",
+              "Ulaşım ve Seyahat",
+              "Anında ve hızlı erişim"
+            ],
+            [
+              "Deprem bilgisi",
+              "Afet yönetimi",
+              "Hızlı bilgi akışı"
+            ],
+            [
+              "Maç skoru",
+              "Günlük yaşam / Spor",
+              "Eş zamanlı öğrenme"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Google Maps, Yandex Haritalar, Apple Harita, CBS tabanlı ulaşım ve navigasyon uygulamaları."
+            },
+            {
+              "label": "2.",
+              "answer": "Mekânsal bilgilere hızlı, güncel ve her yerden erişim sağlar; alternatif rotalar ve önemli yerleri kolayca bulmayı kolaylaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "1. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Uygulama",
+            "Kullanım Alanı",
+            "Hedef Kitle",
+            "Lisans Ücreti",
+            "Veri Girişi",
+            "Teknik Bilgi İhtiyacı"
+          ],
+          "table_rows": [
+            [
+              "Örnek Uygulama",
+              "Ulaşım / Navigasyon",
+              "Tüm akıllı telefon kullanıcıları",
+              "Ücretsiz",
+              "Kullanıcı katkılı / Otomatik",
+              "Düşük (Temel düzey)"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "2. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Üstün Yönleri",
+            "Olumsuz Yönleri"
+          ],
+          "table_rows": [
+            [
+              "Her yerden erişilebilir, maliyetsizdir, ek yazılım gerektirmez.",
+              "İnternet bağlantısına bağımlıdır, gelişmiş analiz yetenekleri kısıtlı olabilir."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ulaşım, ticaret, turizm ve günlük yaşamı kolaylaştıran alanlarda yoğunlaşmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Navigasyon ve harita uygulamaları (örn. Google Maps); akıllı telefonların yaygınlığı ve konum belirleme kolaylığı nedeniyle."
+            },
+            {
+              "label": "3.",
+              "answer": "Arayüzü sade olan tüketici odaklı uygulamaların kullanımı daha kolaydır."
+            },
+            {
+              "label": "4.",
+              "answer": "Evet, navigasyon ve hava durumu uygulamaları günlük hayatı hızlandırmaktadır."
+            },
+            {
+              "label": "5.",
+              "answer": "Anlık trafik ve konum paylaşımı sunan uygulamalar en üstün olanlardır."
+            },
+            {
+              "label": "6.",
+              "answer": "Kullanıcı dostu arayüze ve çevrim dışı çalışma özelliğine sahip olmasını isterdim."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Y"
+            },
+            {
+              "label": "2.",
+              "answer": "Y"
+            },
+            {
+              "label": "3.",
+              "answer": "Y"
+            },
+            {
+              "label": "4.",
+              "answer": "D"
+            },
+            {
+              "label": "5.",
+              "answer": "Y"
+            },
+            {
+              "label": "6.",
+              "answer": "D"
+            },
+            {
+              "label": "7.",
+              "answer": "Y"
+            },
+            {
+              "label": "8.",
+              "answer": "D"
+            },
+            {
+              "label": "9.",
+              "answer": "D"
+            },
+            {
+              "label": "10.",
+              "answer": "D"
+            },
+            {
+              "label": "11.",
+              "answer": "Y"
+            },
+            {
+              "label": "12.",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "Uygulama Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yarı kurak alan"
+            },
+            {
+              "label": "2.",
+              "answer": "Yapılaşma ve orman örtüsü"
+            },
+            {
+              "label": "3.",
+              "answer": "Yerleşmelerin tarım arazileri ve sulak alanlar üzerine kurulduğu söylenebilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Nüfus yoğunluğu, sıcaklık, yağış dağılımı, akarsu debileri, heyelan riski vb."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "2. Ünite Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Birden fazla kullanıcının aynı anda proje üzerinde çalışabilmesine ve verileri ortaklaşa güncelleyebilmesine olanak tanır."
+            },
+            {
+              "label": "2.",
+              "answer": "Tarayıcı üzerinden kolayca giriş yapılabilmesi, genel ağ olan her yerden erişilebilmesi ve otomatik güncellenmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru Eşleştirme",
+          "type": "matching",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Birleştirme"
+            },
+            {
+              "label": "b)",
+              "answer": "Çakıştırma"
+            },
+            {
+              "label": "c)",
+              "answer": "Sorgulama"
+            },
+            {
+              "label": "ç)",
+              "answer": "Genelleştirme"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Gaziantep, Şanlıurfa, Adıyaman (örnek iller)"
+            },
+            {
+              "label": "5.",
+              "answer": "Hakkâri"
+            },
+            {
+              "label": "6.",
+              "answer": "Hızlı nüfus artışı, işsizlik, altyapı yetersizliği ve kaynakların baskı altında kalması."
+            },
+            {
+              "label": "7.",
+              "answer": "Aktif nüfusun azalması, yaşlı nüfus oranının artması, iş gücü açığı ve ekonomik büyümenin yavaşlaması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "Ölçme ve Değerlendirme Soruları",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Birleştirme"
+            },
+            {
+              "label": "2.",
+              "answer": "Çakıştırma"
+            },
+            {
+              "label": "3.",
+              "answer": "Sorgulama"
+            },
+            {
+              "label": "4.",
+              "answer": "Genelleştirme"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Kentsel büyüme alanlarının tespiti, altyapı planlaması, arazi kullanım kararları ve afet risk yönetimi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "10. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Güneybatı"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Tarım ve mera alanlarının azalması tarımsal üretimi düşürür, hayvancılık faaliyetlerini olumsuz etkiler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Riskli alanların önceden tespiti, heyelan set gölü gibi ikincil tehlikelerin modellenmesi ve erken uyarı sistemleri kurulması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Geçmişte içme suyu, sulama ve yerleşme amacıyla kullanılırken günümüzde enerji üretimi, ulaşım ve balıkçılık gibi farklı alanlarda da kullanılmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Nüfus artışı, teknolojik gelişmeler, sanayileşme ve artan su ihtiyacı rol oynamıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Tarım arazilerinin sulanması, evsel tüketim, sanayide soğutma ve enerji üretimi günlük hayattaki başlıca örnekleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Amazon: Büyük Okyanus, Nil: Akdeniz, Mississippi: Meksika Körfezi (Atlas Okyanusu), Yenisey: Kuzey Buz Denizi, Yangtze: Doğu Çin Denizi (Büyük Okyanus), Kongo: Atlas Okyanusu."
+            },
+            {
+              "label": "2.",
+              "answer": "Açık havza: Kızılırmak, Yeşilırmak. Kapalı havza: Tuz Gölü ve Konya havzasına dökülen akarsular."
+            },
+            {
+              "label": "3.",
+              "answer": "Fırat, Dicle, Aras, Çoruh ve Meriç; Suriye, Irak, Ermenistan, Gürcistan ve Yunanistan gibi komşu ülkelere geçmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Bulundukları konuma, çıkış koşullarına, mineral içeriklerine ve sıcaklıklarına göre sınıflandırılmaktadır."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Sıcaklıklarına göre (sıcak-soğuk), suların yeryüzüne çıkış biçimine göre (karstik, artezyen, yamaç, fay, gayzer)."
+            },
+            {
+              "label": "3. Adım",
+              "answer": "Karstik kaynaklara Başkonuş ve Pınarbaşı; artezyen kaynaklara İç Anadolu'daki bazı kuyular; fay kaynaklarına Kaplıca ve Illıcalar örnek verilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "Uygulama Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Temiz suya erişim zorlaşmış, hijyen yetersizliğinden hastalıklar artmış, tarım ve hayvancılık yapılamadığı için ekonomik kayıplar ve göçler yaşanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Endişe ve çaresizlik hissederdim; suyu tasarruflu kullanma ve israfı önleme konusunda davranışlarımı tamamen değiştirirdim."
+            },
+            {
+              "label": "3.",
+              "answer": "Suyu dikkatli kullanma, muslukları açık bırakmama, gri suları yeniden değerlendirme gibi tasarruf kararları alınırdı."
+            },
+            {
+              "label": "4.",
+              "answer": "Bilinçli sulama tekniklerine (damla sulama) geçilmeli, havza arası su transferleri planlanmalı ve kuraklığa dayanıklı ürünler teşvik edilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "2. Etkinlik: Su Kaynaklarının Sürdürülebilirliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6. Adım",
+              "answer": "Tatlı su kaynaklarındaki azalma; bitki ve hayvan türlerinin yok olmasına, tarımsal verimin düşmesine, içme suyu sıkıntısına ve salgın hastalıklara yol açarak ekolojik dengeyi ve insan yaşamını olumsuz etkiler."
+            },
+            {
+              "label": "7. Adım",
+              "answer": "Bireysel su tasarrufu yapılmalı, gri su sistemleri kullanılmalı, tarımda damlama sulama yöntemine geçilmeli ve su havzaları korunmalıdır."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Su, yaşamın sürdürülebilirliği için sınırlı ve hayati bir kaynaktır; bu yüzden bilinçli tüketilmeli ve gelecek nesillere aktarılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kaynağın bulunduğu ortam (yer altı, yer üstü), tuzluluk oranı (tatlı, tuzlu) ve kullanım amaçları dikkate alınır."
+            },
+            {
+              "label": "2.",
+              "answer": "Buzullar, yer altı suları, akarsular, göller ve bataklıklar."
+            },
+            {
+              "label": "3.",
+              "answer": "Kamu spotları hazırlanmalı, okullarda eğitimler verilmeli ve evlerde tasarruf tedbirleri uygulanmalıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "Okyanuslar, Göller, Yer altı suları, Akarsu havzaları."
+            },
+            {
+              "label": "5.",
+              "answer": "Tektonik çukurlarda, volkanik kraterlerde ve buzul vadilerinde yoğun olarak bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Gelecek Derse Hazırlık",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Örnek soru: Ülkemizde sulama projelerinin (GAP vb.) tarımsal üretime ve çevreye etkileri nelerdir?"
+            },
+            {
+              "label": "3.",
+              "answer": "Akademik makaleler, TÜİK verileri ve resmi kurum raporları taranacaktır."
+            },
+            {
+              "label": "4.",
+              "answer": "Örnek olay olarak kuraklık yaşayan bir havzadaki tarımsal krizler incelenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "1. Adım",
+          "type": "table",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Örnek Soru: Su kaynaklarının yanlış kullanımı ekosistemi nasıl etkiler? / Cevap: Biyoçeşitlilik azalır ve kuraklık artar."
+            }
+          ],
+          "table_headers": [
+            "Hazırladığınız Sorular",
+            "Bulduğunuz Cevaplar"
+          ],
+          "table_rows": [
+            [
+              "Su kaynaklarının yanlış kullanımı ekosistemi nasıl etkiler?",
+              "Biyoçeşitlilik azalır, sulak alanlar kurur."
+            ],
+            [
+              "Sanayileşme su kaynaklarını nasıl kirletir?",
+              "Arıtılmadan dökülen atıklar suları zehirler."
+            ],
+            [
+              "Barajlar bölgesel iklimi değiştirir mi?",
+              "Çevresinde nemliliği ve buharlaşmayı artırır."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "5. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ülke kaynaklarının sürdürülebilir kullanımı dışa bağımlılığı azaltır, ekonomik bağımsızlığı ve milli kalkınmayı güçlendirir."
+            },
+            {
+              "label": "2.",
+              "answer": "Su güvenliği, gıda ve enerji üretimini doğrudan etkilediği için ulusal güvenliğin temel unsurlarından biridir."
+            },
+            {
+              "label": "3.",
+              "answer": "İçme suyu temini, tarım, ulaşım ve ticaret kolaylığı sağlaması."
+            },
+            {
+              "label": "4.",
+              "answer": "Temiz suya erişim, sağlık standartlarını yükseltir ve hastalıklardan korur."
+            },
+            {
+              "label": "5.",
+              "answer": "Tarımsal üretim düşüşü, gıda enflasyonu ve enerji maliyetlerinin artması."
+            },
+            {
+              "label": "6.",
+              "answer": "Su kıtlığı tasarruf bilincini ve dayanışmayı artırırken, israf toplumda tüketim çılgınlığını tetikler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "76": {
+      "page": 76,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "3. Ünite Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tatlı su miktarının çok az olması (%2,5), tarımda sulama sorunlarına, ürün çeşitliliğinin azalmasına ve kuraklık riskiyle tarımsal verimin düşmesine yol açar."
+            },
+            {
+              "label": "2.",
+              "answer": "Modern sulama teknikleri (damla ve yağmurlama) kullanılmalı, atık sular arıtılarak yeniden değerlendirilmeli ve su tasarrufu bilinci artırılmalıdır."
+            },
+            {
+              "label": "3.",
+              "answer": "Buzulların erimesiyle açığa çıkacak sular okyanuslara karışacağı için kullanılabilir tatlı su oranını doğrudan artırmaz, aksine tuzlu sulara karışarak tatlı su kaynaklarını tehdit eder."
+            },
+            {
+              "label": "4.",
+              "answer": "Su döngüsünde aksamalara, deniz seviyesinin yükselmesine ve kıyı kesimlerin sular altında kalmasına, ekosistemlerin ve canlı türlerinin ise zarar görmesine neden olur."
+            },
+            {
+              "label": "5.",
+              "answer": "İklimi dengeler, karbon yutağı görevi görerek oksijen üretir, su döngüsünü destekler ve zengin bir biyoçeşitlilik (deniz ekosistemleri) sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "77": {
+      "page": 77,
+      "pdf_page": 77,
+      "activities": [
+        {
+          "title": "3. Ünite Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Yeraltı suyunun azalması ve tuzluluk oranının artması tarımsal verimi düşürür, ekonomik kayıplara ve göçe yol açabilir."
+            },
+            {
+              "label": "7.",
+              "answer": "Akarsulardaki kimyasal ve biyolojik kirlilik sucul ekosistemleri yok eder, içme-kullanma suyu kalitesini düşürür ve insan sağlığını tehdit eder."
+            },
+            {
+              "label": "8.",
+              "answer": "Baraj ve göletler yapılarak fazla sular depolanmalı, kurak dönemler için su yönetimi planları oluşturulmalıdır."
+            },
+            {
+              "label": "9.",
+              "answer": "Jeopolitik, ekonomik, askeri ve enerji kaynaklarının (doğalgaz, petrol) güvenliği ve kullanımı alanlarında ülkemize büyük bir üstünlük sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Deniz yetki alanları ve hak paylaşımları nedeniyle komşu ülkelerle diplomatik müzakereleri ve bazen anlaşmazlıkları artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Ülkenin denizdeki egemenlik haklarını korumasını, ekonomik kaynaklardan (petrol, doğalgaz, balıkçılık) en üst düzeyde faydalanmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Ürün çeşitliliği ve rekolte artar, çiftçilerin gelir düzeyi yükselir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "13. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "Bölgenin sanayileşmesi ve enerji ihtiyacının karşılanması hızlanır, ekonomik kalkınma hedeflerine ulaşılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "İstihdam artar, göç azalır, eğitim ve sağlık göstergeleri iyileşir, bölge halkının refah seviyesi yükselir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Su kaynaklarının azalması tarımsal sulamada risk yaratır, enerji üretimini (HES) düşürür ve içme suyu teminini zorlaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "16. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "İklim değişikliği, düzensiz yağışlar, nüfus artışı ve suyun verimsiz kullanılması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "17. Soru",
+          "type": "matching",
+          "items": [
+            {
+              "label": "Nil",
+              "answer": "2, 4 (Mısır, Sudan)"
+            },
+            {
+              "label": "Dicle",
+              "answer": "1, 3, 5 (Türkiye, Irak, Suriye)"
+            },
+            {
+              "label": "Fırat",
+              "answer": "1, 3, 5 (Türkiye, Irak, Suriye)"
+            },
+            {
+              "label": "Asi",
+              "answer": "1, 5 (Türkiye, Suriye)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "18. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "Küresel kuraklık ve nüfus artışı nedeniyle tatlı su kaynakları azalmış, suyun jeopolitik ve stratejik önemi artmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "80": {
+      "page": 80,
+      "pdf_page": 80,
+      "activities": [
+        {
+          "title": "19. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "Doğal faktörler: İklim değişikliği ve kuraklık. Beşeri faktörler: Bilinçsiz sulama, evsel/endüstriyel kirlilik ve aşırı su kullanımı."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "20. Soru",
+          "type": "table",
+          "items": [
+            {
+              "label": "Sınıflandırma",
+              "answer": "Tabloda belirtilmiştir."
+            }
+          ],
+          "table_headers": [
+            "Göl Ekosistemini Tehdit Eden Uygulamalar",
+            "Gölün Korunmasına Katkı Sağlayan Uygulamalar"
+          ],
+          "table_rows": [
+            [
+              "Aşırı su kullanımı, kirlilik, bilinçsiz tarımsal sulama",
+              "Modern sulama teknikleri, sediment taşınımını önleme, su verimliliği çalışmaları"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "81": {
+      "page": 81,
+      "pdf_page": 81,
+      "activities": [
+        {
+          "title": "21. Harita Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Baffin Körfezi"
+            },
+            {
+              "label": "2.",
+              "answer": "Atlas Okyanusu"
+            },
+            {
+              "label": "3.",
+              "answer": "Kuzey Denizi"
+            },
+            {
+              "label": "4.",
+              "answer": "Baltık Denizi"
+            },
+            {
+              "label": "5.",
+              "answer": "Akdeniz"
+            },
+            {
+              "label": "6.",
+              "answer": "Karadeniz"
+            },
+            {
+              "label": "7.",
+              "answer": "Hazar Gölü"
+            },
+            {
+              "label": "8.",
+              "answer": "Meksika Körfezi"
+            },
+            {
+              "label": "9.",
+              "answer": "Sargasso Denizi"
+            },
+            {
+              "label": "10.",
+              "answer": "Kızıldeniz"
+            },
+            {
+              "label": "11.",
+              "answer": "Basra Körfezi"
+            },
+            {
+              "label": "12.",
+              "answer": "Umman Denizi"
+            },
+            {
+              "label": "13.",
+              "answer": "Çin Denizi"
+            },
+            {
+              "label": "14.",
+              "answer": "Büyük Okyanus"
+            },
+            {
+              "label": "15.",
+              "answer": "Pasifik Okyanusu"
+            },
+            {
+              "label": "16.",
+              "answer": "Karayip Denizi"
+            },
+            {
+              "label": "17.",
+              "answer": "Brezilya Akıntısı bölgesi"
+            },
+            {
+              "label": "18.",
+              "answer": "Hint Okyanusu"
+            },
+            {
+              "label": "19.",
+              "answer": "Bengal Körfezi"
+            },
+            {
+              "label": "20.",
+              "answer": "Çin Denizi"
+            },
+            {
+              "label": "21.",
+              "answer": "Gine Körfezi"
+            },
+            {
+              "label": "22.",
+              "answer": "Mozambik Kanalı"
+            },
+            {
+              "label": "23.",
+              "answer": "Avustralya açıkıkları"
+            },
+            {
+              "label": "24.",
+              "answer": "Mercan Denizi"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yerleşme",
+            "Yerleşmelerde Yer Seçimini Etkileyen Faktörler - Ortak olanlar",
+            "Yerleşmelerde Yer Seçimini Etkileyen Faktörler - Farklı olanlar",
+            "Yerleşmelerin Gelişimi ve Fonksiyonlarını Etkileyen Faktörler - Ortak olanlar",
+            "Yerleşmelerin Gelişimi ve Fonksiyonlarını Etkileyen Faktörler - Farklı olanlar"
+          ],
+          "table_rows": [
+            [
+              "Örnek Yerleşme 1",
+              "Su kaynakları, iklim",
+              "Yeryüzü şekilleri",
+              "Ulaşım ağları",
+              "Sanayi tesisleri"
+            ],
+            [
+              "Örnek Yerleşme 2",
+              "Su kaynakları, iklim",
+              "Tarım alanları",
+              "Ulaşım ağları",
+              "Turizm faaliyetleri"
+            ],
+            [
+              "Örnek Yerleşme 3",
+              "Su kaynakları, iklim",
+              "Yol kenarı konumu",
+              "Ulaşım ağları",
+              "İdari merkez olma"
+            ]
+          ],
+          "note": "Öğrenci ve sınıfın seçtiği yerleşmelere göre sınıf içi tartışmayla doldurulur."
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Öğrenci ve sınıfın seçtiği yerleşmenin harita veya uydu görüntüsü incelemesi."
+            },
+            {
+              "label": "2.",
+              "answer": "Seçilen yerleşmenin mekânsal unsurları, etkileşimleri ve etki alanları üzerine tartışma."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "3. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yerleşme adı",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Seçilen yerleşmede ana mekânsal unsurlar nelerdir?",
+              "Örnek cevap: Konutlar, yollar, tarım alanları ve kamu alanları."
+            ],
+            [
+              "Seçilen yerleşmenin mekânsal deseni nasıldır?",
+              "Örnek cevap: Seçilen uydu görüntüsüne göre çizgisel, dağınık, radyal veya ızgara planlıdır."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "5. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Seçtiğiniz Yerleşmenin Adı",
+            "Yerleşme Adı",
+            "Benzer Yönler",
+            "Farklı Yönler"
+          ],
+          "table_rows": [
+            [
+              "Örn: Suloszowa",
+              "Atça",
+              "Her ikisinde de konut ve ulaşım ağları mevcuttur.",
+              "Suloszowa çizgisel, Atça ızgara planlıdır."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "91": {
+      "page": 91,
+      "pdf_page": 91,
+      "activities": [
+        {
+          "title": "3. Adım Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Eguisheim dairesel/radyal, Uzungöl ise vadiboyu çizgisel desene sahiptir."
+            },
+            {
+              "label": "c)",
+              "answer": "Merkezî alanlar ile çevre konut alanları belirgin şekilde ayrılmaktadır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Yerleşim alanından tarım ve orman alanlarına doğru kademeli bir geçiş vardır."
+            },
+            {
+              "label": "d)",
+              "answer": "Konutlar, ticaret ve kamu alanları birbirini destekleyecek biçimde konumlanmıştır."
+            },
+            {
+              "label": "e)",
+              "answer": "Köy veya mahalle düzeyinden merkezî yerleşmelere doğru hiyerarşik bir yapılanma görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Karşılaştırma Alanı",
+            "Eguisheim",
+            "Uzungöl"
+          ],
+          "table_rows": [
+            [
+              "Mekânsal deseni",
+              "Radyal / Dairesel",
+              "Çizgisel (Vadiboyu)"
+            ],
+            [
+              "Başlıca mekânsal unsurları",
+              "Konut, merkezî meydan, tarım alanları",
+              "Konut, göl kenarı, yol, pansiyonlar"
+            ],
+            [
+              "Mekânsal bağlantıları",
+              "Merkezden dışa doğru yollarla sağlanır",
+              "Ana yol güzergâhı boyunca uzanır"
+            ],
+            [
+              "Mekânsal hiyerarşi",
+              "Merkezî odak etrafında şekillenmiştir",
+              "Doğrusal hat boyunca sıralanmıştır"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "94": {
+      "page": 94,
+      "pdf_page": 94,
+      "activities": [
+        {
+          "title": "3. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Mekânsal Organizasyon",
+            "Direnç Kazanılan Afet"
+          ],
+          "table_rows": [
+            [
+              "I. Haber",
+              "Deprem"
+            ],
+            [
+              "II. Haber",
+              "Sel ve Taşkın"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Metin",
+              "answer": "Yerleşmelerde afete dirençli bir yapı oluşturmak için mekânsal desenin ve unsurların doğru organize edilmesi gerekir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "96": {
+      "page": 96,
+      "pdf_page": 96,
+      "activities": [
+        {
+          "title": "1. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Hamburg, Tokyo ve Bakü liman şehirleridir. Limanlar deniz ticareti ve ulaşımını geliştirerek bu yerleşmelerin küresel etki alanını genişletir."
+            },
+            {
+              "label": "b)",
+              "answer": "Afet riski yüksek olan bölgelerde can ve mal kaybı endişesi yatırımları olumsuz etkileyebilir, ancak doğru mekânsal planlama (deprem yönetmeliği vb.) riski azaltarak etki alanının güvenle büyümesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Özet Bilgi",
+              "answer": "Seçilen yerleşmelerin etki alanları konum, ulaşım, ekonomik ve beşerî faktörlere göre yerel, bölgesel veya küresel ölçekte farklılık gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "97": {
+      "page": 97,
+      "pdf_page": 97,
+      "activities": [
+        {
+          "title": "3. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Faktörler",
+            "Hamburg",
+            "Erzincan",
+            "Bakü",
+            "Yeni Delhi",
+            "Tokyo"
+          ],
+          "table_rows": [
+            [
+              "Ulaşım",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "Var"
+            ],
+            [
+              "Sosyal",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "Var"
+            ],
+            [
+              "Kültürel",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "Var"
+            ],
+            [
+              "Ekonomik",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "Var"
+            ],
+            [
+              "Siyasi",
+              "Yok",
+              "Yok",
+              "Var",
+              "Var",
+              "Var"
+            ],
+            [
+              "İdari",
+              "Yok",
+              "Yok",
+              "Var",
+              "Var",
+              "Var"
+            ],
+            [
+              "Konum",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "Var"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Hamburg, Tokyo ve Yeni Delhi gibi şehirler gelişmiş ulaşım, ekonomik ve siyasi özellikleri sayesinde küresel etki alanına sahipken; Erzincan daha çok bölgesel veya yerel düzeyde etki alanına sahiptir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "99": {
+      "page": 99,
+      "pdf_page": 99,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yerel Etkiye Sahip Yerleşme",
+            "Bölgesel Etkiye Sahip Yerleşme",
+            "Küresel Etkiye Sahip Yerleşme"
+          ],
+          "table_rows": [
+            [
+              "Beypazarı",
+              "Johannesburg",
+              "New York"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Yerel etkiye sahip yerleşmeler daha çok yakın çevresindeki kırsal alanlarla ilişki kurarken, küresel ve bölgesel etkiye sahip yerleşmeler geniş bir etki alanına ve uluslararası ilişkilere sahiptir."
+            },
+            {
+              "label": "b)",
+              "answer": "Yerleşmenin fonksiyonalite düzeyine bağlı olarak etki alanı yerel, bölgesel ya da küresel ölçekte uzak mesafelere ulaşabilmektedir."
+            },
+            {
+              "label": "c)",
+              "answer": "Dünya finans sisteminin merkezi olması, Birleşmiş Milletler'e ev sahipliği yapması, ekonomi, medya ve kültür alanlarında küresel çapta belirleyici olması."
+            },
+            {
+              "label": "ç)",
+              "answer": "Geleneksel mimarinin, el sanatlarının ve yerel turizm değerlerinin korunarak yaşatılması yerel kimliğin ve etki alanının sürdürülebilirliği açısından önemlidir."
+            },
+            {
+              "label": "d)",
+              "answer": "Coğrafi konumu, ulaşım ağlarına mesafesi, ekonomik faaliyetlerin çeşitliliği ve fonksiyonel özelliklerinin sınırlı olması."
+            },
+            {
+              "label": "e)",
+              "answer": "Ekonomi, madencilik, finans ve ulaşım alanlarında Güney Afrika ve çevre ülkeler üzerinde etkilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 104,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yerleşme",
+            "Mekânsal Deseni",
+            "Doğal Faktörler",
+            "Beşerî Faktörler"
+          ],
+          "table_rows": [
+            [
+              "Eskitaşlı köyü",
+              "Izgara planlı düzenli yerleşim",
+              "Düz arazi yapıları",
+              "Göçmenlerin tercihi ve tarımsal üretim"
+            ],
+            [
+              "Hayriye Mahallesi",
+              "Dağınık yerleşim",
+              "Engebeli arazi, vadiler ve yükselti farkı",
+              "Ormancılık ve tarımsal parsellere yakın olma amacı"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Doğal Faktörler Bakımından Benzerlikler",
+            "Doğal Faktörler Bakımından Farklılıklar",
+            "Mekânsal Desene Etkisi"
+          ],
+          "table_rows": [
+            [
+              "Her iki yerleşme de tarım arazilerine yakın kurulmuştur.",
+              "Eskitaşlı düz alanda, Hayriye Mahallesi ise engebeli arazidedir.",
+              "Düz alanlar ızgara/düzenli deseni, engebeli alanlar ise dağınık deseni ortaya çıkarmıştır."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yerleşme",
+            "Ekonomik Faaliyetlerle İlişkisi"
+          ],
+          "table_rows": [
+            [
+              "Eskitaşlı köyü",
+              "Geniş tarım arazilerinin etrafında yer alması düzenli ve toplu bir doku oluşturmuştur."
+            ],
+            [
+              "Hayriye Mahallesi",
+              "Ormancılık ve tarım arazilerinin dağınık olması konutların da aralıklı konumlanmasına neden olmuştur."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Ortak kullanım alanlarına eşit mesafede ulaşım kolaylığı sağlamak ve toplumsal dayanışmayı artırmak amacıyla merkezde konumlandırılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Komşuluk ilişkilerini azaltabilir ancak bireylere daha bağımsız bir yaşam alanı sunar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Eskitaşlı köyü ızgara planı sayesinde sokak ve yollara kolay erişim sağlar; Hayriye Mahallesi'nde ise engebe ve uzaklık nedeniyle ulaşım daha dağınıktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "I. Bölüm",
+              "answer": "İşlev, plan, doku, ağ, merkezîleşme, dağılış, etkileşim."
+            },
+            {
+              "label": "II. Bölüm",
+              "answer": "Mekânsal desen, yerleşmelerin doku ve plan özelliklerini doğrudan etkiler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Coğrafi Koşullar",
+            "Mekânsal Desene Etkisi",
+            "Örnek"
+          ],
+          "table_rows": [
+            [
+              "Yer şekillerinin dağlık ve engebeli olması",
+              "Yerleşmelerin dağınık dokulu olmasına yol açar",
+              "Karadeniz kırsal yerleşmeleri"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Konum",
+              "answer": "Fay hatlarından ve taşkın alanlarından uzak güvenli yerler seçilmelidir."
+            },
+            {
+              "label": "Yapılaşma",
+              "answer": "Depreme dayanıklı malzemeler kullanılmalı ve yönetmeliklere uyulmalıdır."
+            },
+            {
+              "label": "Açık ve yeşil alanlar",
+              "answer": "Afet anında toplanma alanı olacak park ve boşluklar bırakılmalıdır."
+            },
+            {
+              "label": "Altyapı",
+              "answer": "Kritik hatlar (su, elektrik, doğalgaz) güvenli ve esnek tasarlanmalıdır."
+            },
+            {
+              "label": "Ulaşım",
+              "answer": "Alternatif tahliye yolları ve geniş cadde ağları oluşturulmalıdır."
+            },
+            {
+              "label": "Toplumsal hazırlık",
+              "answer": "Halk bilinçlendirilmeli ve afet eğitimleri verilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Doğru planlama can ve mal kayıplarını en aza indirir, kriz anında müdahaleyi hızlandırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Zaman ve kaynakların verimli kullanılmasını sağlayarak israfı önler ve hizmetlere erişimi kolaylaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "pdf_page": 108,
+      "activities": [
+        {
+          "title": "12. Etkinlik",
+          "type": "table",
+          "items": [
+            {
+              "label": "Yerleşme deseni",
+              "answer": "Detroit: Izgara kalıp yerleşim, merkezî ve dairesel. Paris: Merkezî ve dairesel özellikler gösteren, tarihsel gelişimle şekillenmiş planlı yapı."
+            },
+            {
+              "label": "Nüfus yoğunluğu ve sosyal yaşam",
+              "answer": "Detroit: Sanayi tesisleri ve işçi konutları çevresinde yoğunlaşma. Paris: Ticaret, yönetim, turizm faaliyetlerinin yoğun olduğu, Seine Nehri çevresinde yerleşim ve banliyöler."
+            },
+            {
+              "label": "Mekânsal organizasyon",
+              "answer": "Detroit: Fabrikalar ve işçi konutları yakın yer alır, liman ve demir yolu çevrelidir. Paris: Seine Nehri ulaşımı kolaylaştırır, tarihî yapılar ve müzeler merkezdedir."
+            },
+            {
+              "label": "Yerleşmenin etki alanı",
+              "answer": "Detroit: Bölgesel ve küresel ölçekte otomotiv sanayi merkezi. Paris: Küresel ölçekte kültür, ticaret, bilim, moda ve turizm merkezi."
+            }
+          ],
+          "table_headers": [
+            "Detroit",
+            "Paris"
+          ],
+          "table_rows": [
+            [
+              "Izgara kalıp, sanayi tesisi odaklı",
+              "Merkezî, dairesel, tarihî gelişimli"
+            ],
+            [
+              "İşçi konutları ve sanayi çevresi",
+              "Seine Nehri çevresi, banliyöler"
+            ],
+            [
+              "Fabrika ve işçi konutları yakınlığı",
+              "Nehir ulaşımı, tarihî doku ve müzeler"
+            ],
+            [
+              "Otomotiv sanayi merkezi",
+              "Kültür, ticaret, turizm ve moda başkenti"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İşaretlenen Sorular",
+              "answer": "Detroit ve Paris'in kurulmasında etkili olan faktörler nelerdir?, Detroit ve Paris yerleşmeleri arasında mekânsal organizasyon farkları nelerdir?, Detroit ve Paris'in etki alanları hakkında neler söylenebilir?"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Sanayi tesisleri ve lojistik faaliyetlerle çevresindeki yerleşimlerin büyümesini ve ekonomik yapısını doğrudan etkilemiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Ulaşım kolaylığı sağlamış, ticaret yollarının gelişimine zemin hazırlamış ve şehrin ekonomik ile kültürel büyümesini hızlandırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "16. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Konaklama, yeme-içme, ulaştırma, rehberlik ve hediyelik eşya üretimi gibi hizmet sektörlerini canlandırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "17. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Trafik yoğunluğunun artmasına yol açabilir; yaşam kalitesini gürültü, kalabalık ve çevre kirliliği açısından olumsuz etkileyebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "109": {
+      "page": 109,
+      "pdf_page": 109,
+      "activities": [
+        {
+          "title": "18. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Sanayi devrimi, ticaret yollarının kesişimi, nüfus artışı, ulaşım ağlarının gelişmesi ve ekonomik entegrasyon."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "İstanbul-Kocaeli-Bursa hattı; sanayi, nüfus yoğunluğu, ulaşım ağları ve ticaretin merkezinde yer alması nedeniyle megalopolis olma potansiyeline en yüksek bölgedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "112": {
+      "page": 112,
+      "pdf_page": 112,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Gelecek nesillerin ihtiyaçlarını tehlikeye atma potansiyeli, doğanın korunması, kaynakların verimli kullanımı ve dengeli kalkınma."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Öğrenci yorumuna dayalı kavram haritası oluşturulur (Çevre, ekonomi, gelecek nesiller, yenilenebilir enerji, geri dönüşüm vb.)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Tahtadaki şema alt başlıklarla (ekonomik, sosyal, ekolojik) genişletilerek zihin haritasına dönüştürülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Doğal kaynakların tükenmesi ekonomik büyümenin sekteye uğramasına, ekosistemin bozulması ise uzun vadede yaşam kalitesinin ve üretimin düşmesine neden olur."
+            },
+            {
+              "label": "b)",
+              "answer": "Aşırı gübre kullanımı ile toprak kirliliği, meraların tarım alanına dönüştürülmesi, atıkların arıtılmadan akarsulara bırakılması, fosil yakıtların aşırı tüketimi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "113": {
+      "page": 113,
+      "pdf_page": 113,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Tarım, madencilik, enerji ve sanayi faaliyetlerinin doğal çevreye ve sosyoekonomik yaşama etkileri yerel ve küresel ölçekte görülür; örneğin sanayileşme istihdam sağlarken hava ve su kirliliğine yol açabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "114": {
+      "page": 114,
+      "pdf_page": 114,
+      "activities": [
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Gıda güvencesi: Herkesin yeterli ve sağlıklı gıdaya sürekli erişebilmesi. Gıda güvenliği: Gıdadaki zararların önlenmesi. Tedarik zinciri: Hammaddeden tüketiciye kadarki tüm aşamalar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "115": {
+      "page": 115,
+      "pdf_page": 115,
+      "activities": [
+        {
+          "title": "Gelecek Derse Hazırlık",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ülkelerin tarımda kendine yeterli olması dışa bağımlılığı azaltır, gıda güvenliğini ve ulusal güvenliği garanti altına alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "117": {
+      "page": 117,
+      "pdf_page": 117,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Sorular",
+            "Cevaplar"
+          ],
+          "table_rows": [
+            [
+              "Ülkelerin, tarımsal ürünlerin üretiminde kendine yeterli olması neden önemlidir?",
+              "Dışa bağımlılığı önlemek, kriz durumlarında açlık riskini ortadan kaldırmak ve gıda güvencesini sağlamak için."
+            ],
+            [
+              "Dünya ve Türkiye'de tarımsal üretimi hangi faktörler etkileyebilir?",
+              "İklim, yer şekilleri, su kaynakları, teknoloji, gübre, tohum ıslahı ve ekonomik imkânlar."
+            ],
+            [
+              "Türkiye ve farklı ülkelerde tarım ürünleri üretiminde görülen verimlilik farkları, gıda güvencesini nasıl etkiler?",
+              "Gelişmiş ülkelerde yüksek verim gıda güvencesini artırırken, az gelişmiş ülkelerde yetersiz üretim gıda krizlerine yol açabilir."
+            ],
+            [
+              "Dünyadaki diğer ülkelerde ve Türkiye'de üretilen gıdanın, ihtiyacı olan insanlara adil bir şekilde ulaştırılabilmesi için neler yapılabilir?",
+              "Uluslararası ticaret politikaları düzenlenmeli, israf önlenmeli ve gıda dağıtım zincirleri adil hale getirilmelidir."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Soruların yanıtlarına araştırma ve ders içi verilerle ulaşıldı."
+            },
+            {
+              "label": "2.",
+              "answer": "Güvenilir kaynak bulma aşamasında zaman harcandı."
+            },
+            {
+              "label": "3.",
+              "answer": "Daha fazla görsel ve istatistiksel veri kullanılabilirdi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "120": {
+      "page": 120,
+      "pdf_page": 120,
+      "activities": [
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Her Zaman"
+            },
+            {
+              "label": "2.",
+              "answer": "Her Zaman"
+            },
+            {
+              "label": "3.",
+              "answer": "Her Zaman"
+            }
+          ],
+          "table_headers": [
+            "DEĞERLENDİRME ÖLÇÜTLERİ",
+            "Her Zaman (3)",
+            "Bazen (2)",
+            "Hiçbir Zaman (1)"
+          ],
+          "table_rows": [
+            [
+              "Mevcut tarım faaliyetlerinin artan nüfusun ihtiyacını karşılama durumuyla ilgili fikir oluşturdum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Mevcut tarım faaliyetlerinin artan nüfusun ihtiyacını karşılama durumuyla ilgili görüşümü belirttiim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Mevcut tarım faaliyetlerinin artan nüfusun ihtiyacını karşılama durumuyla arkadaşlarımın yaptığı paylaşımı dikkatli bir şekilde dinledim.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "note": "Öğrenci kendi kişisel durumuna göre doldurmalıdır."
+        }
+      ]
+    },
+    "122": {
+      "page": 122,
+      "pdf_page": 122,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İklim değişikliği, kuraklık, su kıtlığı, tarım arazilerinin amaç dışı kullanımı, hızlı nüfus artışı, savaşlar ve ekonomik istikrarsızlıklar."
+            },
+            {
+              "label": "2.",
+              "answer": "Tarımda dışa bağımlılık ekonomik bağımsızlığı zayıflatır; gıda krizlerinde ülkeyi savunmasız bırakır. Üretken bir tarım sektörü ise ekonomik istikrarı güçlendirir."
+            },
+            {
+              "label": "3.",
+              "answer": "Gıda güvenliği, sağlıklı ve güvenilir gıdaya erişimi hedefler. Tedarik zinciri ise gıdanın tarladan sofraya ulaşana kadar geçirdiği üretim, lojistik ve depolama süreçlerini kapsar; bu zincirdeki aksamalar gıda güvenliğini doğrudan tehlikeye atar."
+            },
+            {
+              "label": "4.",
+              "answer": "Modern ve sürdürülebilir tarım teknikleri yaygınlaştırılmalı, su tasarrufu sağlanmalı, toprak verimliliği korunmalı, çiftçiler desteklenmeli ve gıda israfı önlenmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "123": {
+      "page": 123,
+      "pdf_page": 123,
+      "activities": [
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ekonomik ölçütler üretimin sürekliliğini ve gelirı artırarak gıda üretim kapasitesini destekler; sosyal ölçütler çiftçilerin refahını ve çalışma koşullarını iyileştirerek motivasyonu artırır; çevresel ölçütler ise doğal kaynakların korunmasını sağlayarak uzun vadeli gıda üretim güvencesini garanti altına alır."
+            },
+            {
+              "label": "2.",
+              "answer": "Toprağın, suyun ve havanın korunmasına, biyoçeşitliliğin desteklenmesine, kimyasal girdilerin azaltılmasına ve atık yönetimine dikkat edilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "125": {
+      "page": 125,
+      "pdf_page": 125,
+      "activities": [
+        {
+          "title": "2. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Uygulama Türü",
+            "Tespit Edilen Özellikler"
+          ],
+          "table_rows": [
+            [
+              "Organik Tarım Uygulaması",
+              "Doğal gübre ve biyolojik mücadele kullanımı, kimyasal ilaç ve gübre yasaklığı, uzun vadede toprak verimliliğini sürdürme."
+            ],
+            [
+              "İyi Tarım Uygulaması",
+              "Üretim sürecinin kayıt altına alınması, kontrollü ve güvenli kimyasal kullanımı, gıda güvenliğinin denetlenmesi."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Uygulama Türü",
+            "Ekonomik",
+            "Sosyal",
+            "Çevresel"
+          ],
+          "table_rows": [
+            [
+              "Organik Tarım Uygulaması",
+              "Yerel pazarlara dayanıklılık, adil üretim",
+              "Sağlıklı gıdaya erişim, güvene dayalı ilişki",
+              "Toprak ve hava kirliliğinin azaltılması, doğal kaynakların korunması"
+            ],
+            [
+              "İyi Tarım Uygulaması",
+              "Üreticinin emeğinin korunması, kaliteli ürün sunumu",
+              "Tüketiciye güvenli ve sağlıklı gıda ulaştırılması",
+              "Atıkların azaltılması, su ve toprak kalitesinin korunması"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yıllara göre organik tarım ve iyi tarım uygulaması alanlarında ve üretim miktarında önemli bir artış yaşanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Organik tarım uygulaması, kimyasal girdileri tamamen ortadan kaldırdığı ve biyolojik mücadeleyi esas aldığı için çevresel boyuta daha fazla katkı sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "İyi tarım uygulamaları, üretim süreçlerinin denetlenmesi, kayıt altına alınması ve üreticinin emeğini koruması nedeniyle ekonomik sürdürülebilirliği daha çok desteklemektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Özet",
+              "answer": "Organik ve iyi tarım uygulamaları; ekonomik, sosyal ve çevresel ölçütleri karşılayarak gıda güvenliğini, doğal kaynakların korunmasını ve sürdürülebilir kalkınmayı sağlamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Grafiklerde tarla ürünleri ile hayvansal ürün üretiminin yıllara göre dalgalı ve genel olarak artış eğiliminde olduğu görülmektedir. Sürdürülebilirlik için plansız üretimin önlenmesi ve çevre dostu teknolojilerin yaygınlaştırılması şarttır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "135": {
+      "page": 135,
+      "pdf_page": 135,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Beyaz Şapka",
+              "answer": "Monokültür verimi artırır ancak toprağı yorar; seracılık yıl boyu ürün sağlar; tarımsal ormancılık ise biyoçeşitliliği destekler ve iklimi düzenler."
+            },
+            {
+              "label": "Kırmızı Şapka",
+              "answer": "Doğaya zarar vermeden yapılan sürdürülebilir üretim umut vericidir."
+            },
+            {
+              "label": "Siyah Şapka",
+              "answer": "Çevre kirliliği, toprak yorulması, yüksek maliyet ve yasal düzenleme zorlukları yaşanabilir."
+            },
+            {
+              "label": "Sarı Şapka",
+              "answer": "Üreticinin gelirini artırır, tüketiciye güvenilir gıda sağlar."
+            },
+            {
+              "label": "Yeşil Şapka",
+              "answer": "Yenilenebilir enerji sistemleri entegre edilebilir ve hassas tarım teknolojileri yaygınlaştırılabilir."
+            },
+            {
+              "label": "Mavi Şapka",
+              "answer": "Sürdürülebilir tarım uygulamaları uzun vadede gıda güvenliğini ve çevre korumasını güvence altına alır."
+            },
+            {
+              "label": "Değerlendirme 1",
+              "answer": "Sürdürülebilir tarımın doğal kaynakların korunması ve iklim değişikliğiyle mücadeledeki hayati önemini öğrendim."
+            },
+            {
+              "label": "Değerlendirme 2",
+              "answer": "Ülkemizde bu uygulamaların yaygınlaşması geleceğimiz adına sevindiricidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "136": {
+      "page": 136,
+      "pdf_page": 136,
+      "activities": [
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Güneş enerjili tarım (agrivoltaik), aynı alanda hem tarım hem elektrik üretimini birleştirerek arazi tasarrufu sağlar. Topraksız tarım (hidroponik) ise toprak gerektirmeden, kapalı sistemde az su kullanarak çok daha hızlı ve yüksek verimde ürün elde edilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "2. ve 3. Sorular",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Uygulama Türü",
+            "Ekonomik",
+            "Sosyal",
+            "Çevresel"
+          ],
+          "table_rows": [
+            [
+              "Güneş enerjili tarım",
+              "Çift gelir (ürün + elektrik), arazi kaybını önler",
+              "Kırsalda istihdam ve enerji ihtiyacına çözüm",
+              "Yenilenebilir enerji kullanımı, iklim direncini artırma"
+            ],
+            [
+              "Topraksız tarım",
+              "Yüksek verim, kısa zamanda çok ürün",
+              "Şehir içinde taze gıdaya hızlı erişim, karbon ayak izinde azalma",
+              "Su tasarrufu (%90'a varan), tarım ilacı gereksiniminde azalma"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirme",
+              "answer": "Her iki yenilikçi tarım yöntemi de iklim krizine karşı dirençli, su ve enerji tasarrufu sağlayan sürdürülebilir gıda üretim sistemleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "146": {
+      "page": 146,
+      "pdf_page": 146,
+      "activities": [
+        {
+          "title": "3. Adım Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Madenler",
+            "Ülke Ekonomisindeki Yeri",
+            "Ülkeler Arası İlişkilerdeki Yeri"
+          ],
+          "table_rows": [
+            [
+              "Kobalt",
+              "KDC ekonomisinin temel döviz ve istihdam kaynağıdır.",
+              "Küresel teknoloji tekelleriyle ilişkileri belirler."
+            ],
+            [
+              "Bor",
+              "Türkiye için yüksek ihracat geliri ve sanayi girdisi sağlar.",
+              "Türkiye'yi küresel pazarda kilit aktör yapar."
+            ],
+            [
+              "Nikel",
+              "Endonezya'da sanayileşmeyi ve ihracatı hızlandırır.",
+              "Batarya ve çelik üreticisi ülkelerle diplomatik bağları güçlendirir."
+            ],
+            [
+              "Demir",
+              "Avustralya madencilik gelirlerinin omurgasıdır.",
+              "Küresel demir-çelik ticaretinde stratejik üstünlük sağlar."
+            ]
+          ],
+          "note": "Örnek cevap niteliğindedir."
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Stratejik madenlerin ülkelerin hem ekonomik kalkınmasında hem de dış politika dengelerinde belirleyici bir güce sahip olduğunu öğrendim."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "147": {
+      "page": 147,
+      "pdf_page": 147,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bor rezervlerinde ilk sırada yer almak, Türkiye'ye küresel teknolojilerde hammadde üstünlüğü ve yüksek ekonomik kazanç sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Benzerlikler: Her ikisinde de sanayinin temel girdisi olmaları. Farklılıklar: Dünya genelinde maden çeşitliliği yayginken Türkiye bazılarında (bor, NTE) aşırı yoğunlaşmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Stratejik madenlere sahip ülkeler, uluslararası anlaşmazlıklarda diplomatik koz elde eder."
+            },
+            {
+              "label": "4.",
+              "answer": "Gelecekte yeşil enerji dönüşümü ve yüksek teknoloji yatırımları nedeniyle bu madenlere sahip ülkelerle iş birlikleri daha da artacaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "149": {
+      "page": 149,
+      "pdf_page": 149,
+      "activities": [
+        {
+          "title": "2. Adım Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kaynak Türü",
+            "Dünyadaki Değişim",
+            "Türkiye'deki Değişim",
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "Kömür",
+              "Artmış ancak son yıllarda düşüşe geçmiştir.",
+              "Sürekli artış göstermiştir.",
+              "Her ikisinde de genel olarak tüketim artmıştır.",
+              "Dünyada son dönemde azalma eğilimindeyken Türkiye'de artmaktadır."
+            ],
+            [
+              "Petrol",
+              "En yüksek tüketime sahip kaynaklardandır, artarak devam etmektedir.",
+              "Hızla artarak en çok tüketilen birincil kaynak olmuştur.",
+              "Her iki grafikte de tüketim miktarı sürekli artmıştır.",
+              "Türkiye'de artış hızı ve dalgalanmalar daha belirgindir."
+            ],
+            [
+              "Doğal Gaz",
+              "1970'lerden sonra hızlı bir yükseliş göstermiştir.",
+              "1980 sonrasında hızla artarak temel enerji kaynakları arasına girmiştir.",
+              "İkisinde de son yıllarda hızlı bir artış trendi vardır.",
+              "Dünyada kullanım payı daha erken başlamıştır."
+            ],
+            [
+              "Nükleer",
+              "1960'tan sonra artmış, son yıllarda yatay seyretmiştir.",
+              "Grafikte yer almamaktadır.",
+              "Belirli bir döneme kadar artış göstermiştir.",
+              "Türkiye'de aktif nükleer tüketim grafikte bulunmamaktadır."
+            ],
+            [
+              "Hidroelektrik",
+              "Düzenli bir artış kaydetmiştir.",
+              "Yıllara göre dalgalı ve sürekli bir artış göstermiştir.",
+              "Yenilenebilir enerji içinde en istikrarlı artışlardandır.",
+              "Türkiye'de toplam enerji içindeki payı görece daha hareketlidir."
+            ],
+            [
+              "Rüzgâr",
+              "2000'li yıllardan sonra hızla artmıştır.",
+              "2000'li yıllardan sonra dik bir artış ivmesi yakalamıştır.",
+              "Son dönemde iki alanda da hızlı yükseliş vardır.",
+              "Türkiye'de son yıllarda ivme kazanmıştır."
+            ],
+            [
+              "Güneş",
+              "2010'dan sonra dik bir yükseliş göstermiştir.",
+              "2015 sonrasında çok hızlı bir artışa geçmiştir.",
+              "Her iki grafikte de son yıllarda katlanarak artmıştır.",
+              "Türkiye'de son dönemdeki artış hızı çok yüksektir."
+            ],
+            [
+              "Biyoenerji",
+              "Düşük oranlarda artış göstermiştir.",
+              "Çok düşük düzeyde kalmıştır.",
+              "Alternatif kaynaklar arasında yer alırlar.",
+              "Miktar ve çeşitlilik açısından dünya genelinde daha yaygındır."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Adım Tarih Şeridi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1900-1945",
+              "answer": "Kömürün baskın olduğu, petrolün yeni kullanılmaya başlandığı dönem."
+            },
+            {
+              "label": "1945-1973",
+              "answer": "Petrol ve kömür tüketiminin hızla arttığı, sanayileşmenin hızlandığı dönem."
+            },
+            {
+              "label": "1973-1990",
+              "answer": "Petrol krizleri ile birlikte doğal gaz ve nükleer enerjinin önem kazandığı dönem."
+            },
+            {
+              "label": "1990-2008",
+              "answer": "Doğal gaz kullanımının yayıldığı, çevre bilincinin ve alternatif kaynak arayışlarının başladığı dönem."
+            },
+            {
+              "label": "2008-2026",
+              "answer": "Yenilenebilir enerji kaynaklarının (rüzgâr, güneş) hızla yükselişe geçtiği dönem."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Sanayileşme, nüfus artışı, teknolojik gelişmeler, fosil yakıtların tükenme kaygısı ve iklim değişikliği ile mücadele."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Ekonomik: Yeni iş alanları ve maliyet çeşitliliği. Çevresel: Karbon salınımının azalması ve hava kirliliğinin önlenmesi. Politik: Dışa bağımlılığın azalması ve enerji güvenliği."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "150": {
+      "page": 150,
+      "pdf_page": 150,
+      "activities": [
+        {
+          "title": "Uygulama Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ülkeler arası enerji akışını sağlayarak enerji arz güvenliğine ve stratejik iş birliğine katkı sunar."
+            },
+            {
+              "label": "2.",
+              "answer": "Ülkeye ekonomik kazanç sağlarken dış politikada etkinliği ve jeopolitik gücü artırır."
+            },
+            {
+              "label": "3.",
+              "answer": "Dışa bağımlılığı azaltır, ulusal güvenliği ve kesintisiz enerji üretimini destekler."
+            },
+            {
+              "label": "4.",
+              "answer": "Türkiye'yi bölgesel bir enerji ticaret merkezi haline getirebilir ve kaynak çeşitliliğini artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "151": {
+      "page": 151,
+      "pdf_page": 151,
+      "activities": [
+        {
+          "title": "2. Etkinlik - 1. Adım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Enerji Kaynağı",
+            "Nasıl Elde Edilir?",
+            "Ne Amaçla Kullanılır?",
+            "Olumlu",
+            "Olumsuz"
+          ],
+          "table_rows": [
+            [
+              "Kömür",
+              "Yer altından çıkarılır.",
+              "Termik santrallerde elektrik üretimi, ısınma, sanayi.",
+              "Yüksek kalori, yaygın kullanım.",
+              "Çevre kirliliği, sera gazı salınımı."
+            ],
+            [
+              "Petrol",
+              "Sondaj yoluyla yer altından çıkarılır.",
+              "Ulaşım, petrokimya, enerji üretimi.",
+              "Yüksek enerji verimi, sanayinin ham maddesi.",
+              "Rezervler sınırlı, çevre kirliliği riski."
+            ],
+            [
+              "Doğal Gaz",
+              "Yer altındaki rezervlerden boru hatlarıyla çıkarılır.",
+              "Isınma, elektrik üretimi, sanayi.",
+              "Diğer fosil yakıtlara göre daha temiz.",
+              "Dışa bağımlılık yüksek, yanıcı/patlayıcı risk."
+            ],
+            [
+              "Hidroelektrik",
+              "Akarsuların barajlarda depolanmasıyla.",
+              "Elektrik enerjisi üretimi.",
+              "Yenilenebilir, yerli kaynak.",
+              "Tarım alanlarını su altında bırakabilir, ekosistemi etkiler."
+            ],
+            [
+              "Rüzgâr",
+              "Rüzgâr türbinleriyle kinetik enerjiden.",
+              "Elektrik üretimi.",
+              "Temiz ve yenilenebilir enerji.",
+              "Kesintili üretim, gürültü ve kuşlara etkisi."
+            ],
+            [
+              "Güneş",
+              "Güneş panelleriyle ışınların soğurulmasıyla.",
+              "Elektrik ve sıcak su üretimi.",
+              "Sınırsız ve temiz enerji.",
+              "Hava koşullarına bağımlı, ilk kurulum maliyeti yüksek."
+            ],
+            [
+              "Nükleer",
+              "Uranyum ve plütonyumun fisyon tepkimesiyle.",
+              "Elektrik üretimi.",
+              "Yüksek enerji verimi, kesintisiz üretim.",
+              "Radyoaktif atık sorunu, kaza riski."
+            ],
+            [
+              "Jeotermal",
+              "Yer altı sıcak su ve buhar kaynaklarından.",
+              "Isıtma, seracılık ve elektrik üretimi.",
+              "Yenilenebilir, çevre dostu.",
+              "Coğrafi olarak sınırlı alanlarda bulunur."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik - 2. Adım ve Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2. Adım",
+              "answer": "Sanayi devrimiyle birlikte fosil yakıtların kullanımı hızla artmış, günümüzde ise çevre bilincinin gelişmesiyle yenilenebilir enerji kaynaklarına yönelim hızlanmıştır."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Enerji kaynaklarının çeşitlendirilmesi ve yenilenebilir enerjiye yatırım yapılması, ülkelerin enerji güvenliği ve sürdürülebilir kalkınması için hayati önem taşımaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "155": {
+      "page": 155,
+      "pdf_page": 155,
+      "activities": [
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [
+            {
+              "label": "Öğrenci Notu",
+              "answer": "Öğrenci öz değerlendirme formunu kendi öğrenme durumuna göre doldurmalıdır."
+            }
+          ],
+          "table_headers": [
+            "DEĞERLENDİRME ÖLÇÜTLERİ",
+            "Her Zaman (3)",
+            "Bazen (2)",
+            "Hiçbir Zaman (1)"
+          ],
+          "table_rows": [
+            [
+              "1. Afişimde yenilenebilir enerji kaynaklarının önemini vurguladım.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır."
+            ],
+            [
+              "2. Enerji tasarrufunun birey, toplum ve çevre için önemine yer verdim.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır."
+            ],
+            [
+              "3. Afişimde mesajımı güçlendiren görsel öğeler kullandım.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır."
+            ],
+            [
+              "4. Afişimi anlaşılır, düzenli ve dikkat çekici biçimde tasarladım.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır."
+            ],
+            [
+              "5. Afişimde verilen mesajın çevre, toplum ve gelecek açısından anlamlı olmasına özen gösterdim.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır."
+            ],
+            [
+              "6. Afişimdeki bilgilerin doğruluğunu kontrol ettim ve güvenilir kaynaklardan yararlandım.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır."
+            ],
+            [
+              "7. Afişimde Türkiye'deki enerji kullanımına dair verileri etkili biçimde yansıttım.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır.",
+              "Öğrenci yanıtına bırakılmıştır."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Açıklama Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çalışmam sırasında şu bilgileri öğrendim:",
+              "answer": "Öğrencinin etkinlik sürecinde elde ettiği kişisel öğrenme çıktıları."
+            },
+            {
+              "label": "Çalışmam sırasında şu noktalarda zorlandım:",
+              "answer": "Öğrencinin karşılaştığı zorluklara yönelik kişisel görüşleri."
+            },
+            {
+              "label": "Çalışmamı yeniden yapacak olsaydım şunlara dikkat ederdim:",
+              "answer": "Öğrencinin yapabileceği iyileştirmelere yönelik kişisel değerlendirmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "159": {
+      "page": 159,
+      "pdf_page": 159,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Planlı üretim ve atık yönetimiyle çevre korunmakta, istihdam ve yerleşim alanları artarak bölge gelişmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Üretim ve ihracat kapasitesini artırarak ekonomik büyüme, istihdam ve bölgesel kalkınmaya büyük katkı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "161": {
+      "page": 161,
+      "pdf_page": 161,
+      "activities": [
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Savunma sanayisinde dışa bağımlılığı azaltarak teknolojik ve stratejik olarak ülkenin bağımsızlığını güçlendirir."
+            },
+            {
+              "label": "2.",
+              "answer": "Ülkenin dış politikada daha bağımsız ve güçlü kararlar almasını, uluslararası alanda etkinliğinin artmasını sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Ürünlerin 80'den fazla ülkeye ihraç edilmesi, Türkiye'nin uluslararası alanda teknoloji üreten bir aktör olarak konumunu güçlendirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "162": {
+      "page": 162,
+      "pdf_page": 162,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Çevre dostu teknolojiler ve atık yönetimi (Yeşil OSB) uygulanarak üretim sürdürülebilir hâle getirilmeli, doğa korunmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "166": {
+      "page": 166,
+      "pdf_page": 166,
+      "activities": [
+        {
+          "title": "1-4. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sınırlar kapatıldığında tarım ve hayvancılık ürünlerinin dolaşımı kısıtlanır; savaşlar (ör. Rusya-Ukrayna savaşı) buğday üretimini etkileyerek tahıl fiyatlarını artırır ve gıda krizine yol açar."
+            },
+            {
+              "label": "2.",
+              "answer": "Savaşlar, salgınlar ve afetler tedarik zincirini aksatır, ürünlerin maliyetini artırır ve gıda fiyatlarının yükselmesine neden olarak gıda güvenliğini tehdit eder."
+            },
+            {
+              "label": "3.",
+              "answer": "Küresel iklim değişikliği; kuraklık, sıcaklık artışı ve su kıtlığı yoluyla tarım, hayvancılık, ormancılık ve balıkçılık faaliyetlerinin verimliliğini düşürür."
+            },
+            {
+              "label": "4.",
+              "answer": "Güçlü yönler: Elverişli iklim ve toprak koşulları. Zayıf yönler: Yanlış sulama ve gıda israfı. Fırsatlar: Stratejik konum. Tehditler: Küresel iklim değişikliği ve savaşlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "pdf_page": 167,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Gıda israfı; su, enerji ve toprak gibi doğal kaynakların tükenmesini hızlandırır, atık miktarını artırır ve çevre kirliliğini derinleştirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Muhtemel Sorunlar",
+            "Çözüm Önerileri"
+          ],
+          "table_rows": [
+            [
+              "Uzun süren kuraklık nedeniyle buğday üretimi azaldı.",
+              "Damlama sulama sistemlerine geçilmeli, kuraklığa dayanıklı tohumlar kullanılmalıdır."
+            ],
+            [
+              "Hayvancılık faaliyetleri kontrolsüz artıyor, meralar verimsizleşiyor.",
+              "Meralarda aşırı otlatma denetlenmeli, otlatma planlaması yapılmalıdır."
+            ],
+            [
+              "Volkanik patlama nedeniyle hava yolu ulaşımı aksadı.",
+              "Alternatif taşıma koridorları ve lojistik rotaları oluşturulmalıdır."
+            ],
+            [
+              "Tarımda kimyasal gübre ve ilaç kullanımı çevreye zarar veriyor.",
+              "Organik tarım ve İyi Tarım Uygulamaları yaygınlaştırılmalıdır."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "7 ve 8. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Yerel ürünlerin değerini artırarak, kırsal turizmin gelişmesini sağlayarak ve bölge ekonomisini güçlendirerek kırsal kalkınmaya destek olur."
+            },
+            {
+              "label": "8.",
+              "answer": "Doğaya duyarlı, çevre dostu yöntemleri benimseyerek toprak ve su kirliliğini önler, kimyasal kullanımını azaltarak ekosistemi korur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "169": {
+      "page": 169,
+      "pdf_page": 169,
+      "activities": [
+        {
+          "title": "9-13. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Yeterlilik derecesi %100'ün üzerinde olan (örneğin fındık, yulaf, buğday vb.) ürünlerin üretimi iç talepten fazla olduğu için ihraç edilebilir veya stoklanabilir."
+            },
+            {
+              "label": "10.",
+              "answer": "İklim şartları (kuraklık, don vb.), yetersiz sulama, tarım arazilerinin amaç dışı kullanımı, girdilerin (gübre, mazot vb.) maliyetlerinin yüksek olması."
+            },
+            {
+              "label": "11.",
+              "answer": "Türkiye iklim ve yer şekli çeşitliliği sayesinde zengin bir ürün çeşitliliğine sahiptir; ancak bu çeşitliliğin sürdürülebilirliği için modern tarım teknikleri ve bilinçli su kullanımı şarttır."
+            },
+            {
+              "label": "12.",
+              "answer": "Yeterlilik derecesi fazla olan ürünler ülke ekonomisine döviz girdisi sağlar; az olanlar ise ithalata yol açarak dış ticaret açığına neden olabilir."
+            },
+            {
+              "label": "13.",
+              "answer": "Nöbetleşe ekim (münavebe) yapılmalı, toprak analiziyle gübreleme sağlanmalı, su kaynakları verimli kullanılmalı ve sertifikalı tohum kullanımına ağırlık verilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "14. Etkinlik",
+          "type": "table",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Katılmıyorum - Türkiye dünya bor rezervlerinin çoğuna sahiptir ve küresel pazarda aktiftir."
+            },
+            {
+              "label": "2.",
+              "answer": "Katılıyorum - Yarı iletken ve ileri teknoloji üretiminde kritik madenler zorunludur."
+            },
+            {
+              "label": "3.",
+              "answer": "Katılmıyorum - Krom gibi stratejik madenler uluslararası ilişkilerde önemli bir güç unsurudur."
+            },
+            {
+              "label": "4.",
+              "answer": "Katılıyorum - Fosil yakıtlar gelecekte de enerji arzında ana kaynak olmaya devam edecektir."
+            },
+            {
+              "label": "5.",
+              "answer": "Katılıyorum - Sürdürülebilir kalkınma için yenilenebilir enerji ekonomik ve çevresel açıdan şarttır."
+            },
+            {
+              "label": "6.",
+              "answer": "Katılıyorum - Türkiye hem Asya-Avrupa arasında köprü konumundadır hem de boğazlara sahiptir."
+            },
+            {
+              "label": "7.",
+              "answer": "Katılıyorum - Nakliye maliyetlerini düşürmek için tesisler hammaddeye yakın kurulur."
+            },
+            {
+              "label": "8.",
+              "answer": "Katılıyorum - Sanayi atıkları ve nüfus artışı çevre sorunlarını beraberinde getirir."
+            },
+            {
+              "label": "9.",
+              "answer": "Katılmıyorum - Sanayi tesisleri genellikle ulaşım ve liman imkanlarının gelişmiş olduğu kıyı bölgelerinde yoğunlaşmıştır."
+            }
+          ],
+          "table_headers": [
+            "İfadeler",
+            "Katılıyorum",
+            "Katılmıyorum",
+            "Gerekçem"
+          ],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "170": {
+      "page": 170,
+      "pdf_page": 170,
+      "activities": [
+        {
+          "title": "15-19. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Sanayi Devrimi ile birlikte kömür temel enerji kaynağı haline gelmiş, zamanla yerini petrole, günümüzde ise çeşitlenen yenilenebilir enerji kaynaklarına ve nükleer enerjiye bırakmıştır."
+            },
+            {
+              "label": "16.",
+              "answer": "Geçmişteki krizler ülkeleri enerji çeşitliliğine ve yerli kaynaklara yöneltirken, günümüzdeki krizler enerji koridorlarının güvenliği ve yeşil enerji dönüşümünü hızlandırmıştır."
+            },
+            {
+              "label": "17.",
+              "answer": "Türkiye, doğu-batı ve kuzey-güney enerji hatlarının merkezinde yer alarak jeopolitik önemini artırmış ve uluslararası enerji arz güvenliğinde kilit rol üstlenmiştir."
+            },
+            {
+              "label": "18.",
+              "answer": "Yenilenebilir enerji (güneş, rüzgâr) kullanımı teknolojik gelişmelerle artmış; sera gazı salınımının azaltılmasına ve çevre kirliliğinin önlenmesine büyük katkı sağlamıştır."
+            },
+            {
+              "label": "19.",
+              "answer": "Ülkeler dışa bağımlılığı azaltmak, enerji kesintilerini önlemek ve ekonomik istikrarı korumak için enerji kaynaklarını çeşitlendirme ve yerli üretimi artırma politikalarına yönelmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "171": {
+      "page": 171,
+      "pdf_page": 171,
+      "activities": [
+        {
+          "title": "20-23. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "20.",
+              "answer": "Hava kirliliği, su kaynaklarının kirlenmesi ve toprak kirliliği."
+            },
+            {
+              "label": "21.",
+              "answer": "Hammaddenin tesise taşınması ve üretilen ürünlerin pazarlara hızlı ve düşük maliyetle ulaştırılabilmesi için."
+            },
+            {
+              "label": "22.",
+              "answer": "Kıyı bölgelerinin ulaşım kolaylıkları, liman olanakları, iç pazarın genişliği ve hammaddeye erişim imkânlarının gelişmiş olması."
+            },
+            {
+              "label": "23.",
+              "answer": "Sanayileşen bölgeler iş imkânları sunduğu için kırsaldan bu bölgelere (örneğin İstanbul, Kocaeli gibi) yoğun iç göçler yaşanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "24. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Guleman (Elazığ) veya Muğla"
+            },
+            {
+              "label": "b)",
+              "answer": "Seydişehir (Konya)"
+            },
+            {
+              "label": "c)",
+              "answer": "Kömür"
+            },
+            {
+              "label": "ç)",
+              "answer": "Güneş, rüzgâr (veya jeotermal, hidroelektrik)"
+            },
+            {
+              "label": "d)",
+              "answer": "Hammaddeye yakınlık (veya ulaşım, su kaynakları)"
+            },
+            {
+              "label": "e)",
+              "answer": "Hava kirliliği (veya atık sorunları)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "172": {
+      "page": 172,
+      "pdf_page": 172,
+      "activities": [
+        {
+          "title": "25-26. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "25.",
+              "answer": "Madenlerin belirli bölgelerde yoğunlaşması, o bölgelerde sanayinin ve kalkınmanın hızlanmasına yol açarken diğer bölgelerin ekonomik yönden geride kalmasına neden olabilir."
+            },
+            {
+              "label": "26.",
+              "answer": "Metalurji (metal işleme) sanayi, cam ve kimya sanayi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "27. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tanım",
+              "answer": "Kendini yenileyebilen, tükenmeyen doğal kaynaklardan elde edilen temiz enerji türüdür."
+            },
+            {
+              "label": "Türleri",
+              "answer": "Güneş, rüzgâr, hidroelektrik, jeotermal, biyokütle."
+            },
+            {
+              "label": "Olumlu Yönleri",
+              "answer": "Çevre dostudur, karbon salınımını azaltır, tükenmez ve dışa bağımlılığı düşürür."
+            },
+            {
+              "label": "Olumsuz Yönleri",
+              "answer": "İlk kurulum maliyeti yüksektir ve hava koşullarına (kesintili üretime) bağımlıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "173": {
+      "page": 173,
+      "pdf_page": 173,
+      "activities": [
+        {
+          "title": "28. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1973 Petrol Krizi - 1)",
+              "answer": "Alternatif enerji kaynaklarına yönelimin artması"
+            },
+            {
+              "label": "1973 Petrol Krizi - 2)",
+              "answer": "Enerji verimliliği ve tasarruf tedbirlerinin önem kazanması"
+            },
+            {
+              "label": "Sanayinin Marmara Denizi'nin çevresinde yoğunlaşması - 1)",
+              "answer": "Ulaşım ağlarına ve büyük pazarlara yakınlık"
+            },
+            {
+              "label": "Sanayinin Marmara Denizi'nin çevresinde yoğunlaşması - 2)",
+              "answer": "Nitelikli iş gücü ve altyapı imkânlarının gelişmiş olması"
+            },
+            {
+              "label": "Türkiye'nin dünya bor rezervlerinde ilk sırada olması - 1)",
+              "answer": "Küresel pazarda stratejik üstünlük ve ekonomik kazanç"
+            },
+            {
+              "label": "Türkiye'nin dünya bor rezervlerinde ilk sırada olması - 2)",
+              "answer": "Bor türevleri ve ileri teknoloji sanayisinin geliştirilmesi için fırsat"
+            },
+            {
+              "label": "Yenilenebilir enerji kaynaklarının kullanımının artması - 1)",
+              "answer": "Fosil yakıt tükenme riski ve çevre kirliliğini azaltma isteği"
+            },
+            {
+              "label": "Yenilenebilir enerji kaynaklarının kullanımının artması - 2)",
+              "answer": "İklim değişikliği ile mücadele politikaları"
+            },
+            {
+              "label": "Sanayileşmenin göç hareketleri üzerindeki etkisi - 1)",
+              "answer": "Kırsaldan kente göçün hızlanması"
+            },
+            {
+              "label": "Sanayileşmenin göç hareketleri üzerindeki etkisi - 2)",
+              "answer": "Büyükşehirlerde nüfus ve yerleşme yoğunluğunun artması"
+            },
+            {
+              "label": "Sanayi tesislerinin ulaşım ağlarına yakın kurulması - 1)",
+              "answer": "Ham maddeye erişim ve ürünlerin pazara nakliyesinin kolaylaşması"
+            },
+            {
+              "label": "Sanayi tesislerinin ulaşım ağlarına yakın kurulması - 2)",
+              "answer": "Taşıma maliyetlerinin düşürülmesi"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "29. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraf",
+              "answer": "Stratejik-kritik madenler, gelişmiş sanayilerin ve yüksek teknolojinin vazgeçilmez ham maddesidir. Bu madenlere sahip ülkeler, enerji güvenliği ve sanayi gücü sayesinde uluslararası ilişkilerde ve dış ticarette büyük bir avantaja sahip olurken; bu kaynaklardan yoksun ülkeler dışa bağımlı hâle gelmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "174": {
+      "page": 174,
+      "pdf_page": 174,
+      "activities": [
+        {
+          "title": "30. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "1, 2, 3, 4, 5, 9, 10, 11, 12"
+            },
+            {
+              "label": "b)",
+              "answer": "7, 8, 12"
+            },
+            {
+              "label": "c)",
+              "answer": "6"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "175": {
+      "page": 175,
+      "pdf_page": 175,
+      "activities": [
+        {
+          "title": "31. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Kobalt üretiminin belirli ülkelerde yoğunlaşması, bu ülkelere dünya ticaretinde büyük bir tekel gücü kazandırmakta; yüksek teknoloji, savunma sanayii ve batarya üretimi yapan diğer ülkeleri bu kaynaklara bağımlı kılmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "32. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Türkiye'nin %8'lik payı küresel çapta önemli bir konuma sahip olmasını sağlamakta, sanayide hammadde teminini desteklemekte ve dış ticaret gelirlerine katkı sunmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "33. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Maden üretiminin bazı ülkelerde yoğunlaşması küresel tedarik zincirlerinde risk ve fiyat dalgalanmalarına yol açarken, dengeli dağılan madenler ülkeler arası ticareti daha istikrarlı hâle getirmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "178": {
+      "page": 178,
+      "pdf_page": 178,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hava kirliliği"
+            },
+            {
+              "label": "2.",
+              "answer": "Işık kirliliği"
+            },
+            {
+              "label": "3.",
+              "answer": "Ormansızlaşma / Biyoçeşitlilik kaybı"
+            },
+            {
+              "label": "4.",
+              "answer": "Su kirliliği"
+            },
+            {
+              "label": "5.",
+              "answer": "Erozyon / Toprak bozulması"
+            },
+            {
+              "label": "6.",
+              "answer": "Ses kirliliği / Trafik yoğunluğu"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Ekosistemdeki canlı türlerinin azalmasına, su ve gıda kaynaklarının kirlenmesine, insan sağlığının bozulmasına ve yaşam kalitesinin düşmesine yol açar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Yenilenebilir enerji kaynakları kullanılmalı, geri dönüşüm yaygınlaştırılmalı, sanayi atıkları arıtılmalı ve yeşil alanlar artırılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "179": {
+      "page": 179,
+      "pdf_page": 179,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Gölün kuruması bölgedeki biyoçeşitliliğin yok olmasına, yerel ve göçmen kuşların üreme alanlarının kaybolmasına, tarımsal üretimin ve mikro iklimin olumsuz etkilenmesine neden olur."
+            },
+            {
+              "label": "2.",
+              "answer": "Kuruyan göl tabanındaki tuz birikimleri rüzgarla etrafa yayılarak tarım topraklarına ve insan sağlığına zarar verir; bölgede çölleşme riski oluşturur."
+            },
+            {
+              "label": "3.",
+              "answer": "Bilinçli sulama tekniklerine geçilmeli, gölü besleyen su kaynakları koruma altına alınmalı ve su tasarrufu sağlayan projeler uygulanmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "182": {
+      "page": 182,
+      "pdf_page": 182,
+      "activities": [
+        {
+          "title": "1. Etkinlik - 1. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Deniz/Su kirliliği"
+            },
+            {
+              "label": "2.",
+              "answer": "Ormansızlaşma / Arazi kullanımındaki değişim"
+            },
+            {
+              "label": "3.",
+              "answer": "Madencilik faaliyetleri ve toprak bozulması"
+            },
+            {
+              "label": "4.",
+              "answer": "Kuraklık / Tatlı sulardaki değişim (göl veya nehir kuruması)"
+            },
+            {
+              "label": "5.",
+              "answer": "Hava kirliliği / Atmosferik aerosol yükünün değişimi"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "183": {
+      "page": 183,
+      "pdf_page": 183,
+      "activities": [
+        {
+          "title": "Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1"
+            },
+            {
+              "label": "2.",
+              "answer": "5"
+            },
+            {
+              "label": "3.",
+              "answer": "9"
+            },
+            {
+              "label": "4.",
+              "answer": "2"
+            },
+            {
+              "label": "5.",
+              "answer": "7"
+            },
+            {
+              "label": "6.",
+              "answer": "8"
+            },
+            {
+              "label": "7.",
+              "answer": "İklim değişikliği, biyojelokimyasal döngü, arazi kullanımındaki değişiklik"
+            },
+            {
+              "label": "8.",
+              "answer": "Arazi kullanımındaki değişiklik, iklim değişikliği, biyosfer bütünlüğündeki değişiklik"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "185": {
+      "page": 185,
+      "pdf_page": 185,
+      "activities": [
+        {
+          "title": "Uygulama Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evsel ve sanayi atıklarının denize bırakılması, tek kullanımlık plastiklerin bilinçsizce çevreye atılması."
+            },
+            {
+              "label": "2.",
+              "answer": "Okyanusların asitlenmesi, kimyasal kirlilik ve biyosfer bütünlüğündeki değişiklik süreçlerini etkiler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "188": {
+      "page": 188,
+      "pdf_page": 188,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Atmosferdeki sera gazı miktarının artması."
+            },
+            {
+              "label": "2.",
+              "answer": "Fosil yakıt kullanımı, sanayileşme, deforestasyon (orman tahribi), tarım ve atıklar."
+            },
+            {
+              "label": "3.",
+              "answer": "Küresel iklim değişikliğinin yol açtığı kuraklık, çölleşme, gıda güvensizliği ve çevresel afetlerin bir sonucudur."
+            },
+            {
+              "label": "4.",
+              "answer": "Tarım veriminin düşmesi, su kaynaklarının tükenmesi, biyoçeşitlilik kaybı ve gıda krizlerine yol açabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "194": {
+      "page": 194,
+      "pdf_page": 194,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Gruplar hedefledikleri tartışma ve uzlaşı ortamına başarılı şekilde ulaşmıştır; iklim değişikliği politikalarının hem ekonomik zorlukları hem de çevresel kazanımları olacağı kavranmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "196": {
+      "page": 196,
+      "pdf_page": 196,
+      "activities": [
+        {
+          "title": "1. Adım Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayileşme arttıkça enerji tüketimi ve fosil yakıt kullanımı yükselir, bu da doğrudan sera gazı emisyonlarını artırır."
+            },
+            {
+              "label": "2.",
+              "answer": "Sanayileşmenin az gelişmiş olması ve sanayi kaynaklı üretim faaliyetlerinin düşük seviyede kalması."
+            },
+            {
+              "label": "3.",
+              "answer": "Gelişmekte olan ülkeler kategorisinde yer almakta olup emisyon miktarı küresel ortalamaya kıyasla orta seviyelerdedir."
+            },
+            {
+              "label": "4.",
+              "answer": "Ekonomik kaygılar, iç çatışmalar, finansal yetersizlikler ve gelişmiş ülkelerin getirdiği mali yükümlülüklerden kaçınma isteği."
+            },
+            {
+              "label": "5.",
+              "answer": "Ekonomik rekabeti koruma isteği, sanayi ve enerji sektörlerine gelecek kısıtlamaların maliyetlerinden kaçınma düşüncesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ülkelerin gelişmişlik düzeylerine, sanayileşme tarihlerine ve tarihi sera gazı emisyon miktarlarına göre belirlenmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Gelişmiş ülkeler daha katı mali ve yasal yükümlülükler altındayken, gelişmekte olan ülkelere finans ve teknoloji desteği ile daha esnek kurallar tanınmaktadır."
+            },
+            {
+              "label": "3.",
+              "answer": "Emisyon azaltımında maliyetli ve katı taahhütler yerine, ülkenin kalkınma önceliklerini koruyan daha esnek geçiş olanaklarından yararlanılmasını sağlar."
+            },
+            {
+              "label": "4.",
+              "answer": "Üretim maliyetlerinin artması, uluslararası rekabet gücünün zayıflaması ve ekonomik büyümenin yavaşlayacağı endişesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "197": {
+      "page": 197,
+      "pdf_page": 197,
+      "activities": [
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kişisel günlük su tüketimi tahmini (Örn: Duş, içme ve temizlik dahil ortalama 150-200 litre)."
+            },
+            {
+              "label": "2.",
+              "answer": "Günlük tüketim miktarının 365 gün ile çarpılmasıyla bulunan yıllık toplam su tüketimi (Örn: Günlük 150 L için yıllık yaklaşık 54.750 litre)."
+            },
+            {
+              "label": "3.",
+              "answer": "Bireysel doğrudan tüketim ile tarım, sanayi ve enerji sektörlerindeki dolaylı kullanımları içeren su ayak izi arasındaki büyük farkın hesaplanması."
+            },
+            {
+              "label": "4.",
+              "answer": "Muslukların kapalı tutulması, gri su kullanımı ve tasarruflu armatürler kullanarak bireysel su ayak izini azaltmaya yönelik öneriler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "202": {
+      "page": 202,
+      "pdf_page": 202,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Öğrencinin aile tüketimine göre günlük, aylık ve yıllık su tüketim miktarını girmesi gerekmektedir (Örnek cevap kişiseldir)."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Yıllık tüketimin yeşil, mavi ve gri su ayak izi dağılımının hesaplanarak tabloya yazılması gerekmektedir."
+            },
+            {
+              "label": "3. Adım",
+              "answer": "Genellikle yeşil ve mavi su ayak izi ön plana çıkmaktadır. Tarım, gıda ve hayvancılık ürünlerinin yoğun tüketilmesinden kaynaklanır."
+            },
+            {
+              "label": "4. Adım",
+              "answer": "Su israfının tatlı su kaynaklarını azalttığı, üretim ve tedarik zincirini tehdit ettiği tartışılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "205": {
+      "page": 205,
+      "pdf_page": 205,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fırat-Dicle, Doğu Karadeniz, Çoruh vb."
+            },
+            {
+              "label": "2.",
+              "answer": "Fırat-Dicle, Konya Kapalı, Doğu Akdeniz vb."
+            },
+            {
+              "label": "3.",
+              "answer": "Marmara, Kuzey Ege, Burdur Göller vb."
+            },
+            {
+              "label": "4.",
+              "answer": "Öğrencinin yaşadığı yere göre değişir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "207": {
+      "page": 207,
+      "pdf_page": 207,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Nedenleri: Hızlı nüfus artışı, iklim değişikliği, kuraklık, sanayileşme, yanlış sulama teknikleri. Etkileri: Tarımsal verim düşüklüğü, su kıtlığı, ekonomik ve sosyal sorunlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Bilinçli su tüketimi sağlanmalı, damla sulama sistemleri yaygınlaştırılmalı, gri sular geri dönüştürülmeli, kaçak kullanımlar önlenmeli ve su tasarrufu konusunda toplumsal farkındalık artırılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "209": {
+      "page": 209,
+      "pdf_page": 209,
+      "activities": [
+        {
+          "title": "Uygulama Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çekilen su miktarı (20,3 milyar m³) ile deşarj edilen atık su miktarı (17,2 milyar m³) birbirine yakındır; ancak atık suların çok büyük kısmı (%75,9) arıtılmadan doğrudan denizlere deşarj edilmektedir ki bu durum su kaynaklarının verimli ve sürdürülebilir kullanımı açısından tehlikelidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Akarsulara deşarj edilen atık sular (%19,5) akarsu ekosistemlerini kirleterek havza genelinde su kalitesini düşürür, su kıtlığını tetikler ve su güvenliğini tehlikeye atar."
+            },
+            {
+              "label": "3.",
+              "answer": "Denizlere deşarj edilen arıtılmamış atık sular müsilaj oluşumuna, su içi oksijen seviyesinin düşmesine ve sucul canlı türlerinin yok olmasına yol açar."
+            },
+            {
+              "label": "4.",
+              "answer": "Evlerde su tasarruflu armatürler kullanılmalı, gri su sistemleri yaygınlaştırılmalı; sanayide ve tarımda ise modern damlama sulama teknikleri ile ileri arıtma ve geri kullanım (sıfır atık) yöntemleri benimsenmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "217": {
+      "page": 217,
+      "pdf_page": 217,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Biyosfer bütünlüğünü bozar, kimyasal kirliliğe yol açar, okyanusların asitlenmesini ve besin zincirini olumsuz etkileyerek ekosistem dengesini sınırlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "İşaretlenecek Sınırlar",
+              "answer": "İklim değişikliği, Okyanusların asitlenmesi, Biyosfer bütünlüğündeki değişiklik, Kimyasal kirlilik, Biyojeokimyasal dönüşüm."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Plastik üretimi 20. yüzyıldan itibaren hızla artmış, doğada çözünmediği için kimyasal ve biyolojik kirlilik yaratarak gezegenin sınır değerlerini tehlikeli biçimde zorlamaya başlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "219": {
+      "page": 219,
+      "pdf_page": 219,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Eğirdir Gölü'nde yaşanan su seviyesi düşüşü ve kirlilik, tatlı sulardaki değişiklik sınırını doğrudan zorlamakta ve küresel dengeyi olumsuz etkilemektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Tatlı sulardaki değişiklik, İklim değişikliği, Biyosfer bütünlüğündeki değişiklik"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Biyolojik çeşitliliğin azalması, içme suyu temininde sıkıntılar yaşanması, tarımsal sulamanın aksaması ve yerel iklimin olumsuz etkilenmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Sürdürülebilir su yönetimi uygulanması, Yasal düzenlemelerle kısıtlamalar getirilmesi, Göle ulaşan atık suların arıtılması, Bilinçlendirme ve eğitim faaliyetleri yapılması, Göl restorasyon projeleri gerçekleştirilmesi"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "220": {
+      "page": 220,
+      "pdf_page": 220,
+      "activities": [
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Sanayi Devrimi'nden bu yana artan insan faaliyetleri sonucunda gezegen sınırlarını oluşturan birçok bileşenin güvenli sınır değerleri aşılmış ve risk seviyesi artmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "table",
+          "items": [
+            {
+              "label": "Tablo",
+              "answer": "Faaliyetlerin ilgili gezegen sınırları üzerindeki etkileri tablodaki ilgili alanlar işaretlenerek gösterilir."
+            }
+          ],
+          "table_headers": [
+            "Gezegen Sınırları",
+            "Endüstriyel Atık Sular",
+            "Orman Alanlarında Maden Açılması",
+            "Orman Yangınları",
+            "Deodorant vb. Ürünlerin Kullanımı",
+            "Akarsuların Aşırı Kullanımı",
+            "Tarım İlaçlarının Kullanımı",
+            "Fosil Yakıtların Kullanımı"
+          ],
+          "table_rows": [
+            [
+              "İklim Değişikliği",
+              "",
+              "",
+              "X",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Atmosferdeki Ozon İncelmesi",
+              "",
+              "",
+              "",
+              "X",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Kimyasal Kirlilik",
+              "X",
+              "",
+              "",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Okyanusların Asitlenmesi",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Biyojeokimyasal Döngüler",
+              "X",
+              "",
+              "",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Tatlı Sulardaki Değişim",
+              "",
+              "",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Arazi Sistemi Değişikliği",
+              "",
+              "X",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Biyosfer Bütünlüğündeki Değişim",
+              "X",
+              "X",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "221": {
+      "page": 221,
+      "pdf_page": 221,
+      "activities": [
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Gelişmekte olan ülke statüsü, Türkiye'ye hem azatım hem de uyum konusunda finansal kaynak sağlanmasında kolaylık ve destek sunmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Yenilenebilir enerji kaynaklarının payının artırılması, enerji verimliliğinin sağlanması, orman alanlarının korunması ve sanayide karbon salınımını düşürücü teknolojilere geçilmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Fosil yakıt kullanımının ve arama faaliyetlerinin artırılması, sera gazı emisyonlarını artırarak 2053 net sıfır emisyon hedefine ulaşılmasını zorlaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "222": {
+      "page": 222,
+      "pdf_page": 222,
+      "activities": [
+        {
+          "title": "13. Soru",
+          "type": "table",
+          "items": [
+            {
+              "label": "Tablo",
+              "answer": "Günlük aktivitelerin doğrudan ve dolaylı su tüketimi özellikleri tablodaki ilgili sütunlar işaretlenerek sınıflandırılır."
+            }
+          ],
+          "table_headers": [
+            "Aktivite",
+            "Doğrudan",
+            "Dolaylı",
+            "Aktivite",
+            "Doğrudan",
+            "Dolaylı"
+          ],
+          "table_rows": [
+            [
+              "Yıkanmak",
+              "X",
+              "",
+              "Diş fırçalamak",
+              "X",
+              ""
+            ],
+            [
+              "Ekmek tüketmek",
+              "",
+              "X",
+              "Tişört satın almak",
+              "",
+              "X"
+            ],
+            [
+              "Araba yıkamak",
+              "X",
+              "",
+              "İnşaat yapmak",
+              "",
+              "X"
+            ],
+            [
+              "Taksiye binmek",
+              "",
+              "X",
+              "Kitap satın almak",
+              "",
+              "X"
+            ],
+            [
+              "Telefon kullanmak",
+              "",
+              "X",
+              "Tablet kullanmak",
+              "",
+              "X"
+            ],
+            [
+              "Bahçe sulamak",
+              "X",
+              "",
+              "Pizza tüketmek",
+              "",
+              "X"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Yeşil su: Bitkilerin büyümesini sağlayan yağmur suyu. Mavi su: Yeraltı ve yerüstü tatlı su kaynakları. Gri su: Evsel ve endüstriyel atık suların arıtılması gereken sular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Su varlığı zamanla değişebildiği, ülkelerin nüfusu, su yönetimi politikaları ve iklim koşulları farklılık gösterdiği için bu kavramlar görecelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "223": {
+      "page": 223,
+      "pdf_page": 223,
+      "activities": [
+        {
+          "title": "16. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Su Stresi Yok",
+            "Su Stresi Var",
+            "Kıtlık Var",
+            "Mutlak Kıtlık Var"
+          ],
+          "table_rows": [
+            [
+              "1, 2, 4, 13, 22, 23, 24",
+              "3, 5, 8, 9, 10, 11, 14, 15, 18, 19, 21, 25",
+              "6, 7, 12, 16, 20",
+              "17"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "17. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Su Transfer Projesi",
+            "Su Alınacak Havza",
+            "Su Verilecek Havza",
+            "Sürdürülebilirlik Durumu"
+          ],
+          "table_rows": [
+            [
+              "A",
+              "2 No.lu Havza",
+              "12 No.lu Havza",
+              "Sürdürülebilir (Su stresi olmayan havzadan su stresi olan havzaya aktarılmaktadır.)"
+            ],
+            [
+              "B",
+              "13 No.lu Havza",
+              "12 No.lu Havza",
+              "Sürdürülebilir (Su stresi olmayan havzadan su stresi olan havzaya aktarılmaktadır.)"
+            ],
+            [
+              "C",
+              "6 No.lu Havza",
+              "7 No.lu Havza",
+              "Sürdürülebilir değil (Her iki havzada da kıtlık riski bulunmaktadır.)"
+            ],
+            [
+              "Ç",
+              "16 No.lu Havza",
+              "17 No.lu Havza",
+              "Sürdürülebilir değil (Su alınacak havzada kıtlık, verilecek havzada mutlak kıtlık vardır.)"
+            ],
+            [
+              "D",
+              "15 No.lu Havza",
+              "21 No.lu Havza",
+              "Sürdürülebilir (Su stresi olan havzadan yine su stresi olan ancak su ihtiyacı yüksek olan havzaya aktarılır.)"
+            ],
+            [
+              "E",
+              "21 No.lu Havza",
+              "19 No.lu Havza",
+              "Sürdürülebilir (Her iki havza da su stresi sınıfındadır.)"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "224": {
+      "page": 224,
+      "pdf_page": 224,
+      "activities": [
+        {
+          "title": "18. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yararlar",
+            "Olumsuzluklar"
+          ],
+          "table_rows": [
+            [
+              "Enerji üretimi (hidroelektrik), tarımsal sulama, taşkın kontrolü ve içme suyu temini.",
+              "Akarsu ekosistemlerinin bozulması, yerleşim alanlarının sular altında kalması ve göçlere neden olması."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Tarımda modern sulama yöntemlerine (damla ve yağmurlama) geçilmeli, sanayide su geri dönüşüm sistemleri kurulmalı ve evsel alanda tasarruf bilinci artırılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "225": {
+      "page": 225,
+      "pdf_page": 225,
+      "activities": [
+        {
+          "title": "20. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Aylar",
+            "Ocak",
+            "Şubat",
+            "Mart",
+            "Nisan",
+            "Mayıs",
+            "Haziran",
+            "Temmuz",
+            "Ağustos",
+            "Eylül",
+            "Ekim",
+            "Kasım",
+            "Aralık"
+          ],
+          "table_rows": [
+            [
+              "Su Noksan",
+              "-",
+              "-",
+              "-",
+              "-",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "Su Fazla",
+              "Var",
+              "Var",
+              "Var",
+              "Var",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "Var",
+              "Var",
+              "Var"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "21. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Dönem",
+            "Aylar"
+          ],
+          "table_rows": [
+            [
+              "Barajların Doluluk Oranı En Fazla",
+              "Nisan - Aralık arası (Yağışın fazla ve buharlaşmanın az olduğu dönem)"
+            ],
+            [
+              "Barajların Doluluk Oranı En Düşük",
+              "Ağustos - Eylül arası (Buharlaşmanın en yüksek ve yağışın en az olduğu kurak dönem)"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "228": {
+      "page": 228,
+      "pdf_page": 228,
+      "activities": [
+        {
+          "title": "1. Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Türkiye Asya, Avrupa ve Afrika kıtalarının kesişim noktasında yer alır ve İslam Kültür Bölgesi içinde yer almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Tablo Etkinliği",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ülke",
+            "Bulunduğu Kıta",
+            "Kültür Bölgesi"
+          ],
+          "table_rows": [
+            [
+              "Kazakistan",
+              "Asya",
+              "Slav-Rus / İslam Kültür Bölgesi"
+            ],
+            [
+              "Nijerya",
+              "Afrika",
+              "Afrika Kültür Bölgesi"
+            ],
+            [
+              "Polonya",
+              "Avrupa",
+              "Avrupa Kültür Bölgesi"
+            ],
+            [
+              "Kanada",
+              "Kuzey Amerika",
+              "Avrupa Kültür Bölgesi"
+            ],
+            [
+              "Pakistan",
+              "Asya",
+              "İslam Kültür Bölgesi"
+            ],
+            [
+              "Moğolistan",
+              "Asya",
+              "Doğu Kültür Bölgesi (Çin)"
+            ],
+            [
+              "Şili",
+              "Güney Amerika",
+              "Latin Amerika Kültür Bölgesi"
+            ],
+            [
+              "Avustralya",
+              "Okyanusya",
+              "Avrupa Kültür Bölgesi"
+            ],
+            [
+              "Tayland",
+              "Asya",
+              "Doğu Kültür Bölgesi"
+            ],
+            [
+              "Senegal",
+              "Afrika",
+              "Afrika Kültür Bölgesi"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "İklim, yer şekilleri, su kaynakları, toprak yapısı, konum ve ham madde kaynakları."
+            },
+            {
+              "label": "b)",
+              "answer": "Coğrafi özellikler (dağlık alanlar, iklim koşulları vb.) ekonomik faaliyetlerin türünü ve gelişimini doğrudan etkiler."
+            },
+            {
+              "label": "c)",
+              "answer": "Her ikisi de etkilidir; ancak doğal çevre sınırları çizerken, beşerî faktörler (teknoloji, sermaye, iş gücü) bu faaliyetlerin şekillenmesinde belirleyicidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "229": {
+      "page": 229,
+      "pdf_page": 229,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ortak tarihi ve kültürel bağları korumak, gelecek nesillere aktarmak ve ülkeler arasındaki dostluk ilişkilerini güçlendirmek."
+            },
+            {
+              "label": "2.",
+              "answer": "Tarım: Arjantin, Ukrayna. Madencilik: Rusya, Güney Afrika. Enerji: Suudi Arabistan, Irak. Sanayi: Almanya, Japonya."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "237": {
+      "page": 237,
+      "pdf_page": 237,
+      "activities": [
+        {
+          "title": "4. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tarımdaki Yeterlilik",
+              "answer": "Pek çok tarım ürününde kendine yeterli ve ihracatçi konumdadır."
+            },
+            {
+              "label": "Tarımsal Üretim",
+              "answer": "Modern seracılık, hassas tarım uygulamaları ve polder alanlarında yüksek verimli üretim yapılır."
+            },
+            {
+              "label": "Tarımsal Gelişmişlik",
+              "answer": "İleri teknoloji, AR-GE çalışmaları ve Wageningen Üniversitesi öncülüğünde yüksek düzeyde gelişmiştir."
+            },
+            {
+              "label": "Ekonomiye Etkisi",
+              "answer": "Gıda endüstrisi, lojistik ve ticaret sektörleriyle birlikte ülke ekonomisine ve GSYİH'ye büyük katma değer sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Tarım ve gıda endüstrisi ülke ihracatında ve ekonomisinde büyük bir paya ve stratejik öneme sahiptir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Elverişli iklim, alçak düzlükler, polder arazileri, su yönetimi ve stratejik konum tarımda yüksek verim ve üstünlük sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Birim alandan alınan verimi ve ürün kalitesini artırarak ekonomik büyüme ve ihracata yüksek katkı sunar."
+            },
+            {
+              "label": "3.",
+              "answer": "Modern ve sürdürülebilir tarım modelleri, gıda üretimini artırarak gelecekteki gıda erişim sorunlarına kalıcı çözümler sunar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "245": {
+      "page": 245,
+      "pdf_page": 245,
+      "activities": [
+        {
+          "title": "2. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2. Adım",
+              "answer": "Almanya ve Mısır'da sanayileşme sürecinde coğrafi konum, iklim koşulları, ham madde, enerji, sermaye, ulaşım ve iş gücü faktörleri öne çıkmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Adım",
+          "type": "table",
+          "items": [
+            {
+              "label": "Benzerlikler ve Farklılıklar",
+              "answer": "Her iki ülkede de nehirlerin ulaşım ve yerleşimde etkili olması, genç nüfus oranının varlığı benzerdir. Gelişmişlik düzeyi, iklim, teknoloji, enerji çeşitliliği ve sermaye birikimi ise farklılık gösterir."
+            }
+          ],
+          "table_headers": [
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "İçme suyu ve ulaşımda akarsuların (Ren, Nil) rol oynaması, nüfus potansiyeli.",
+              "Almanya'da teknoloji, sermaye ve mesleki eğitim çok gelişmişken Mısır'da bu alanlar sınırlıdır."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çalışma Yaprağı",
+              "answer": "Bir ülkenin yer şekilleri, iklimi, ham madde ve enerji kaynakları ile beşeri özellikleri (nüfus, sermaye, teknoloji) sanayileşme hızını ve yönünü doğrudan belirler. Örneğin Almanya'da güçlü sermaye ve nitelikli iş gücü sanayiyi ileri taşırken, Mısır'da kurak iklim ve sermaye yetersizliği süreci sınırlandırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    }
+  }
+}

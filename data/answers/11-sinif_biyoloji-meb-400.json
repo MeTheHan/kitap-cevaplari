@@ -11,7 +11,7 @@
   "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi-11sinif-ders-kitabi_20261004_221656_902.pdf",
   "pdf_hash": "3c5a328edb58de286ec059c1e4371c2e2411b94b89e3a59b5be2eaed6433b65f",
-  "updated_at": "2026-12-25T06:02:33.872115+00:00",
+  "updated_at": "2026-12-25T13:58:26.527085+00:00",
   "pages": {
     "15": {
       "page": 15,
@@ -137,6 +137,5774 @@
             {
               "label": "3.",
               "answer": "Sinir sisteminin gelişmişlik düzeyi, duyu organlarının çeşidi, hücre yapıları ve yaşamsal gereksinimleri (beslenme, korunma vb.) farklı olduğu için aynı uyarı farklı canlılarda farklı tepkilere neden olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Böceğin (sinek) bitkinin yapraklarındaki hassas tüylere dokunması."
+            },
+            {
+              "label": "2.",
+              "answer": "Yaprakların hızla kapanarak böceği yakalaması ve sindirim enzimleri salgılaması."
+            },
+            {
+              "label": "3.",
+              "answer": "Örnek cevap: Canlılar beslenme, korunma veya üreme gibi amaçlarla dış uyaranlara karşı hareket, yönelme veya kaçma gibi çeşitli tepkiler verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Etki ve Tepki Gözlem Tablosu",
+          "type": "table",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Canlılar gelişmişlik düzeylerine göre farklı mekanizmalarla tepki verir; örneğin sinir sistemi olanlar hızla kas veya organ hareketiyle tepki oluştururken, bitkiler gibi canlılar hormonlar, turgor basıncı veya büyüme hareketleriyle uyaranlara yanıt verir."
+            }
+          ],
+          "table_headers": [
+            "Örnek Olay",
+            "Uyaran",
+            "Uyaranı Alma",
+            "Uyaranı Yorumlama",
+            "Ortaya Çıkan Tepki"
+          ],
+          "table_rows": [
+            [
+              "İnsan elinin sıcak bir yüzeye teması",
+              "Sıcaklık",
+              "Deri",
+              "Merkezî sinir sistemi",
+              "Elin hızla geri çekilmesi"
+            ],
+            [
+              "Bitki köklerinin kireçli bölgeye teması",
+              "Kimyasal madde",
+              "Bitki hücresi",
+              "Kök",
+              "Köklerin kireçten uzaklaşması"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanda uyaran reseptörle alınır, sinirlerle merkeze taşınır, beyinde değerlendirilip kaslara iletilerek hızlı tepki oluşur. Bitkide ise uyaran pigmentlerce algılanır, hormonal yolla (dağılımla) işlenir ve hücre uzamasıyla yavaş bir yönelme hareketi olarak ortaya çıkar."
+            },
+            {
+              "label": "2.",
+              "answer": "Her iki canlıda da tepki bir uyaranla başlar, uyaran bir merkez veya mekanizma tarafından işlenir ve sonucunda hayatta kalmayı kolaylaştıracak bir davranış veya hareket (tepki) ortaya çıkar."
+            },
+            {
+              "label": "3.",
+              "answer": "Farklı alemdeki canlıların (bitki ve hayvan) bile çevresel uyaranları algılayıp bunlara uygun tepki mekanizmaları geliştirmesi, canlıların ortak özelliklerinden olan 'çevresel uyarılara tepki verme' özelliğini doğrular."
+            },
+            {
+              "label": "4.",
+              "answer": "Tehlikelerden kaçmayı, uygun besin kaynaklarına yönelmeyi ve olumsuz çevresel koşullara uyum sağlayarak organizmanın hayatta kalmasını ve neslini devam ettirmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yaprak dökümüyle kışa hazırlık, meyvelerin olgunlaşması, tohumun çimlenmesi ve bitkinin büyümesinin düzenlenmesi."
+            },
+            {
+              "label": "2.",
+              "answer": "Hormonlar hedef hücreler arasında kimyasal mesajcılar olarak görev yapar; sinyal iletimiyle hücrelerin ortaklaşa çalışmasını ve bitkinin uyaranlara koordineli yanıt vermesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çiftçiler seracılık, sulama sistemleri, gübreleme, don önleyici örtüler ve uygun depolama/saklama koşulları (soğuk hava depoları, etilen gazı kontrolü vb.) kullanarak olumsuzlukları azaltabilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Meyvelerin olgunlaşma hızının kontrol edilebilmesi, ürünlerin pazara en taze şekilde ulaştırılmasını ve raf ömrünün uzatılarak ekonomik kayıpların önlenmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "1. Etkinlik - Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Salgıladığı etilen gazı nedeniyle diğer elmaların da olgunlaşması hızlanır ve çürür."
+            },
+            {
+              "label": "b)",
+              "answer": "Bitkinin kök gelişimi olumsuz etkilenir, su ve mineral alımı bozulur, büyüme yavaşlar veya bitki kurur."
+            },
+            {
+              "label": "c)",
+              "answer": "Hücre zar yapısı bozulur, metabolizma yavaşlar ve bitkide donma kaynaklı ölümler veya gelişim geriliği görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Hormonların hedef dokulardaki reseptör çeşitliliği, dozları ve diğer hormonlarla olan etkileşimleri farklı tepkilere yol açar."
+            },
+            {
+              "label": "b)",
+              "answer": "Bitkisel hormonlar ürün kalitesini artırmak, verimi yükseltmek ve büyüme süreçlerini kontrol etmek için tarımda gereklidir."
+            },
+            {
+              "label": "c)",
+              "answer": "Avantajı ürün miktarını artırmaktır; dezavantajı ise yanlış ve aşırı kullanımda insan sağlığına ve çevreye zarar vermesidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Görevler",
+            "Oksin",
+            "Sitokinin",
+            "Giberellin",
+            "Etilen",
+            "Absisik Asit"
+          ],
+          "table_rows": [
+            [
+              "Hücre bölünmesi",
+              "",
+              "X",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Hücre uzaması",
+              "X",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Çimlenme",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Gövdede uzama",
+              "X",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Yaşlanma",
+              "",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Çiçek, yaprak ve meyve oluşumu",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Çiçek açma",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Meyve olgunlaşması",
+              "",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Yan dal oluşumu",
+              "X",
+              "X",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Tomurcuklarda kış uykusu",
+              "",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Yaprak dökümü",
+              "",
+              "",
+              "",
+              "X",
+              "X"
+            ],
+            [
+              "Işığa yönelme",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "İri ve çekirdeksiz meyve oluşumu",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Yaşlanmanın gecikmesi",
+              "",
+              "X",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Kese kâğıdı muzların salgıladığı etilen gazının dışarı yayılmasını engeller, gaz birikerek olgunlaşmayı hızlandırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Giberellin tohum çimlenmesini ve büyümeyi teşvik ederken, absisik asit tohumun uykuda kalmasını (dormansi) ve çimlenmenin önlenmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Bitkilerin hareketine sebep olan faktörler nelerdir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Işık, sıcaklık, dokunma, su, yer çekimi ve kimyasal maddeler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "Çevrenizde gözlemlediğiniz bitki hareketlerine farklı örnekler yazınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Sarılıcı bitkilerin (fasulye, sarmaşık) desteğe sarılması, ayçiçeği çiçeklerinin güneşe yönelmesi, böcekçil bitkinin yapraklarını kapatması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "2. Etkinlik - Hareket Çeşitleri Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bitki İsmi",
+            "Bitkide Görülen Hareket",
+            "Ölçütler (Durum değiştirme/Yönelme)"
+          ],
+          "table_rows": [
+            [
+              "Akşamsefası",
+              "Işığa bağlı açılma/kapanma",
+              "Durum değiştirme (Nasti)"
+            ],
+            [
+              "Domates bitkisi",
+              "Işığa yönelme",
+              "Yönelme (Tropizma)"
+            ],
+            [
+              "Söğüt ağacı",
+              "Suya yönelme",
+              "Yönelme (Tropizma)"
+            ],
+            [
+              "Kardelen",
+              "Sıcaklığa bağlı açılma",
+              "Durum değiştirme (Nasti)"
+            ],
+            [
+              "Düğün çiçeği",
+              "Sıcaklığa bağlı açılma",
+              "Durum değiştirme (Nasti)"
+            ],
+            [
+              "Küstüm otu",
+              "Dokunmaya bağlı kapanma",
+              "Durum değiştirme (Nasti)"
+            ],
+            [
+              "Fasulye bitkisi",
+              "Sarılma hareketi (Haptotropizma)",
+              "Yönelme (Tropizma)"
+            ],
+            [
+              "Sarmaşık",
+              "Desteğe yönelme",
+              "Yönelme (Tropizma)"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik - Uyaran Sınıflandırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler",
+            "Akşamsefası",
+            "Domates bitkisi",
+            "Söğüt ağacı",
+            "Kardelen",
+            "Düğün çiçeği",
+            "Küstüm otu",
+            "Fasulye bitkisi",
+            "Sarmaşık"
+          ],
+          "table_rows": [
+            [
+              "Uyaran",
+              "Işık",
+              "Işık",
+              "Su",
+              "Sıcaklık",
+              "Sıcaklık",
+              "Dokunma",
+              "Dokunma",
+              "Temas/Dokunma"
+            ],
+            [
+              "Hareket Uyaranın Yönüne Bağlı mı?",
+              "Hayır",
+              "Evet",
+              "Evet",
+              "Hayır",
+              "Hayır",
+              "Hayır",
+              "Evet",
+              "Evet"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "4. Etkinlik - Uyaran Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bitkilerdeki Tepki Mekanizmaları",
+            "Uyaranlar"
+          ],
+          "table_rows": [
+            [
+              "Uyaranın Yönüne Bağlı Tepkiler",
+              "Işık, yer çekimi, su, kimyasal etki"
+            ],
+            [
+              "Uyaranın Yönüne Bağlı Olmayan Tepkiler",
+              "Sıcaklık, sarsıntı ve dokunma"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "5. Etkinlik - Bitki Hareket Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bitkideki Tepki",
+            "Benim Adlandırmam",
+            "Bilimsel Adlandırma",
+            "Kıyaslama (Benzerlik/Farklılık)"
+          ],
+          "table_rows": [
+            [
+              "Işığa yönelme",
+              "Işık yönelmesi",
+              "Fototropizma",
+              "Benzer sonuç, bilimsel terim kullanımı."
+            ],
+            [
+              "Dokunma nastisi",
+              "Dokunma tepkisi",
+              "Nasti (Thigmonasti)",
+              "Benzer gözlem, özdeş anlam."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Bitkilerde hareketler Tropizma (yönelim) ve Nasti (ırganım) olarak iki ana gruba ayrılır; tropizma uyarının yönüne bağlıyken nasti bağlı değildir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b, k"
+            },
+            {
+              "label": "2.",
+              "answer": "a, c, e, f, g, h, k"
+            },
+            {
+              "label": "3.",
+              "answer": "l, b, d, i, k"
+            },
+            {
+              "label": "4.",
+              "answer": "l"
+            },
+            {
+              "label": "5.",
+              "answer": "ç, ğ, j"
+            },
+            {
+              "label": "6.",
+              "answer": "a, c, e, f, g, ğ"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Bitkiler ışık, yer çekimi, su ve dokunma gibi çevresel uyaranlara karşı yönelim (tropizma) hareketleri gösterir; örneğin ışığa doğru uzama (fototropizm) veya köklerin yer çekimi yönünde büyümesi (geotropizm)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Serfalarda ve tarlalarda bitkilerin ışıktan eşit yararlanması sağlanarak daha fazla fotosentez yapmaları, büyüme hızlarının ve ürün kalitesinin artırılması amaçlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Gövdenin yukarı büyümesi pozitif fototropizma ve negatif geotropizma; köklerin aşağı büyümesi ise pozitif geotropizma ve pozitif hidrotopizma etkisiyledir."
+            },
+            {
+              "label": "2.",
+              "answer": "Koleoptil uç kısımları ışığı algılar ve büyüme hormonunun asimetrik dağılımına neden olarak yönelmeyi sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "9. Kontrol Listesi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kontrol Listesi",
+            "Evet",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Grup üyeleri arasında görev dağılımı yapıldı.",
+              "X",
+              ""
+            ],
+            [
+              "Zaman çizelgesi oluşturuldu.",
+              "X",
+              ""
+            ],
+            [
+              "Deney planı hazırlandı.",
+              "X",
+              ""
+            ],
+            [
+              "Gerekli güvenlik önlemleri alındı.",
+              "X",
+              ""
+            ],
+            [
+              "Deney için ön hazırlık çalışması yapıldı.",
+              "X",
+              ""
+            ],
+            [
+              "Kontrol grubu ve bağımlı-bağımsız değişkenleri içeren deney grupları oluşturuldu.",
+              "X",
+              ""
+            ],
+            [
+              "Deney düzeneği oluşturuldu.",
+              "X",
+              ""
+            ],
+            [
+              "Deney tasarlandığı gibi gerçekleştirildi.",
+              "X",
+              ""
+            ],
+            [
+              "Deney sırasında elde edilen tüm veriler kaydedildi.",
+              "X",
+              ""
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Işık olmadığı için oksin hormonu eşit dağılmış ve yönelim gerçekleşmemiştir."
+            },
+            {
+              "label": "b)",
+              "answer": "Karanlıkta bitkiler ışığa ulaşmak için daha hızlı ve boyuna uzama (etiolasyon) gösterir."
+            },
+            {
+              "label": "c)",
+              "answer": "Pozitif fototropizm (ışığa yönelim)."
+            },
+            {
+              "label": "ç)",
+              "answer": "Bitkiler yukarı doğru (dikey) büyür."
+            },
+            {
+              "label": "d)",
+              "answer": "Bağımsız değişken: Işığın yönü; Bağımlı değişken: Bitkinin büyüme yönü (yönelim)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Şekil 1",
+              "answer": "Büyüme: +, Yönelim: Yok"
+            },
+            {
+              "label": "Şekil 2",
+              "answer": "Büyüme: +, Yönelim: sola"
+            },
+            {
+              "label": "Şekil 3",
+              "answer": "Büyüme: +, Yönelim: sola"
+            },
+            {
+              "label": "Şekil 4",
+              "answer": "Büyüme: -, Yönelim: Yok"
+            },
+            {
+              "label": "Şekil 5",
+              "answer": "Büyüme: +, Yönelim: sola"
+            },
+            {
+              "label": "Şekil 6",
+              "answer": "Büyüme: +, Yönelim: sola"
+            },
+            {
+              "label": "Şekil 7",
+              "answer": "Büyüme: +, Yönelim: sola"
+            },
+            {
+              "label": "Şekil 8",
+              "answer": "Büyüme: +, Yönelim: sola"
+            },
+            {
+              "label": "Şekil 9",
+              "answer": "Büyüme: +, Yönelim: Yok"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "Tanılayıcı Dallanmış Ağaç",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a) - f)",
+              "answer": "1. Çıkış"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Duyu organlarında çevreden gelen uyarılar (ışık, ses vb.) reseptörler aracılığıyla alınır ve elektriksel sinyallere (impulslara) dönüştürülür. Fotoğraf makinesinde ışık sensör tarafından görüntüye, mikrofonda ise ses dalgaları diyafram yardımıyla elektrik sinyaline dönüştürülür. Her ikisi de dış dünyadaki fiziksel enerjiyi veri işlenebilir formata çevirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "5. Etkinlik - Nöron Yapıları",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "No.",
+            "Yapının Adı",
+            "Yapının Görevi"
+          ],
+          "table_rows": [
+            [
+              "1.",
+              "Dendrit",
+              "Çevreden veya diğer nöronlardan gelen uyarıları alarak hücre gövdesine iletir."
+            ],
+            [
+              "2.",
+              "Hücre Gövdesi",
+              "Organellerin bulunduğu, çekirdeğin yer aldığı metabolik merkezdir."
+            ],
+            [
+              "3.",
+              "Schwann Hücresi",
+              "Çevresel sinir sisteminde miyelin kılıfı üreten hücredir."
+            ],
+            [
+              "4.",
+              "Miyelin Kılıf",
+              "Akson etrafını sararak uyarı iletimini hızlandırır ve yalıtım sağlar."
+            ],
+            [
+              "5.",
+              "Akson Ucu",
+              "Uyarıların diğer nöronlara veya tepki organına aktarıldığı kısımdır."
+            ],
+            [
+              "6.",
+              "Nissl Cisimcikleri",
+              "Hücre gövdesinde bulunan protein sentezinden sorumlu granüllü Endoplazmik Retikulum birikimleridir."
+            ],
+            [
+              "7.",
+              "Akson",
+              "İmpulsları hücre gövdesinden uzaklaştırarak diğer hücrelere ileten uzun uzantıdır."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Zar Potansiyeli Değişimi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Zar Potansiyeli Özelliği",
+            "Polarizasyon (Dinlenme)",
+            "Depolarizasyon",
+            "Repolarizasyon"
+          ],
+          "table_rows": [
+            [
+              "Zardaki Yük Değişimi",
+              "Dış kısım (+), İç kısım (-)",
+              "Dış kısım (-), İç kısım (+)",
+              "Dış kısım (+), İç kısım (-)"
+            ],
+            [
+              "Zar Potansiyeli Adı",
+              "Polarizasyon",
+              "Depolarizasyon",
+              "Repolarizasyon"
+            ],
+            [
+              "Zar Potansiyeli Tanımı",
+              "Nöronun uyarı almadığı dinlenme durumundaki potansiyel farkıdır.",
+              "Uyarı alan nöronda sodyum (Na+) kapılarının açılmasıyla içinin pozitifleşmesidir.",
+              "Potasyum (K+) kapılarının açılmasıyla zarın tekrar eski yük dağılımına dönmesidir."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Akson ucuna gelen impuls, sinaptik keseciklerin sinaptik boşluğa nörotransmitter madde salgılamasını sağlar. Bu kimyasal maddeler dendrit zarındaki reseptörlere bağlanarak bir sonraki nöronda elektriksel impulsu başlatır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik - Uyaranlar ve Reseptörler Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Uyaran Enerji Çeşitleri",
+            "Uyaranları Algılayan Reseptör Adı"
+          ],
+          "table_rows": [
+            [
+              "Fiziksel uyaranlar (ısı, ışık, dokunma, basınç, elektrik ve manyetizma)",
+              "Fotoreseptör, termoreseptör, mekanoreseptör, elektroreseptör"
+            ],
+            [
+              "Kimyasal uyaranlar (koku molekülü, tat molekülü)",
+              " Kemoreseptör"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Duyu reseptörleri, dış veya iç çevrelerden gelen fiziksel ve kimyasal uyaranları alarak bunları elektriksel enerjiye (impulsa) dönüştürür. Oluşan bu impulslar beyne iletilerek algılama sağlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "8. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Duyu Organı",
+            "Reseptör Çeşidi",
+            "Reseptörün Yapısı (Nöron/Duyu Epiteli)",
+            "Reseptörün İşlevi"
+          ],
+          "table_rows": [
+            [
+              "Göz",
+              "Fotoreseptör",
+              "Duyu Epiteli",
+              "Işığı algılar."
+            ],
+            [
+              "Kulak",
+              "Mekanoreseptör / Fotoreseptör",
+              "Nöron ve Duyu Epiteli",
+              "Ses dalgaları ve dengeyi algılar."
+            ],
+            [
+              "Burun",
+              "Kemoreseptör",
+              "Nöron",
+              "Koku moleküllerini algılar."
+            ],
+            [
+              "Dil",
+              "Kemoreseptör",
+              "Duyu Epiteli",
+              "Tat moleküllerini algılar."
+            ],
+            [
+              "Deri",
+              "Mekanoreseptör, Termoreseptör, Nosiseptör",
+              "Nöron (Serbest sinir uçları)",
+              "Dokunma, basınç, sıcaklık ve ağrıyı algılar."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Duyu Organı",
+            "Reseptörün Adı",
+            "Reseptörün Bulunduğu Bölüm"
+          ],
+          "table_rows": [
+            [
+              "Göz",
+              "Çubuk ve Koni Hücreleri",
+              "Retina (Ağ tabaka)"
+            ],
+            [
+              "Burun",
+              "Olfaktör Nöronlar",
+              "Koku Epiteli (Sarı bölge)"
+            ],
+            [
+              "Kulak",
+              "Corti (Korti) Organı",
+              "Salyangoz (Koklea)"
+            ],
+            [
+              "Dil",
+              "Tat Hücreleri",
+              "Dil üzerindeki tat tomurcukları"
+            ],
+            [
+              "Deri",
+              "Meissner, Pacini, Ruffini vb.",
+              "Epidermis ve Dermis tabakaları"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a, g, k (Aksiyon, Hücre gövdesi, Dendrit)"
+            },
+            {
+              "label": "2.",
+              "answer": "h, l (Burun, Dil)"
+            },
+            {
+              "label": "3.",
+              "answer": "c, d (Ses dalgaları, Basınç)"
+            },
+            {
+              "label": "4.",
+              "answer": "f, ç (Mekanoreseptör, Nosiseptör, Termoreseptör)"
+            },
+            {
+              "label": "5.",
+              "answer": "b, g (Duyu epiteli, Nöron)"
+            },
+            {
+              "label": "6.",
+              "answer": "e, m (Deri, Kulak)"
+            },
+            {
+              "label": "7.",
+              "answer": "i, j (Çubuk hücreleri, Koni hücreleri)"
+            },
+            {
+              "label": "8.",
+              "answer": "c, m, f (Ses dalgaları, Kulak, Mekanoreseptör)"
+            },
+            {
+              "label": "9.",
+              "answer": "d, c (Basınç, Ses dalgaları)"
+            },
+            {
+              "label": "10.",
+              "answer": "h, b, g (Burun, Duyu epiteli, Nöron)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "D"
+            },
+            {
+              "label": "b)",
+              "answer": "Y"
+            },
+            {
+              "label": "c)",
+              "answer": "D"
+            },
+            {
+              "label": "ç)",
+              "answer": "D"
+            },
+            {
+              "label": "d)",
+              "answer": "Y"
+            },
+            {
+              "label": "e)",
+              "answer": "D"
+            },
+            {
+              "label": "f)",
+              "answer": "Y"
+            },
+            {
+              "label": "g)",
+              "answer": "D"
+            },
+            {
+              "label": "ğ)",
+              "answer": "Y"
+            },
+            {
+              "label": "h)",
+              "answer": "Y"
+            },
+            {
+              "label": "ı)",
+              "answer": "Y"
+            },
+            {
+              "label": "i)",
+              "answer": "Y"
+            },
+            {
+              "label": "j)",
+              "answer": "D"
+            },
+            {
+              "label": "k)",
+              "answer": "D"
+            },
+            {
+              "label": "l)",
+              "answer": "Y"
+            },
+            {
+              "label": "m)",
+              "answer": "D"
+            },
+            {
+              "label": "n)",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Göz bebeği"
+            },
+            {
+              "label": "b",
+              "answer": "İris"
+            },
+            {
+              "label": "c",
+              "answer": "Göz merceği"
+            },
+            {
+              "label": "ç",
+              "answer": "Kornea (Saydam tabaka)"
+            },
+            {
+              "label": "d",
+              "answer": "Göz kasları"
+            },
+            {
+              "label": "e",
+              "answer": "Sert tabaka (Sklera)"
+            },
+            {
+              "label": "f",
+              "answer": "Damar tabaka (Koroid)"
+            },
+            {
+              "label": "g",
+              "answer": "Ağ tabaka (Retina)"
+            },
+            {
+              "label": "ğ",
+              "answer": "Sarı benek (Fovea)"
+            },
+            {
+              "label": "h",
+              "answer": "Kör nokta"
+            },
+            {
+              "label": "ı",
+              "answer": "Optik sinirler"
+            },
+            {
+              "label": "i",
+              "answer": "Kan damarları"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Dil kökü"
+            },
+            {
+              "label": "b",
+              "answer": "Tat tomurcuğu"
+            },
+            {
+              "label": "c",
+              "answer": "Duyu siniri"
+            },
+            {
+              "label": "ç",
+              "answer": "Destek hücresi"
+            },
+            {
+              "label": "d",
+              "answer": "Tat alıcı hücre (Kemoreseptör)"
+            },
+            {
+              "label": "e",
+              "answer": "Tat poru"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Östaki borusu"
+            },
+            {
+              "label": "b",
+              "answer": "Kulak zarı"
+            },
+            {
+              "label": "c",
+              "answer": "Kulak kemikçikleri (Çekiç, Örs, Üzengi)"
+            },
+            {
+              "label": "ç",
+              "answer": "Çekiç, Örs, Üzengi"
+            },
+            {
+              "label": "d",
+              "answer": "Salyangoz (Kohlea)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Burun boşluğu"
+            },
+            {
+              "label": "b",
+              "answer": "Koku molekülleri"
+            },
+            {
+              "label": "c",
+              "answer": "Koku soğancığı (Olfaktör ampul)"
+            },
+            {
+              "label": "ç",
+              "answer": "Koku reseptörleri"
+            },
+            {
+              "label": "d",
+              "answer": "Koku sinirleri"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Alt deri (Dermis)"
+            },
+            {
+              "label": "b",
+              "answer": "Üst deri (Epidermis)"
+            },
+            {
+              "label": "c",
+              "answer": "Kıl"
+            },
+            {
+              "label": "ç",
+              "answer": "Duyu reseptörleri"
+            },
+            {
+              "label": "d",
+              "answer": "Ter bezi"
+            },
+            {
+              "label": "e",
+              "answer": "Yağ tabakası (Hipodermis)"
+            },
+            {
+              "label": "f",
+              "answer": "Kan damarları"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Omurgalılar gelişmiş sinir sistemine, duyu organlarına ve beyne sahipken; süngerlerde sinir sistemi bulunmaz, sölenterlerde ağsı sinir sistemi vardır, diğer omurgasızlarda ise ganglionlar ve sinir şeritleri (örn. ip merdiven sinir sistemi) bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Meyve sineğinin beyninde yaklaşık 139 000 nöron bulunduğu, sinaps oluşturan nöronların çoğunun öğrenme merkezinde yer aldığı ve çok sayıda nöron sayesinde karmaşık işlerin başarılbildiği tespit edilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Nöronlar arası bağlantıların (sinapsların) fazla olması, bilginin yorumlanmasını ve depo edilmesini sağlayarak karmaşık davranışların yapılmasında etkilidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Sistem karmaşıklaştıkça öğrenme kapasitesi artar. Basit canlılarda öğrenme sınırlıyken, gelişmiş canlılarda deneyim yoluyla yeni davranışlar geliştirme ve problem çözme yeteneği bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "Sinir Sistemi Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlı Grubu",
+            "Sinir Sisteminin Organizasyon Düzeyi",
+            "Özelleşmiş Yapılar (beyin, duyu organları vb.)",
+            "Uyaranlara Verilen Örnek Tepkiler",
+            "Benzerlik/Farklılık Çıkarımı"
+          ],
+          "table_rows": [
+            [
+              "Süngerler",
+              "Sinir sistemi yoktur.",
+              "Yoktur.",
+              "Çevresel uyarılara genel hücresel tepki.",
+              "Sinir hücresi yoktur."
+            ],
+            [
+              "Sölenterler",
+              "Sinir ağı (Ağsı sinir sistemi)",
+              "Yoktur.",
+              "Uyarıya tüm vücutla yavaş tepki.",
+              "Ağsı yapı görülür."
+            ],
+            [
+              "Yassı solucanlar",
+              "İp merdiven sinir sistemi",
+              "Gangliyon (beyin görevi yapan)",
+              "Yönelimli hareketler.",
+              "Gangliyon oluşumu başlamıştır."
+            ],
+            [
+              "Yuvarlak solucanlar",
+              "İp merdiven sinir sistemi",
+              "Gangliyon, basit duyu yapıları",
+              "Uyarana kaçma veya yönelme",
+              "Gangliyonlar belirgindir."
+            ],
+            [
+              "Eklem bacaklılar",
+              "İp merdiven sinir sistemi (gelişmiş)",
+              "Gelişmiş beyin, duyu organları, göz",
+              "Hızlı ve koordine kaçma/avlanma",
+              "Segmentli gangliyon yapısı vardır."
+            ],
+            [
+              "Balıklar",
+              "Merkezi ve çevresel sinir sistemi",
+              "Beyin, omurilik, duyu organları",
+              "Hızlı kaçma, av yakalama",
+              "Omurgalı sinir sistemi tipiktir."
+            ],
+            [
+              "Sürüngenler",
+              "Merkezi ve çevresel sinir sistemi",
+              "Beyin, omurilik, gelişmiş duyu organları",
+              "Avlanma, çevreye uyum",
+              "Yarım küreler gelişmiştir."
+            ],
+            [
+              "Kuşlar",
+              "Merkezi ve çevresel sinir sistemi",
+              "Gelişmiş beyincik, optik loplar",
+              "Uçuş koordinasyonu, göç",
+              "Beyincik ve optik loplar büyüktür."
+            ],
+            [
+              "Memeliler",
+              "Merkezi ve çevresel sinir sistemi",
+              "Kıvrımlı beyin yarım küreleri, gelişmiş beyin",
+              "Öğrenme, hafıza, karmaşık davranışlar",
+              "En gelişmiş sinir sistemidir."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Basit canlılarda sinir ağı veya dağınık gangliyonlar bulunurken, gelişmiş canlılarda merkezi (beyin-omurilik) ve çevresel sinir sistemi ile özelleşmiş duyu organları yer alır."
+            },
+            {
+              "label": "6.",
+              "answer": "Süngerler ve sölenterler (cnidliler)."
+            },
+            {
+              "label": "7.",
+              "answer": "Solucanlar, eklem bacaklılar ve omurgalılar."
+            },
+            {
+              "label": "8.",
+              "answer": "Kuşlar ve memeliler gibi omurgalı canlı gruplarında."
+            },
+            {
+              "label": "9.",
+              "answer": "Tepkiler daha hızlı, yönlendirilmiş, amaca yönelik ve karmaşık hâle gelir."
+            },
+            {
+              "label": "10.",
+              "answer": "Yapısal farklılıklar, canlıların yaşadıkları ortama daha hızlı uyum sağlamasını, av bulmasını ve tehlikelerden kaçmasını kolaylaştırır."
+            },
+            {
+              "label": "11.",
+              "answer": "Sinir sisteminin yapısal karmaşıklığı arttıkça, çevresel uyarılara verilen tepkilerin hızı, çeşitliliği ve doğruluğu da artar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - Bulmaca",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yukarıdan Aşağıya 1.",
+              "answer": "Toprak solucanı"
+            },
+            {
+              "label": "Yukarıdan Aşağıya 2.",
+              "answer": "Gangliyon"
+            },
+            {
+              "label": "Yukarıdan Aşağıya 3.",
+              "answer": "Sölenter"
+            },
+            {
+              "label": "Yukarıdan Aşağıya 4.",
+              "answer": "Omurgalı"
+            },
+            {
+              "label": "Yukarıdan Aşağıya 5.",
+              "answer": "Yassı solucan"
+            },
+            {
+              "label": "Soldan Sağa 6.",
+              "answer": "Memeliler"
+            },
+            {
+              "label": "Soldan Sağa 7.",
+              "answer": "Sinir ağı"
+            },
+            {
+              "label": "Soldan Sağa 8.",
+              "answer": "Beyin"
+            },
+            {
+              "label": "Soldan Sağa 9.",
+              "answer": "Kuşlar"
+            },
+            {
+              "label": "Soldan Sağa 10.",
+              "answer": "İp merdiven"
+            },
+            {
+              "label": "Soldan Sağa 11.",
+              "answer": "Balık"
+            },
+            {
+              "label": "Şifre",
+              "answer": "SÜNGER"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Reseptör, duyu nöronu, ara nöron, motor nöron ve tepki organı (efektör)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsan vücudundaki reseptörler aracılığıyla dış ortamdan alınan uyarıların genel ağa (merkezi sinir sistemine) aktarılmasını sağlayan araçlara benzetilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Sosyal medyada paylaşılan bilgi elektrik sinyalleri veya veri akışıyla iletilirken, sinir sisteminde nöronlar arasında elektrokimyasal impulslarla (aksiyon potansiyeli ve nörotransmitterler ile) aktarılır."
+            },
+            {
+              "label": "3.",
+              "answer": "Merkezi sinir sisteminde (beyin ve omurilik) verilerin işlenmesi, yeni öğrenilen bilgilerin ilgili merkezlerde düzenlenerek depolanmasıyla gerçekleşir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "Uygulama Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "İnsan sinir sistemi."
+            },
+            {
+              "label": "4.",
+              "answer": "Merkezi sinir sistemi (beyin ve omurilik) ile çevresel sinir sistemi (duyu, ara ve motor nöronlar)."
+            },
+            {
+              "label": "5.",
+              "answer": "Hepsi uyarı iletimini sağlayan nöronlardan oluşur ancak konumları, bağlantı kurdukları yapılar ve görevleri (duyu, değerlendirme, motor yanıt) farklıdır."
+            },
+            {
+              "label": "6.",
+              "answer": "Nöronlar ve sinir sistemi yapıları birbiriyle iletişim halinde çalışarak uyarıyı alır, değerlendirir ve koordine bir yanıt oluşturur."
+            },
+            {
+              "label": "7.",
+              "answer": "Duyu nöronu uyarıyı alıp ara nörona iletir, ara nöron değerlendirip motor nörona aktarır, motor nöron ise yanıtı efektöre götürür."
+            },
+            {
+              "label": "8. a)",
+              "answer": "Duyu nöronu"
+            },
+            {
+              "label": "8. b)",
+              "answer": "Ara nöron"
+            },
+            {
+              "label": "8. c)",
+              "answer": "Merkezi sinir sisteminde (beyin ve omurilik)"
+            },
+            {
+              "label": "8. ç)",
+              "answer": "Motor nöron"
+            },
+            {
+              "label": "8. d)",
+              "answer": "Kas ve bezler (Efektör organlar)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "h"
+            },
+            {
+              "label": "2.",
+              "answer": "d"
+            },
+            {
+              "label": "3.",
+              "answer": "g"
+            },
+            {
+              "label": "4.",
+              "answer": "ı"
+            },
+            {
+              "label": "5.",
+              "answer": "b"
+            },
+            {
+              "label": "6.",
+              "answer": "ç"
+            },
+            {
+              "label": "7.",
+              "answer": "ğ"
+            },
+            {
+              "label": "8.",
+              "answer": "i"
+            },
+            {
+              "label": "9.",
+              "answer": "c"
+            },
+            {
+              "label": "10.",
+              "answer": "f"
+            },
+            {
+              "label": "11.",
+              "answer": "e"
+            },
+            {
+              "label": "12.",
+              "answer": "a"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Işık kaynağı / Uyarıcı"
+            },
+            {
+              "label": "2",
+              "answer": "Göz / Reseptör"
+            },
+            {
+              "label": "3",
+              "answer": "Duyu nöronu"
+            },
+            {
+              "label": "4",
+              "answer": "Ara nöron"
+            },
+            {
+              "label": "5",
+              "answer": "Omurilik"
+            },
+            {
+              "label": "6",
+              "answer": "Motor nöron"
+            },
+            {
+              "label": "7",
+              "answer": "Göz kası / Efektör organ"
+            },
+            {
+              "label": "Soru 1",
+              "answer": "Uyarıcılara karşı vücudun istemsiz ve hızlı olarak verdiği ani yanıtlardır."
+            },
+            {
+              "label": "Soru 2",
+              "answer": "Reseptör, duyu nöronu, ara nöron, omurilik, motor nöron ve efektör (tepki) organ görev alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Vücudu tehlikeli durumlardan korur ve homeostazinin korunmasına yardımcı olur."
+            },
+            {
+              "label": "2.",
+              "answer": "Göz bebeği refleksi, öksürme, hapşırma, emme, yutma gibi refleksler görülür."
+            },
+            {
+              "label": "3.",
+              "answer": "Dans etmek, örgü örmek, enstrüman çalmak, araba kullanmak."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Reseptör"
+            },
+            {
+              "label": "2.",
+              "answer": "Duyu nöronu"
+            },
+            {
+              "label": "3.",
+              "answer": "Omurilik / Ara nöron"
+            },
+            {
+              "label": "4.",
+              "answer": "Beyin"
+            },
+            {
+              "label": "5.",
+              "answer": "Motor nöron"
+            },
+            {
+              "label": "6.",
+              "answer": "Efektör organ (Kas)"
+            },
+            {
+              "label": "7.",
+              "answer": "Tepki (Çekme)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "Görsellerdeki yapıların birbiri ile ilişkisini açıklayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Kemik, kas ve eklemler bir arada uyumlu ve eşgüdümlü çalışarak vücudun hareket etmesini sağlar. İskelet sisteme destek olur, kaslar kasılıp gevşeyerek kemikleri hareket ettirir, eklemler ise kemikler arasındaki bağlantıyı kurarak hareket kolaylığı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yürümek, koşmak, konuşmak ve yazı yazmak günlük hayattaki hareket içeren aktivitelerdir."
+            },
+            {
+              "label": "2.",
+              "answer": "İskelet, kas ve eklemlerin eş güdümlü çalışması, vücudun dengeli, düzgün ve en az enerjiyle hareket edebilmesini sağlar; birinin eksikliğinde veya uyumsuzluğunda hareket gerçekleşemez."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 90,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kıkırdak doku: Kulak kepçesi/burun ucu. Oynaz eklem: Diz/dirsek. Düz kas: Mide/bağırsak. Oynamaz eklem: Kafatası kemikleri. Yarı oynar eklem: Omurga. Çizgili kas: İskelet kasları."
+            },
+            {
+              "label": "2.",
+              "answer": "İstemsiz ve yavaş çalıştıkları için kol ve bacaklarımızı hızlı ve isteğimize bağlı hareket ettiremezdik."
+            },
+            {
+              "label": "3.",
+              "answer": "İstencimiz dışında çalışamayacağı için kalp sürekli kontrol altında tutulamazdı; yorulur ve hayati tehlike oluşurdu."
+            },
+            {
+              "label": "4.",
+              "answer": "Kemikler kaldıraç kolu, eklemler destek noktası, kaslar ise kuvvet kaynağı olarak görev yapar."
+            },
+            {
+              "label": "5.",
+              "answer": "Beyin komutuyla kaslar kasılır, eklemler destek sağlar ve kemikler hareket ederek cisim kaldırılır."
+            },
+            {
+              "label": "6.",
+              "answer": "Bilgi akışı kesilirse uyarı iletilemez, kaslar emir alamaz ve hareket gerçekleşemez (felç durumu oluşur)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "98": {
+      "page": 98,
+      "pdf_page": 98,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İskelet kasları hareketi sağlar, kemikler bu hareket için kaldıraç görevi görür, eklemler ise hareketin kolaylaşmasını ve esnekliği destekler; kıkırdak doku ise sürtünmeyi önleyerek kemiklerin zarar görmesini engeller."
+            },
+            {
+              "label": "2.",
+              "answer": "Eş güdümlü çalışma, vücudun dengeli, düzenli ve güvenli hareket etmesini sağlar. Kaslar kasılıp gevşerken kemik ve eklemlere destek olarak vücudun zarar görmesini önler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Özellikler",
+            "1. Doku",
+            "2. Doku"
+          ],
+          "table_rows": [
+            [
+              "Doku tipi",
+              "Süngerimsi kemik doku",
+              "Sıkı (sert) kemik doku"
+            ],
+            [
+              "Hücre tipi",
+              "Osteosit",
+              "Osteosit"
+            ],
+            [
+              "Ara madde",
+              "Organik ve inorganik maddeler",
+              "Organik ve inorganik maddeler"
+            ],
+            [
+              "Kapsül bulunma durumu",
+              "Yok",
+              "Yok"
+            ],
+            [
+              "Lakün bulunma durumu",
+              "Var",
+              "Var"
+            ],
+            [
+              "Kan damarı ve sinir bulunma durumu",
+              "Yok (kırmızı kemik iliği bulunur)",
+              "Var"
+            ],
+            [
+              "Havers kanalı bulunma durumu",
+              "Yok",
+              "Var"
+            ],
+            [
+              "Volkmann kanalı bulunma durumu",
+              "Yok",
+              "Var"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "99": {
+      "page": 99,
+      "pdf_page": 99,
+      "activities": [
+        {
+          "title": "4. Soru Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Özellikler",
+            "1. Doku",
+            "2. Doku",
+            "3. Doku"
+          ],
+          "table_rows": [
+            [
+              "Doku tipi",
+              "Düz kas",
+              "Kalp kası",
+              "Çizgili kas"
+            ],
+            [
+              "Hücre çekirdeği sayısı",
+              "Tek ve merkezde",
+              "Bir veya iki ve merkezde",
+              "Çok ve kenarda"
+            ],
+            [
+              "Ara madde",
+              "Az",
+              "Az",
+              "Az"
+            ],
+            [
+              "Hücre şekli",
+              "Mekik şeklinde",
+              "Dallanmış silindirik",
+              "Silindirik uzantılı"
+            ],
+            [
+              "Bantlaşma durumu",
+              "Yok",
+              "Var",
+              "Var"
+            ],
+            [
+              "İstemli çalışma",
+              "Yok",
+              "Yok",
+              "Var"
+            ],
+            [
+              "İstemsiz çalışma",
+              "Var",
+              "Var",
+              "Yok"
+            ],
+            [
+              "Bulunduğu yer",
+              "İç organların yapısı",
+              "Kalp",
+              "İskelet kasları"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "5.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Robotun iskeleti için sağlam ve hafif metal/alaşımlar (kemik görevi), eklemler için esnek mafsallar, kaslar için motor veya Pnömatik pistonlar (kas görevi), sürtünmeyi azaltmak için ise özel yağlayıcı sıvılar seçilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "100": {
+      "page": 100,
+      "pdf_page": 100,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görseller",
+              "answer": "Yürüyüş yapan, yazı yazan, koşan ve yüzen kişilerin gösterildiği tüm görsellerde iskelet kasları aktif olarak çalışmaktadır (tüm kutucuklar işaretlenir)."
+            },
+            {
+              "label": "Soru",
+              "answer": "Hareketin oluşması sırasında antagonist ve sinergist kaslar birbirine zıt veya eş güdümlü olarak kasılıp gevşer, kemik ve eklemleri hareket ettirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "101": {
+      "page": 101,
+      "pdf_page": 101,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çizgili kasların uyarılması merkezi sinir sisteminden gelen motor nöronlar (sinirsel uyarı) aracılığıyla gerçekleşir."
+            },
+            {
+              "label": "2.",
+              "answer": "Egzersiz sırasında kas tellerinde oluşan mikro yırtıklar onarılırken kaslar daha kalın protein iplikçikleri üretir, bu da kasın hacim kazanarak büyümesini (hipertrofi) sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Çizgili kas hücreleri bölünme yeteneğine sahip değildir ve yetişkinlikte sayıları artmaz; ayrıca düz kaslardan farklı olarak bantlı yapıya ve istemli çalışmaya sahiptirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "102": {
+      "page": 102,
+      "pdf_page": 102,
+      "activities": [
+        {
+          "title": "Model Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler",
+            "Grubun Modeli",
+            "Bilimsel Model"
+          ],
+          "table_rows": [
+            [
+              "Benzerlikler",
+              "Öğrenci modeli çıktısına göre doldurulur.",
+              "Aktin ve miyozin ipliklerinin kayması esasına dayanır."
+            ],
+            [
+              "Farklılıklar",
+              "Öğrenci modeli çıktısına göre doldurulur.",
+              "Gerçek sarkomer yapısına ve Huxley kayan iplikler modeline tam uygundur."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler",
+            "1. Durum",
+            "2. Durum"
+          ],
+          "table_rows": [
+            [
+              "Kasın durumu",
+              "Gevşemiş",
+              "Kasılmış"
+            ],
+            [
+              "Sarkomerin boyu",
+              "Uzun",
+              "Kısa"
+            ],
+            [
+              "Kas kütlesi",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "Kas hacmi",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "I bandı",
+              "Geniş",
+              "Daralmış"
+            ],
+            [
+              "H bandı",
+              "Görünür (Geniş)",
+              "Daralmış/Kaybolmuş"
+            ],
+            [
+              "Z çizgileri",
+              "Birbirinden uzak",
+              "Birbirine yakın"
+            ],
+            [
+              "A bandı",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "Aktin boyu",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "Miyozin boyu",
+              "Değişmez",
+              "Değişmez"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kişisel hijyene dikkat ederek, dengeli beslenerek ve aşı olarak korunulur."
+            },
+            {
+              "label": "2.",
+              "answer": "Vücuda giren yabancı maddeleri (antijenleri) ve patojenleri tanıyarak etkisiz hâle getirir."
+            },
+            {
+              "label": "3.",
+              "answer": "Hücre zarında bulunan reseptörler (glikoproteinler) aracılığıyla tanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "107": {
+      "page": 107,
+      "pdf_page": 107,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Canlının vücut içine giren patojenleri ve yabancı maddeleri ayırt ederek bunlara karşı direnç oluşturması, sağlığı koruyan hayati savunma mekanizmasıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Yetersiz uyku, dengesiz beslenme, kronik stres ve bağımlılık yapıcı maddeler."
+            },
+            {
+              "label": "3.",
+              "answer": "Vücut direnci artar, hastalıklara yakalanma riski azalır ve enfeksiyonlarla mücadele kolaylaşır."
+            },
+            {
+              "label": "4.",
+              "answer": "Dengeli beslenilmeli, yeterli ve kaliteli uyuyulmalı, düzenli egzersiz yapılmalı, stresten kaçınılmalı ve hijyen kurallarına uyulmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "pdf_page": 108,
+      "activities": [
+        {
+          "title": "10. Etkinlik - Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. a)",
+              "answer": "Bağışıklık sisteminin gücü, mikroorganizmalarla karşılaşma sıklığı, genetik faktörler, beslenme, uyku ve genel sağlık durumu kişiden kişiye farklılık gösterdiği için bazı insanlar hasta olurken bazıları hasta olmaz."
+            },
+            {
+              "label": "1. b)",
+              "answer": "Önce doğal bağışıklık (fagositik hücreler, engeller) devreye girer; patojenle baş edilemezse özgül bağışıklık (B ve T lenfositleri, antikorlar) devreye girerek savunma yapar."
+            },
+            {
+              "label": "1. c)",
+              "answer": "Hastalık etkenlerini vücut tanısın ve hafıza hücreleri oluşturarak ileride hastalanmayı önlesin diye aşı olunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "109": {
+      "page": 109,
+      "pdf_page": 109,
+      "activities": [
+        {
+          "title": "Bağışıklık Aşamaları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Aşamalar",
+            "I. Örnek Durum",
+            "II. Örnek Durum"
+          ],
+          "table_rows": [
+            [
+              "Tanıma",
+              "Savunma hücrelerinin antijeni tanıması",
+              "B lenfositlerinin antijeni tanıması"
+            ],
+            [
+              "Aktivasyon",
+              "Fagositoz yapan hücrelerin aktifleşmesi",
+              "Aktif B hücrelerinin antikor üretmesi"
+            ],
+            [
+              "Tepki",
+              "Bakterilerin fagositozla yok edilmesi",
+              "Antikorların virüsü etkisiz hâle getirmesi"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Doğal ve Kazanılmış Bağışıklık Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Özellikler",
+            "I. Örnek Durum",
+            "II. Örnek Durum"
+          ],
+          "table_rows": [
+            [
+              "Bağışıklık oluşma durumu (Doğuştan/Sonradan)",
+              "Doğuştan",
+              "Sonradan"
+            ],
+            [
+              "Bağışıklık çeşidi (Doğal/Kazanılmış)",
+              "Doğal",
+              "Kazanılmış"
+            ],
+            [
+              "Özgüllük (Var/Yok)",
+              "Yok",
+              "Var"
+            ],
+            [
+              "Tepki hızı (Yavaş/Hızlı)",
+              "Hızlı",
+              "Yavaş (İkincisinde hızlı)"
+            ],
+            [
+              "Bağışıklık hücreleri",
+              "Fagositik hücreler",
+              "B ve T lenfositleri"
+            ],
+            [
+              "Bağışıklık hafızası (Var/Yok)",
+              "Yok",
+              "Var"
+            ],
+            [
+              "Aktif bağışıklık (Var/Yok)",
+              "Yok",
+              "Var"
+            ],
+            [
+              "Pasif bağışıklık (Var/Yok)",
+              "Yok",
+              "Yok"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Bağışıklık Adlandırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bağışıklık Tanımı",
+            "Bağışıklık Adı"
+          ],
+          "table_rows": [
+            [
+              "Canlının doğuştan sahip olduğu savunma sistemidir.",
+              "Doğal Bağışıklık"
+            ],
+            [
+              "Canlının yaşamı boyunca belirli mikroplarla karşılaşması sonucu gelişen savunma sistemidir.",
+              "Kazanılmış Bağışıklık"
+            ],
+            [
+              "Vücudun B ve T lenfositleri ile savunma yapmasıdır.",
+              "Aktif Bağışıklık"
+            ],
+            [
+              "Vücuda hazır antikor verilerek oluşturulan bağışıklıktır.",
+              "Pasif Bağışıklık"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "115": {
+      "page": 115,
+      "pdf_page": 115,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "f"
+            },
+            {
+              "label": "2.",
+              "answer": "e"
+            },
+            {
+              "label": "3.",
+              "answer": "g"
+            },
+            {
+              "label": "4.",
+              "answer": "h"
+            },
+            {
+              "label": "5.",
+              "answer": "ı"
+            },
+            {
+              "label": "6.",
+              "answer": "c"
+            },
+            {
+              "label": "7.",
+              "answer": "ğ"
+            },
+            {
+              "label": "8.",
+              "answer": "j"
+            },
+            {
+              "label": "9.",
+              "answer": "a"
+            },
+            {
+              "label": "10.",
+              "answer": "b"
+            },
+            {
+              "label": "11.",
+              "answer": "o"
+            },
+            {
+              "label": "12.",
+              "answer": "m"
+            },
+            {
+              "label": "13.",
+              "answer": "n"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "116": {
+      "page": 116,
+      "pdf_page": 116,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Bahar aylarında havada polen miktarının artması ve polenlerin alerjen olarak bağışıklık sistemini tetiklemesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "117": {
+      "page": 117,
+      "pdf_page": 117,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Polen, toz, bazı besinler ve kimyasallar."
+            },
+            {
+              "label": "2.",
+              "answer": "Bağışıklık sisteminin normalde zararsız olan maddelere karşı tıpkı hatalı çalışan bir alarm gibi gereksiz ve aşırı bir savunma tepkisi başlatmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bağışıklık sistemi zararsız maddeleri tehdit olarak algılar ve mast hücrelerinden histamin salgılanmasına neden olarak alerjik tepkileri başlatır."
+            },
+            {
+              "label": "2.",
+              "answer": "Örnek: Alerjilerin kalıtsal olup olmadığı ve tamamen tedavi edilip edilemeyeceği."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "118": {
+      "page": 118,
+      "pdf_page": 118,
+      "activities": [
+        {
+          "title": "5N1K Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Soru",
+            "Cevap"
+          ],
+          "table_rows": [
+            [
+              "Ne?",
+              "Alerjik tepki (Hapşırma, kaşıntı, nefes darlığı)"
+            ],
+            [
+              "Nerede?",
+              "Vücudun çeşitli dokularında (deri, solunum yolları vb.)"
+            ],
+            [
+              "Ne Zaman?",
+              "Alerjenle karşılaşıldığında"
+            ],
+            [
+              "Nasıl?",
+              "Histamin salgılanması ve damarların genişlemesiyle"
+            ],
+            [
+              "Neden?",
+              "Bağışıklık sisteminin zararsız maddelere aşırı tepki vermesiyle"
+            ],
+            [
+              "Kim?",
+              "Alerjik bünyeye sahip bireylerde"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "120": {
+      "page": 120,
+      "pdf_page": 120,
+      "activities": [
+        {
+          "title": "1. Aşağıdaki alerji ile ilgili kavram haritasında numaralandırılmış kutucukları uygun ifadelerle doldurunuz.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Çevresel faktörler"
+            },
+            {
+              "label": "2",
+              "answer": "Beslenme şekli"
+            },
+            {
+              "label": "3",
+              "answer": "Kimyasallar"
+            },
+            {
+              "label": "4",
+              "answer": "İlaç"
+            },
+            {
+              "label": "5",
+              "answer": "Polen"
+            },
+            {
+              "label": "6",
+              "answer": "Arı zehri"
+            },
+            {
+              "label": "7",
+              "answer": "Penisilin"
+            },
+            {
+              "label": "8",
+              "answer": "Küf, toz"
+            },
+            {
+              "label": "9",
+              "answer": "Tüy"
+            },
+            {
+              "label": "10",
+              "answer": "Ciltte kızarma"
+            },
+            {
+              "label": "11",
+              "answer": "Kaşıntı, ağrı"
+            },
+            {
+              "label": "12",
+              "answer": "Şişme"
+            },
+            {
+              "label": "13",
+              "answer": "Göz yaşarması"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "121": {
+      "page": 121,
+      "pdf_page": 121,
+      "activities": [
+        {
+          "title": "2.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "1) Alerjenlerin vücuda girmesi, 2) B lenfositlerinin plazma hücrelerine dönüşmesi, 3) Antikor üretimi, 4) Antikorların mast hücrelerine bağlanması, 5) Alerjenin ikinci kez girip antikorlara bağlanması, 6) Mast hücrelerinden histamin salgılanması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Anafilaktik şokta ani damar genişlemesiyle kan basıncı düşer, solunum yolları daralır; bu durum organlara oksijen gitmesini engeller ve kısa sürede hayati risk oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Gırtlak ödemi, tansiyon düşüklüğü, kalp krizi ve ölüm gerçekleşebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "122": {
+      "page": 122,
+      "pdf_page": 122,
+      "activities": [
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sıcak yüzeyden elin çekilmesi: Uyaran (sıcaklık) -> Uyaranı alma (derideki termoreseptörler) -> Uyaranı işleme (merkezi sinir sistemi/omurilik) -> Efektör organda tepki oluşumu (kol kaslarının kasılmasıyla elin çekilmesi)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Tablo Etkinliği",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Örnek Canlı ve Verdiği Tepki",
+            "Uyaran",
+            "Algılayan Reseptör/Duyu Organı",
+            "Tepki",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "Venüs sinekkapanının kapanması",
+              "Dokunma (böcek teması)",
+              "Hassas kıl reseptörleri",
+              "Yaprakların hızla kapanması",
+              "Beslenme ve avı yakalama"
+            ],
+            [
+              "Küstüm otunun yaprağının kapanması",
+              "Dokunma / Mekanik uyaran",
+              "Yapraktaki mekanoreseptörler",
+              "Yaprakların kapanması",
+              "Kendini koruma"
+            ],
+            [
+              "Sıcak yüzeyden elin çekilmesi",
+              "Isı / Sıcaklık",
+              "Termoreseptörler (Deri)",
+              "Elin çekilmesi",
+              "Zarardan korunma"
+            ],
+            [
+              "Öglenanın ışığa yönelmesi",
+              "Işık",
+              "Göz lekesi (fotoreseptör)",
+              "Işığa doğru hareket",
+              "Fotosentez yapabilme"
+            ],
+            [
+              "Köpekte kokuya karşı tükürük salgısının artması",
+              "Koku (kimyasal)",
+              "Koku reseptörleri (burun)",
+              "Tükürük salgısının artması",
+              "Sindirime hazırlık"
+            ],
+            [
+              "Yılan balığında elektrik akımı oluşması",
+              "Tehlike / Çevresel uyaran",
+              "Elektroreseptörler",
+              "Elektrik akımı üretme",
+              "Savunma ve avlanma"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "123": {
+      "page": 123,
+      "pdf_page": 123,
+      "activities": [
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Fiziksel uyaranlar (ışık, ısı, mekanik): Venüs sinekkapanının dokunmayla kapanması veya bitkinin ışığa yönelmesi. Kimyasal uyaranlar: Köpekte koku salgısının artması veya bitkilerde hormonların etkili olması."
+            },
+            {
+              "label": "4.",
+              "answer": "Tüm canlılar iç ve dış çevrelerinden gelen uyaranlara karşı yaşamsal faaliyetlerini sürdürmek ve uyum sağlamak amacıyla uygun tepkiler üretir. Örn: Öglenanın ışığa yönelerek fotosentez yapması."
+            },
+            {
+              "label": "5.",
+              "answer": "Hormonlar bitkilerde büyüme, gelişme, uyum süreçlerini düzenler, meyve olgunlaşmasını sağlar veya tohum çimlenmesini geciktirerek/hızlandırarak bitki fizyolojisini kontrol eder."
+            },
+            {
+              "label": "6.",
+              "answer": "Etilen gazı meyve olgunlaşmasını hızlandırırken, absisik asit tohum çimlenmesini ve bitki gelişimini yavaşlatarak stres koşullarına karşı koruma sağlar; her iki hormon da bitkinin yaşam döngüsündeki kritik süreçleri yönetir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Bitki hormonlarının dengeli çalışmaması büyümenin durmasına, meyve oluşumunun aksamasına, erken yaprak dökülmesine veya çimlenme sorunlarına yol açarak bitki yaşamını tehlikeye atabilir."
+            },
+            {
+              "label": "8.",
+              "answer": "Absisik asit kuraklık gibi stres koşullarında tohum çimlenmesini durdurur ve bitkinin su kaybını önleyerek zorlu çevre koşullarında hayatta kalmasını sağlar."
+            },
+            {
+              "label": "9.",
+              "answer": "Tarımda doğal oksin yerine sentetik oksin kullanımı; fidelerin kök gelişimini güçlendirmek, çekirdeksiz meyve üretmek, yaprak dökümünü geciktirmek ve yabancı otları yok etmek için tercih edilir."
+            },
+            {
+              "label": "10.",
+              "answer": "Oksin fazla kullanılırsa bitki gelişimi olumsuz etkilenir, yapraklar dökülebilir veya yabancı ot ilacı etkisiyle yararlı bitkiler zarar görebilir; eksik kullanılırsa kök tutunması ve meyve tutumu yetersiz kalır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "125": {
+      "page": 125,
+      "pdf_page": 125,
+      "activities": [
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Avantajları: Kök gelişimini hızlandırır, çekirdeksiz meyve üretimini sağlar, yabancı otları kontrol eder. Dezavantajları: Fazla kullanımda bitkiye zarar verebilir ve ekolojik dengeyi bozabilir."
+            },
+            {
+              "label": "12.",
+              "answer": "Etilen meyvelerin eş zamanlı olgunlaşmasını sağlayarak ticari avantaj getirir; ancak kontrolsüz veya fazla kullanımı meyvelerin çabuk yumuşamasına ve raf ömrünün kısalmasına yol açar."
+            },
+            {
+              "label": "13.",
+              "answer": "Stres koşullarında artan etilen, bitkinin büyümesini yavaşlatarak enerji tasarrufu sağlamasına ve olumsuz koşullara (kuraklık, yaralanma) karşı direnç geliştirmesine yardımcı olur."
+            },
+            {
+              "label": "14.",
+              "answer": "Etilen salınımını engelleyen depolama sistemleri (soğuk hava, etilen tutucular) kullanılarak meyvelerin olgunlaşma süreci yavaşlatılabilir ve gıda israfı azaltılabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "126": {
+      "page": 126,
+      "pdf_page": 126,
+      "activities": [
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Çekirdeksiz üzüm üretiminde giberellin hormonunun doğal kullanım oranlarına dikkat edilir, bitkiye ve çevreye zarar vermeyen kontrollü sentetik düzenleyiciler tercih edilir."
+            },
+            {
+              "label": "16.",
+              "answer": "Hormonların ve sentetik düzenleyicilerin aşırı kullanımı toprak ve su kirliliğine yol açabilir, insan sağlığını tehdit edebilir. Bu nedenle tarımda etik kurallara ve sürdürülebilirlik ilkelerine uyulmalıdır."
+            },
+            {
+              "label": "17. a)",
+              "answer": "Uyaranın yönüne bağlı: Fototropizma, geotropizma vb. (yönelme hareketleri)."
+            },
+            {
+              "label": "17. b)",
+              "answer": "Uyarının yönünde oluşan hareketin niteliği: Tropizma (yönelim) ve nasti (sekime/duruma bağlı açılma-kapanma)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "127": {
+      "page": 127,
+      "pdf_page": 127,
+      "activities": [
+        {
+          "title": "18. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "A)",
+              "answer": "Uyarının yönüne bağlı olan (Fototropizma)"
+            },
+            {
+              "label": "B)",
+              "answer": "Uyarının yönüne bağlı olan (Hidrotropizma)"
+            },
+            {
+              "label": "C)",
+              "answer": "Uyarının yönüne bağlı olmayan (Sismonasti)"
+            },
+            {
+              "label": "Ç)",
+              "answer": "Uyarının yönüne bağlı olmayan (Haptonasti)"
+            },
+            {
+              "label": "D)",
+              "answer": "Uyarının yönüne bağlı olmayan (Termonasti)"
+            },
+            {
+              "label": "E)",
+              "answer": "Uyarının yönüne bağlı olan (Negatif kemotropizma)"
+            },
+            {
+              "label": "F)",
+              "answer": "Uyarının yönüne bağlı olmayan (Fotonasti)"
+            },
+            {
+              "label": "G)",
+              "answer": "Uyarının yönüne bağlı olan (Pozitif fototropizma ve geotropizma)"
+            },
+            {
+              "label": "Ğ)",
+              "answer": "Uyarının yönüne bağlı olan (Haptotropizma)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Olaylar",
+            "Tropizma ve Nasti Çeşitleri",
+            "(+/-)",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "A",
+              "Fototropizma",
+              "(+)",
+              "Işığa doğru yönelme"
+            ],
+            [
+              "B",
+              "Hidrotropizma",
+              "(+)",
+              "Suya doğru yönelme"
+            ],
+            [
+              "C",
+              "Sismonasti",
+              "(-)",
+              "Dokunmaya bağlı yönsüz kapanma"
+            ],
+            [
+              "Ç",
+              "Haptonasti",
+              "(-)",
+              "Böcek temasına bağlı yönsüz kapanma"
+            ],
+            [
+              "D",
+              "Termonasti",
+              "(-)",
+              "Sıcaklığa bağlı yönsüz açılıp kapanma"
+            ],
+            [
+              "E",
+              "Kemotropizma",
+              "(-)",
+              "Tuzdan uzaklaşma"
+            ],
+            [
+              "F",
+              "Fotonasti",
+              "(-)",
+              "Işık şiddetine bağlı yönsüz hareket"
+            ],
+            [
+              "G",
+              "Fototropizma / Geotropizma",
+              "(+) / (+)",
+              "Işığa ve yer çekimine yönelme"
+            ],
+            [
+              "Ğ",
+              "Haptotropizma",
+              "(+)",
+              "Temasa bağlı sarılma hareketi"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "20. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Benzerlikler",
+              "answer": "Her ikisi de ışık uyarısıyla gerçekleşir ve bitkinin hayatta kalma şansını artırır."
+            },
+            {
+              "label": "Farklılıklar",
+              "answer": "Fototropizmada yönelim vardır ve büyüme hızındaki asimetriden kaynaklanır; fotonastide ise yönsüzdür ve turgor basıncı değişimleriyle oluşur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "128": {
+      "page": 128,
+      "pdf_page": 128,
+      "activities": [
+        {
+          "title": "21-24. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "21.",
+              "answer": "Uyarının uç kısım tarafından algılandığı, alt kısımlara kimyasal bir sinyal (hormon) gönderdiği ve bu maddenin oksin olduğu saptanmıştır."
+            },
+            {
+              "label": "22.",
+              "answer": "Bitkilerin ışığı en verimli şekilde alarak fotosentez yapmasını ve hayatta kalmasını sağlar."
+            },
+            {
+              "label": "23.",
+              "answer": "Farklı dokulardan ekstreler hazırlanarak bitki gelişimindeki etkileri test edilebilir."
+            },
+            {
+              "label": "24.",
+              "answer": "Yapay oksin türevleri kullanılarak köklenme, meyve tutumu ve büyüme kontrol edilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "129": {
+      "page": 129,
+      "pdf_page": 129,
+      "activities": [
+        {
+          "title": "25. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "",
+            "Kontrol Grubu",
+            "1. Deney Grubu",
+            "2. Deney Grubu"
+          ],
+          "table_rows": [
+            [
+              "Yönelme (Var/Yok)",
+              "Yok",
+              "Yok",
+              "Var"
+            ],
+            [
+              "Yönelme Yönü (Sağ/Sol)",
+              "Yok",
+              "Yok",
+              "Sol"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "26. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Uç daha önemlidir; çünkü uyarının algılandığı ve sinyalin üretildiği yer koleoptil ucudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "27. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Oksinin sağ tarafa geçmesi o taraftaki hücrelerin daha çok uzamasını sağlayarak sola doğru bükülmeye neden olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "130": {
+      "page": 130,
+      "pdf_page": 130,
+      "activities": [
+        {
+          "title": "28. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kart",
+            "Uyarının Enerji Türü",
+            "Reseptör Tipi",
+            "Duyu Organı",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "A",
+              "Termal (Fiziksel)",
+              "Termoreseptör",
+              "Deri",
+              "Sıcaklık değişimi"
+            ],
+            [
+              "B",
+              "Mekanik (Fiziksel)",
+              "Mekanoreseptör",
+              "Kulak",
+              "Ses dalgaları"
+            ],
+            [
+              "C",
+              "Kimyasal",
+              "Kemoreseptör",
+              "Burun",
+              "Koku molekülleri"
+            ],
+            [
+              "Ç",
+              "Kimyasal",
+              "Kemoreseptör",
+              "Dil",
+              "Tat molekülleri"
+            ],
+            [
+              "D",
+              "Elektromanyetik",
+              "Fotoreseptör",
+              "Göz",
+              "Işık algılama"
+            ],
+            [
+              "E",
+              "Mekanik / Kimyasal",
+              "Mekanoreseptör / Nosiseptör",
+              "Deri",
+              "Dokunma ve doku hasarı"
+            ],
+            [
+              "F",
+              "Mekanik",
+              "Mekanoreseptör",
+              "Deri",
+              "Rüzgar basıncı"
+            ],
+            [
+              "G",
+              "Mekanik",
+              "Mekanoreseptör",
+              "Deri",
+              "Basınç hissi"
+            ],
+            [
+              "Ğ",
+              "Mekanik",
+              "Mekanoreseptör",
+              "İç kulak",
+              "Denge"
+            ],
+            [
+              "H",
+              "Kimyasal",
+              "Kemoreseptör / Termoreseptör",
+              "Dil / Burun",
+              "Tat ve serinlik hissi"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "29. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Fiziksel (mekanik/termal), kimyasal ve elektromanyetik enerji türlerine göre üç gruba ayrılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "131": {
+      "page": 131,
+      "pdf_page": 131,
+      "activities": [
+        {
+          "title": "30-31. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "30.",
+              "answer": "Ölçüt olarak duyu organları seçilmiştir (Göz, Kulak, Burun, Dil, Deri)."
+            },
+            {
+              "label": "31.",
+              "answer": "Gruplar: Görme (D), İşitme ve Denge (B, Ğ), Koku ve Tat (C, Ç, H), Dokunma ve Basınç (A, E, F, G)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "32. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "Beyin (görüntü işlemcisi), gelen ters verileri deneyimler ve öğrenme yoluyla yorumlayarak düz olarak algılamamızı sağlar. Arızalı kamera örneğinde olduğu gibi sensör düzgün olsa bile işlemci bozuksa görüntü doğru işlenemez."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "132": {
+      "page": 132,
+      "pdf_page": 132,
+      "activities": [
+        {
+          "title": "33. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "33.",
+              "answer": "1. Uyartının akson ucuna gelmesi, 2. Kalsiyumun akson ucuna girmesi, 3. Sinaptik keseciklerin zarla birleşip nörotransmitter maddeyi sinaps boşluğuna egzositozle salması, 4. Nörotransmitterlerin sinaps boşluğunu geçip dendritteki reseptörlere bağlanması, 5. Postsinaptik nöronda yeni impulsların oluşması ve nörotransmitterlerin enzimlerle yıkılması veya geri alınması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "34. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "34.",
+              "answer": "İletim sinaptik aralıkta veya reseptör aşamasında durur; uyartı sonraki nörona aktarılamaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "35. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Çubuk (rod) reseptörlerinde veya A vitamini eksikliğinde gece körlüğü görülür; loş ışıkta görme bozulur, renkli ve gündüz görme normaldir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "35. Soru (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "Güneşli açık alanda çubuk hücreleri doygunluğa ulaşır, renkler ve detaylar koni hücreleri ile net görülür; loş sınıfta ise çubuk hücreleri devreye girer ancak renk algısı zayıflar, görüntü netliği azalır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "36. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Durum",
+            "Uyarının Enerji Türü",
+            "Etkilenen Reseptör Tipi",
+            "Reseptörün Duyu Organında Bulunduğu Yer",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "Parlak gün ışığına bakmak",
+              "Işık (Elektromanyetik)",
+              "Fotoreseptör",
+              "Göz (Retina)",
+              "Işık uyarılarını algılar"
+            ],
+            [
+              "Davul sesi duymak",
+              "Mekanik (Ses dalgası)",
+              "Mekanoreseptör",
+              "Kulak (Korti organı)",
+              "Ses dalgalarını algılar"
+            ],
+            [
+              "Portakal kabuğunu koklamak",
+              "Kimyasal",
+              "Kemoreseptör",
+              "Burun (Sarı bölge)",
+              "Kimyasal molekülleri algılar"
+            ],
+            [
+              "Deniz esintisinin yüzü soğutması",
+              "Termal (Isı)",
+              "Termoreseptör",
+              "Deri",
+              "Sıcaklık değişimini algılar"
+            ],
+            [
+              "İğne batması",
+              "Mekanik / Nositör (Ağrı)",
+              "Mekanoreseptör / Serbest sinir ucu",
+              "Deri",
+              "Dokunma ve doku hasarını algılar"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "37. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Reseptör Tipi",
+            "Reseptörün Bulunduğu Duyu Organı"
+          ],
+          "table_rows": [
+            [
+              "Fotoreseptör",
+              "Göz"
+            ],
+            [
+              "Termoreseptör",
+              "Deri"
+            ],
+            [
+              "Kemoreseptör",
+              "Burun ve Dil"
+            ],
+            [
+              "Mekanoreseptör",
+              "Kulak ve Deri"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "134": {
+      "page": 134,
+      "pdf_page": 134,
+      "activities": [
+        {
+          "title": "38. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "38.",
+              "answer": "Duyu reseptörleri çevredeki uyarıları alarak sinir sistemi aracılığıyla merkezi sinir sistemine iletir, böylece organizma dış ve iç ortamdaki değişikliklere uygun tepki vererek uyum sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "39. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "39.",
+              "answer": "Sünger sinir sistemine sahip değildir (basit devre yok); sölenter ağsı sinir sistemi (tek hatlı basit devre); yassı solucan merdiven tipi sinir sistemi (çoklu hat); eklem bacaklı ve omurgalılar ise merkezi ve çevresel sinir sistemiyle karmaşık entegre devrelere karşılık gelir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "40. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "40.",
+              "answer": "Omurgalıların beyinlerindeki gelişim (ön beyin, beyincik vb. büyümesi), basit elektrik devrelerinin mikroişlemcili, sensörlü ve çoklu entegre devrelerle donatılıp karar mekanizmaları oluşturmasına benzer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "41. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "41.",
+              "answer": "Sinir sisteminin karmaşıklığı arttıkça canlıların çevreye verdiği tepkiler çeşitlenir, öğrenme kapasitesi gelişir ve çevreye uyum sağlama (adaptasyon ve hayatta kalma) becerisi yükselir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "135": {
+      "page": 135,
+      "pdf_page": 135,
+      "activities": [
+        {
+          "title": "42-43. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dendrit: Uyarıları alıp hücre gövdesine iletir."
+            },
+            {
+              "label": "2.",
+              "answer": "Miyelin kılıf: İmpuls iletim hızını artırır."
+            },
+            {
+              "label": "3.",
+              "answer": "Hücre gövdesi: Metabolik olayları yönetir."
+            },
+            {
+              "label": "4.",
+              "answer": "Akson ucu: Nörotransmitter salgılar."
+            },
+            {
+              "label": "5.",
+              "answer": "Beyin (Ön beyin/Serebrum): Bilinç, öğrenme ve duyuları kontrol eder."
+            },
+            {
+              "label": "6.",
+              "answer": "Beyincik: Denge ve hareket koordinasyonu."
+            },
+            {
+              "label": "7.",
+              "answer": "Omurilik soğanlığı: Hayatsal refleksleri (solunum, dolaşım) yönetir."
+            },
+            {
+              "label": "8.",
+              "answer": "Hipotalamus: Homeostazi, iç denge ve hormon kontrolü."
+            },
+            {
+              "label": "9.",
+              "answer": "Duyu nöronu: Uyarıyı reseptörden merkeze taşır."
+            },
+            {
+              "label": "10.",
+              "answer": "Ara nöron: Merkezi sinir sisteminde değerlendirme yapar."
+            },
+            {
+              "label": "11.",
+              "answer": "Motor nöron: Cevabı merkezen efektöre iletir."
+            },
+            {
+              "label": "12.",
+              "answer": "Efektör organ (Kas/Bez): Uyarıya tepki verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "136": {
+      "page": 136,
+      "pdf_page": 136,
+      "activities": [
+        {
+          "title": "44. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "44.",
+              "answer": "Çevreye hızlı uyum sağlama, karmaşık problemleri çözebilme, öğrenme, hafıza, analitik düşünme ve homeostaziyi kusursuz koruma avantajı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "45. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "45.",
+              "answer": "Sıcak nesneye dokunulduğunda derideki termoreseptörler uyarılır -> Duyu nöronu ile uyarı omuriliğe taşınır -> Ara nöron değerlendirir -> Motor nöron ile kaslara iletilir -> El hızla geri çekilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "46. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "46.",
+              "answer": "Duyu nöronu uyarısını ara nörona, ara nöron değerlendirerek motor nörona aktarır; bu zincir refleksin hızlı ve hatasız gerçekleşmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "47. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "47.",
+              "answer": "Refleksler, ani tehlikelere karşı vücudu koruyarak zarar görmesini engeller ve iç dengenin (homeostazi) korunmasında hızlı savunma mekanizması oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "48-50. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "48.",
+              "answer": "İskelet, kas ve eklemler bir arada çalışarak vücuda destek sağlar ve hareketin akıcı, dengeli ve güçlü olmasını sağlar."
+            },
+            {
+              "label": "49.",
+              "answer": "Kaldıraç prensibi, daha az kuvvetle daha ağır yüklerin hareket ettirilmesini ve hareket hızının artırılmasını sağlar."
+            },
+            {
+              "label": "50.",
+              "answer": "Yapılan hareketin çeşidine ve harcanan kuvvete göre kasların kasılma hızı, eklemlerin hareket açısı ve kemiklere binen yük değişir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "138": {
+      "page": 138,
+      "pdf_page": 138,
+      "activities": [
+        {
+          "title": "51-54. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "51.",
+              "answer": "Kasılma sırasında aktin filamentleri miyozin filamentleri arasına kayarak sarkomeri kısaltır; gevşemede ise uzaklaşarak uzatır."
+            },
+            {
+              "label": "52.",
+              "answer": "Örnek model: İç içe geçen iki borunun veya sürgülü mekanizmanın birbirine yaklaşması ve uzaklaşması."
+            },
+            {
+              "label": "53.",
+              "answer": "Benzerlik: İki modelde de iç içe kayma hareketi vardır. Farklılık: Bilimsel model mikroskobik filamentler düzeyindedir."
+            },
+            {
+              "label": "54.",
+              "answer": "Model, filamentlerin kayma yönünü ve boy değişimini gösterecek üç boyutlu dinamik materyallerle zenginleştirilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "139": {
+      "page": 139,
+      "pdf_page": 139,
+      "activities": [
+        {
+          "title": "55-58. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "55.",
+              "answer": "Bağışıklık özgüllük, hafıza oluşturma, patojeni tanıma ve savunma yapma niteliklerine sahiptir."
+            },
+            {
+              "label": "56.",
+              "answer": "Deri ve fagositoz yapan hücreler doğal (özgü olmayan) bağışıklıkta; B ve T lenfositleri ile antikorlar edinsel (özgül) bağışıklıkta görev yapar."
+            },
+            {
+              "label": "57.",
+              "answer": "Bağışıklık, Doğal ve Edinsel olarak ikiye ayrılır; edinsel bağışıklık da kendi içinde aktif ve pasif olarak sınıflandırılır."
+            },
+            {
+              "label": "58.",
+              "answer": "Şema üzerinde; doğal bağışıklık (deri, mukoza vb.), aktif bağışıklık (aşı, hastalık geçirme) ve pasif bağışıklık (serum, anne sütü) olarak etiketlenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "140": {
+      "page": 140,
+      "pdf_page": 140,
+      "activities": [
+        {
+          "title": "59-62. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "59.",
+              "answer": "Alerji nedir? Hangi maddeler alerjiye sebep olur? Alerjik belirtiler nasıl önlenir?"
+            },
+            {
+              "label": "60.",
+              "answer": "D"
+            },
+            {
+              "label": "61.",
+              "answer": "Polen gibi zararsız maddelerin bağışıklık sistemi tarafından zararlı algılanması ve aşırı duyarlılık tepkisi oluşturması."
+            },
+            {
+              "label": "62.",
+              "answer": "Bağışıklık hücrelerinin aşırı duyarlılık göstererek histamin salgılaması ve buna bağlı kılcal damar geçirgenliğinin artmasıyla gözlenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "141": {
+      "page": 141,
+      "pdf_page": 141,
+      "activities": [
+        {
+          "title": "63-65. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "63.",
+              "answer": "İkincil tepkide başlangıç süresi daha kısa, antikor üretim hızı ve derişimi birincil tepkiye göre çok daha yüksektir."
+            },
+            {
+              "label": "64.",
+              "answer": "Hafıza hücreleri antijeni unutm параметrelerinde ikinci karşılaşmada çok daha hızlı ve güçlü antikor üretilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "65. Soru (Tablo)",
+          "type": "table",
+          "items": [
+            {
+              "label": "Karşılaştırma",
+              "answer": "Aşı zayıflatılmış mikroorganizma içerir ve aktif bağışıklık sağlar; serum hazır antikor içerir ve pasif bağışıklık sağlar."
+            }
+          ],
+          "table_headers": [
+            "Aşı",
+            "Serum"
+          ],
+          "table_rows": [
+            [
+              "Aktif bağışıklık sağlar",
+              "Pasif bağışıklık sağlar"
+            ],
+            [
+              "Sağlıklı bireylere koruma amaçlı yapılır",
+              "Hasta bireylere tedavi amaçlı verilir"
+            ],
+            [
+              "Zayıflatılmış patojen veya antijen içerir",
+              "Hazır antikor içerir"
+            ],
+            [
+              "Oluşumu uzun sürer, kalıcıdır",
+              "Hemen etki eder, geçici koruma sağlar"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "144": {
+      "page": 144,
+      "pdf_page": 144,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Homeostazi, canlının değişen dış çevreye karşın iç ortamını kararlı ve dengeli tutma yeteneğidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Hücrelerin hayatsal faaliyetlerini normal sürdürebilmesi ve enzimlerin ideal çalışabilmesi için belirli aralıkta olmalıdır."
+            },
+            {
+              "label": "3.",
+              "answer": "Canlılar boşaltım, solunum, sinir ve endokrin sistemleri gibi yapı ve fizyolojik mekanizmalarla düzenler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "145": {
+      "page": 145,
+      "pdf_page": 145,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bitkilerde gutasyon (damlama), kaktüslerde dikensi yapraklar ve su depolama, kuşlarda tüylerin kabarması, köpeklerde soluk alıp verme."
+            },
+            {
+              "label": "2.",
+              "answer": "Vücut sıcaklığını dengelemeye yönelik terleme, soluma veya kıl kabartma gibi fizyolojik ve davranışsal tepkilere benzer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "146": {
+      "page": 146,
+      "pdf_page": 146,
+      "activities": [
+        {
+          "title": "Bilim İnsanlarının Homeostazi ile İlgili Çalışmaları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilim İnsanları",
+            "Bilim İnsanlarının Homeostazi ile İlgili Yaptıkları Çalışmalar",
+            "Homeostazinin İşlevi",
+            "Yapılan Çalışmanın Ait Olduğu Sistemler"
+          ],
+          "table_rows": [
+            [
+              "İbni Sina",
+              "Nabız ve vücut ısısı değişimi üzerine gözlemler yapmıştır.",
+              "Metabolik dengenin ve sağlığın korunması",
+              "Dolaşım Sistemi"
+            ],
+            [
+              "İbnnünefis",
+              "Küçük kan dolaşımını keşfetmiştir.",
+              "Oksijen ve karbondioksit dengesinin sağlanması",
+              "Dolaşım ve Solunum Sistemi"
+            ],
+            [
+              "Ebu Bekir Razi",
+              "Ateşli hastalıkların vücut sıcaklığına etkisini incelemiştir.",
+              "Vücut sıcaklığı homeostazisi",
+              "Bağışıklık ve Dolaşım Sistemi"
+            ],
+            [
+              "Walter Cannon",
+              "\"Homeostazi\" terimini ilk kez tanımlamış, fizyolojik dengeyi incelemiştir.",
+              "İç ortamın kararlılığının korunması",
+              "Sinir ve Endokrin Sistemi"
+            ],
+            [
+              "Claude Bernard",
+              "İç ortam (milieu interior) kavramını ortaya atmıştır.",
+              "Hücrelerin dış etkenlerden korunarak sabit ortamda kalması",
+              "Genel Fizyoloji / Dolaşım"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "149": {
+      "page": 149,
+      "pdf_page": 149,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanlar terleyerek vücut sıcaklığını düşürmeye çalışır; köpekler hızlı nefes alıp dillerini dışarı çıkararak buharlaşmayla serinler; güvercinler ise gölgede dinlenerek doğrudan güneşten kaçınır."
+            },
+            {
+              "label": "2.",
+              "answer": "Farklı canlı türlerinin yaşadığı ekosistemlerin iklim ve sıcaklık koşullarına uyum sağlamak için geliştirdikleri fizyolojik ve davranışsal adaptasyonlar birbirinden farklıdır."
+            },
+            {
+              "label": "3.",
+              "answer": "Homeostazi mekanizmasının bozulması vücut sıcaklığının aşırı artmasına, enzimlerin yapı ve işlevinin bozulmasına ve nihayetinde organizmanın ölümüne yol açabilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Kaktüsün diken yapısı su kaybını en aza indirirken, muzun geniş yaprakları ve hidatotları fazla suyun atılmasını sağlayarak her iki bitkinin kendi ortamlarında su dengesini korumasını avantaj sağlar."
+            },
+            {
+              "label": "5.",
+              "answer": "Kaktüsler kurak ortamda fotosentez için suyu tutmak zorundayken, tropik bitkiler bol su tüketip hidatotlarla fazla suyu uzaklaştırarak fotosentez ve terleme dengesini kurar."
+            },
+            {
+              "label": "6.",
+              "answer": "Tropik bir bitki kurak bölgeye taşındığında aşırı su kaybı yaşar, stomalar yetersiz kalabilir ve su dengesi bozulduğu için kuruyarak ölme tehlikesiyle karşılaşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "150": {
+      "page": 150,
+      "pdf_page": 150,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kalp atış hızı artar, solunum hızlanır, yüzde kızarma görülür ve terleme başlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Kasların artan enerji ve oksijen ihtiyacını karşılamak ve üretilen fazla ısıyı vücuttan uzaklaştırmak için metabolizma hızlanır."
+            },
+            {
+              "label": "3.",
+              "answer": "Sinir ve hormon sistemlerinin eşgüdümlü çalışmasıyla iç ortam koşulları (sıcaklık, su, gaz dengesi) ideal aralıkta tutulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "151": {
+      "page": 151,
+      "pdf_page": 151,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Soğukta titreme kas faaliyetini artırarak ısı üretir; sıcaktaki terleme ise buharlaşma yoluyla vücudu soğutur."
+            },
+            {
+              "label": "2.",
+              "answer": "Vücut iç dengesini korumak için refleksif olarak titrer, terler veya metabolik hızı değiştirerek tepki gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Susuzluk, yorgunluk ve aşırı sıcak metabolik faaliyetleri yavaşlatır, odaklanmayı azaltır ve vücut direncini düşürür."
+            },
+            {
+              "label": "2.",
+              "answer": "Homeostatik dengesizliklerin nedenleri, bu durumların önlenmesi için alınacak tedbirler ve vücudun kendini onarım mekanizmaları araştırılabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "155": {
+      "page": 155,
+      "pdf_page": 155,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "D"
+            },
+            {
+              "label": "b)",
+              "answer": "Y"
+            },
+            {
+              "label": "c)",
+              "answer": "D"
+            },
+            {
+              "label": "ç)",
+              "answer": "D"
+            },
+            {
+              "label": "d)",
+              "answer": "Y"
+            },
+            {
+              "label": "e)",
+              "answer": "D"
+            },
+            {
+              "label": "f)",
+              "answer": "Y"
+            },
+            {
+              "label": "g)",
+              "answer": "D"
+            },
+            {
+              "label": "ğ)",
+              "answer": "D"
+            },
+            {
+              "label": "h)",
+              "answer": "Y"
+            },
+            {
+              "label": "ı)",
+              "answer": "D"
+            },
+            {
+              "label": "i)",
+              "answer": "D"
+            },
+            {
+              "label": "j)",
+              "answer": "D"
+            },
+            {
+              "label": "k)",
+              "answer": "Y"
+            },
+            {
+              "label": "l)",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "157": {
+      "page": 157,
+      "pdf_page": 157,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Akıllı termostatlar ortam sıcaklığını algılayıp ayarlayarak hedef değere getirir; bu yönüyle fizyolojik homeostazideki negatif geri bildirim (feedback) mekanizmasına benzer."
+            },
+            {
+              "label": "2.",
+              "answer": "Klima sistemleri, otomatik vitesli araçlar veya kombi sıcaklık ayarları."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik - Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Vücut sıcaklığını düşürmek ve ısı kaybını artırmak için."
+            },
+            {
+              "label": "b)",
+              "answer": "Terin buharlaşmasıyla vücut ısı kaybeder ve sıcaklık düşerek normale döner."
+            },
+            {
+              "label": "c)",
+              "answer": "Artar, böylece kan dolaşımı hızlanarak vücut ısısının çevreye atılması kolaylaşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "158": {
+      "page": 158,
+      "pdf_page": 158,
+      "activities": [
+        {
+          "title": "Diyagram Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütlar",
+            "Sizin Hazırladığınız Diyagram",
+            "Arkadaşlarınızın Hazırladığınız Diyagram"
+          ],
+          "table_rows": [
+            [
+              "Benzerlikler",
+              "Her iki mekanizmanın da uyarı ile başlaması.",
+              "Ortak kontrol döngülerine yer verilmesi."
+            ],
+            [
+              "Farklılıklar",
+              "Uyarının etkisini artırma veya azaltma yönü.",
+              "Kullanılan örnek olay çeşitliliği."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Negatif Geri Bildirim Özellikleri",
+              "answer": "Uyarının etkisini azaltır, sistemi dengede (homeostazi) tutar."
+            },
+            {
+              "label": "Pozitif Geri Bildirim Özellikleri",
+              "answer": "Uyarının etkisini artırarak sürecin tamamlanmasını sağlar."
+            },
+            {
+              "label": "Benzerlikleri",
+              "answer": "Her ikisi de bir uyarı ile başlar ve kontrol mekanizmalarıyla düzenlenir."
+            },
+            {
+              "label": "Farklılıkları",
+              "answer": "Negatif geri bildirim dengeyi korur, pozitif geri bildirim süreci hızlandırıp sonlandırır."
+            },
+            {
+              "label": "Etki",
+              "answer": "Organizmanın hayatta kalmasını ve iç ortam kararlılığını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "161": {
+      "page": 161,
+      "pdf_page": 161,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Düzenleme",
+            "Negatif Geri Bildirim",
+            "Pozitif Geri Bildirim"
+          ],
+          "table_rows": [
+            [
+              "Oksitosin hormonunun rahim kasılmalarını artırarak doğumun ilerlemesini sağlaması",
+              "",
+              "X"
+            ],
+            [
+              "Tiroid bezinden salgılanan tiroksin hormonunun kandaki oranının artmasına bağlı olarak hipofizden salgılanan TSH hormonunun azalması",
+              "X",
+              ""
+            ],
+            [
+              "Kan basıncı yükseldiğinde damarların genişlemesi",
+              "X",
+              ""
+            ],
+            [
+              "Yaralanma durumunda pıhtılaşma faktörlerinin aktif hâle gelmesiyle pıhtılaşma sürecinin güçlenerek devam etmesi",
+              "",
+              "X"
+            ],
+            [
+              "Bebeklerin süt emmesine bağlı olarak anecde oksitosin salgısının ve süt üretiminin devam etmesi",
+              "",
+              "X"
+            ],
+            [
+              "Vücut sıcaklığı yükseldiğinde terlemenin artması",
+              "X",
+              ""
+            ],
+            [
+              "Kandaki glikoz seviyesi yükseldiğinde insülin salgısının artması",
+              "X",
+              ""
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "162": {
+      "page": 162,
+      "pdf_page": 162,
+      "activities": [
+        {
+          "title": "Sinir Sistemi Yapıları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yapı",
+            "Yapı"
+          ],
+          "table_rows": [
+            [
+              "I. Merkezi Sinir Sistemi (Omurilik ve Beyin)",
+              "II. Beyin"
+            ],
+            [
+              "III. Beyin Sapı",
+              "IV. Beyincik"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Tartışma Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Merkezi ve çevresel sinir sistemi yapıları homeostazinin sağlanmasında doğrudan etkilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "163": {
+      "page": 163,
+      "pdf_page": 163,
+      "activities": [
+        {
+          "title": "Senaryo Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kalp atış hızının artması, terleme, kasların gerilmesi, mide kasılması, göz bebeklerinin büyümesi."
+            },
+            {
+              "label": "2.",
+              "answer": "İstemsiz olarak otonom sinir sistemi kontrolünde gerçekleşmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Sempatik sinir sistemi devreye girerek vücudu 'savaş veya kaç' tepkisine hazırlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "pdf_page": 167,
+      "activities": [
+        {
+          "title": "1. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "homeostazi"
+            },
+            {
+              "label": "b)",
+              "answer": "otonom"
+            },
+            {
+              "label": "c)",
+              "answer": "hipotalamus"
+            },
+            {
+              "label": "ç)",
+              "answer": "Ara"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "2. Eşleştirme",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1. Omurilik soğanı",
+              "answer": "c"
+            },
+            {
+              "label": "2. Hipotalamus",
+              "answer": "a"
+            },
+            {
+              "label": "3. Hipofiz bezi",
+              "answer": "ç"
+            },
+            {
+              "label": "4. Omurilik",
+              "answer": "b"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 3",
+              "answer": "Heyecan ve korku anında sempatik sinir sistemi devreye girerek adrenalin salgılanmasını tetikler; kalp atışı, solunum hızlanır ve kan basıncı artar. Stres geçtikten sonra parasempatik sistem devreye girerek vücudu eski sakin (homeostatik) durumuna döndürür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "168": {
+      "page": 168,
+      "pdf_page": 168,
+      "activities": [
+        {
+          "title": "Üç Yaz",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Endokrin bezler hormon salgılayarak kan yoluyla hedef organlara taşır ve vücut metabolizmasını düzenler."
+            },
+            {
+              "label": "2.",
+              "answer": "Pankreas, insülin ve glukagon hormonları salgılayarak kan şekerinin dengede kalmasını sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Tiroid bezi tiroksin hormonu salgılayarak hücresel solunum hızını ve metabolizmayı düzenler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "İki Sor",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hormonların yetersiz ya da fazla salgılanması vücutta hangi kalıtsal hastalıklara yol açar?"
+            },
+            {
+              "label": "2.",
+              "answer": "Sinir sistemi ile endokrin sistem homeostaziyi sağlamak için nasıl birlikte çalışır?"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Bir Paylaş",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Negatif geri bildirim (feedback) mekanizmalarının hormon salgılanmasını nasıl durdurduğunu anlamakta zorlanıyorum."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "169": {
+      "page": 169,
+      "pdf_page": 169,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsülin, glukagon, ghrelin, leptin gibi hormonlar görev alır."
+            },
+            {
+              "label": "2.",
+              "answer": "Büyüme hormonunun (STH) kemiklerin ucundaki kıkırdak dokuyu uyarması ve iskelet sisteminin gelişmesini sağlaması ile ilgilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "171": {
+      "page": 171,
+      "pdf_page": 171,
+      "activities": [
+        {
+          "title": "3. Endokrin Sisteminin Yapıları ve Görevleri Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Endokrin Sistemin Yapıları",
+            "Görevleri"
+          ],
+          "table_rows": [
+            [
+              "Hipofiz Bezi",
+              "Diğer iç salgı bezlerini kontrol eder, büyüme ve su dengesini düzenler."
+            ],
+            [
+              "Tiroid Bezi",
+              "Metabolizma hızını ve kan kalsiyum dengesini düzenler."
+            ],
+            [
+              "Pankreas",
+              "İnsülin ve glukagon salgılayarak kan şekerini düzenler."
+            ],
+            [
+              "Böbrek Üstü Bezi",
+              "Stres yanıtı, tansiyon ve mineral dengesini düzenler."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Kan basıncı, su, elektrolit dengesi ve büyüme/gelişmeyi kontrol eder."
+            },
+            {
+              "label": "b)",
+              "answer": "Metabolizma hızını, kan basıncını ve kalsiyum dengesini düzenler."
+            },
+            {
+              "label": "c)",
+              "answer": "Kan şekeri, mineral/su dengesi, metabolizma ve bağışıklık üzerinde etkilidir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Açlık ve tokluk hissi ile enerji dengesinde rol oynar."
+            },
+            {
+              "label": "d)",
+              "answer": "Kandaki kalsiyum miktarını artırarak kalsiyum dengesini sağlar."
+            },
+            {
+              "label": "e)",
+              "answer": "Kan şekerinin ve enerji dengesinin düzenlenmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "180": {
+      "page": 180,
+      "pdf_page": 180,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "matching",
+          "items": [
+            {
+              "label": "Adrenalin",
+              "answer": "(ç) (4)"
+            },
+            {
+              "label": "Glukagon",
+              "answer": "(e) (7)"
+            },
+            {
+              "label": "Tiroksin",
+              "answer": "(b) (10)"
+            },
+            {
+              "label": "ACTH",
+              "answer": "(a) (9)"
+            },
+            {
+              "label": "ADH",
+              "answer": "(a) (3)"
+            },
+            {
+              "label": "Oksitosin",
+              "answer": "(a) (8)"
+            },
+            {
+              "label": "Parathormon",
+              "answer": "(d) (6)"
+            },
+            {
+              "label": "Aldosteron",
+              "answer": "(c) (1)"
+            },
+            {
+              "label": "FSH",
+              "answer": "(a) (5)"
+            },
+            {
+              "label": "Kortizol",
+              "answer": "(c) (2)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "181": {
+      "page": 181,
+      "pdf_page": 181,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "E) II ve III"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Koşu sırasında enerji ihtiyacının artmasıyla kan şekeri düşer; pankreas bunu algılayarak insülin salgısını azaltır, glukagon salgısını artırarak kan şekerini normale (homeostaziye) getirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Glukagon hormonu karaciğerdeki glikojenin glikoza dönüşmesini sağlayarak kana verir ve kasların ihtiyacı olan enerjinin (glikozun) karşılanmasına katkı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Endokrin sistem, salgıladığı hormonlarla sinir, dolaşım, boşaltım ve sindirim sistemlerinin işleyişini denetleyerek organlar arası uyumu ve vücut içi dengenin (homeostazinin) korunmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Mide ve bağırsaklar sindirim faaliyetlerinin yanı sıra açlık, tokluk ve iştahı düzenleyen hormonlar salgılayarak metabolizmanın ve enerji dengesinin homeostazisinde rol oynar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "182": {
+      "page": 182,
+      "pdf_page": 182,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Görsel",
+              "answer": "Yapının adı: Kalp. Temel görevi: Kanı vücuda pompalamak."
+            },
+            {
+              "label": "2. Görsel",
+              "answer": "Yapının adı: Kan hücreleri (Akyuvar/Kan). Temel görevi: Vücut savunması ve madde taşınması."
+            },
+            {
+              "label": "3. Görsel",
+              "answer": "Yapının adı: Kan damarları (Atardamar, Kılcal damar, Toplardamar). Temel görevi: Kanı doku ve organlara taşımak, madde alışverişini sağlamak."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "183": {
+      "page": 183,
+      "pdf_page": 183,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Şehirlerdeki yol, elektrik ve su tesisatlarının dağıtım ağları ile vücuttaki dolaşım sisteminin (kalp, damarlar, kan) işleyişi matematiksel ve sistemsel olarak benzer fraktal ağ prensipleriyle çalışır; her ikisi de madde ve enerjiyi en verimli şekilde ulaştırmayı amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "185": {
+      "page": 185,
+      "pdf_page": 185,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hidrostatik basınç ozmotik basınçtan küçük olduğu için damar içine sıvı ve atık maddelerin emilimi (gepçişi) gerçekleşir."
+            },
+            {
+              "label": "2.",
+              "answer": "Kanın ozmotik basıncı düşer, doku sıvısı artar ve ödem oluşur."
+            },
+            {
+              "label": "3.",
+              "answer": "Uzun süre ayakta kalmak alt bacaklardaki kılcal damarlarda hidrostatik basıncı artırarak doku sıvısının artmasına ve ödeme yol açar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "189": {
+      "page": 189,
+      "pdf_page": 189,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sol üstten sağa sırasıyla: Akyuvar (Lökosit), Trombosit (Kan pulcukları), Alyuvar (Eritrosit), Kan Plazması. Kan hücreleri (Akyuvar, Trombosit, Alyuvar). Kan plazması (Su, proteinler, tuzlar vb.). Kan damarları (Atardamar, Toplardamar, Kılcal damar)."
+            },
+            {
+              "label": "2.",
+              "answer": "Dolaşım sistemi, kılcal damarlardaki madde alışverişi (difüzyon) ile hücrelerin besin ve oksijen ihtiyacını karşılar, oluşan metabolik atıkları uzaklaştırarak kararlı iç dengeyi (homeostazi) korur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "190": {
+      "page": 190,
+      "pdf_page": 190,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Numara",
+            "Yapı/Organ"
+          ],
+          "table_rows": [
+            [
+              "I.",
+              "Burun"
+            ],
+            [
+              "II.",
+              "Yutak"
+            ],
+            [
+              "III.",
+              "Soluk borusu"
+            ],
+            [
+              "IV.",
+              "Diyafram"
+            ],
+            [
+              "V.",
+              "Bronşçuk"
+            ],
+            [
+              "VI.",
+              "Alveol"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "191": {
+      "page": 191,
+      "pdf_page": 191,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dalış refleksi kalp atışını yavaşlatıp oksijeni hayati organlara yönlendirerek vücudun metabolik dengesini ve oksijen yetersizliğine karşı homeostazisini korur."
+            },
+            {
+              "label": "2.",
+              "answer": "Hayır, uzun süre durduramayız çünkü omurilik soğanı ve pons solunumu istemsiz olarak kontrol eder; kandaki CO2 birikimi solunum merkezini uyararak nefes almayı mecbur kılar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "197": {
+      "page": 197,
+      "pdf_page": 197,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a) Azalan grafik (pH düştükçe solunum hızı artar). b) Artan grafik (CO2 arttıkça solunum hızı artar). c) Artan grafik (Sıcaklık arttıkça solunum hızı artar). ç) Azalan grafik (CO2 arttıkça pH düşer)."
+            },
+            {
+              "label": "2.",
+              "answer": "Omurilik soğanı ve pons'taki kemoreseptörler kandaki CO2 artışını ve H+ iyonuna bağlı pH düşüşünü algılar; solunum merkezini uyararak soluk alıp verme hızını ve derinliğini artırır."
+            },
+            {
+              "label": "3.",
+              "answer": "Vücut sıcaklığının artması metabolizma hızını artırır, dolayısıyla dokularda daha fazla CO2 ve ısı üretilir. Bu durum kemoreseptörleri uyararak solunum hızını artırır ve fazla ısı ile CO2'in atılmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "198": {
+      "page": 198,
+      "pdf_page": 198,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "I:",
+              "answer": "Böbrek"
+            },
+            {
+              "label": "I İşlevi:",
+              "answer": "Kanı süzerek idrar oluşturur, metabolik atıkları uzaklaştırır, su ve iyon dengesini (homeostazi) sağlar."
+            },
+            {
+              "label": "II:",
+              "answer": "Üreter"
+            },
+            {
+              "label": "II İşlevi:",
+              "answer": "Böbreklerde oluşan idrarı mesaneye taşır."
+            },
+            {
+              "label": "III:",
+              "answer": "Mesane (İdrar kesesi)"
+            },
+            {
+              "label": "III İşlevi:",
+              "answer": "İdrarı geçici olarak depolar."
+            },
+            {
+              "label": "IV:",
+              "answer": "Üretra"
+            },
+            {
+              "label": "IV İşlevi:",
+              "answer": "Depolanan idrarın vücut dışına atılmasını sağlar."
+            },
+            {
+              "label": "V:",
+              "answer": "Nefron"
+            },
+            {
+              "label": "V İşlevi:",
+              "answer": "Böbreğin temel süzülme ve idrar oluşturma birimidir; süzülme, geri emilim ve salgılama yapar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "200": {
+      "page": 200,
+      "pdf_page": 200,
+      "activities": [
+        {
+          "title": "2.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Nefrondaki Yapının Adı",
+            "Görevi"
+          ],
+          "table_rows": [
+            [
+              "Glomerulus",
+              "Kan basıncı etkisiyle kılcal damardan Bowman kapsülüne süzülme sağlar."
+            ],
+            [
+              "Bowman Kapsülü",
+              "Glomerulustan süzülen sıvıları toplayak proksimal tüpe aktarır."
+            ],
+            [
+              "Proksimal Tüp",
+              "Su, su içeriğindeki besinlerin, mineral ve vitaminlerin geri emilimini sağlar."
+            ],
+            [
+              "Henle Kulpu",
+              "İnen kolu su geçirgen, çıkan kolu tuz geçirgen olup idrarın yoğunlaşmasını sağlar."
+            ],
+            [
+              "Distal Tüp",
+              "İyon salgılama ve geri emilimle kan pH ve elektrolit dengesini düzenler."
+            ],
+            [
+              "Toplama Kanalı",
+              "İdrarı havuzcuğa taşır, ADH etkisiyle suyun geri emilimini tamamlar."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4. a)",
+              "answer": "Çift katlı epitel dokudan oluşan Bowman kapsülü, glomerulus kılcalları, kıvrık tüpler (proksimal ve distal) ve Henle kulbundan oluşur."
+            },
+            {
+              "label": "4. b)",
+              "answer": "Kanı zararlı metabolik atıklardan temizlemek, su, elektrolit ve asit-baz dengesini düzenlemektir."
+            },
+            {
+              "label": "4. c)",
+              "answer": "Süzülme, geri emilim ve salgılama olaylarıyla su-tuz ve pH dengesinin korunması."
+            },
+            {
+              "label": "5.",
+              "answer": "Boşaltım sistemi vücuttaki zararlı atıkları uzaklaştırarak, su ve elektrolit dengesini koruyarak ve kan basıncını düzenleyerek iç dengeyi (homeostazi) sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "203": {
+      "page": 203,
+      "pdf_page": 203,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - Eşleştirme",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1. Süzülme",
+              "answer": "Glomerulus Kılcalı - Kabuk"
+            },
+            {
+              "label": "2. Geri Emilim",
+              "answer": "Henle Kulpu, Proksimal Tüp, Distal Tüp, İdrar Toplama Kanalı - Öz ve Kabuk"
+            },
+            {
+              "label": "3. Salgılama",
+              "answer": "Proksimal ve Distal Tüp - Kabuk"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - Soru 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru 2",
+              "answer": "Kan ozmotik basıncı artar, hipotalamus uyarılır, hipofizden ADH salgılanması artar. Böbreklerde suyun geri emilimi artar, idrar miktarı azalır ve yoğunlaşır, susama hissi oluşur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "204": {
+      "page": 204,
+      "pdf_page": 204,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "I.",
+              "answer": "Endokrin Sistem"
+            },
+            {
+              "label": "II.",
+              "answer": "Sindirim Sistemi"
+            },
+            {
+              "label": "III.",
+              "answer": "Dolaşım Sistemi"
+            },
+            {
+              "label": "IV.",
+              "answer": "Sinir Sistemi"
+            },
+            {
+              "label": "V.",
+              "answer": "Solunum Sistemi"
+            },
+            {
+              "label": "VI.",
+              "answer": "Boşaltım Sistemi"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "206": {
+      "page": 206,
+      "pdf_page": 206,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Müziğin uyumu bozulur, kaotik ve rahatsız edici bir ses ortaya çıkar."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "Saatin çalışması aksar veya tamamen durur, diğer dişlilerin hareketi olumsuz etkilenir."
+            },
+            {
+              "label": "3. Soru",
+              "answer": "İşlemci ve diğer parçalar aşırı ısınarak zarar görür, bilgisayar kilitlenir veya kapanır."
+            },
+            {
+              "label": "4. Soru",
+              "answer": "Sistemlerin uyumlu çalışması hayatın ve homeostazinin sürdürülebilmesi için şarttır. Vücuttaki bir sistemin aksaması tüm organizmayı olumsuz etkiler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "209": {
+      "page": 209,
+      "pdf_page": 209,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Endokrin"
+            },
+            {
+              "label": "2.",
+              "answer": "Solunum"
+            },
+            {
+              "label": "3.",
+              "answer": "Tiroksin"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "210": {
+      "page": 210,
+      "pdf_page": 210,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Görsel",
+              "answer": "Hipotermi (Vücut sıcaklığının düşmesi)"
+            },
+            {
+              "label": "2. Görsel",
+              "answer": "Obezite (Aşırı kilo)"
+            },
+            {
+              "label": "3. Görsel",
+              "answer": "Diyabet / Şeker Hastalığı (Kan şekeri düzensizliği)"
+            },
+            {
+              "label": "4. Görsel",
+              "answer": "Hipertansiyon (Yüksek tansiyon)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "217": {
+      "page": 217,
+      "pdf_page": 217,
+      "activities": [
+        {
+          "title": "1. Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Balık kılçığı şemasında verilen faktörler (beslenme, uyku, fiziksel aktivite vb.) için olası nedenler (düzensiz beslenme, stres, genetik vb.) ve çözüm yolları (sağlıklı beslenme, uyku düzeni, düzenli doktor kontrolü) yazılmalıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Kanda glikoz düzeyi sürekli yüksek kalır; hücreler yeterli glikoz alamaz, osmotik basınç artar, çok su içme ve sık idrara çıkma gibi homeostatik bozukluklar görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "218": {
+      "page": 218,
+      "pdf_page": 218,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ortak yön: Her ikisi de fazla suyu vücuttan uzaklaştırarak homeostaziyi korur. Farklılık: Öglena kontraktil kofulla aktif taşıma ve ATP harcayarak su atarken; omurgalılar böbreklerle süzülme, geri emilim ve salgılama ile su ve iyon dengesini sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Tatlı su hipotonik olduğundan su sürekli hücre içine girer. Kontratil kofullar bu uyum sorununu çözerek hücre içi su dengesini ve homeostaziyi sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Öglenede hücre şişer ve patlar. Memelilerde ise böbrek yetmezliğinde metabolik atıklar ve toksik maddeler vücutta birikerek ölüme yol açan homeostazi kaybına neden olur."
+            },
+            {
+              "label": "4.",
+              "answer": "Canlıların gelişmişlik düzeyi arttıkça özelleşmiş organ sistemleri (böbrek gibi) ortaya çıkmış; sadece su değil, tuz ve pH gibi pek çok parametre hassas şekilde düzenlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "219": {
+      "page": 219,
+      "pdf_page": 219,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Su kirliliği kontraktil kofulların çalışmasını olumsuz etkiler, öglenalar osmotik dengesini koruyamaz ve popülasyonları tehlikeye girer."
+            },
+            {
+              "label": "6.",
+              "answer": "B"
+            },
+            {
+              "label": "7.",
+              "answer": "Su içildikten sonra sindirim kanalından kana geçen su miktarı arttığı için böbrekler süzülen suyu uzaklaştırmak üzere idrar üretimini artırmıştır."
+            },
+            {
+              "label": "8.",
+              "answer": "Vücut sıvı miktarındaki geçici artış (hipervolemi) osmoreseptörler aracılığıyla algılanır, böbreklerden su atılımı artırılarak homeostazi tekrar eski seviyesine getirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "220": {
+      "page": 220,
+      "pdf_page": 220,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "C"
+            },
+            {
+              "label": "10.",
+              "answer": "Terleme ile su ve tuz kaybı artar. Dolaşım sistemi kan hacmini korumak için tepki verirken, böbrekler idrarı azaltarak su tasarrufu sağlar."
+            },
+            {
+              "label": "11.",
+              "answer": "Böbrekler vücuttaki su, elektrolit ve pH dengesinin ana düzenleyicisidir; bu nedenle su dengesindeki rolü hayati önem taşır."
+            },
+            {
+              "label": "12.",
+              "answer": "Solunumla buhar şeklinde su kaybı artar. Kan hacmi azalınca dolaşım sistemi basıncı korumaya çalışır, böbrekler ise su geri emilimini artırarak eş güdümlü çalışır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "221": {
+      "page": 221,
+      "pdf_page": 221,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "İdrar miktarı azalır ve yoğunluğu artar. Boşaltım sistemi suyu tutmaya çalışırken, dolaşım sistemi kan basıncını korumak için kalp atım hızını artırabilir."
+            },
+            {
+              "label": "14.",
+              "answer": "Ciddi su ve elektrolit kaybı tansiyonun düşmesine ve homeostazinin bozulmasına yol açar. Dolaşım ve boşaltım sistemleri acil su tutma mekanizmalarıyla devreye girer."
+            },
+            {
+              "label": "15.",
+              "answer": "B"
+            },
+            {
+              "label": "16.",
+              "answer": "Kanguru faresi uzun Henle kulbu sayesinde suyu maksimum düzeyde geri emer. Bu durum solunum ve sindirim sistemleriyle uyum içinde çalışarak çöl ortamında hayatta kalmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "222": {
+      "page": 222,
+      "pdf_page": 222,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "Farklı coğrafyalardaki su miktarına uyum sağlayarak (örneğin kurak yerlerde daha uzun Henle kulpu ile suyu tutarak) insanın farklı iklimlerde yaşamasını kolaylaştırmıştır."
+            },
+            {
+              "label": "18.",
+              "answer": "Böbrekler sadece su dengesini değil, kandaki iyon (Na, K vb.) ve tuz oranını da ayarlayarak vücudun osmotik basıncını ve pH dengesini korur."
+            },
+            {
+              "label": "19.",
+              "answer": "Kurak ortam canlılarının Henle kulpu çok uzundur, bu sayede maksimum su emilimi yapılarak çok yoğun idrar (az miktarda) oluşturulur; insan böbreği ise ılıman iklim şartlarına uygundur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "223": {
+      "page": 223,
+      "pdf_page": 223,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "20.",
+              "answer": "C) I ve II"
+            },
+            {
+              "label": "21.",
+              "answer": "Kan pH'ı düştüğünde (CO2 arttığında) omurilik soğanından solunum merkezi uyarılır, solunum hızı ve derinliği artarak fazla CO2 vücuttan uzaklaştırılır ve pH normale getirilir."
+            },
+            {
+              "label": "22.",
+              "answer": "Solunum, dolaşım ve sinir sistemi birlikte çalışarak dokulara yeterli oksijen taşınmasını ve pH dengesinin korunmasını sağlar."
+            },
+            {
+              "label": "23.",
+              "answer": "Hücresel solunum sonucu üretilen CO2 kana geçerek karbonik aside dönüşür ve pH'ı düşürür; bu durum solunum hızını artırarak gaz alışverişini hızlandırır."
+            },
+            {
+              "label": "24.",
+              "answer": "Negatif geri bildirimde amaç değişkeni eski set değerine döndürmektir; tıpkı vücut sıcaklığı veya kan şekerinin dengelenmesinde olduğu gibi bir sapma ters yönde uyar帶la düzeltilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "224": {
+      "page": 224,
+      "pdf_page": 224,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "25.",
+              "answer": "Dolaşım sistemi maddelerin taşınmasında yetersiz kalırsa boşaltım sistemi (böbrekler) iyon ve bikarbonat atılımını veya geri emilimini değiştirerek pH homeostasisine katkı sunar."
+            },
+            {
+              "label": "26.",
+              "answer": "E) I, III ve IV"
+            },
+            {
+              "label": "27.",
+              "answer": "Yemek sonrası artan glikoz insülinle hücrelere alınarak veya glikojene dönüştürülerek düşürülür; açlık durumunda ise glukagon ile glikojen yıkılarak kan şekeri yükseltilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "225": {
+      "page": 225,
+      "pdf_page": 225,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "28.",
+              "answer": "İnsülin kan şekerini düşürürken glukagon artırır; dolaşım sistemi bu hormonları ve glikozu hedef organlara (karaciğer, kas) taşıyarak dengeyi kurar."
+            },
+            {
+              "label": "29.",
+              "answer": "Kan şekeri sürekli yüksek kalır (hiperglisemi), hücreler glikoz kullanamaz, dolaşım ve böbrekler olumsuz etkilenerek diyabet koması görülebilir."
+            },
+            {
+              "label": "30.",
+              "answer": "Kas ve yağ dokusu glikoz kullanımını azaltıp alternatif enerji kaynaklarına (yağ asitleri vb.) yönelirken dolaşım sistemi bu maddeleri ve ısıyı tüm vücuda dağıtır."
+            },
+            {
+              "label": "31.",
+              "answer": "Kan şekerinin düzenlenmesi ile vücut sıcaklığının ayarlanması benzer şekilde negatif geri bildirimle çalışır; ancak biri hormonlarla diğeri daha çok sinir sistemi ağırlıklı kontrol edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "226": {
+      "page": 226,
+      "pdf_page": 226,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "32.",
+              "answer": "Reseptörlerle algılanan sıcaklık değişimi duyusal nöronlarla merkeze (hipotalamus) taşınır, motor nöronlarla ter bezleri ve kan damarlarına tepki verilerek homeostazi sağlanır."
+            },
+            {
+              "label": "33.",
+              "answer": "Hipotalamus termostat görevi görür; bu mekanizmanın bozulması hipertermi veya hipotermi gibi ölümcül metabolik ve fizyolojik bozukluklara yol açar."
+            },
+            {
+              "label": "34.",
+              "answer": "Sinir veya endokrin sistemden birinde aksama olursa vücut iç sıcaklığını sabitleyemez, enzimler çalışmaz ve metabolizma çöker."
+            },
+            {
+              "label": "35.",
+              "answer": "Soğukta damarlar daralır, iskelet kasları titrer ve ısı üretilir/tutulur; sıcakta ise tam tersi damarlar genişler, terleme ile ısı atılır."
+            },
+            {
+              "label": "36.",
+              "answer": "Hipotalamus sadece ısıyı değil; su balance, iştah, uyku ve açlık gibi pek çok fizyolojik dengeyi de otonom sinir sistemi ve hipofiz aracılığıyla yönetir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "227": {
+      "page": 227,
+      "pdf_page": 227,
+      "activities": [
+        {
+          "title": "37. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "37.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "38. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "38.",
+              "answer": "Nefron kanallarında maddelerin geri emilimi ve salgılama olaylarının seçici geçirgenlikle madde miktarlarını değiştirmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "39. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "39.",
+              "answer": "Glikozun tamamının (%100) nefron kanallarından kılcal damarlara geri emilmesi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "228": {
+      "page": 228,
+      "pdf_page": 228,
+      "activities": [
+        {
+          "title": "40. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "40.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "41. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "41.",
+              "answer": "Kalsitonin kandaki yüksek kalsiyumu kemiklere depolarken, parathormon düşük kalsiyumu kemikten kana geçirerek negatif geri beslemeyle dengeyi kurar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "42. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "42.",
+              "answer": "Kandaki kalsiyum seviyesi aşırı artar, kemikler zayıflar ve kalsiyum kaybeder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "43. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "43.",
+              "answer": "Sinir ve kasların çalışmasında kalsiyum kritik rol oynadığından eksikliğinde kas krampları ve sinirsel iletim bozuklukları görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "229": {
+      "page": 229,
+      "pdf_page": 229,
+      "activities": [
+        {
+          "title": "44. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "44.",
+              "answer": "Kalsitonin azaldığı için kandaki kalsiyumun kemiklere geçişi yavaşlar ve kalsiyum homeostazisi bozulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "45. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "45.",
+              "answer": "İkisi de antagonist hormonlar aracılığıyla negatif geri bildirimle kandaki madde miktarını normal seviyede tutar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "46. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "46.",
+              "answer": "Suda yaşayan canlılarda kemik mineralizasyonu ve kalsiyum dengesi karada yaşayanlara göre farklı çevresel baskılara uyarlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "47. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "47.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "48. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "48.",
+              "answer": "Artan oksijen ve besin ihtiyacını karşılamak için dolaşım hızı ve kalbin çalışması homeostaziyi korur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "230": {
+      "page": 230,
+      "pdf_page": 230,
+      "activities": [
+        {
+          "title": "49. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "49.",
+              "answer": "Koşu sonrası metabolizma atıklarının uzaklaştırılması ve vücut sıcaklığının dengelenmesi sağlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "50. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "50.",
+              "answer": "Solunum sistemi oksijen sağlarken, boşaltım sistemi metabolik atıkları ve fazla suyu uzaklaştırarak dolaşıma destek olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "51. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "51.",
+              "answer": "ADH salgısı artar, böbreklerden su geri emilimi hızlanır, nabız ve damar büzülmesiyle kan basıncı normal değere getirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "52. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "52.",
+              "answer": "E"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "231": {
+      "page": 231,
+      "pdf_page": 231,
+      "activities": [
+        {
+          "title": "53. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "53.",
+              "answer": "Yüksek rakımda oksijen azlığına karşı solunum hızı ve kalp atış hızı artarak homeostazi korunmaya çalışılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "54. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "54.",
+              "answer": "E"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "55. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "55.",
+              "answer": "Sinir sistemi ter bezlerini ve kan damarlarını uyararak terleme ile ısı atılımını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "56. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "56.",
+              "answer": "Stres anında sempatik sinir sistemi ve adrenalin hormonları glikojen yıkımını artırarak kan şekerini yükseltir, normal dönüldüğünde insülin ile homeostazi sağlanır."
             }
           ],
           "table_headers": [],

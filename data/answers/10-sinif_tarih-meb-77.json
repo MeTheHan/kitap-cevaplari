@@ -11,7 +11,7 @@
   "title": "Tarih 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-10sinif-ders-kitabi_20261013_153142_277.pdf",
   "pdf_hash": "153da42644c9ae772a4fa85a722c2e970eff7e04c00b9807256cb1697e09a439",
-  "updated_at": "2026-12-25T06:01:40.593988+00:00",
+  "updated_at": "2026-12-25T13:51:18.632845+00:00",
   "pages": {
     "12": {
       "page": 12,
@@ -5332,6 +5332,57 @@
             {
               "label": "Cevap",
               "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "248": {
+      "page": 248,
+      "pdf_page": 248,
+      "activities": [
+        {
+          "title": "Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Şehzadelerin sancağa gönderilmesi uygulamasının kaldırılması, ekber ve erşed sistemine geçilmesi ve saray kadınlarının (valide sultanlar, hasekiler) devlet yönetiminde etkili olması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "277": {
+      "page": 277,
+      "pdf_page": 277,
+      "activities": [
+        {
+          "title": "Tımarı sipahi sayısının azalmasına yol açan başlıca etkenler nelerdir? Açıklayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Savaşların uzaması, para değerinin düşmesi, tımar topraklarının rüşvet veya kanunsuz olarak ele geçirilmesi ve enflasyon."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "İltizam sisteminin Osmanlı merkez yönetimi üzerindeki avantaj ve dezavantajları neler olabilir? Açıklayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Avantajı: Hazineye nakit para akışının hızlanması. Dezavantajı: Köylünün mültezimler tarafından sömürülmesi, tarımsal üretim düşüşü ve merkezi otoritenin zayıflaması."
             }
           ],
           "table_headers": [],
