@@ -203,17 +203,19 @@ const statusLabel = {
               )}
               <span class="queue-sub">
                 {item.grade_label}
-                {item.total_pdf_pages > 0
+                {item.processed_pages > 0 && item.total_pdf_pages > 0
                   ? ` • ${item.processed_pages}/${item.total_pdf_pages} PDF sayfası tarandı (${item.answer_page_count} cevaplı)`
                   : item.answer_page_count > 0
-                    ? ` • ${item.answer_page_count} cevaplı sayfa`
+                    ? ` • ${item.answer_page_count} cevaplı sayfa yayında (yeni sürüme güncelleniyor)`
                     : ' • Sırada bekliyor'}
               </span>
             </div>
             <span class={`status-pill mono status-${item.status}`}>
               {item.status === 'in_progress' && item.pct > 0
                 ? `%${item.pct} İşleniyor`
-                : statusLabel[item.status]}
+                : item.status === 'in_progress' && item.answer_page_count > 0
+                  ? 'Güncelleniyor'
+                  : statusLabel[item.status]}
             </span>
           </div>
         );

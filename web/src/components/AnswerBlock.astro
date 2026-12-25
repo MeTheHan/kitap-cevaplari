@@ -50,9 +50,9 @@ const compactWithExplanations = isCompactGrid
   <div class="activity-head">
     <div class="activity-title-group">
       <h2>{activity.title}</h2>
-      <span class="type-tag mono">{typeLabels[activity.type] || 'Etkinlik'}</span>
+      <span class="type-tag mono" data-pagefind-ignore>{typeLabels[activity.type] || 'Etkinlik'}</span>
     </div>
-    <button type="button" class="copy-btn" data-copy={plainText}>
+    <button type="button" class="copy-btn" data-copy={plainText} data-pagefind-ignore>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
         <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
@@ -102,7 +102,7 @@ const compactWithExplanations = isCompactGrid
           ))}
         </div>
         {compactWithExplanations.length > 0 && (
-          <div class="compact-why-wrap">
+          <div class="compact-why-wrap" data-pagefind-ignore>
             <details class="why-box">
               <summary>Meraklısına — Çözüm Mantığı ({compactWithExplanations.length} soru)</summary>
               <ul class="why-list">
@@ -141,7 +141,7 @@ const compactWithExplanations = isCompactGrid
                 </div>
 
                 {(hasAlts || hasWhy) && (
-                  <div class="row-tools">
+                  <div class="row-tools" data-pagefind-ignore>
                     {hasAlts && (
                       <button
                         type="button"

@@ -51,7 +51,7 @@ const searchableBooks = books.map((b) => ({
       <input
         id="book-search"
         type="search"
-        placeholder='Örn: "10 matematik 45", "glikoliz", "divan edebiyatı"...'
+        placeholder='Örn: "10 fizik 45" veya "fotosentez"...'
         autocomplete="off"
       />
       <kbd class="kbd-hint mono" aria-hidden="true">/</kbd>
@@ -701,6 +701,8 @@ const searchableBooks = books.map((b) => ({
     font-weight: 600;
     cursor: pointer;
     padding: 0;
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .clear-btn:hover {

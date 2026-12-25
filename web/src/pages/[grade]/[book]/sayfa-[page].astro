@@ -188,17 +188,17 @@ const breadcrumbJsonLd = {
 
   <nav class="pager" aria-label="Sayfa Geçişi">
     {prevUrl ? (
-      <a href={prevUrl} class="btn">← Sayfa {prevPage}</a>
+      <a href={prevUrl} class="btn pager-prev">← Sayfa {prevPage}</a>
     ) : (
-      <span></span>
+      <span class="pager-empty"></span>
     )}
 
-    <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)} class="btn">Tüm Sayfalar</a>
+    <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)} class="btn pager-all">Tüm Sayfalar</a>
 
     {nextUrl ? (
-      <a href={nextUrl} class="btn btn-primary">Sayfa {nextPage} →</a>
+      <a href={nextUrl} class="btn btn-primary pager-next">Sayfa {nextPage} →</a>
     ) : (
-      <span></span>
+      <span class="pager-empty"></span>
     )}
   </nav>
 
@@ -234,7 +234,7 @@ const breadcrumbJsonLd = {
     const isDone = list.includes(historyRecord.page);
     doneBtn?.classList.toggle('is-done', isDone);
     const span = doneBtn?.querySelector('span');
-    if (span) span.textContent = isDone ? 'Geçirildi ✓' : 'Kitaba Geçirdim';
+    if (span) span.textContent = isDone ? 'Geçirildi' : 'Kitaba Geçirdim';
   }
   doneBtn?.addEventListener('click', () => {
     const map = getDoneMap();
@@ -651,6 +651,23 @@ const breadcrumbJsonLd = {
     }
     .kbd-tip {
       display: none;
+    }
+    .pager {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .pager-prev {
+      grid-column: 1;
+      grid-row: 1;
+    }
+    .pager-next {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    .pager-all {
+      grid-column: 1 / -1;
+      grid-row: 2;
     }
   }
 </style>
