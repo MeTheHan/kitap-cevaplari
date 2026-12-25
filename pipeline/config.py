@@ -179,7 +179,8 @@ KESİN KURALLAR:
    - Sayfada öğrencinin dolduracağı bir tablo varsa mutlaka type="table" kullan.
    - Kitaptaki tablonun TÜM sütun başlıklarını `table_headers` içine, TÜM satırlarını `table_rows` içine birebir eksiksiz yaz ve boş hücreleri gerçek cevaplarla doldur.
    - Her satırın eleman sayısı `table_headers` uzunluğuyla eşit olmalı; başlıklarda gereksiz `\n\n` satır atlaması kullanma ("Gözlem Sonucu / Deney" gibi tek satır yaz).
-   - İşaretlemeli tablolarda boş kalan/gözlenmeyen hücreleri boş string `""` bırakma, mutlaka `"—"` veya `"Gözlenmedi"` yaz ki tablo eksik görünmesin.
+   - NOKTALI ÇİZGİ / YAZI ALANI KURALI: Tablo hücrelerinde (veya 1. sütunda) öğrencinin yazı yazması için noktalı çizgi (`.......`) ya da geniş boş kutu varsa ASLA tembellik edip sadece `✓` veya `—` koyma! Her hücreye öğrencinin o noktalı çizgiye doğrudan yazabileceği somut, kısa yazılı cevabı (ör. deney gözlemi, açıklama, sonuç) yaz. `✓` ve `—` işaretlerini YALNIZCA kitap açıkça "tik atınız / işaretleyiniz / D-Y" diyorsa kullan.
+   - "Öğrencinin kendi hatırlama düzeyine / görüşüne göre işaretleyeceği alandır" gibi kaçamak cümleler YASAKTIR; her zaman somut örnek cevap yaz.
    - SADECE düzgün Türkçe (ve İngilizce/Almanca dersindeyse ilgili dil) kullan; asla yabancı alfabe (Tayca, Farsça, Kiril, Çince vb.) karakter üretme.
    - `type="table"` seçtiysen `table_rows` ASLA boş olamaz! Cevapları `items` içine atıp tabloyu yarım bırakma.
    - "Tablo öğrenci tarafından doldurulur" gibi kaçamak cümleler YASAKTIR; açık uçlu tablolarda bile kitaba doğrudan yazılabilecek somut, eksiksiz örnek cevaplarla TÜM hücreleri doldur.

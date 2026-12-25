@@ -56,6 +56,8 @@ LAZY_PATTERNS = [
     r"\bşema\s+doldurulur\b",
     r"\böğrenci\s+tarafından\s+(?:doldurulur|yapılır|çizilir|yazılır)\b",
     r"\bkendiniz\s+(?:yapınız|çiziniz|doldurunuz)\b",
+    r"\bkendi\s+(?:hatırlama|görüşüne|seçtiği)\b",
+    r"\bişaretleyeceği\s+alandır\b",
     r"\byazacaktır\b",
 ]
 
