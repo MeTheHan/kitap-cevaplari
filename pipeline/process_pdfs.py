@@ -49,7 +49,7 @@ def sha256_file(path: Path) -> str:
 
 def load_json(path: Path, default):
     if path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
+        return json.loads(path.read_text(encoding="utf-8-sig"))
     return default
 
 
