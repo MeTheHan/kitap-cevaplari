@@ -130,6 +130,13 @@ def render_page_jpeg(doc, page_index: int, dpi: int = 140, quality: int = 86) ->
     return pix.tobytes("jpeg", jpg_quality=quality)
 
 
+def extract_page_text(doc, page_index: int, max_chars: int = 3500) -> str:
+    """Sayfadaki ham metni çıkarır; modelin hiçbir soru numarasını veya alt şıkkı atlamamasını sağlar."""
+    page = doc.load_page(page_index)
+    txt = page.get_text("text").strip()
+    return txt[:max_chars]
+
+
 def should_preskip_page(doc, page_index: int) -> bool:
     """Kapak / boş sayfa gibi aşikar sayfaları API harcamadan ele."""
     if page_index == 0:
@@ -203,7 +210,7 @@ def call_gemini_batch(
     client,
     types_mod,
     model: str,
-    target_pages: list[tuple[int, bytes]],
+    target_pages: list[tuple[int, bytes, str]],
     context_img: bytes | None,
     book_title: str,
     extra_instruction: str = "",
@@ -213,18 +220,22 @@ def call_gemini_batch(
         contents.append("BAĞLAM SAYFASI (Sadece okuma metni/bağlam için, bunu cevaplama ve listeye ekleme):")
         contents.append(types_mod.Part.from_bytes(data=context_img, mime_type="image/jpeg"))
 
-    page_nums = [p for p, _ in target_pages]
+    page_nums = [p for p, _, _ in target_pages]
     prompt_line = (
         f"Kitap: {book_title}. Aşağıdaki {len(target_pages)} HEDEF SAYFAYI (PDF sayfa numaraları: {page_nums}) "
-        "yukarıdan aşağıya eksiksiz tara. HİÇBİR soruyu veya a, b, c, ç alt şıkkını atlama; tablo varsa TÜM sütun ve satırları "
-        "birebir doldur; çizim/grafik/şema isteniyorsa svg_diagram alanına temiz vektör SVG çiz:"
+        "hem GÖRSEL hem HAM METİN üzerinden eksiksiz tara. Metinde veya görselde geçen HİÇBİR soru numarasını "
+        "(1., 2., 3. ...) veya a, b, c, ç alt şıkkını atlama; tablo varsa TÜM sütun ve satırları birebir doldur; "
+        "çizim/grafik/şema isteniyorsa svg_diagram alanına temiz vektör SVG çiz:"
     )
     if extra_instruction:
         prompt_line += f"\nDİKKAT (DÜZELTME): {extra_instruction}"
 
     contents.append(prompt_line)
-    for pdf_page_num, img_bytes in target_pages:
-        contents.append(f"--- HEDEF SAYFA (pdf_page={pdf_page_num}) ---")
+    for pdf_page_num, img_bytes, raw_text in target_pages:
+        header = f"--- HEDEF SAYFA (pdf_page={pdf_page_num}) ---"
+        if raw_text:
+            header += f"\n[SAYFA METİN REFERANSI — soru atlamamak için kontrol et]:\n{raw_text}"
+        contents.append(header)
         contents.append(types_mod.Part.from_bytes(data=img_bytes, mime_type="image/jpeg"))
 
     response = client.models.generate_content(
@@ -437,7 +448,7 @@ def process_all_pdfs(
 
             context_idx = batch_indices[0] - 1
             context_img = render_page_jpeg(doc, context_idx) if context_idx >= 0 else None
-            target_payload = [(i + 1, render_page_jpeg(doc, i)) for i in batch_indices]
+            target_payload = [(i + 1, render_page_jpeg(doc, i), extract_page_text(doc, i)) for i in batch_indices]
 
             batch_res, used_model = invoke_with_fallback(target_payload, context_img, meta["title"])
             if quota_exhausted:
@@ -484,7 +495,10 @@ def process_all_pdfs(
                 print(f"  [TEKİL DOĞRULAMA] PDF {p_num}: {reason}")
                 c_img = render_page_jpeg(doc, single_idx - 1) if single_idx > 0 else None
                 s_res, s_model = invoke_with_fallback(
-                    [(p_num, render_page_jpeg(doc, single_idx))], c_img, meta["title"], extra_instruction=reason
+                    [(p_num, render_page_jpeg(doc, single_idx), extract_page_text(doc, single_idx))],
+                    c_img,
+                    meta["title"],
+                    extra_instruction=reason,
                 )
                 if quota_exhausted:
                     break
