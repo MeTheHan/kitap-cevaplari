@@ -1,0 +1,149 @@
+{
+  "grade": 11,
+  "grade_slug": "11-sinif",
+  "grade_label": "11. Sınıf",
+  "subject_slug": "biyoloji",
+  "subject": "Biyoloji",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "biyoloji-meb-400",
+  "book_id": "11-sinif_biyoloji-meb-400",
+  "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi-11sinif-ders-kitabi_20261004_221656_902.pdf",
+  "pdf_hash": "3c5a328edb58de286ec059c1e4371c2e2411b94b89e3a59b5be2eaed6433b65f",
+  "updated_at": "2026-12-25T06:02:33.872115+00:00",
+  "pages": {
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Canlılar ışık, ses, sıcaklık, koku, dokunma gibi çevresel uyaranlara yönelme, kaçma, saklanma veya fizyolojik tepkiler (tükürük salgılama, irkilme vb.) vererek hayatta kalmalarını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        },
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Videodaki canlıların uyarana karşı gösterdiği tepkiler not edilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Etki ve Tepki Gözlem Tablosu canlıların tepki mekanizmaları bulunarak doldurulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "1. Bilgi Kartları Gözlem Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlılar",
+            "Uyaran",
+            "Canlı Âlemi",
+            "Tepki Hızı",
+            "Ortaya Çıkan Tepki",
+            "Tepkinin Oluşma Nedeni"
+          ],
+          "table_rows": [
+            [
+              "Güneşgülü",
+              "Dokunma, kimyasal madde",
+              "Bitkiler",
+              "Yavaş",
+              "Yaprakların böcek etrafında sarılması",
+              "Besin (mineral) ihtiyacını karşılamak"
+            ],
+            [
+              "Denizşakayığı",
+              "Dokunma",
+              "Hayvanlar",
+              "Hızlı",
+              "Kasların kasılarak gövdenin küçülmesi ve tentaküllerin içe çekilmesi",
+              "Avlanmak, kendini korumak ve çevresel değişime uyum sağlamak"
+            ],
+            [
+              "Amip",
+              "Işık",
+              "Protista",
+              "Yavaş",
+              "Işık kaynağından uzaklaşma",
+              "Zararlı etkilerden korunmak ve besin bulmak"
+            ],
+            [
+              "Uyku çiçeği",
+              "Işık şiddeti",
+              "Bitkiler",
+              "Yavaş",
+              "Gündüz açılması, gece kapanması",
+              "Su kaybını azaltmak ve gece soğuktan korunmak"
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. Benzer ve Farklı Yönler Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlılar",
+            "Benzer Yönler",
+            "Farklı Yönler"
+          ],
+          "table_rows": [
+            [
+              "Güneşgülü - Denizşakayığı",
+              "Her ikisi de uyaranlara (dokunma vb.) karşı hareketle tepki verir.",
+              "Güneşgülü bitki âlemindedir ve turgor basıncıyla yavaş hareket eder; Denizşakayığı hayvan âlemindedir ve kasla hızlı hareket eder."
+            ],
+            [
+              "Amip - Uyku çiçeği",
+              "Her ikisi de ışık uyaranına karşı durum değiştirir (uzaklaşma veya kapanma).",
+              "Amip tek hücreli protistadır ve yer değiştirme hareketi yapar; Uyku çiçeği çok hücreli bitkidir ve turgor basıncıyla yaprak kapatır."
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Sinir sisteminin gelişmişlik düzeyi, duyu organlarının çeşidi, hücre yapıları ve yaşamsal gereksinimleri (beslenme, korunma vb.) farklı olduğu için aynı uyarı farklı canlılarda farklı tepkilere neden olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "note": ""
+        }
+      ]
+    }
+  }
+}
