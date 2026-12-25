@@ -1,0 +1,4358 @@
+{
+  "grade": 10,
+  "grade_slug": "10-sinif",
+  "grade_label": "10. Sınıf",
+  "subject_slug": "biyoloji",
+  "subject": "Biyoloji",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "biyoloji-meb-71",
+  "book_id": "10-sinif_biyoloji-meb-71",
+  "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi-10sinif-ders-kitabi_20261013_171142_303.pdf",
+  "pdf_hash": "273ef257569fda080003fd8c1b93f63794c3983294ff730b98eb617c4acd8fbf",
+  "updated_at": "2026-12-25T21:28:07.876075+00:00",
+  "pages": {
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kış uykusundaki canlılar, uykuya yatmadan önce vücutlarında depoladıkları besinleri solunum gibi süreçlerle parçalayarak enerji ihtiyaçlarını karşılarlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Canlılarda hareket, büyüme, gelişme, üreme, madde taşınması ve homeostazinin (vücut dengesinin) korunması gibi tüm hayatsal faaliyetlerin devam edebilmesi için enerji gereklidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "1. Etkinlik - Canlılar İçin Enerjinin Gerekliliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru (Güneş olmasaydı...)",
+              "answer": "Güneş olmasaydı fotosentez gerçekleşemezdi; üreticiler besin üretemez, bu durum tüm besin zincirini etkileyerek dünyadaki yaşamın kısa sürede son bulmasına neden olurdu."
+            },
+            {
+              "label": "1. Soru (Fotosentezin olmamasından...)",
+              "answer": "Hayır, sadece bitkiler değil; otçullar, etçiller ve ayrıştırıcılar dahil dünyadaki tüm canlılar doğrudan veya dolaylı olarak fotosenteze bağımlı olduğu için bu durumdan etkilenirdi."
+            },
+            {
+              "label": "1. Soru (Bir insan beslenmeden...)",
+              "answer": "Bir insan su tüketimine bağlı olarak genellikle ortalama 3 hafta (yaklaşık 21 gün) kadar beslenmeden yaşayabilir ancak bu süre kişinin yaşına ve çevre koşullarına göre değişir."
+            },
+            {
+              "label": "2.",
+              "answer": "Örnek araştırma soruları: 1. Hücreler enerjiyi neden doğrudan kullanamaz da ATP sentezler? 2. ATP molekülünün yapısı enerji transferi için neden bu kadar uygundur? 3. Hücre içinde enerji gerektiren olaylar nelerdir?"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Fotosentezde oksijen kullanılır. (Yalnızca solunumda kullanılır, fotosentezde su ve karbondioksit kullanılır, oksijen açığa çıkar) -> Y"
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Fotosentezde su kullanılır. -> D"
+            },
+            {
+              "label": "3. Adım",
+              "answer": "Bitkiler organik besinlerini yalnızca dış ortamdan hazır alır. -> Y"
+            },
+            {
+              "label": "4. Adım",
+              "answer": "Fotosentez yalnızca geceleri gerçekleşir. -> Y (Işık varlığında gerçekleşir)"
+            },
+            {
+              "label": "Sonuç",
+              "answer": "16. çıkış"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect width=\"100%\" height=\"100%\" fill=\"#ffffff\"/><text x=\"280\" y=\"40\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Tanılayıcı Dallanmış Ağaç - Çözüm Şeması</text><line x1=\"50\" y1=\"100\" x2=\"510\" y2=\"100\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"60\" y=\"85\" font-size=\"12\" fill=\"#64748b\">İfade: Fotosentezde oksijen kullanılır?</text><text x=\"450\" y=\"85\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">Y</text><line x1=\"50\" y1=\"160\" x2=\"510\" y2=\"160\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"60\" y=\"145\" font-size=\"12\" fill=\"#64748b\">İfade: Fotosentezde su kullanılır?</text><text x=\"450\" y=\"145\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">D</text><line x1=\"50\" y1=\"220\" x2=\"510\" y2=\"220\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"60\" y=\"205\" font-size=\"12\" fill=\"#64748b\">İfade: Bitkiler organik besinlerini yalnızca dış ortamdan hazır alır?</text><text x=\"450\" y=\"205\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">Y</text><line x1=\"50\" y1=\"280\" x2=\"510\" y2=\"280\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"60\" y=\"265\" font-size=\"12\" fill=\"#64748b\">İfade: Fotosentez yalnızca geceleri gerçekleşir?</text><text x=\"450\" y=\"265\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">Y</text><circle cx=\"510\" cy=\"280\" r=\"16\" fill=\"#2563eb\"/><text x=\"510\" y=\"284\" font-size=\"12\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">16</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "Modelin fotosentez reaksiyonlarının temel basamaklarını (ışığa bağımlı ve ışıktan bağımsız tepkimeler) içermesi.",
+              "Kullanılan malzemelerin çeşitliliği, ETS ve Calvin döngüsünün ayrıntı düzeyindeki farklılıklar."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fotosentez reaksiyonları, kloroplast organelinde granum (ışığa bağımlı reaksiyonlar) ve stroma (ışıktan bağımsız reaksiyonlar) kısımlarında gerçekleşir. Işığa bağımlı reaksiyonlarda su (H2O) ve ışık enerjisi kullanılır; O2, ATP ve NADPH üretilir. Işıktan bağımsız reaksiyonlarda ise CO2, ATP ve NADPH tüketilerek glikoz ve diğer organik moleküller (PGAL) sentezlenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Adı",
+            "Görevi"
+          ],
+          "table_rows": [
+            [
+              "1. Dış zar",
+              "Kloroplastı çevreler ve içeriğin korunmasını sağlar."
+            ],
+            [
+              "2. İç zar",
+              "Kloroplastın iç ortamını sınırlar, madde geçişini düzenler."
+            ],
+            [
+              "3. Stroma",
+              "Işığın kullanılmadığı tepkimelerin (Calvin döngüsü) gerçekleştiği sıvıdır."
+            ],
+            [
+              "4. Granum (Tilakoit zar sistemi)",
+              "Işığın kullanıldığı tepkimelerin gerçekleştiği, klorofil ve ETS'yi barındıran yapıdır."
+            ],
+            [
+              "5. İntergranum (Lamella)",
+              "Granumları birbirine bağlar ve kloroplast içi taşınımı destekler."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Örnek kloroplast şeması yapıları ve görevleri"
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "3. Etkinlik - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bir bitki fotosentez esnasında karbondioksit (CO2) ve su (H2O) kullanır; besin (glikoz, C6H12O6) ve oksijen (O2) üretir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik - 2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Tablo incelendiğinde Jan Baptist van Helmont bitki kütlesinin artışını sudan kaynaklandığını göstermiş, Joseph Priestley ise bitkilerin havaya oksijen vererek kirlenen havayı temizlediğini keşfetmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Canlıların besin sentezlemesi (fotosentez) doğrudan ortamda ışığın bulunması ile ilişkilidir; ancak bazı canlılar (kemosentetik canlılar) ışık enerjisi yerine kimyasal enerji kullanarak da besin sentezleyebilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Güneş ışığının ulaşmadığı derinliklerde yer alan hidrotermal bacaların etrafındaki üreticiler (kemosentetik bakteriler), inorganik maddelerin oksidasyonu ile açığa çıkan kimyasal enerji sayesinde kemosentez yaparak besin üretir."
+            },
+            {
+              "label": "3.",
+              "answer": "Kemosentetik bakteriler ile bunlarla beslenen karides, yengeç, midye, denizyıldızı gibi farklı biyolojik canlılar yaşayabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "4. Etkinlik - Işık Olmadan Yaşam",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yararlandığınız kaynaklar",
+            "Kaynak “edu, gov” uzantılı sitelerden alınmış mı? (Evet)",
+            "Kaynak “edu, gov” uzantılı sitelerden alınmış mı? (Hayır)",
+            "Kaynak bilimsel makale mi? (Evet)",
+            "Kaynak bilimsel makale mi? (Hayır)",
+            "Kaynak, alanındaki son gelişmeleri yansıtıyor mu? (Evet)",
+            "Kaynak, alanındaki son gelişmeleri yansıtıyor mu? (Hayır)",
+            "Kaynak güvenilir mi? (Evet)",
+            "Kaynak güvenilir mi? (Hayır)"
+          ],
+          "table_rows": [
+            [
+              "MEB Biyoloji Ders Kitabı",
+              "X",
+              "",
+              "",
+              "X",
+              "X",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "TÜBİTAK Bilim Genç",
+              "",
+              "X",
+              "",
+              "X",
+              "X",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "DergiPark Bilimsel Makale",
+              "",
+              "X",
+              "X",
+              "",
+              "X",
+              "",
+              "X",
+              ""
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - Çıkış Kartı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Öğrendiğim üç şey 1.",
+              "answer": "Kemosentezde ışık enerjisi yerine inorganik maddelerin oksidasyonu ile açığa çıkan kimyasal enerji kullanılır."
+            },
+            {
+              "label": "Öğrendiğim üç şey 2.",
+              "answer": "Besinlerini kemosentezle üreten canlılara kemoototrof denir ve bu canlılar klorofil bulundurmaz."
+            },
+            {
+              "label": "Öğrendiğim üç şey 3.",
+              "answer": "Kemosentez olayı gece gündüz fark etmeksizin her zaman gerçekleşebilir."
+            },
+            {
+              "label": "Merak ettiğim iki şey 1.",
+              "answer": "Kemosentetik canlılar hangi inorganik maddeleri daha çok tercih eder?"
+            },
+            {
+              "label": "Merak ettiğim iki şey 2.",
+              "answer": "Okyanus tabanındaki hidrotermal bacalarda yaşayan bakteriler ekosisteme nasıl katkı sağlar?"
+            },
+            {
+              "label": "Anlamakta zorlandığım bir şey 1.",
+              "answer": "Oksidasyon sırasında açığa çıkan elektronların ATP sentezindeki mekanizması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Konuya Başlarken - Sindirim Sistemi Organizasyon Şeması",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bölüm",
+            "Yapı (A. Sindirim Kanalı)",
+            "Görevleri (A. Sindirim Kanalı)",
+            "Yapı (B. Yardımcı Organlar)",
+            "Görevleri (B. Yardımcı Organlar)"
+          ],
+          "table_rows": [
+            [
+              "1",
+              "Ağız",
+              "Besinlerin mekanik ve kimyasal sindirimi başlar, besinler yutmaya hazır hale getirilir.",
+              "Karaciğer",
+              "Safra üretilir."
+            ],
+            [
+              "2",
+              "Yutak",
+              "Besin iletir.",
+              "Pankreas",
+              "İnce bağırsağa sindirim enzimleri salgılanır."
+            ],
+            [
+              "3",
+              "Yemek Borusu",
+              "Besin peristaltik hareketlerle mideye iletilir.",
+              "Tükürük Bezleri",
+              "Tükürük salgısı üreterek karbonhidratların kimyasal sindirimini başlatır."
+            ],
+            [
+              "4",
+              "Mide",
+              "Besinleri depolar, mekanik ve kimyasal sindirimi sürdürür.",
+              "Safra Kesesi",
+              "Karaciğerde üretilen safrayı depolar ve ince bağırsağa gönderir."
+            ],
+            [
+              "5",
+              "İnce Bağırsak",
+              "Sindirim ve emilimin büyük kısmı gerçekleşir.",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "Kalın Bağırsak",
+              "Su, mineral ve vitaminlerin emilimi ile dışkının depolanması sağlanır.",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "Anüs",
+              "Atıklar vücuttan uzaklaştırılır.",
+              "-",
+              "-"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "5. Etkinlik - Hazırlık Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sindirim, büyük ve polimer besin moleküllerinin hücre zarından geçebilecek küçük yapı taşlarına (monomerlerine) hidroliz yoluyla parçalanmasıdır. İnsanda sindirim kanalında ve hücre içinde gerçekleşebilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Metin ve görseller incelenmiş olup, kimyasal sindirimin hücre içi ve hücre dışı olarak ikiye ayrıldığı kavranmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlılar",
+            "Mide Yapısı",
+            "Diş Yapısı"
+          ],
+          "table_rows": [
+            [
+              "Kuş",
+              "Dişleri yoktur, mekanik sindirim için taşlık bulunur; bazı türlerde bezeli mide ve kursak yer alır.",
+              "Dişleri yoktur, keratinleşmiş gaga yapısına sahiptir."
+            ],
+            [
+              "Kurt",
+              "Tek odacıklı, etçil beslenmeye uyarlanmış basit ve kısa mide yapısına sahiptir.",
+              "Et koparmaya ve avı yakalamaya uygun gelişmiş köpek dişleri (kanin) ve kesici dişler bulunur."
+            ],
+            [
+              "İnek",
+              "Çok odacıklı (işkembe, börkenek, katkat, şirden) otçul beslenmeye uyarlanmış bileşik mide bulunur.",
+              "Ön dişleri üst çenede yoktur, bitkileri öğütmek için geniş ve yassı azı dişleri gelişmiştir."
+            ],
+            [
+              "İnsan",
+              "Tek odacıklı, hem etçil hem otçul (omnivor) beslenmeye uygun esnek mide yapısına sahiptir.",
+              "Kesici, köpek, küçük azı ve büyük azı dişleri bulunur; hem et hem bitkisel besinleri tüketmeye uygundur."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Örnek tablo cevabı"
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Diş çeşitleri canlıların beslenme tipleri (etçil, otçul, omnivor) ile doğrudan ilişkilidir. Etçil canlılarda (kurt) avı yakalamak ve et koparmak için köpek dişleri gelişmiştir. Otçul canlılarda (inek) bitkisel besinleri öğütmek için azı dişleri baskındır. Omnivorlarda (insan) ise hem et hem bitki tüketimine uygun farklı diş tipleri (kesici, köpek, azı) bir arada bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Evet, bağırsak uzunlukları beslenme tipine göre değişir. Otçul canlılarda (inek) selülozun sindirimi zor ve uzun sürdüğü için ince bağırsak ve sindirim kanalı etçillere (kurt) kıyasla çok daha uzundur. Etçil canlılarda ise sindirimi kolay protein ağırlıklı beslenme nedeniyle sindirim kanalı daha kısadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Canlılarda sindirim yapılarını sınıflandırmak için şu ölçütler belirlenebilir: Dişlerin varlığı ve yapısı, mide yapısının tek veya çok odacıklı olması, bağırsak uzunluğu ve sindirim kanalının genel gelişmişlik düzeyi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Canlılar diş yapısı bakımından dişsizler (kuş) ve dişliler (kurt, inek, insan) olarak; mide yapısı bakımından tek odacıklı mideliler (kurt, insan), çok odacıklı mideliler (inek) ve taşlıklılar (kuş) olarak ayrıştırılabilir. Bağırsak uzunluğu ise otçullarda uzun, etçillerde kısa olacak şekilde gruplandırılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. ve 10. Sorular",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlılar",
+            "Kendi Gruplandırmam",
+            "Bilimsel Kaynaklardaki Karşılığı"
+          ],
+          "table_rows": [
+            [
+              "Kuş",
+              "Gagalı ve dişsiz sindirim sistemi",
+              "Avian (Kuş) sindirim sistemi"
+            ],
+            [
+              "Kurt",
+              "Etçil tip basit mide ve kısa bağırsaklı sistem",
+              "Karnivor (Etçil) sindirim sistemi"
+            ],
+            [
+              "İnek",
+              "Otçul tip bileşik mide ve uzun bağırsaklı sistem",
+              "Herbivor (Otçul / Revier - Gevişgetiren) sindirim sistemi"
+            ],
+            [
+              "İnsan",
+              "Hepçil tip tek odacıklı mide ve orta uzunlukta bağırsak",
+              "Omnivor (Hepçil) sindirim sistemi"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Gruplandırma ve bilimsel karşılıklar tablosu"
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Canlılardaki sindirim yapıları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Kuş, kurt, inek ve insan gibi omurgalı canlılarda ağız, yutak, yemek borusu, mide, ince bağırsak ve kalın bağırsak gibi temel sindirim yapıları bulunur; ayrıca kuşlarda kursak, taşlık ve kloak, memelilerde ise diş yapısı ve mide bölmeleri farklılık gösterir."
+            },
+            {
+              "label": "12.",
+              "answer": "Öğrenci etkinliği olup poster veya model ile sınıfta sunulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme (Yapılandırılmış Grid)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "1, 2, 5, 6, 7, 8, 12"
+            },
+            {
+              "label": "b)",
+              "answer": "3, 10"
+            },
+            {
+              "label": "c)",
+              "answer": "2, 3, 5, 7, 8, 9, 10, 11, 12"
+            },
+            {
+              "label": "ç)",
+              "answer": "6"
+            },
+            {
+              "label": "d)",
+              "answer": "1, 6, 7, 8"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Omurgalı Canlı Türü",
+            "Sindirim Çeşidi",
+            "Mide Yapısı",
+            "Diş Yapısı",
+            "Beslenme Tipi",
+            "Bağırsak Uzunluğu"
+          ],
+          "table_rows": [
+            [
+              "İnsan",
+              "Hücre içi ve hücre dışı sindirim",
+              "Tek bölmeli mide",
+              "Karma bir diş yapısına sahiptir. Kesici dişler, azı ve köpek dişleri bulunur.",
+              "Hem etçil hem otçul",
+              "Uzun"
+            ],
+            [
+              "Kurt",
+              "Hücre içi ve hücre dışı sindirim",
+              "Tek bölmeli mide",
+              "Kesici dişler, azı ve köpek dişleri bulunur.",
+              "Etçil",
+              "Kısa"
+            ],
+            [
+              "İnek",
+              "Hücre içi ve hücre dışı sindirim",
+              "Dört bölmeli mide",
+              "Kesici dişler, azı dişleri bulunur.",
+              "Otçul",
+              "Uzun"
+            ],
+            [
+              "Kuş",
+              "Hücre içi ve hücre dışı sindirim",
+              "Bezli mide, Kaslı mide (taşlık)",
+              "Diş yoktur.",
+              "Etçil veya otçul",
+              "Kısa"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Kontrol Noktası tablosu eksiksiz doldurulmuştur."
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Satranç oyuncuları fiziksel olarak hareketsiz görünseler de uzun süreli yoğun zihinsel faaliyet (düşünme, strateji kurma, hesap yapma) sırasında beyin hücreleri çok miktarda glikoz ve oksijen tüketir. Beyin, vücut ağırlığının küçük bir kısmını oluşturmasına rağmen vücudun günlük glikoz ve enerji tüketiminin büyük bir oranını tek başına harcar."
+            },
+            {
+              "label": "2.",
+              "answer": "Yüksek enerjiye ihtiyacı olan organlarda (özellikle beyin, kalp ve kaslar) öncelikli olarak karbonhidratların yapı taşı olan glikoz kullanılır."
+            },
+            {
+              "label": "3.",
+              "answer": "Besinlerin sindirim sisteminde daha küçük yapı taşlarına (glikoz, amino asit, yağ asidi vb.) ayrılıp ince bağırsaktan emilerek kana geçmesi, kan yoluyla doku ve hücrelere taşınması ve hücre içinde oksijenli solunumla (hücresel solunum) ATP üretilmesiyle gerçekleşir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "6. Etkinlik: İnsanda Enerji Eldesi İçin Sindirim, Emilim ve Taşınma Süreçleri Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Uygulama",
+              "answer": "Öğrenci yönergede belirtilen adımları takip ederek su, ilaç, vitamin, karbonhidrat, yağ ve proteinlerin sindirimi, emilimi, taşınması ve villus/mikrovillus gibi emilim adaptasyonlarını içeren broşür çalışmasını hazırlar ve Bütüncül Dereceli Puanlama Anahtarı ile değerlendirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "Tablo 1.2: Besinlerin Kimyasal Sindirim Bölgeleri ve Yapı Birimleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Besinler",
+            "Sindirim Bölgesi",
+            "Yapı Birimleri"
+          ],
+          "table_rows": [
+            [
+              "Karbohidratlar",
+              "-Ağız\n-İnce bağırsak",
+              "Monosakkaritler"
+            ],
+            [
+              "Proteinler",
+              "-Mide\n-İnce bağırsak",
+              "Amino asitler"
+            ],
+            [
+              "Nötral yağlar",
+              "-İnce bağırsak",
+              "Gliserol ve Yağ asitleri"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ince bağırsak"
+            },
+            {
+              "label": "2.",
+              "answer": "hidroklorik asit"
+            },
+            {
+              "label": "3.",
+              "answer": "emilim"
+            },
+            {
+              "label": "4.",
+              "answer": "villus"
+            },
+            {
+              "label": "5.",
+              "answer": "ağız"
+            },
+            {
+              "label": "6.",
+              "answer": "kimyasal sindirim"
+            },
+            {
+              "label": "7.",
+              "answer": "kalın bağırsak"
+            },
+            {
+              "label": "8.",
+              "answer": "karaciğer"
+            },
+            {
+              "label": "9.",
+              "answer": "mekanik sindirim"
+            },
+            {
+              "label": "10.",
+              "answer": "mikrovillus"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "Konuya Başlarken - Numaralandırılmış Yapılar",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "No",
+            "Yapı Adı"
+          ],
+          "table_rows": [
+            [
+              "1",
+              "Dış zar"
+            ],
+            [
+              "2",
+              "İç zar"
+            ],
+            [
+              "3",
+              "Matriks"
+            ],
+            [
+              "4",
+              "Krista"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Konuya Başlarken - Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Oksijen, hücresel solunumda elektron taşıma sisteminde (ETS) son elektron alıcısı olarak görev yapar ve ATP üretimi (oksidatif fosforilasyon) için zorunludur."
+            },
+            {
+              "label": "2.",
+              "answer": "Mitokondri, ökaryot hücrelerde oksijenli solunum reaksiyonlarının (Krebs döngüsü ve ETS) gerçekleştiği ve en çok ATP üretilen hücresel organdır."
+            },
+            {
+              "label": "3.",
+              "answer": "Canlılar, yaşamsal faaliyetlerini (büyüme, üreme, hareket vb.) gerçekleştirmek ve metabolizmaları için gerekli enerjiyi (ATP) sağlamak amacıyla hücresel solunum yapar."
+            },
+            {
+              "label": "4.",
+              "answer": "Hücresel solunum, organik besinlerdeki kimyasal bağ enerjisinin hücrelerin kullanabileceği form olan ATP'ye dönüştürülmesini sağlayarak yaşamın sürekliliğini temin eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Hücresel Solunum Reaksiyonları Modeli",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "Glikoliz evresinin sitoplazmada başladığının gösterilmesi ve son ürün olarak ATP ile pirüvatın belirtilmesi.",
+              "Modelde kullanılan malzemelerin (karton, atık maddeler vb.) ve boyutların gruplara göre farklılık göstermesi."
+            ],
+            [
+              "Krebs döngüsü ve ETS basamaklarının mitokondride gerçekleştiğinin ve ATP üretildiğinin modelde ifade edilmesi.",
+              "ETS basamaklarının detay düzeyi ve kullanılan şematik gösterim şekillerinin bilimsel modele kıyasla daha sade tutulması."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Vücutlarında daha önceden depo ettikleri yağ, glikojen gibi besin rezervlerini hücresel solunumla parçalayarak enerji elde ederler ve metabolik faaliyetlerini sürdürürler."
+            },
+            {
+              "label": "2.",
+              "answer": "Besinlerin (karbohidrat, yağ, protein) yapısındaki kimyasal bağ enerjisini hücresel solunum (glikoliz, krebs döngüsü ve ETS) yoluyla ATP molekülüne dönüştürerek sağlarlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Hayır, geçmez. Karbohidratlar, yağlar ve proteinler yapılarına göre hücresel solunum reaksiyonlarına farklı basamaklardan (glikoz, asetil-CoA, piruvat veya krebs ara maddeleri üzerinden) dahil olurlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "8. Etkinlik - Farklı Besin Gruplarının Enerji Eldesi Süreçlerine İlişkin Benzerlik ve Farklılıkları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Besin Grubu",
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "Karbohidratlar",
+              "Hücresel solunumla yıkılarak ATP, CO2 ve H2O üretilmesini sağlarlar. Glikoliz evresi ile solunuma başlarlar.",
+              "Yapı taşları doğrudan glikoliz basamağından (glikoz olarak) tepkimeye girer."
+            ],
+            [
+              "Yağlar",
+              "Hücresel solunumla yıkılarak ATP, CO2 ve H2O üretilmesini sağlarlar.",
+              "Yapı taşlarından gliserol glikolizin ara basamaklarından, yağ asitleri ise asetil-CoA basamağından solunuma katılır."
+            ],
+            [
+              "Proteinler",
+              "Hücresel solunumla yıkılarak ATP, CO2, H2O ve NH3 (amonyak) üretilmesini sağlarlar.",
+              "Yapı taşları olan amino asitler karbon sayılarına bağlı olarak piruvat, asetil-CoA veya doğrudan Krebs döngüsüne katılır."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "Yapılandırılmış Grid Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "5, 6, 8, 9"
+            },
+            {
+              "label": "b)",
+              "answer": "7, 11"
+            },
+            {
+              "label": "c)",
+              "answer": "8"
+            },
+            {
+              "label": "ç)",
+              "answer": "9, 10"
+            },
+            {
+              "label": "d)",
+              "answer": "4, 6, 11"
+            },
+            {
+              "label": "e)",
+              "answer": "1, 7"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tanılayıcı Dallanmış Ağaç Çözümlemesi",
+              "answer": "Enerji verici besinler karbohidratlar, yağlar ve proteinlerdir (D) -> Farklı besinler solunum tepkimelerine farklı basamaktan girer (D) -> Yağların yapı taşı yalnızca gliseroldür (Y) -> 2C'lu amino asitler piruvattan solunum tepkimelerine katılır (Y) -> Ulaşılan çıkış: 4. çıkış."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fermantasyon, mikroorganizmaların (bakteri ve mayalar) enzimler yardımıyla organik maddeleri (özellikle şekerleri) oksijensiz ortamda parçalayarak enerji (ATP) elde etmesi ve bu sırada etil alkol, laktik asit gibi ürünler oluşturması sürecidir. Günlük yaşamdan örnekler: Sütten yoğurt veya kefir yapılması (laktik asit fermantasyonu, besin saklama ve sindirimi kolaylaştırma amacıyla), un ve mayadan ekmek yapılması (alkol fermantasyonu, hamurun kabarması amacıyla), sebzelerden turşu yapılması (laktik asit fermantasyonu, besinlerin bozulmadan uzun süre saklanması amacıyla) ve şıradan sirke/şalgam yapılması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "9. Etkinlik - Fermantasyon Deneyi ve Uygulama Basamakları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Ekmeğin mayalanması maya mantarlarının etil alkol fermantasyonu yapmasıyla, peynir ve yoğurt üretimi ise laktik asit veya etil alkol fermantasyonu yapan bakteri ve mantarların faaliyetleriyle gerçekleşir. Sıcaklık, pH, substrat miktarı ve enzim miktarı fermantasyon sürecini etkileyen temel faktörlerdir."
+            },
+            {
+              "label": "7.",
+              "answer": "Fermantasyon, glikoliz sonucunda oluşan piruvatın oksijensiz ortamda farklı son ürünlere (etil alkol, laktik asit vb.) dönüştürüldüğü metabolik bir süreçtir. Yoğurt, peynir, kefir elde edilmesi, ekmeğin mayalanması ve turşu yapımı bu sürecin farklı canlılar (bakteri ve maya mantarları) tarafından gerçekleştirilen ticari ve biyolojik uygulamalarıdır."
+            },
+            {
+              "label": "9.",
+              "answer": "Fermantasyon ürünleri (kefir, yoğurt, turşu vb.) probiyotik özellikleri sayesinde bağırsak mikrobiyotasını dengeler, bağışıklık sistemini güçlendirir ve sindirim sistemi sağlığını olumlu yönde destekler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Sorular/Fermantasyon Çeşitleri",
+            "Etil Alkol Fermantasyonu",
+            "Laktik Asit Fermantasyonu"
+          ],
+          "table_rows": [
+            [
+              "Glikoliz gerçekleşir mi?",
+              "Evet",
+              "Evet"
+            ],
+            [
+              "CO2 çıkışı gözlenir mi?",
+              "Evet",
+              "Hayır"
+            ],
+            [
+              "ATP sentezi gerçekleşir mi?",
+              "Evet",
+              "Evet"
+            ],
+            [
+              "Son ürün çeşitleri nelerdir?",
+              "Etil alkol ve CO2",
+              "Laktik asit"
+            ],
+            [
+              "ETS görev alır mı?",
+              "Hayır",
+              "Hayır"
+            ],
+            [
+              "Hangi canlılarda görülür?",
+              "Bazı bakteri ve mantarlar (bira mayası), bitki tohumları",
+              "Bazı bakteri ve mantarlar, memelilerin olgun alyuvarları, çizgili kas hücreleri"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Canlı hücrelerde gerçekleşen yapım (anabolizma) ve yıkım (katabolizma) reaksiyonlarının tümüdür."
+            },
+            {
+              "label": "2.",
+              "answer": "Uzay yolculuğunda enerji ve besin ihtiyacını, oksijen tüketimini ve atık oluşumunu en aza indirmek, böylece uzun süreli yolculuklarda kaynakların verimli kullanılmasını sağlamak."
+            },
+            {
+              "label": "3.",
+              "answer": "Uzay görevlerinin insan üzerindeki fiziksel ve psikolojik olumsuz etkilerinin en aza indirilmesi, daha küçük boyutlu uzay modüllerinin yeterli olması, besin ve oksijen tasarrufu sağlanması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "Besin Etiketleri Değerlendirmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirme",
+              "answer": "Besinlerin enerji değerleri yapılarındaki karbonhidrat, yağ ve protein oranlarına göre değişiklik gösterir. Yağlar gram başına en yüksek enerjiyi (kcal) sağlarken karbonhidratlar ve proteinler daha az enerji verir. Besinlerin eksik alınması gelişim bozukluklarına ve enerji yetersizliğine yol açarken, aşırı ve dengesiz tüketilmesi obezite, diyabet ve kalp damar hastalıkları gibi metabolik rahatsızlıklara neden olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "10. Etkinlik: Farklı Besinlerde Bulunan Enerji Değerleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Besinlerdeki karbonhidrat, yağ ve protein miktarları sindirim ve solunum (hücresel solunum) reaksiyonları sonucunda ATP üretiminde kullanılır. Yağlar yapısal olarak en çok enerji veren besin grubudur."
+            },
+            {
+              "label": "2.",
+              "answer": "Besinlerden elde edilen enerji; hücre içi ve dışı madde alışverişini (aktif taşıma), kasların kasılıp gevşemesini, sinirsel iletimi, organların çalışmasını ve vücut ısısının sabit tutulmasını sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Bilimsel kaynaklara göre hücresel solunumla üretilen ATP molekülleri tüm biyokimyasal reaksiyonların (biyosentez, aktif taşıma, kasılma vb.) gerçekleşmesi için gerekli enerjiyi sağlar."
+            },
+            {
+              "label": "4.",
+              "answer": "Toplanan veriler not edilmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "Besin içerikleri ve enerji değerleri karşılaştırmalı sütun grafikleri ve tablolar şeklinde düzenlenmiştir."
+            },
+            {
+              "label": "6.",
+              "answer": "Enerji alımı ile harcanan enerji dengede olmalıdır. Fazla enerji yağ olarak depolanarak obeziteye neden olurken, yetersiz enerji metabolik faaliyetlerin aksamasına yol açar."
+            },
+            {
+              "label": "7.",
+              "answer": "Hazır ve işlenmiş gıdalar yüksek oranda doymuş yağ, tuz ve katkı maddesi içerdiği için metabolizmayı olumsuz etkiler. Tek tip beslenme ise vitamin ve mineral eksikliklerine sebep olur."
+            },
+            {
+              "label": "8.",
+              "answer": "Canlılar yaşamlarını sürdürebilmek, büyüme, üreme, doku onarımı, kas faaliyetleri ve sinirsel iletim gibi temel metabolik süreçleri gerçekleştirmek için besinlerden elde edilen enerjiye (ATP) mutlak surette ihtiyaç duyar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "Tablo 1.4: Farklı Besin Gruplarının Enerji Değerleri ve Özellikleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Besin Grubu",
+            "Temel Bileşenler",
+            "1 Gramının Enerji Değeri (kcal/g veya kJ/g)",
+            "Özellikler"
+          ],
+          "table_rows": [
+            [
+              "Karbohidratlar",
+              "Glikoz, fruktoz, galaktoz",
+              "4,0 kcal/g (16,7 kJ/g)",
+              "Hızlı enerji kaynağıdır, hücresel solunumla enerji üretiminde kullanılır. Tahıl, meyve, sebze, süt gibi gıdalarda bulunur."
+            ],
+            [
+              "Yağlar",
+              "Yağ asitleri, gliserol",
+              "9,0 kcal/g (37,7 kJ/g)",
+              "Uzun süreli enerji depolamada önemli rol oynar. Yağlar; katı ve sıvı yağlar, etler, süt ürünleri ile bitkilerde bulunur."
+            ],
+            [
+              "Proteinler",
+              "Amino asitler",
+              "4,0 kcal/g (16,7 kJ/g)",
+              "Et, süt ürünleri, baklagiller, sebzeler, tahıllar gibi gıdalarda bulunur. Gerektiğinde enerji verici olarak kullanılır."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Metin içi bilgilendirme tablosudur."
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Vücuda alınan besinler sindirildikten sonra hücrelere taşınır ve hücresel solunum ile kimyasal enerji serbest bırakılır. Bu enerji ATP sentezinde kullanılır; açığa çıkan ATP ise kas faaliyetleri, biyosentez, sinirsel iletim ve aktif taşıma gibi yaşamsal faaliyetlerin sürdürülmesinde harcanır."
+            },
+            {
+              "label": "2.",
+              "answer": "ATP (Adenozin trifosfat) molekülü sentezlenir."
+            },
+            {
+              "label": "3.",
+              "answer": "Enerjinin bir kısmı çevreye ısı enerjisi olarak verilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "77": {
+      "page": 77,
+      "pdf_page": 77,
+      "activities": [
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yağmur sularının toplanmasıyla bitkilerin fotosentez yapması için gerekli olan su ihtiyacı karşılanır. Bitkiler güneş enerjisini kimyasal bağ enerjisine dönüştürerek besin üretir; böylece suyun tasarruflu kullanımı doğrudan bitkisel enerjinin sürekliliğini sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Kuşlar bitki tohumlarını ve meyveleri yediklerinde, bitkilerde depolanan kimyasal enerji kuşların vücuduna geçer. Bu kimyasal enerji kuşlar tarafından hareket, uçuş (mekanik enerji) ve ısı enerjisine dönüştürülür."
+            },
+            {
+              "label": "3.",
+              "answer": "Öğrenciler, kuşların hayatta kalması ve ekosistemdeki enerji akışının kesintiye uğramaması için bu projenin yapıldığını belirtebilirdi. Kuşların beslenmesiyle besin zincirindeki enerji akışı devam eder ve ekolojik denge korunmuş olur."
+            },
+            {
+              "label": "4.",
+              "answer": "Öğrencinin kendi görüşüne bağlıdır. (Örnek: Güneş panelleri projesi, yenilenebilir enerji kaynaklarının kullanımı ve elektrik tasarrufu sağlaması açısından en dikkat çekici projedir.)"
+            },
+            {
+              "label": "5.",
+              "answer": "Okul çatısına rüzgâr türbini kurularak rüzgâr enerjisinden elektrik üretilebilir veya organik atıkların geri dönüşümüyle biyogaz elde edilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "6-9. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "ATP, hücrede substrat düzeyinde fosforilasyon, oksidatif fosforilasyon ve fotofosforilasyon olmak üzere üç farklı yolla üretilir."
+            },
+            {
+              "label": "7.",
+              "answer": "ADP'ye bir inorganik fosfat (Pi) eklenmesi ve enerji (fosforilasyon) harcanmasıyla ATP'ye dönüşür."
+            },
+            {
+              "label": "8.",
+              "answer": "ATP yapısında üç fosfat grubu ve yüksek enerji bağları bulundururken, ADP yapısında iki fosfat grubu bulunur. ATP enerji deposu/taşıyıcısıdır, ADP ise ATP harcandıktan sonra oluşan daha düşük enerjili moleküldür."
+            },
+            {
+              "label": "9.",
+              "answer": "E) I, II, III ve IV. (Sinirsel iletim, protein sentezi, fermantasyon (başlangıçtaki aktivasyon enerjisi için) ve aktif hareket olaylarının gerçekleşmesinde ATP harcanır.)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "I, II, III, IV ve V numaralı açıklamaların tümü doğrudur. Gerekçe: A adenin organik bazını, B riboz şekerini gösterir ve aralarında glikozit bağı bulunur. C fosfat grubudur; riboz ile fosfat arasında ester bağı, fosfatlar arasında ise yüksek enerjili fosfoanhidrit (fosfat) bağları yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Soru (Model Boşluklarını Doldurma)",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "ışık"
+            },
+            {
+              "label": "2",
+              "answer": "granum"
+            },
+            {
+              "label": "3",
+              "answer": "H2O"
+            },
+            {
+              "label": "4",
+              "answer": "O2"
+            },
+            {
+              "label": "5",
+              "answer": "NADP+"
+            },
+            {
+              "label": "6",
+              "answer": "NADPH"
+            },
+            {
+              "label": "7",
+              "answer": "ADP + Pi"
+            },
+            {
+              "label": "8",
+              "answer": "ATP"
+            },
+            {
+              "label": "9",
+              "answer": "CO2"
+            },
+            {
+              "label": "10",
+              "answer": "Calvin döngüsü"
+            },
+            {
+              "label": "11",
+              "answer": "C6H12O6"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "80": {
+      "page": 80,
+      "pdf_page": 80,
+      "activities": [
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Işığın kullanıldığı (Işıklı evre) tepkimelerde ATP, NADPH ve O2 üretilir. Işığın kullanılmadığı (Işıktan bağımsız evre) tepkimelerde ise ATP ve NADPH tüketilerek glikoz (organik besin) üretilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "Işığa bağımlı evrede üretilen ATP ve NADPH molekülleri, ışıktan bağımsız evrede (Calvin döngüsü) karbondioksitin indirgenmesi ve organik besin sentezlenmesi için enerji ve hidrojen kaynağı olarak kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "I, II ve III numaralı grafiklerin tümü hatalıdır. Çünkü fotosentez hızı en yüksek mor-mavi ve kırmızı ışıkta gerçekleşirken yeşil ışıkta en düşük düzeydedir. Grafiklerde ise yeşil ışıkta fotosentez hızının en yüksek olduğu gösterilmiştir, bu durum klorofilin yeşil ışığı yansıtıp çok az soğurması gerçeğiyle çelişmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Yeşil ışık klorofil tarafından büyük oranda yansıtılır ve çok az soğurulur; bu nedenle yeşil ışıkta fotosentez hızı minimum seviyededir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "81": {
+      "page": 81,
+      "pdf_page": 81,
+      "activities": [
+        {
+          "title": "Metin ve Deney Soruları (16-21)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Genel Açıklama",
+              "answer": "Sayfadaki metin ve tablodaki veriler 16 ila 21 numaralı sorular için ortak bağlam oluşturur; 81. sayfada doğrudan soru numarası yazmamakta, sorular sonraki sayfada yer almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "82": {
+      "page": 82,
+      "pdf_page": 82,
+      "activities": [
+        {
+          "title": "Deney Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "Elodea bitkisinin fotosentez yapması ve bu süreçte oksijen gazı üretmesi."
+            },
+            {
+              "label": "17.",
+              "answer": "Oksijen (O2) gazıdır."
+            },
+            {
+              "label": "18.",
+              "answer": "Tüp içerisinde biriken gazın oksijen olmasından dolayı oksijen yanıcı maddelerin yanmasını destekler ve kibrit alevinde parlama yapar."
+            },
+            {
+              "label": "19.",
+              "answer": "Işık kaynağının bitkiye olan uzaklığı arttıkça üretilen kabarcık sayısı (fotosentez hızı) azalır, ters orantı vardır."
+            },
+            {
+              "label": "20.",
+              "answer": "Işık kaynağının uzaklaştırılması ışık şiddetini azaltır, bu da fotosentez hızını ve açığa çıkan kabarcık sayısını düşürür."
+            },
+            {
+              "label": "21.",
+              "answer": "Glikoz (organik besin) ve oksijen üretilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "Metin ve Görsel Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "22.",
+              "answer": "Sıcak su ağızlarında yaşayan kemosentetik bakterilerin ürettiği kimyasal enerji ve besin kaynaklarını kullanarak yaşamlarını sürdürürler."
+            },
+            {
+              "label": "23.",
+              "answer": "Derin deniz ekosistemindeki üreticiler kemosentetik bakteriler olduğu için bu canlıların yok olması besin zincirinin çökmesine ve bu ekosistemdeki diğer tüm canlıların yok olmasına yol açar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "24. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "24.",
+              "answer": "Van Helmont, fidanın ağırlığındaki artışın yalnızca verilen sudan kaynaklandığını düşünmüştür. Ancak günümüzdeki bilgilere göre fidan, fotosentez yaparak havadaki karbondioksiti ve suyu kullanmış, organik maddeler üreterek büyümüştür; ayrıca topraktan mineraller de almıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "25. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "25.",
+              "answer": "Priestley'nin bitkilerin havayı temizlediğini gösteren fanus deneyi, Ingenhousz'un ışığın fotosentez için gerekli olduğunu ve sadece yeşil kısımların oksijen ürettiğini bulması, Sachs'ın nişasta oluşumunu kanıtlaması ve Engelmann'ın ışık dalga boyları ile fotosentez hızı arasındaki ilişkiyi göstermesi gibi çalışmalar sayılabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "26. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "26.",
+              "answer": "Aydınlık ortamda tutulan bitki fotosenteze devam edeceği için canlılığını korur ve gelişir. Karanlık ortamda tutulan bitki ise fotosentez yapamayacağı, zamanla besin tüketip üretemeyeceği için sararıp solabilir ve gelişimi durur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "27. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "27.",
+              "answer": "Sıcaklığın etkisini gözlemlemek için bitkilerin ışık alma süreleri ve ortamları (aydınlık olma durumu) sabit tutulmalı, saksılar farklı sıcaklık değerlerine sahip odalarda (örneğin 10 °C, 25 °C ve 35 °C) bekletilmelidir. Bu durumda 'Her iki bitki oda sıcaklığında tutulmuştur' aşamasında değişiklik yapılıp sıcaklık değişken hale getirilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "28. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "28.",
+              "answer": "Çiftlikte inek ve koyun gibi otçul (herbivor), köpek gibi etçil (karnivor), tavuk ve kaz gibi hepçil (omnivor) beslenme şekillerine sahip hayvanlar bulunmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "29. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "29.",
+              "answer": "Otçul hayvanlarda selülozun sindirimi zor olduğundan çok bölmeli mideler veya genişlemiş kör bağırsak gibi özel yapılar ile uzun sindirim kanalları gelişmiştir. Etçil hayvanlarda ise sindirim kanalı daha kısa ve diş yapıları avlanmaya/ete uygundur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "30. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "30.",
+              "answer": "B"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "31. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "31.",
+              "answer": "B"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "32. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "32.",
+              "answer": "Besinlerin enerjiye dönüşebilmesi için öncelikle sindirim kanalından (ağız, mide, ince bağırsak) geçmesi ve fiziksel ile kimyasal sindirim süreçleriyle yapı taşlarına kadar parçalanması gerekir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "33. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "33.",
+              "answer": "Ağız, mide ve özellikle ince bağırsakta (pankreas öz suyu ve ince bağırsak enzimlerinin etkisiyle) enzim kullanılarak kimyasal sindirim gerçekleştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "34. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "34.",
+              "answer": "a görselindeki (Normal) villusta besin emilimi daha fazla olur. Çünkü villus yapısı bozulmamıştır, emilim yüzeyi geniştir ve kılcal damar ağları aktiftir. Hasarlı villusta ise emilim yüzeyi daraldığı için emilim olumsuz etkilenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "35. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "35.",
+              "answer": "Emilen besinlerin (glikoz, amino asitler, vitaminler, mineraller ve yağ asitleri, gliserol gibi) kan ve lenf dolaşımına hızlı ve etkin bir şekilde geçerek vücut hücrelerine taşınmasını sağlamak amacıyla kılcal kan damarları ve lenf kılcalları bir arada bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "36. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "36.",
+              "answer": "Ayşe yanlış açıklamada bulunmuştur. Doğrusu: Tüm canlılar oksijenli solunum yapmaz; bazı canlılar oksijensiz solunum veya fermantasyon (etil alkol, laktik asit fermantasyonu) ile enerji üretir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "37. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "37.",
+              "answer": "Glikoliz evresinde net 2 ATP üretilir (toplam 4 ATP üretilir ancak 2 ATP harcanır)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "38-41. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "38.",
+              "answer": "Glikoliz evresi mitokondride değil sitoplazmada gerçekleşmelidir. Ayrıca glikoliz sonucunda CO2 çıkışı olmaz, piruvat oluşur; CO2 Krebs döngüsünde açığa çıkar."
+            },
+            {
+              "label": "39.",
+              "answer": "Glikoliz evresi mitokondri dışına (sitoplazmaya) taşınmalı, glikoliz çıkışındaki CO2 yerine piruvat yazılmalı ve CO2 çıkışı Krebs döngüsünün gösterildiği kısma eklenmelidir."
+            },
+            {
+              "label": "40.",
+              "answer": "Oksijen, elektron taşıma sisteminde (ETS) son elektron alıcısı olarak görev yapar ve elektronları alarak hidrojenle birleşip suyu (H2O) oluşturur."
+            },
+            {
+              "label": "41.",
+              "answer": "Prokaryot hücrelerde mitokondri bulunmadığı için glikoliz, krebs döngüsü ve ETS tepkimelerinin tamamı sitoplazmada (veya hücre zarının sitoplazmaya bakan yüzeyinde) gerçekleşir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "42-45. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "42.",
+              "answer": "Besinlerin monomerlerinin yapısal ve karbon sayısı farklılıkları ile yapılarındaki bağ çeşitlerinin farklı olması, solunumun farklı basamaklarından (glikoliz, piruvat, Asetil-CoA veya Krebs döngüsü) reaksiyona girmelerine neden olur."
+            },
+            {
+              "label": "43.",
+              "answer": "Farklı besinlerin monomerlerinin solunuma katıldığı basamaklar, kullanılan enzim çeşitleri, harcanan ATP miktarları ve yıkımları sonucunda oluşan yan ürünler (örneğin proteinler için amonyak oluşumu) farklılık gösterir."
+            },
+            {
+              "label": "44.",
+              "answer": "Tüm organik besin monomerleri (glikoz, yağ asidi, gliserol, amino asitler) solunumun ortak basamakları olan Krebs döngüsü ve ETS evresinden geçerek benzer metabolik yollarda ortak olarak yıkılır."
+            },
+            {
+              "label": "45.",
+              "answer": "1. boşluk: Glikoliz, 2. boşluk: Asetil-CoA, 3. boşluk: Piruvat, 4. boşluk: ATP, 5. boşluk: H2O, 6. boşluk: NH3"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 90,
+      "activities": [
+        {
+          "title": "46. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "46.",
+              "answer": "1. deney düzeneğinde glikoz bulunmadığı için maya hücreleri solunum (fermantasyon) yapamamış ve bu nedenle CO2 üretememiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "91": {
+      "page": 91,
+      "pdf_page": 91,
+      "activities": [
+        {
+          "title": "47. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "47.",
+              "answer": "3. deney düzeneğinde başlangıçta eklenen glikoz miktarı (10 g) 2. deney düzeneğindekine (1 g) göre daha fazla olduğundan, fermantasyon tepkimeleri daha çok gerçekleşmiş ve daha fazla CO2 üretilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "48. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "48.",
+              "answer": "Sıcaklık enzimlerin optimum çalışma sıcaklığından (37 °C) daha düşük veya daha yüksek tutulsaydı, maya hücrelerindeki enzimlerin yapısı bozulacağı veya çalışması yavaşlayacağı için CO2 üretimi azalır ya da dururdu."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "49. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "49.",
+              "answer": "Glikozun oksijensiz ortamda etil alkol, CO2 ve az miktarda ATP'ye dönüştüğü son ürün basamağıdır. Günlük hayatta ekmek yapımı (hamurun kabarması), bira ve şarap üretimi ile turşu yapımında kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "50. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "50.",
+              "answer": "Bağımsız değişken: Glikoz miktarı. Bağımlı değişken: Üretilen CO2 miktarı. Kontrol değişkenleri (sabit tutulanlar): Ortam sıcaklığı (37 °C), pH değeri (4,5) ve maya miktarı (5 g)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "51. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "51.",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "92": {
+      "page": 92,
+      "pdf_page": 92,
+      "activities": [
+        {
+          "title": "52. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "52.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "53. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "53.",
+              "answer": "Bu mikroorganizmaların gerçekleştirdiği solunum türü Oksijensiz Solunumdur (Anaerobik solunum). Bu solunumda glikoz oksijensiz ortamda yıkılır; ETS kullanılır ve son elektron alıcısı olarak oksijen dışındaki inorganik maddeler (NO3-, SO4^2- vb.) görev yapar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "54. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "54.",
+              "answer": "Son elektron alıcısı olarak oksijen yerine inorganik maddelerin kullanılması, oksijenli solunuma kıyasla elektron taşıma sisteminden elde edilen net enerji miktarını (ATP) düşürür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "55-58. Sorular için Tablo Verisi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Besin Grupları",
+            "Miktar"
+          ],
+          "table_rows": [
+            [
+              "Süt, yoğurt",
+              "2 su bardağı (400-500 ml)"
+            ],
+            [
+              "Peynir",
+              "2 kibrit kutusu kadar (60 g)"
+            ],
+            [
+              "Et, tavuk, balık",
+              "3-4 porsiyon"
+            ],
+            [
+              "Yumurta, kuru baklagiller",
+              "1 porsiyon"
+            ],
+            [
+              "Taze sebze ve meyveler",
+              "5-7 porsiyon"
+            ],
+            [
+              "Ekmek",
+              "4-6 dilim"
+            ],
+            [
+              "Pirinç, bulgur, makarna vb.",
+              "Hiç veya 2-3 porsiyon"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "93": {
+      "page": 93,
+      "pdf_page": 93,
+      "activities": [
+        {
+          "title": "55. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "55.",
+              "answer": "Et, tavuk, balık, yumurta, kuru baklagiller, peynir, ekmek, pirinç, bulgur, makarna gibi diğer temel besin gruplarını da dengeli bir şekilde öğünlerine eklemelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "56. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "56.",
+              "answer": "Annenin enerji ihtiyacının artmasının nedeni yeni doku oluşumu, plasentanın gelişimi, bebeğin büyümesi ve metabolik faaliyetlerdir. Bu enerji; anne ve bebekte hücre bölünmesi, organ gelişimi, protein sentezi gibi temel yaşam ve büyüme süreçlerinde kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "57. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "57.",
+              "answer": "B"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "58. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "58.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "95": {
+      "page": 95,
+      "pdf_page": 95,
+      "activities": [
+        {
+          "title": "59-61. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "59.",
+              "answer": "Karbonhidratları tercih etmelidir. Çünkü glisemik indeksi yüksek, sindirim süresi kısa (2 saat) olduğundan antrenman öncesi hızlı enerji sağlar."
+            },
+            {
+              "label": "60.",
+              "answer": "Sindirim süresi kısa ve glisemik indeksi yüksek olan karbonhidratları (150 kcal, 37 g) tercih etmelidir."
+            },
+            {
+              "label": "61.",
+              "answer": "Yağların sindirim süresi çok uzun (5 saat) olduğundan, antrenman sırasında hızlı enerji ihtiyacını karşılamak için karbonhidrat veya protein gibi daha kısa sürede sindirilen enerji kaynaklarına öncelik vermelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "98": {
+      "page": 98,
+      "pdf_page": 98,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ekosistem, belirli bir alanda yaşayan canlılar ile bunları çevreleyen cansız faktörlerin (su, toprak, sıcaklık, ışık vb.) karşılıklı etkileşimleri sonucu oluşan dinamik ve dengeli bir bütünlüktür."
+            },
+            {
+              "label": "2.",
+              "answer": "Flamingo ve pelikan gibi kuşlar besinlerini sudaki küçük balıklar, kabuklular, su bitkileri ve omurgasız canlılarla beslenerek sağlar. Bu canlılar kendi besinlerini üretemedikleri için tüketici (heterotrof) canlılar sayılır."
+            },
+            {
+              "label": "3.",
+              "answer": "Üreticiler fotosentez veya kemosentez ile organik besin üretir (Örn: Sazlıkta yer alan su bitkileri, algler). Tüketiciler üreticilerle veya diğer canlılarla beslenir (Örn: Flamingo, balıklar). Ayrıştırıcılar ise organik atıkları inorganik maddelere dönüştürerek madde döngüsünü sağlar (Örn: Bakteriler ve mantarlar)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "99": {
+      "page": 99,
+      "pdf_page": 99,
+      "activities": [
+        {
+          "title": "1. Etkinlik: Ekosistemin Cansız ve Canlı Bileşenleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Gözlem Alanı / Konu",
+            "Gözlem Sonuçları",
+            "Yorumlar"
+          ],
+          "table_rows": [
+            [
+              "Ekosistemdeki cansız bileşenlere ait gözlemlerim",
+              "Okul bahçesinde toprak, güneş ışığı, hava sıcaklığı, su birikintisi ve rüzgar gözlemlenmiştir.",
+              "Cansız faktörler, canlıların yaşam alanını belirler ve bitkilerin büyümesini doğrudan etkiler."
+            ],
+            [
+              "Ekosistemdeki canlı bileşenlere ait gözlemlerim",
+              "Çimenler, çam ağaçları, karıncalar, serçeler ve toprak solucanları gözlemlenmiştir.",
+              "Canlılar üretici, tüketici ve ayrıştırıcı olarak kendi aralarında besin bağıyla bağlıdır."
+            ]
+          ],
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect width='100%' height='100%' fill='#ffffff'/><text x='280' y='30' font-size='18' font-weight='bold' text-anchor='middle' fill='#1e293b'>Ekosistemin Bileşenleri Zihin Haritası</text><rect x='200' y='60' width='160' height='40' rx='8' fill='#2563eb'/><text x='280' y='85' font-size='14' fill='#ffffff' text-anchor='middle' font-weight='bold'>EKOSİSTEM</text><line x1='280' y1='100' x2='140' y2='150' stroke='#1e293b' stroke-width='2'/><line x1='280' y1='100' x2='420' y2='150' stroke='#1e293b' stroke-width='2'/><rect x='60' y='150' width='160' height='40' rx='8' fill='#16a34a'/><text x='140' y='175' font-size='14' fill='#ffffff' text-anchor='middle' font-weight='bold'>Canlı Bileşenler</text><rect x='340' y='150' width='160' height='40' rx='8' fill='#dc2626'/><text x='420' y='175' font-size='14' fill='#ffffff' text-anchor='middle' font-weight='bold'>Cansız Bileşenler</text><line x1='140' y1='190' x2='80' y2='240' stroke='#1e293b' stroke-width='1.5'/><line x1='140' y1='190' x2='140' y2='240' stroke='#1e293b' stroke-width='1.5'/><line x1='140' y1='190' x2='200' y2='240' stroke='#1e293b' stroke-width='1.5'/><text x='80' y='260' font-size='11' text-anchor='middle' fill='#1e293b'>Üreticiler</text><text x='140' y='260' font-size='11' text-anchor='middle' fill='#1e293b'>Tüketiciler</text><text x='200' y='260' font-size='11' text-anchor='middle' fill='#1e293b'>Ayrıştırıcılar</text><line x1='420' y1='190' x2='360' y2='240' stroke='#1e293b' stroke-width='1.5'/><line x1='420' y1='190' x2='420' y2='240' stroke='#1e293b' stroke-width='1.5'/><line x1='420' y1='190' x2='480' y2='240' stroke='#1e293b' stroke-width='1.5'/><text x='360' y='260' font-size='11' text-anchor='middle' fill='#1e293b'>Işık ve Sıcaklık</text><text x='420' y='260' font-size='11' text-anchor='middle' fill='#1e293b'>Su ve Toprak</text><text x='480' y='260' font-size='11' text-anchor='middle' fill='#1e293b'>İklim ve Mineraller</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "1. Etkinlik Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Cansız faktörler (su, sıcaklık, ışık) bitkilerin büyümesini ve hayvanların davranışlarını (göç, kış uykusu) belirler. Canlılar ise bu cansız kaynakları kullanarak beslenir ve ekosistemsel dengeyi korur."
+            },
+            {
+              "label": "5.",
+              "answer": "Bir bileşenin (örneğin üreticilerin veya ayrıştırıcıların) ortadan kalkması besin zincirinin çökmesine, beslenen diğer canlıların yok olmasına ve ekosistem dengesinin bozulmasına yol açar."
+            },
+            {
+              "label": "6.",
+              "answer": "Bileşenler arasındaki karşılıklı etkileşim (madde döngüleri ve enerji akışı) ekosistemin sürdürülebilirliğini, kararlılığını ve canlıların yaşamına devam edebilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 104,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Teraryum kapalı bir ekosistem modelidir. Çiçekli veya çalıksız bitkiler ile mantarlar, termitler, solucanlar, prokaryotlar ve toprak birbirleriyle dengeli bir besin ve madde alışverişi içindedir. Üreticiler (bitkiler) ortadan kalkarsa otoburlar ve diğer canlılar besinsiz kalır; ayrıştırıcılar (mantar, prokaryot vb.) kalkarsa atıklar birikir, inorganik madde döngüsü durur ve sistem zamanla çöker."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İklim çeşitliliği, coğrafi konum, habitat çeşitliliği, besin kaynaklarının zenginliği ve ekolojik nişlerin farklılığı."
+            },
+            {
+              "label": "2.",
+              "answer": "Ekosistemdeki dengelerin korunması, av-avcı ilişkilerinin takibi, popülasyon üzerindeki baskı ve tehditlerin erken belirlenmesi."
+            },
+            {
+              "label": "3.",
+              "answer": "Biyolojik çeşitliliğin ve ekolojik dengenin sürdürülebilirliği, gelecek nesillere yaşanabilir bir çevre bırakılması için şarttır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Görsel 2.11 İncelemesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a) - e)",
+              "answer": "Görsellerde av-avcı ve türler arası rekabet (helikopter böceği-peygamberdevesi, tavuklar arası besin rekabeti, kedi-fare av-avcı ilişkisi, uğur böceği-yaprak biti av-avcı ilişkisi, kuş-tırtıl av-avcı ilişkisi, martılar arası besin rekabeti) görülmektedir. Çevrede kedi ile kuşlar veya köpekler arası besin rekabeti benzer durumlara örnektir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "107": {
+      "page": 107,
+      "pdf_page": 107,
+      "activities": [
+        {
+          "title": "2. Etkinlik Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Tür İçi Etkileşimler",
+            "Türler Arası Etkileşimler"
+          ],
+          "table_rows": [
+            [
+              "Aynı tür bireylerin çiftleşme, besin, alan ve ışık için yaptığı rekabet ve yardımlaşma örnekleri.",
+              "Farklı türler arasındaki av-avcı ilişkileri, rekabet, mutualizm, komensalizm ve parazitlik örnekleri."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Örnek veri içeren doldurulmuş tablo"
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "pdf_page": 108,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Etkileşim ve Değişimlere Ait Tanımlamalar",
+            "Etkileşim ve Değişimlere Ait Karşılaştırmalar"
+          ],
+          "table_rows": [
+            [
+              "Kızıl tilki popülasyonunda uyuz hastalığı nedeniyle azalmalar görülmüş, bu durum besini olan tavşan ve tavuk popülasyonlarında geçici artışa yol açmıştır. Akdeniz foklarında ise habitat kaybı ve yapılaşma nedeniyle yavru ölümleri artmış, popülasyon tehlikeye girmiştir.",
+              "Tilki ve tavşanlar arasındaki ilişki canlılar arası (komünite düzeyinde) besin ilişkisini gösterirken; Akdeniz foklarının yavru ölümü ve habitat daralması popülasyon içi dinamikleri ve birey sayısı değişimini (popülasyon düzeyini) temsil eder."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Bir popülasyondaki ani birey azalmaları besin zincirindeki diğer türleri nasıl etkiler? Habitat tahribatı popülasyonların yok olmasında nasıl bir rol oynar?"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "Araştır",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dünyanın veya belirli bir ülkenin/bölgenin mevcut kaynaklarıyla (gıda, su, enerji, barınma) sürdürülebilir bir şekilde besleyebileceği ve barındırabileceği maksimum insan sayısı anlamına gelir."
+            },
+            {
+              "label": "2.",
+              "answer": "Kaynaklar (su, gıda, enerji) hızla tükenir, kişi başına düşen pay azalır, altyapı yetersiz kalır ve çevre kirliliği ile çöp miktarı artar."
+            },
+            {
+              "label": "3.",
+              "answer": "Ani nüfus artışına sebep olarak mevcut su, konut ve gıda kaynaklarını hızla tüketir; altyapıyı aşırı yükler ve çevre direncini artırarak bölgenin taşıma kapasitesini zorlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "121": {
+      "page": 121,
+      "pdf_page": 121,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Su bitkilerinin miktarının azalması ve bu bitkilerle beslenen veya barınan diğer canlı türlerinin popülasyon büyüklüklerinin değişmesi."
+            },
+            {
+              "label": "2.",
+              "answer": "Balık sayısının artması, sudaki otçul organizmaların veya balıkların besin tercihine bağlı olarak su bitkilerinin azalmasına yol açmış olabilir (örneğin otçul balıkların artması bitki tüketimini hızlandırır)."
+            },
+            {
+              "label": "3.",
+              "answer": "Balık sayısının azalması, su bitkilerinin miktarının artmasına, bu bitkilere bağımlı canlıların popülasyonlarının büyümesine ve gölle beslenen kuş türlerinin besin bulamadığı için göl çevresinden uzaklaşmasına neden olabilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Bu yorum eksiktir ve her zaman doğru olmayabilir. Kuşların gölde sık görülmesi balıkların azaldığını değil, aksine balıkla beslenen kuş türleri için besin bolluğu olduğunu (yani balık popülasyonunun arttığını) da gösteriyor olabilir. Durum, kuşun türüne ve beslenme alışkanlıklarına bağlıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "122": {
+      "page": 122,
+      "pdf_page": 122,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "5 (Ekolojik piramit)"
+            },
+            {
+              "label": "b)",
+              "answer": "3, 4, 6, 10, 11"
+            },
+            {
+              "label": "c)",
+              "answer": "3, 6, 11"
+            },
+            {
+              "label": "ç)",
+              "answer": "2, 5, 7, 9"
+            },
+            {
+              "label": "d)",
+              "answer": "1, 8"
+            },
+            {
+              "label": "e)",
+              "answer": "12 (Güneş)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "123": {
+      "page": 123,
+      "pdf_page": 123,
+      "activities": [
+        {
+          "title": "3. Etkinlik - Beslenme İlişkileri ve Ekosistemlerde Enerji Akışı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Örnek besin zincirleri oluşturma: 1. Liste için; buğday -> çekirge -> tavşan (tüketici olarak farklı bir zincir: buğday -> çekirge -> aslan veya benzeri zincirler, mantar ayrıştırıcı olarak her basamakta etkindir). 4. Liste için; yonca -> tavşan -> kurt. 3. Liste için; ceviz ağacı -> sincap -> tilki -> baykuş (veya kartal)."
+            },
+            {
+              "label": "6.",
+              "answer": "1. trofik basamakta üreticiler (örn. buğday, ot, yonca, ceviz ağacı), 2. trofik basamakta otçullar (örn. tavşan, çekirge, fare, zebra, sincap), 3. ve 4. trofik basamaklarda etçiller/hepçiller (örn. kurbağa, yılan, kurt, tilki, baykuş, kartal, aslan) yer alır. Ayrıştırıcılar ise tüm trofik basamaklarla ilişkilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "3. Etkinlik (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Hayır, aynı değildir. Bir tür, beslendiği basamağa göre farklı ekosistemlerde üretici, birinci, ikinci veya daha üst trofik basamaklarda yer alabilir."
+            },
+            {
+              "label": "b)",
+              "answer": "Otçul (herbivor), etçil (karnivor) ve hepçil (omnivor) beslenme çeşitleri yer almaktadır."
+            },
+            {
+              "label": "c)",
+              "answer": "Enerjinin bir üst basamağa aktarımı sırasında %90 oranında ısı ve solunumla kaybolması, her basamaktaki net enerji eldesini ve biyokütleyi azaltır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Besin zincirini oluştururken üretici canlılarla başlamaya, ok yönünün üreticiden tüketiciye (enerjinin akış yönüne) doğru olmasına ve trofik basamakların sırasına dikkat ettik."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Oluşturduğumuz farklı besin zincirlerini ortak türler (örneğin ortak otçul veya etçil canlılar) üzerinden birleştirerek çoklu beslenme ilişkilerini gösteren bir besin ağına dönüştürdük."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Besin ağlarında enerji tek yönlü akar; bir tür birden fazla trofik basamakta yer alabilir ve birden fazla türle beslenme ilişkisi kurabilir. Bu durum ekosistemin kararlılığını ve dengesini artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Ekosistemlerde enerji güneşten başlar, üreticiler tarafından kimyasal bağ enerjisine dönüştürülür ve tüketicilere aktarılırken her basamakta azalır; nihayetinde ayrıştırıcılar tarafından sisteme geri kazandırılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Üreticilerden en üstteki yırtıcılara doğru enerjinin, biyokütlenin ve birey sayısının azaldığı katmanlar şeklinde bir enerji piramidi oluşturduk."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Birinci basamakta üreticiler (bitkiler, algler), sonraki basamaklarda sırasıyla otçul tüketiciler, etçil tüketiciler ve en üstte tepe yırtıcılar yer almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "Organizmalar enerjinin dönüştürülmesi, aktarılması ve organik maddelerin inorganik maddelere ayrıştırılarak doğaya yeniden kazandırılmasında görev yapar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "Tüm piramitlerin tabanında üreticilerin bulunması ve enerjinin tabandan üste doğru azalması.",
+              "Piramitlerde yer alan canlı türlerinin çeşitliliği ve trofik basamak basamak sayıları."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Zehirli kimyasal maddelerin ve ağır metallerin besin zinciri boyunca üst basamaklara çıkıldıkça dokularda biriken miktarının artması durumudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. ve 17. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "Karekod videosu izlenmiş ve biyolojik birikim olayları gözlemlenmiştir."
+            },
+            {
+              "label": "17. a)",
+              "answer": "Organizmada sinir sistemi bozuklukları, organ yetmezlikleri, üreme sorunları ve ölümlere neden olur."
+            },
+            {
+              "label": "17. b)",
+              "answer": "Evet, bazı kalıcı kirleticiler ve ağır metaller anne karnından veya süt yoluyla sonraki nesillere aktarılabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "125": {
+      "page": 125,
+      "pdf_page": 125,
+      "activities": [
+        {
+          "title": "3. Etkinlik (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "Atık piller çöpe atılmamalı, pil toplama kutularına bırakılmalı; geri dönüşümleri sağlanarak toprak ve su kaynaklarına karışması engellenmelidir."
+            },
+            {
+              "label": "19. a)",
+              "answer": "Gıda alışverişinde taze, yerel, güvenilir ve organik sertifikalı ürünleri tercih etmeye dikkat ediyorum."
+            },
+            {
+              "label": "19. b)",
+              "answer": "Besinlerin kaynağını, üretim koşullarını ve içerdiği olası kimyasal veya ağır metal kalıntılarını bilerek beslenmektir."
+            },
+            {
+              "label": "19. c)",
+              "answer": "Ağır metaller ve kimyasallar insan vücudunda (özellikle böbrek, karaciğer ve sinir sisteminde) birikerek kronik hastalıklara ve kansere yol açabilir."
+            },
+            {
+              "label": "19. ç)",
+              "answer": "Sanayi bölgelerine yakın sulardan avlanan büyük balıklarda cıva birikimi veya tarım ilaçlı sebze-meyvelerin tüketilmesi."
+            },
+            {
+              "label": "20.",
+              "answer": "Besin zincirinin üst basamaklarındaki büyük balıklar yerine küçük balıkları tercih etmek, pestisit kalıntısı olabilecek ürünleri bol suyla yıkamak ve güvenilir kaynaklardan beslenmek."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "126": {
+      "page": 126,
+      "pdf_page": 126,
+      "activities": [
+        {
+          "title": "1. Çalışma Kâğıdı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bozayı",
+              "answer": "Omnivor (Hem otçul hem etçil tüketici)"
+            },
+            {
+              "label": "Sincap",
+              "answer": "Birincil tüketici (Otçul)"
+            },
+            {
+              "label": "Geyik",
+              "answer": "Birincil tüketici (Otçul)"
+            },
+            {
+              "label": "Ağaçkakan",
+              "answer": "İkincil tüketici (Etçil/böcekçil)"
+            },
+            {
+              "label": "Mantar",
+              "answer": "Ayrıştırıcı"
+            },
+            {
+              "label": "Kestane",
+              "answer": "Üretici"
+            },
+            {
+              "label": "Arı",
+              "answer": "Birincil tüketici (Otçul)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Bitkilerden başlayıp şahin, tilki veya baykuş ile biten 6 farklı besin zinciri oluşturulabilir."
+            },
+            {
+              "label": "b)",
+              "answer": "Bitkiler (Üreticiler)"
+            },
+            {
+              "label": "c)",
+              "answer": "Kurbağa, yılan, baykuş, tilki, şahin"
+            },
+            {
+              "label": "ç)",
+              "answer": "Bitkiler, çekirge, tavşan, fare"
+            },
+            {
+              "label": "d)",
+              "answer": "Besin zincirine bağlı olarak 3. veya 4. trofik basamakta bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "127": {
+      "page": 127,
+      "pdf_page": 127,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Enerjinin bir basamaktan diğerine aktarımı sırasında solunum, ısı kaybı ve metabolik faaliyetler nedeniyle enerjinin büyük bir kısmı harcanır."
+            },
+            {
+              "label": "b)",
+              "answer": "Enerjinin ısı şeklinde çevreye yayılarak tek yönlü akması ve tekrar üreticiler tarafından doğrudan kullanılamaması."
+            },
+            {
+              "label": "c)",
+              "answer": "İkincil tüketiciler (etçiller) ve omnivor canlılar birincil tüketicilerle beslenir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Ekosistemdeki yaşamın, biyolojik çeşitliliğin ve popülasyon dengesinin sürdürülebilmesi için enerji akışı zorunludur."
+            },
+            {
+              "label": "d)",
+              "answer": "Besin piramidinin en üst basamağında yer alan üçüncül tüketicilerde (etçillerde) en fazladır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "130": {
+      "page": 130,
+      "pdf_page": 130,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Birinci basamak üreticilerden (bitki ve diğer ototroflardan) oluşur."
+            },
+            {
+              "label": "2.",
+              "answer": "Üreticiler (bitkiler) güneş ışığını kimyasal bağ enerjisine dönüştürür."
+            },
+            {
+              "label": "3.",
+              "answer": "Fare, tavşan ve geyik birincil tüketicidir."
+            },
+            {
+              "label": "4.",
+              "answer": "Kurt, tilki, yılan ve baykuş (etçiller ve hepçiller) birincil tüketicilerle beslenir."
+            },
+            {
+              "label": "5.",
+              "answer": "Besin ağındaki okların durumuna göre birden fazla besin zincirinde yer alan canlılar (örneğin yılan veya kurt gibi ortak avlanan üst tüketiciler) bulunabilir."
+            },
+            {
+              "label": "6.",
+              "answer": "Üreticiden son tüketiciye doğru gidildikçe aktarılan enerji miktarı ve toplam birey sayısı azalır."
+            },
+            {
+              "label": "7.",
+              "answer": "Fare, ikinci trofik basamakta (birincil tüketici olarak) bulunur."
+            },
+            {
+              "label": "8.",
+              "answer": "Besin zincirinin en üst basamağında yer alan son tüketicilerde (örneğin kurt, tilki, baykuş) biyolojik birikimin en fazla olması beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "131": {
+      "page": 131,
+      "pdf_page": 131,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Madde döngüleri (su, karbon, azot vb.), yaşamın sürdürülebilmesi için elementlerin ve suyun doğada tükenmeden sürekli yenilenmesini ve ekosistemdeki canlılar tarafından tekrar kullanılabilmesini sağlar. Döngülerdeki aksamalar kuraklık, iklim değişikliği ve biyoçeşitlilik kaybı gibi büyük çevre sorunlarına yol açar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "4. Etkinlik - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Madde (Su, karbon ve azot döngülerindeki fiziksel, kimyasal ve biyolojik süreçler)",
+              "answer": "Fiziksel süreçler buharlaşma, yoğuşma, yağiş ve erime; kimyasal süreçler yanma olayları, karbon dioksitin suda çözünmesi; biyolojik süreçler ise fotosentez, solunum, organik artıkların ayrıştırılması (saprofitler) ve nitrifikasyon/denitrifikasyon gibi canlı faaliyetleridir."
+            },
+            {
+              "label": "2. Madde (Fotosentez ve solunum açısından CO2 döngüsü)",
+              "answer": "Fotosentez yapan üreticiler atmosferdeki veya sudaki CO2'yi organik besinlere dönüştürerek karbonu canlı yapısına katarlar. Solunum yapan canlılar (üretici, tüketici ve ayrıştırıcılar) ise organik molekülleri parçalayarak CO2'yi tekrar atmosfere geri verirler. Bu iki olay birbirinin zıttı olarak döngünün dengesini sağlar."
+            },
+            {
+              "label": "3. Madde (Azot döngüsünün canlılar için önemi)",
+              "answer": "Azot; proteinlerin temel yapı birimi olan amino asitlerin, nükleik asitlerin (DNA ve RNA) ve ATP molekülünün yapısında yer alır. Canlıların büyümesi, kalıtsal bilgilerin aktarılması ve hayatsal faaliyetlerin yürütülmesi için azot hayati önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik - 6. Soru Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Tespit Ettiğiniz Farklılıklar",
+            "Farklılıkların Sebepleri"
+          ],
+          "table_rows": [
+            [
+              "Modelimizde azot bağlayıcı bakteri sayısını kaynaklardakinden daha az veya simgesel tuttuk.",
+              "Kullanılan malzeme çeşitliliğinin sınırlı olması ve modelin boyutsal kısıtlılıkları."
+            ],
+            [
+              "Karbon döngüsünde fosil yakıt yanma sürecini ayrıntılı gösteremedik.",
+              "Modelin statik yapıda olması ve dinamik gaz salınımını tam simüle edememesi."
+            ],
+            [
+              "Su döngüsündeki yeraltı sularının birikim alanları modelde basitleştirildi.",
+              "Görselleştirme kolaylığı ve kullanılan materyallerin fiziksel özellikleri."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik - 7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Modeldeki basitleştirmeler genel mantığın ve döngü basamaklarının anlaşılmasında bilimsel bir hataya sebep olmaz; ancak ekosistemdeki oranların ve karşılıklı etkileşimlerin hassasiyetini tam olarak yansıtmayabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik - 8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Tespit edilen eksiklikler doğrultusunda model materyalleri güncellenmiş ve azot döngüsündeki bakterilerin rolü modele eklenerek model yenilenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Madde Döngüsü",
+              "answer": "Canlıların ihtiyaç duydukları maddelerin ekosistem içindeki dolanımıdır."
+            },
+            {
+              "label": "Su Döngüsü",
+              "answer": "Suyun yeryüzü ile gökyüzü arasındaki dolanımıdır; buharlaşma, yoğuşma, terleme ve solunum olaylarıyla gerçekleşir."
+            },
+            {
+              "label": "Karbon Döngüsü",
+              "answer": "Canlı ve cansız bileşenler arasında karbonlu bileşiklerin dolanımıdır; fotosentez, solunum ve fosil yakıtların yanması ile gerçekleşir."
+            },
+            {
+              "label": "Azot Döngüsü",
+              "answer": "Atmosferdeki azotun canlılar tarafından kullanımı ve tekrar atmosfere dönmesi olayıdır; fiksasyon, nitrifikasyon ve denitrifikasyon aşamalarını içerir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "138": {
+      "page": 138,
+      "pdf_page": 138,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sera gazı salımının azaltılarak sıfıra indirilmesi (net sıfır hedefi), insan kaynaklı sera gazı emisyonlarının en aza indirilmesi ve atmosfere salınan gazların geri soğurulmasını sağlayan yöntemlerin kullanılması."
+            },
+            {
+              "label": "2.",
+              "answer": "Gelecek nesillerin kendi ihtiyaçlarını karşılayabilme yeteneğinden ödün vermeksizin, bugünün ihtiyaçlarını karşılayabilecek şekilde doğal kaynakların dengeli ve sürdürülebilir bir biçimde kullanılmasıdır."
+            },
+            {
+              "label": "3.",
+              "answer": "Çevre kirliliğinin önlenmesi ve ekolojik dengenin korunması, doğal kaynakların sürdürülebilir bir şekilde yönetilmesiyle doğrudan ilişkilidir. Zihin haritası: Çevre koruma -> Doğal kaynakların korunması -> Sürdürülebilir kalkınma -> Gelecek nesillere yaşanabilir dünya."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Sürdürülebilir Kalkınma Hedefleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yoksulluğun önlenmesi, açlığın bitirilmesi, sağlıklı yaşam, nitelikli eğitim, toplumsal cinsiyet eşitliği, temiz su ve sanitasyon, erişilebilir ve temiz enerji, iklim eylemi ve karasal/sucul yaşamın korunması gibi pek çok alanı kapsar."
+            },
+            {
+              "label": "2.",
+              "answer": "Dünya'nın ortak bir ekosistem olduğunu, çevresel sorunların ve kaynak tükenmesinin sınır tanımadığını ve tüm insanlığın ortak sorumluluğu olduğunu gösterir."
+            },
+            {
+              "label": "3.",
+              "answer": "Küresel ölçekteki iklim değişikliği ve çevre kirliliği gibi sorunlar yerel tedbirlerle çözülemeyecek kadar büyük olduğundan uluslararası iş birliği ve ortak hareket etme zorunluluğu vardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "139": {
+      "page": 139,
+      "pdf_page": 139,
+      "activities": [
+        {
+          "title": "5. Etkinlik: Ekolojik Sürdürülebilirliğin Önemi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yenilenebilen Kaynaklar",
+            "Yenilenemeyen Kaynaklar"
+          ],
+          "table_rows": [
+            [
+              "Güneş enerjisi, rüzgâr enerjisi, su gücü (hidroelektrik), biyokütle enerjisi, toprak ve orman.",
+              "Kömür, petrol, doğalgaz gibi fosil yakıtlar ve nükleer enerji hammaddeleri (uranyum)."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Tablo örnek cevaplarla doldurulmuştur."
+        },
+        {
+          "title": "5. Etkinlik - Soru 5 ve 6",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Yenilenebilen kaynaklar doğru kullanıldığında tükenmezken, yenilenemeyen kaynaklar hızla tükenmektedir. Sürdürülebilirlik, yenilenebilen kaynakların kendini yenileme hızına dikkat edilmesini ve yenilenemeyen kaynakların tasarruflu kullanılarak alternatiflerine yönelinmesini sağlar."
+            },
+            {
+              "label": "6.",
+              "answer": "Sürdürülebilir kaynak kullanımı; ekolojik dengenin bozulmasını önler, atıkların azaltılmasını sağlar, biyolojik çeşitliliği korur ve gelecek nesillere temiz, yaşanabilir bir çevre bırakılması açısından hayati önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "140": {
+      "page": 140,
+      "pdf_page": 140,
+      "activities": [
+        {
+          "title": "Ekolojik Sürdürülebilirliğin Önemi Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Günlük hayatta su, enerji ve malzemelerin bilinçli ve tasarruflu kullanılması; atıkların kaynağında ayrıştırılarak geri dönüştürülmesi doğal kaynakların tükenmesini engeller, çevre kirliliğini azaltır ve ekolojik sürdürülebilirliğe doğrudan katkı sağlar."
+            },
+            {
+              "label": "8.",
+              "answer": "Sürdürülebilirlik, ekosistemlerin dengesini koruyarak gelecek nesillerin yaşanabilir bir çevreye ve yeterli doğal kaynağa sahip olmasını güvence altına alır. Bu bilinçle hareket etmek doğadaki yaşam çeşitliliğinin devamı için zorunludur."
+            },
+            {
+              "label": "9.",
+              "answer": "Bireylerin yaşam tarzı, çevre bilinci düzeyi, günlük tüketim alışkanlıkları ve bilgi birikimlerindeki farklılıklar yapılan yorumlarda ve çıkarımlarda çeşitliliğe neden olur."
+            },
+            {
+              "label": "10.",
+              "answer": "Araştırma raporu; ekolojik sürdürülebilirliğin tanımı, doğal kaynakların korunmasındaki rolü, biyoçeşitlilikle ilişkisi ve alınması gereken önlemler başlıkları altında bilimsel verilere dayanılarak hazırlanmıştır."
+            },
+            {
+              "label": "11.",
+              "answer": "Hazırlanan araştırma raporu sınıfta grup sözcüsü aracılığıyla sunulmuş ve arkadaşların soruları yanıtlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "141": {
+      "page": 141,
+      "pdf_page": 141,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Meke Gölü'nde su seviyesinin azalması ve gölün kuruması, sulak alan ekosistemlerinin bozulmasına, buradaki canlı türlerinin yaşam alanlarının daralmasına ve ekolojik dengenin olumsuz etkilenmesine neden olur."
+            },
+            {
+              "label": "2.",
+              "answer": "Su kaynaklarının korunması, biyoçeşitliliğin sürdürülmesi, kuraklaşmanın önlenmesi ve gelecek nesillere sağlıklı bir çevrenin aktarılabilmesi için ekolojik sürdürülebilirlik hayati önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "142": {
+      "page": 142,
+      "pdf_page": 142,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Balık Kılçığı Diyagramı",
+              "answer": "Çevre kirliliği türleri (plastik, evsel ve endüstriyel atıklar, su ve hava kirliliği); Küresel çevre sorunları (küresel ısınma, iklim değişikliği, kuraklık, buzulların erimesi); Yerel çevre sorunları (sanayi bölgelerindeki atıklar, yanlış arazi kullanımı, tarımsal ilaç kalıntıları); Çevreyi koruma ve uygulamalar (geri dönüşüm tesislerinin yaygınlaştırılması, yenilenebilir enerji kullanımı, ağaçlandırma çalışmaları)."
+            },
+            {
+              "label": "Soru",
+              "answer": "Yaşadığımız çevrede evsel atıkların geri dönüştürülmeden doğrudan çöp sahalarına atılması, yeşil alanların azalması ve plastik poşet/ambalaj kullanımının yaygın olması ekolojik sürdürülebilirliği kısıtlayan başlıca durumlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "143": {
+      "page": 143,
+      "pdf_page": 143,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Orman yangınları biyoçeşitliliği azaltır, ekosistemi bozar ve atmosfere büyük miktarda karbon salarak küresel ısınmayı tetikler. Müsilaj (deniz salyası) ise deniz ekosistemindeki oksijen miktarını azaltarak su altı canlı yaşamını olumsuz etkiler."
+            },
+            {
+              "label": "3.",
+              "answer": "Doğal kaynakların bilinçli ve israf edilmeden kullanılması, gelecek nesillerin yaşam hakkını korur. Çevreyi temiz tutmak ve toplumsal farkındalık oluşturmak ekolojik dengenin sürdürülebilirliği için zorunludur."
+            },
+            {
+              "label": "4.",
+              "answer": "Biyoremediasyon, mikroorganizmaların (bakteri ve mantarlar) kirleticileri (petrol türevleri vb.) parçalayarak zararsız maddelere dönüştürmesi sürecidir. Denizdeki petrol kirliliğinin giderilmesinde etkili ve çevre dostu bir yöntemdir."
+            },
+            {
+              "label": "5. - Sürdürülebilirliği kısıtlayan diğer olaylar",
+              "answer": "Aşırı avlanma, meraların aşırı otlatılması, erozyon, su kaynaklarının bilinçsiz tüketimi ve sanayi atıklarının arıtılmadan doğaya bırakılması."
+            },
+            {
+              "label": "5. - Bu olaylarda insanın rolü",
+              "answer": "İnsanlar ekonomik çıkarlar, hızlı nüfus artışı ve tüketim çılgınlığı nedeniyle doğaya kapasitesinin üzerinde baskı uygulamakta ve ekosistem dengesini bozmaktadır."
+            },
+            {
+              "label": "5. - İnsanın rolünün değerlendirilmesi",
+              "answer": "Bireylerin çevreye duyarlı olması, doğal güzellikleri koruması ve gelecek nesillere yaşanabilir bir dünya bırakması etik bir sorumluluktur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "144": {
+      "page": 144,
+      "pdf_page": 144,
+      "activities": [
+        {
+          "title": "6. Etkinlik Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Evsel atıkların geri dönüşüme kazandırılması, su ve enerji tasarrufu yapılması, plastik kullanımının azaltılması gibi bireysel adımlar çevreye olan olumlu etkimizi artırır."
+            },
+            {
+              "label": "7.",
+              "answer": "Ağaçlandırma kampanyalarına katılmak, kıyı ve çevre temizliği yapmak, geri dönüşüm kutularını yaygınlaştırmak, sokak hayvanlarını beslemek ve korumak."
+            },
+            {
+              "label": "8.",
+              "answer": "Çevre sorunlarının küresel boyutlara ulaşması, gelecek nesillere yaşanabilir bir dünya bırakmak ve ekolojik dengenin korunması toplumsal ve bireysel duyarlılığı zorunlu kılar."
+            },
+            {
+              "label": "9.",
+              "answer": "Sürdürülebilirliğin sağlanamaması canlı çeşitliliğinin azalmasına, madde döngülerinin sekteye uğramasına ve besin zincirlerinin bozulmasına neden olur."
+            },
+            {
+              "label": "10.",
+              "answer": "Hazırlanan rapor sınıfta arkadaşlarla ve öğretmenle paylaşılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "152": {
+      "page": 152,
+      "pdf_page": 152,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Durumlar",
+            "Habitat Kaybı/ Parçalanması",
+            "Kirlilik ve Çevre Sorunları",
+            "Biyoçeşitlilik Kaybı"
+          ],
+          "table_rows": [
+            [
+              "a) Ormanların yerleşim alanlarına dönüştürülmesi",
+              "X",
+              "",
+              "X"
+            ],
+            [
+              "b) Endüstriyel atıkların suya karışması",
+              "",
+              "X",
+              "X"
+            ],
+            [
+              "c) İstilacı türlerin yayılması",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "ç) Aşırı avlanma",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "d) Baraj yapımı ile habitat bölünmesi",
+              "X",
+              "",
+              "X"
+            ],
+            [
+              "e) Fosil yakıt kullanımı sonucu hava kirliliği",
+              "",
+              "X",
+              "X"
+            ],
+            [
+              "f) Sulak alanların kurutulması",
+              "X",
+              "",
+              "X"
+            ],
+            [
+              "g) Radyoaktif atıkların yayılması",
+              "",
+              "X",
+              "X"
+            ],
+            [
+              "ğ) Türlerin yok olması",
+              "",
+              "",
+              "X"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Tablo kontrol noktası etkinlik yönergesine göre işaretlenmiştir."
+        }
+      ]
+    },
+    "153": {
+      "page": 153,
+      "pdf_page": 153,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Karbon ayak izi, birim faaliyetlerin sonucunda atmosfere salınan toplam sera gazı miktarının (karbondioksit eşdeğeri olarak) ölçüsüdür. Su ayak izi ise bir bireyin, topluluğun veya işletmenin tarımsal, endüstriyel ve evsel faaliyetlerinde doğrudan ya da dolaylı olarak kullandığı veya kirlenmesine neden olduğu toplam tatlı su hacmidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Fosil yakıtların (kömür, petrol, doğal gaz) yoğun kullanımı, enerji tüketimi, sanayileşme, hayvancılık faaliyetleri, bireysel araç kullanımı, gıda israfı ve bilinçsiz su tüketimi su ve karbon ayak izini artırır."
+            },
+            {
+              "label": "3.",
+              "answer": "Doğal kaynakların hızla tükenmesini önlemek, iklim değişikliği ve küresel ısınmanın olumsuz etkilerini azaltmak, su kıtlığının önüne geçmek ve gelecek nesillere yaşanabilir, sürdürülebilir bir dünya bırakmak için oldukça önemlidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "154": {
+      "page": 154,
+      "pdf_page": 154,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Ekolojik Ayak İzi Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Karbon ayak izi (ulaşım, enerji tüketimi, ısınma, fosil yakıt kullanımı) ve su ayak izi (evsel, tarımsal ve endüstriyel su tüketimi) değerlendirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "155": {
+      "page": 155,
+      "pdf_page": 155,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Günlük su tüketimimi nasıl azaltabilirim? Evimde yenilenebilir enerji kaynaklarını nasıl daha fazla kullanabilirim? Gıda atıklarını önlemek için neler yapabilirim?"
+            },
+            {
+              "label": "4.",
+              "answer": "1. Fosil yakıt kullanımı ve enerji tüketimi, 2. Ulaşım alışkanlıkları, 3. Su tüketimi, 4. Gıda ve tarımsal ürün tüketimi, 5. Atık yönetimi ve geri dönüşüm."
+            },
+            {
+              "label": "5.",
+              "answer": "Su tasarrufu sağlamak amacıyla evlerde gri su geri kazanım sistemlerinin kurulması ve tarımda damla sulama tekniklerinin yaygınlaştırılması araştırılabilir."
+            },
+            {
+              "label": "9.",
+              "answer": "Önerilen yöntemlerin (örneğin enerji tasarrufu ve geri dönüşüm) bireysel ve toplumsal ölçekte karbon salınımını ve su tüketimini önemli ölçüde azalttığı bilimsel kaynaklarla doğrulanmıştır."
+            },
+            {
+              "label": "10.",
+              "answer": "Atıkların evde kompostlanması ve yerel üreticilerden alışveriş yapılması gibi yeni ve özgün çözümler üretilebilir."
+            },
+            {
+              "label": "11.",
+              "answer": "Bilinçli tüketim, doğal kaynakların tükenmesini yavaşlatır, aile ve ülke ekonomisine katkı sağlar."
+            },
+            {
+              "label": "12.",
+              "answer": "Ekolojik ayak izini küçültme yollarını özetleyen infografik ve öneriler içeren broşür hazırlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "157": {
+      "page": 157,
+      "pdf_page": 157,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bireylerin günlük yaşamda yaptıkları tercihlerin ifadesiyle kişilerin ulaşım aracı seçimi, beslenme alışkanlıkları ve enerji kullanımı gibi çevreye doğrudan etkisi olan kararları anlatılmaktadır. Metinden örnek olarak özel araç kullanımı yerine toplu taşımanın tercih edilmesi verilebilir."
+            },
+            {
+              "label": "2.",
+              "answer": "1. Gıda israfının azaltılması ve yerel ürünlerin tercih edilmesi. 2. Özel araç yerine toplu taşıma araçlarının kullanılması veya yürüyüş/bisiklet tercih edilmesi."
+            },
+            {
+              "label": "3.",
+              "answer": "Enerji tasarruflu cihazların kullanılması, enerji tüketimini ve karbon salınımını azaltarak doğal kaynakların korunmasını sağlar. Buna karşın enerji tüketiminin kontrolsüz artırılması fosil yakıt kullanımını ve doğal kaynak tahribatını artırarak ekolojik ayak izini büyütür ve ekolojik dengeyi bozar."
+            },
+            {
+              "label": "4.",
+              "answer": "Yalnızca bireysel davranış değişiklikleri sürdürülebilir bir çevre için yeterli değildir. Bireysel çabalar önemli olmakla birlikte, toplumsal, ekonomik ve yapısal düzenlemelerin de (kurumsal önlemler, yasalar vb.) eş zamanlı olarak hayata geçirilmesi gerekmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "158": {
+      "page": 158,
+      "pdf_page": 158,
+      "activities": [
+        {
+          "title": "Konuya Başlarken - Kavram Haritası",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk (Genetik çeşitlilik yanı)",
+              "answer": "Tür çeşitliliği"
+            },
+            {
+              "label": "2. Boşluk (Ekolojik çeşitlilik yanı)",
+              "answer": "Tür çeşitliliği (veya Ekosistem çeşitliliği)"
+            },
+            {
+              "label": "3. Boşluk (Nesli tükenen canlılar yanı)",
+              "answer": "Habitat kaybı / Populasyon azalması"
+            },
+            {
+              "label": "4. Boşluk (Önemi altındaki ikinci kutu)",
+              "answer": "Canlı yaşamının devamlılığı"
+            },
+            {
+              "label": "5. Boşluk (Tehdit eden faktörler - Kirlilik yanındaki 1)",
+              "answer": "İklim değişikliği"
+            },
+            {
+              "label": "6. Boşluk (Tehdit eden faktörler - Kirlilik yanındaki 2)",
+              "answer": "Doğal afetler"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "159": {
+      "page": 159,
+      "pdf_page": 159,
+      "activities": [
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Özel Çevre Koruma Bölgeleri, ekolojik değerleri açısından global veya ulusal öneme sahip, çevre kirlenmeleri ve bozulmalarına duyarlı alanların koruma altına alınarak gelecek nesillere aktarılmasını amaçlayan alanlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "160": {
+      "page": 160,
+      "pdf_page": 160,
+      "activities": [
+        {
+          "title": "8. Etkinlik Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2. a)",
+              "answer": "Özel çevre koruma bölgelerinde uygulanan koruma tedbirlerinin etkinliği, yerel halkın bu süreçlere katılım biçimi ve sürdürülebilir turizm faaliyetlerinin doğaya etkileri merak edilmektedir."
+            },
+            {
+              "label": "2. b)",
+              "answer": "Tüm canlıların yaşama hakkına saygı duymak, ekolojik dengenin devamı ve biyoçeşitliliğin korunması açısından zorunludur. Merhamet bilinciyle hareket etmek, gelecek nesillere yaşanabilir bir dünya bırakmanın temel sorumluluğudur."
+            },
+            {
+              "label": "3.",
+              "answer": "Ne? (Uygulanan koruma projesi) - Neden? (Biyoçeşitliliğin tehdit altında olması) - Nasıl? (Yasal düzenlemeler ve yerel halkın eğitimiyle) - Nerede? (Seçilen özel çevre koruma bölgesinde) - Ne Zaman? (Projenin uygulama süresi boyunca) - Kim? (İlgili bakanlıklar, yerel yönetimler ve sivil toplum kuruluşları)."
+            },
+            {
+              "label": "4.",
+              "answer": "Bilimsel makaleler, resmi kurum raporları ve akademik dergiler taranarak güvenilir veriler toplanmış ve kişisel gizliliğe dikkat edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "161": {
+      "page": 161,
+      "pdf_page": 161,
+      "activities": [
+        {
+          "title": "8. Etkinlik Sonuç Bölümü",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Yararlanılan kaynakların yazarlarının yetkinliği, yayımlandığı mecranın hakemli/akademik oluverisi ve güncelliği kontrol edilerek güvenilirlikleri teyit edilmiştir."
+            },
+            {
+              "label": "6.",
+              "answer": "Hazırlanan raporda Türkiye ve KKTC'deki koruma alanları, nesli tehlikedeki türler için alınan yasal ve idari önlemler özetlenmiş, kaynakça bölümü eklenmiştir."
+            },
+            {
+              "label": "7.",
+              "answer": "Doğal kaynakların korunması, ekolojik araştırmalara yeni veriler sunarak bilimin ilerlemesine ve toplumun çevre bilincinin artmasına doğrudan katkı sağlar."
+            },
+            {
+              "label": "8.",
+              "answer": "Mevcut önlemlerin bir kısmı yasal çerçevede yeterli olsa da denetimlerin artırılması, toplumsal farkındalığın yükseltilmesi ve ekonomik çıkarların önüne doğanın konulması ülke varlıklarına sahip çıkmak için şarttır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "165": {
+      "page": 165,
+      "pdf_page": 165,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tanılayıcı Dallanmış Ağaç",
+              "answer": "1. İfade: \"Türkiye, Avrupa ve Orta Doğu'nun en zengin biyoçeşitliliğe sahip ülkesidir.\" ifadesi Yanlış'tır (Y). 2. İfade: \"Ülkemizde biyoçeşitiliğin korunması, çeşitli uluslararası antlaşma ve sözleşmeler kapsamında sürdürülmektedir.\" ifadesi Doğru'dur (D). 3. İfade: \"Kelaynakların korunma çalışmaları, tür koruma çalışmaları kapsamında sürdürülmektedir.\" ifadesi Doğru'dur (D). 4. İfade: \"Deniz kaplumbağaları ve Akdeniz foku gibi canlılara ait tür koruma çalışmaları sürdürülmektedir.\" ifadesi Doğru'dur (D). Ulaşılan Çıkış: 9. çıkış."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect width=\"100%\" height=\"100%\" fill=\"#ffffff\"/><text x=\"280\" y=\"40\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Kontrol Noktası - Tanılayıcı Dallanmış Ağaç Çözüm Yolu</text><line x1=\"60\" y1=\"100\" x2=\"500\" y2=\"100\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"100\" r=\"8\" fill=\"#2563eb\"/><text x=\"60\" y=\"125\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\">Başlangıç</text><rect x=\"100\" y=\"80\" width=\"80\" height=\"40\" rx=\"5\" fill=\"#f1f5f9\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"140\" y=\"105\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2563eb\">1. İfade (Y)</text><rect x=\"220\" y=\"80\" width=\"80\" height=\"40\" rx=\"5\" fill=\"#f1f5f9\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"260\" y=\"105\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2563eb\">2. İfade (D)</text><rect x=\"340\" y=\"80\" width=\"80\" height=\"40\" rx=\"5\" fill=\"#f1f5f9\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"380\" y=\"105\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2563eb\">3. İfade (D)</text><rect x=\"450\" y=\"70\" width=\"80\" height=\"60\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"490\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16a34a\">9. Çıkış</text><text x=\"280\" y=\"200\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1e293b\">Doğru Yol: Başlangıç -> Y -> D -> D -> 9. Çıkış</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "166": {
+      "page": 166,
+      "pdf_page": 166,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bozulan veya kullanılamaz hâle gelen elektronik eşyaları doğrudan çöpe atmak yerine belediyelerin veya yetkili kuruluşların e-atık toplama kutularına bırakıyor ya da tamir ettirerek tekrar kullanmaya çalışıyoruz."
+            },
+            {
+              "label": "2.",
+              "answer": "Evsel atıklarımızı organik (gıda) atıklar, geri dönüştürülebilir kağıt/plastik/cam atıklar ve diğer evsel atıklar şeklinde ayrı çöp poşetlerinde biriktiriyor, uygun toplama kutularına veya konteynerlerine atıyoruz."
+            },
+            {
+              "label": "3.",
+              "answer": "Evimizde ve okulumuzda plastik, kağıt, cam ve metal atıkları kaynağında ayrı kutularda topluyor, plastik poşet kullanımını azaltıyor, atıl durumdaki eşyaları yeniden değerlendirmeye (ileri dönüşüm) özen gösteriyoruz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "pdf_page": 167,
+      "activities": [
+        {
+          "title": "9. Etkinlik - Atık Yönetimi Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Atığın kaynağında ayrı toplanması ve geri kazanım oranının artırılması için sınıflara ve okul koridorlarına ayrıntılı geri dönüşüm kutuları (kâğıt, plastik, cam, organik atık) yerleştirilebilir, öğrencilere yönelik bilinçlendirici seminerler düzenlenebilir ve atık malzemelerden sanat veya tasarım yarışmaları yapılabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "168": {
+      "page": 168,
+      "pdf_page": 168,
+      "activities": [
+        {
+          "title": "9. Etkinlik - Soru 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, yerel yönetimler (belediyeler), il ve ilçe özel idareleri, okul idareleri ile yetkilendirilmiş ilgili atık işleme ve geri dönüşüm kuruluşları."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik - Soru 3 ve 4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Yerel yönetimler ve okul idaresi bünyesinde yapılan atık toplama, ayrıştırma ve bilinçlendirme çalışmaları üzerine araştırma yapılmıştır."
+            },
+            {
+              "label": "4. a)",
+              "answer": "Atıkların kaynağında ayrı toplanması, geçici depolanması, ilgili bertaraf tesislerine güvenli şekilde ulaştırılması ve çevre bilincinin artırılması."
+            },
+            {
+              "label": "4. b)",
+              "answer": "Atıkların tespiti, kaynağında ayrıştırılması, toplanması, taşınması, geçici depolanması ve geri kazanım/bertaraf süreçleri."
+            },
+            {
+              "label": "4. c)",
+              "answer": "Ambalaj, cam, kağıt ve organik atıkların ayrı toplanması; okullarda ve belediyelerde atık kumbaraları ile yaygınlaştırılmaya çalışılması."
+            },
+            {
+              "label": "4. ç)",
+              "answer": "Özel atık toplama noktaları oluşturulması, endüstriyel tesisler için sıkı denetim ve yerinde ayrıştırma zorunluluklarının getirilmesi."
+            },
+            {
+              "label": "4. d)",
+              "answer": "Halkın yeterli bilinç düzeyine ulaşmamış olması, ayrıştırma maliyetleri ve uygun altyapı eksiklikleri."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik - Soru 5",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yakın Çevrendeki Atık Yönetimi Uygulamaları",
+            "Türkiye’de Atık Yönetimi Uygulamaları",
+            "Dünyada Atık Yönetimi Uygulamaları"
+          ],
+          "table_rows": [
+            [
+              "Okullarda ve mahallelerde atık kumbaraları ile kağıt, plastik ve pil toplama kutularının bulunması.",
+              "Sıfır Atık Projesi kapsamında il ve ilçelerde atık toplama merkezlerinin yaygınlaştırılması, geri dönüşüm oranlarının artırılması.",
+              "Gelişmiş ülkelerde evsel atıkların tamamen otomatik sistemlerle ayrıştırılması, sıfır atık şehir modelleri ve atıktan enerji üretimi."
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik - Soru 6, 7 ve 8",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Geri dönüşüm tesisleri incelenmiş veya konuyla ilgili belgesel ve videolar izlenmiştir."
+            },
+            {
+              "label": "7.",
+              "answer": "EBA karekodunda yer alan atık yönetimi videoları izlenerek uygulamalar gözlemlenmiştir."
+            },
+            {
+              "label": "8.",
+              "answer": "Yapılan araştırmalar ve teorik bilgiler, tesis gözlemleri ve video içerikleriyle desteklenerek doğrulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "169": {
+      "page": 169,
+      "pdf_page": 169,
+      "activities": [
+        {
+          "title": "9. Etkinlik - Soru 9, 10, 11 ve 12",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Atık yönetimi çevre kirliliğini önler, doğal kaynakların tükenmesini engeller, hammadde ve enerji tasarrufu sağlayarak ülke ekonomisine katkıda bulunur, ekosistemleri ve canlı sağlığını korur."
+            },
+            {
+              "label": "10.",
+              "answer": "Okulda ve çevrede farkındalık oluşturmak amacıyla atık yönetimi proje taslağı deftere kaydedilmiştir."
+            },
+            {
+              "label": "11.",
+              "answer": "Okul içi atık toplama ve geri dönüşüm kulübü çalışmalarına katılmak istenir; çünkü gelecek nesillere yaşanabilir bir çevre bırakmak ve toplumsal bilinci artırmak önemlidir."
+            },
+            {
+              "label": "12.",
+              "answer": "Okul genelinde atık yönetimi ve sıfır atık konulu grup projesi hazırlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "172": {
+      "page": 172,
+      "pdf_page": 172,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "2018-2021 yılları arasında geri kazanım amacıyla atık işleme tesislerine gönderilen atık miktarı düzenli olarak artmıştır (2018'de 11.035.553 tondan 2021'de 17.569.247 tona yükselmiştir)."
+            },
+            {
+              "label": "2.",
+              "answer": "2020 ve 2021 yıllarında nüfus artışı, sanayileşme ve tüketim alışkanlıklarındaki değişimlere bağlı olarak toplam atık miktarının artması ve atık yönetim politikalarının bertaraf tesislerinin kapasitesini daha aktif kullanmayı hedeflemesi sebep olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tablo 2.1. Atık İşleme Yöntemine Göre Atık Miktarı Türkiye Geneli Dağılımı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yıl",
+            "Geri Kazanım",
+            "Bertaraf",
+            "Stok",
+            "İhracat",
+            "Toplam (ton)"
+          ],
+          "table_rows": [
+            [
+              "2018",
+              "11.035.553",
+              "3.411.989",
+              "1.916.855",
+              "217.860",
+              "16.582.257"
+            ],
+            [
+              "2019",
+              "12.605.373",
+              "7.981.748",
+              "4.601.820",
+              "139.478",
+              "25.328.419"
+            ],
+            [
+              "2020",
+              "15.074.363",
+              "13.686.550",
+              "645.949",
+              "303.372",
+              "29.710.234"
+            ],
+            [
+              "2021",
+              "17.569.247",
+              "14.017.774",
+              "837.222",
+              "242.731",
+              "32.666.974"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "173": {
+      "page": 173,
+      "pdf_page": 173,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Canlı bileşenler olarak orman ağaçları, çimler, mantarlar, geyikler, atlar, ayı, kurt, uğur böceği ve kuşlar; cansız bileşenler olarak ise su, toprak, kaya, hava (atmosfer) ve güneş ışığı görülmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Canlılar yaşamlarını sürdürebilmek için cansız bileşenlere bağımlıdır. Üreticiler (bitkiler) fotosentez için güneş ışığı, su ve topraktaki mineralleri kullanır. Hayvanlar su içer, barınmak ve beslenmek için orman ekosisteminin cansız ve canlı unsurlarından yararlanır."
+            },
+            {
+              "label": "3.",
+              "answer": "Cansız bileşenlerden örneğin suyun ortadan kalkması durumunda üreticiler fotosentez yapamaz, kurur. Buna bağlı olarak otçullar ve onları besin olarak kullanan etçiller besinsiz kalır ve ekosistemdeki besin zinciri çöker, yaşam sona erer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "174": {
+      "page": 174,
+      "pdf_page": 174,
+      "activities": [
+        {
+          "title": "4-6. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Vaşak sayısının aşırı avlanma nedeniyle azalması, vaşakların avı olan kar ayakkabılı tavşan popülasyonunun üzerindeki baskıyı kaldırmış ve tavşan sayısının hızla artmasına yol açmıştır."
+            },
+            {
+              "label": "5.",
+              "answer": "Tavşan sayısı artınca vaşaklar için besin bolluğu oluşur ve vaşak popülasyonu yeniden artmaya başlar. Vaşaklar çoğalınca bu kez tavşanları daha fazla avlarlar, böylece tavşan sayısı tekrar düşer ve avcı-av döngüsü bu şekilde devam eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "göç (emigrasyon / dış göç)"
+            },
+            {
+              "label": "b)",
+              "answer": "taşıma kapasitesi"
+            },
+            {
+              "label": "c)",
+              "answer": "içe göç (imigrasyon)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "175": {
+      "page": 175,
+      "pdf_page": 175,
+      "activities": [
+        {
+          "title": "7-9. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Bitki, üretici canlı olması nedeniyle besin zincirinin ilk basamağını oluşturur."
+            },
+            {
+              "label": "8.",
+              "answer": "Bitki fotosentez ile güneş enerjisini kullanır; yaprak biti, uğur böceği, kuş ve yılan ise yaşamsal faaliyetleri için gerekli enerjiyi besin yoluyla (doğrudan veya dolaylı olarak bitkilerden) sağlar."
+            },
+            {
+              "label": "9.",
+              "answer": "En fazla biyolojik birikim yılan veya kuş gibi besin zincirinin en üst basamağındaki (en üst tüketici olan) canlılarda görülür. Sebebi, zehirli maddelerin (böcek ilaçlarının) trofik düzeyler ilerledikçe dokularda birikerek yukarıdaki basamaklara aktarılmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "176": {
+      "page": 176,
+      "pdf_page": 176,
+      "activities": [
+        {
+          "title": "10. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Sığırcık, kurbağa, yılan, baykuş, şahin, tilki."
+            },
+            {
+              "label": "11.",
+              "answer": "Örnek zincirler: Çimen -> Çekirge -> Kurbağa -> Yılan -> Şahin veya Çimen -> Tavşan -> Tilki."
+            },
+            {
+              "label": "12.",
+              "answer": "Enerji piramidinde tabandan üste doğru trofik basamaklar üreticilerden birincil, ikincil ve üçüncül tüketicilere doğru sıralanır. Üst basamaklara aktarılan enerji miktarı her basamakta %90 oranında azalarak (yaklaşık %10'u aktarılarak) azalır."
+            },
+            {
+              "label": "13.",
+              "answer": "Ayrıştırıcılar olmasaydı ölü organizmalar ve atıklar birikir, organik maddeler inorganik maddelere dönüştürülemezdi. Bu durum elementlerin tükenmesine ve ekosistemdeki madde döngüsünün durmasına yol açardı."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><polygon points=\"180,40 380,40 430,120 130,120\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"155,130 405,130 440,200 120,200\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"105,210 455,210 480,280 80,280\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"280\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1e293b\" font-weight=\"bold\">Üçüncül Tüketiciler</text><text x=\"280\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1e293b\" font-weight=\"bold\">İkincil Tüketiciler</text><text x=\"280\" y=\"245\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1e293b\" font-weight=\"bold\">Üreticiler (Çimen)</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "177": {
+      "page": 177,
+      "pdf_page": 177,
+      "activities": [
+        {
+          "title": "14-16. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Kapalı teraryumlarda bitkiler fotosentez ile oksijen ve besin üretir, solunum ile karbondioksit üretirler. Madde döngüsü kapalı sistem içinde kendi kendine yetecek şekilde döner."
+            },
+            {
+              "label": "15.",
+              "answer": "Su buharlaşıp cam cidarda yoğuşarak tekrar toprağa döner (su döngüsü). Karbon ve azot gibi elementler bitki, toprak ve ayrıştırıcılar arasında kapalı bir döngüyle sürekli paylaşılır."
+            },
+            {
+              "label": "16.",
+              "answer": "Gündüzleri bitkilerin fotosentez yapması, cam yüzeylerde su damlacıklarının oluşması (buharlaşma ve yoğuşma döngüsü) ve bitkilerin uzun süre yeşil kalarak canlılığını sürdürmesi gözlemlenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "178": {
+      "page": 178,
+      "pdf_page": 178,
+      "activities": [
+        {
+          "title": "17-20. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "Ekolojik köy permakültür felsefesiyle yerel tohumlar kullanır, yenilenebilir enerji (güneş) ve yağmur suyu toplama sistemleriyle kendi kendine yeter. Ekolojik olmayan köylerde ise geleneksel tarım, kimyasal gübre ve bilinçsiz su tüketimi yaygındır, enerji ve kaynaklar dışa bağımlıdır."
+            },
+            {
+              "label": "18.",
+              "answer": "Bitkilerin doğal çeşitliliğinin korunmasını sağlar, hayvanların yaşam alanlarını tahrip etmeden varlığını sürdürmesine olanak tanır ve insanların sağlıklı gıdaya, temiz suya erişimini güvence altına alarak yaşam kalitesini artırır."
+            },
+            {
+              "label": "19.",
+              "answer": "Rüzgâr enerjisi gibi ek yenilenebilir enerji kaynakları kullanılabilir, organik atıklardan kompost üretimi yaygınlaştırılabilir ve gri su arıtma sistemleri entegre edilebilirdi."
+            },
+            {
+              "label": "20.",
+              "answer": "Ekolojik sürdürülebilirlik, gelecek nesillerin ihtiyaçlarını tehlikeye atmadan doğal kaynakları akılcı kullanmak, ekosistem dengesini korumak ve dünyanın yaşanabilirliğini devam ettirmek için hayati bir önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "179": {
+      "page": 179,
+      "pdf_page": 179,
+      "activities": [
+        {
+          "title": "21-23. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "21.",
+              "answer": "Orman yangınları, endüstriyel atıkların arıtılmadan akarsulara bırakılması, tarımda aşırı ve yanlış gübre/ilaç kullanımı, meraların aşırı otlatılması ve plansız kentleşme sürdürülebilirliği engelleyen başlıca durumlardır."
+            },
+            {
+              "label": "22.",
+              "answer": "Anız yakmak toprak verimliliğini, karbon/azot dengesini ve mikroorganizma çeşitliliğini yok eder; plastik atıklar ise deniz ekosistemini kirleterek besin zinciri yoluyla tüm canlıları ve insanları olumsuz etkiler. Her iki durum da ekolojik sürdürülebilirliği sekteye uğratır."
+            },
+            {
+              "label": "23.",
+              "answer": "İnsanlar aşırı tüketim alışkanlıkları, doğaya bilinçsiz atık bırakma, yasalara uymama ve doğayı sömürülecek bir kaynak olarak görme gibi olumsuz tutumlarla sürdürülebilirliği kısıtlayabilir; ancak bilinçli üretim, geri dönüşüm ve doğa dostu politikalarla bu süreci olumlu yönde de etkileyebilirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "180": {
+      "page": 180,
+      "pdf_page": 180,
+      "activities": [
+        {
+          "title": "24-26. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "24.",
+              "answer": "Limit Aşım Günü, insanların bir yıl içinde dünyanın üretebileceği doğal kaynak miktarını tükettiği tarihi ifade eder. Bu günün her geçen yıl daha erken tarihlere kayması, ekolojik ayak izinin giderek büyüdüğünü ve sürdürülemez bir kaynak tüketimi yapıldığını gösterir."
+            },
+            {
+              "label": "25.",
+              "answer": "Gıda israfını azaltmak, kısa mesafelerde motorlu taşıtlar yerine yürümek veya bisiklet kullanmak, enerji ve su tasarrufu yapmak, geri dönüşüme katkı sağlamak ve bilinçli tüketici olmak gibi önlemler alınabilir."
+            },
+            {
+              "label": "26.",
+              "answer": "Yeterli olamaz. Bireysel çabalar çok önemlidir ancak küresel ölçekteki çevre sorunları; endüstriyel üretim politikaları, yasal düzenlemeler, yenilenebilir enerji yatırımları ve devletler arası anlaşmalar gibi toplumsal ve uluslararası düzeyde bütüncül politikalar gerektirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "181": {
+      "page": 181,
+      "pdf_page": 181,
+      "activities": [
+        {
+          "title": "27-29. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "27.",
+              "answer": "Yaşamın devamı bozulmamış ekosistemlerin sürdürülebilirliğine bağlıdır. Ülkemiz çok sayıda endemik ve dar yayılışlı tür barındırdığı için biyoçeşitlilik açısından oldukça zengindir; ayrıca canlıların var olma hakkına saygı duymak ve ihtiyaçlarımızı karşılayabilmek için korunmalıdır."
+            },
+            {
+              "label": "28.",
+              "answer": "Millî parkların, tabiat koruma alanlarının ve sit alanlarının oluşturulması, nesli tehlike altındaki türlerin koruma altına alınması, kaçak avcılığın önlenmesi ve doğal kaynakların sürdürülebilir kullanımına yönelik yasal düzenlemelerin yapılması."
+            },
+            {
+              "label": "29.",
+              "answer": "Tarım ve Orman Bakanlığı, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Doğa Koruma ve Millî Parklar Genel Müdürlüğü gibi resmi kurumların yanı sıra TEMA Vakfı, WWF-Türkiye gibi sivil toplum kuruluşları."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "182": {
+      "page": 182,
+      "pdf_page": 182,
+      "activities": [
+        {
+          "title": "30. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "30.",
+              "answer": "Atıkların doğada uzun süre kalması çevre kirliliğine, ekosistemin bozulmasına, su ve toprak kaynaklarının kirlenmesine, mikroplastiklerin besin zincirine katılmasına ve canlı sağlığının olumsuz etkilenmesine neden olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "31. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "31.",
+              "answer": "Tek kullanımlık ürünlerden kaçınılmalı, atıklar kaynağında ayrıştırılarak geri dönüşüme kazandırılmalı, alışverişlerde bez çanta tercih edilmeli ve doğal kaynaklar tasarruflu kullanılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "32. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "32.",
+              "answer": "B"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "183": {
+      "page": 183,
+      "pdf_page": 183,
+      "activities": [
+        {
+          "title": "33. Soru",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "33.",
+              "answer": "Enerji piramidinde tabanda üreticiler yer alır ve en yüksek enerjiye sahiptir. Üst katmanlara doğru sırasıyla birincil tüketici (otçul) ve ikincil tüketici (etçil) yer alır. Enerji akışı üreticiden tüketiciye doğru tek yönlüdür ve her basamakta enerji kaybı yaşanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect width='560' height='320' fill='#ffffff'/><polygon points='180,40 380,40 420,120 140,120' fill='#e2e8f0' stroke='#1e293b' stroke-width='2'/><text x='280' y='85' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#1e293b'>Üçüncül Tüketiciler</text><polygon points='140,130 420,130 460,210 100,210' fill='#cbd5e1' stroke='#1e293b' stroke-width='2'/><text x='280' y='175' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#1e293b'>İkincil Tüketiciler (Etçiller)</text><polygon points='100,220 460,220 500,300 60,300' fill='#94a3b8' stroke='#1e293b' stroke-width='2'/><text x='280' y='265' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#1e293b'>Birincil Tüketiciler (Otçullar)</text><polygon points='60,310 500,310 540,310 20,310' fill='#64748b' stroke='#1e293b' stroke-width='2'/><text x='280' y='312' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#ffffff'>Üreticiler</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "34. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "34.",
+              "answer": "Üreticiler güneş enerjisini kimyasal enerjiye dönüştürerek besin üretirler. Tüketiciler (otçul ve etçiller) bu enerjiyi besin yoluyla üst basamaklara aktarır ve ekosistemdeki enerji akışını sağlarlar. Ayrıştırıcılar ise ölen organizmaları parçalayarak madde döngüsüne katkı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "35. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "35.",
+              "answer": "Tür içi etkileşimler aynı tür bireyler arasında besin, alan ve eş için rekabete yol açarak popülasyon büyüklüğünü sınırlar. Türler arası etkileşimler (mutualizm, parazitizm, av-avcı vb.) ise farklı türler arasında gerçekleşir, ekosistemin dengesini korur ve doğal seçilimi yönlendirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "184": {
+      "page": 184,
+      "pdf_page": 184,
+      "activities": [
+        {
+          "title": "36. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "36.",
+              "answer": "Mutualizmde her iki canlı da bu ilişkiden karşılıklı fayda sağlar (ör. arı ve çiçek). Parazitizmde ise bir canlı (parazit) yarar sağlarken diğeri (konak) zarar görür (ör. insan ve kıl kurdu)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "37. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "37.",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "38. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "38.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "39. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "39.",
+              "answer": "Süksesyon, bir komünitedeki canlı türlerinin çevresel koşulların etkisiyle zaman içinde aşamalı olarak değişmesi sürecidir. Komünitelerin yapısının zamanla yenilenmesinde ve daha kararlı bir yapıya ulaşmasında rol oynar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "185": {
+      "page": 185,
+      "pdf_page": 185,
+      "activities": [
+        {
+          "title": "40. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "40.",
+              "answer": "Yangın, sel, volkanik faaliyet gibi doğal olaylar ya da aşırı otlatma, ormansızlaştırma gibi insan kaynaklı bozulmalar mevcut komüniteyi ortadan kaldırarak veya değiştirerek yeni bir süksesyon sürecini başlatabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "41. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "41.",
+              "answer": "Öncü türlere örnek olarak likenler ve yosunlar verilebilir. Bu türler zorlu koşullara dayanarak kayaçları parçalar, organik madde biriktirir ve ortamı diğer türlerin yerleşebileceği hale getirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "42. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "42.",
+              "answer": "Süksesyon sürecinde öncü türlerle başlayan basit yapı, zamanla yerini daha karmaşık ve çeşitli türlere bırakır; tür çeşitliliği ve komünitenin kararlılığı artar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "43. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "43.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "44. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "44.",
+              "answer": "B"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "186": {
+      "page": 186,
+      "pdf_page": 186,
+      "activities": [
+        {
+          "title": "45-46. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "45.",
+              "answer": "Yeryüzündeki su, güneş enerjisi etkisiyle ısınarak buharlaşır ve atmosferde yükselir. Soğuk hava akımlarıyla karşılaşınca yoğuşarak yağmur, kar veya dolu şeklinde tekrar yeryüzüne düşer. Yeryüzüne inen suların bir kısmı yer altı sularına karışırken bir kısmı da yüzeysel akışla deniz ve okyanuslara döner. Ayrıca bitki ve hayvanların terleme ve solunum faaliyetleri de suyun atmosfere dönmesini sağlar."
+            },
+            {
+              "label": "46.",
+              "answer": "Su döngüsü, dünyadaki su kaynaklarının tükenmeden yenilenmesini sağlar. Ekosistemdeki tüm canlıların su ihtiyacını karşılayarak hayatta kalmalarını ve metabolik faaliyetlerini sürdürmelerine olanak tanır. İklim dengesini korur ve yeryüzündeki yaşamın sürekliliği için temel oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

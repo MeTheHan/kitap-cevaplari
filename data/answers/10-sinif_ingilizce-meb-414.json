@@ -1,0 +1,4060 @@
+{
+  "grade": 10,
+  "grade_slug": "10-sinif",
+  "grade_label": "10. Sınıf",
+  "subject_slug": "ingilizce",
+  "subject": "İngilizce",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "ingilizce-meb-414",
+  "book_id": "10-sinif_ingilizce-meb-414",
+  "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-10sinif-calisma-kitabi_20261001_062822_651.pdf",
+  "pdf_hash": "0103360e7631e801ec63f0c3c9c538657d3866dae36264ed69fd09529cdcb467",
+  "updated_at": "2026-12-25T22:07:43.339527+00:00",
+  "pages": {
+    "10": {
+      "page": 10,
+      "pdf_page": 10,
+      "activities": [
+        {
+          "title": "a",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Sounds",
+            "Places",
+            "Activities"
+          ],
+          "table_rows": [
+            [
+              "the school bell",
+              "corridors",
+              "walking to classes"
+            ],
+            [
+              "cheering",
+              "sports hall",
+              "watching a match"
+            ],
+            [
+              "page turns",
+              "library",
+              "reading books"
+            ],
+            [
+              "a whistle blowing",
+              "basketball court",
+              "playing basketball"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c"
+            },
+            {
+              "label": "2",
+              "answer": "d"
+            },
+            {
+              "label": "3",
+              "answer": "b"
+            },
+            {
+              "label": "4",
+              "answer": "a"
+            },
+            {
+              "label": "5",
+              "answer": "e"
+            },
+            {
+              "label": "6",
+              "answer": "Extra"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Checked"
+            },
+            {
+              "label": "2",
+              "answer": "Checked"
+            },
+            {
+              "label": "3",
+              "answer": "Checked"
+            },
+            {
+              "label": "4",
+              "answer": "Unchecked"
+            },
+            {
+              "label": "5",
+              "answer": "Checked"
+            },
+            {
+              "label": "6",
+              "answer": "Checked"
+            },
+            {
+              "label": "7",
+              "answer": "Checked"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "He stays in the school dormitory during the week."
+            },
+            {
+              "label": "2",
+              "answer": "They chat with their friends and wait for the lessons to start."
+            },
+            {
+              "label": "3",
+              "answer": "It rings at 8:30 a.m."
+            },
+            {
+              "label": "4",
+              "answer": "His favourite places are the library and the sports hall."
+            },
+            {
+              "label": "5",
+              "answer": "Because it is the first day of the new school year and the school basketball match takes place."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Aden (1)",
+              "answer": "(↘)"
+            },
+            {
+              "label": "Demir (1)",
+              "answer": "(↑)"
+            },
+            {
+              "label": "Aden (2)",
+              "answer": "(↘)"
+            },
+            {
+              "label": "Demir (2)",
+              "answer": "(↓)"
+            },
+            {
+              "label": "Aden (3)",
+              "answer": "(↓)"
+            },
+            {
+              "label": "Demir (3)",
+              "answer": "(↑)"
+            },
+            {
+              "label": "Aden (4)",
+              "answer": "(↑)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "11": {
+      "page": 11,
+      "pdf_page": 11,
+      "activities": [
+        {
+          "title": "f Complete the passage, using the correct form of the verbs in parentheses.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "are worrying"
+            },
+            {
+              "label": "2",
+              "answer": "am sitting"
+            },
+            {
+              "label": "3",
+              "answer": "am trying"
+            },
+            {
+              "label": "4",
+              "answer": "are going"
+            },
+            {
+              "label": "5",
+              "answer": "is beating"
+            },
+            {
+              "label": "6",
+              "answer": "is coming"
+            },
+            {
+              "label": "7",
+              "answer": "go"
+            },
+            {
+              "label": "8",
+              "answer": "calls"
+            },
+            {
+              "label": "9",
+              "answer": "feel"
+            },
+            {
+              "label": "10",
+              "answer": "says"
+            },
+            {
+              "label": "11",
+              "answer": "is studying"
+            },
+            {
+              "label": "12",
+              "answer": "isn't answering"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g Match the questions below to their answers. One is extra.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "d"
+            },
+            {
+              "label": "2",
+              "answer": "a"
+            },
+            {
+              "label": "3",
+              "answer": "e"
+            },
+            {
+              "label": "4",
+              "answer": "c"
+            },
+            {
+              "label": "5",
+              "answer": "b"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h Read the sentences below and complete them with the correct question tags.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "doesn't it"
+            },
+            {
+              "label": "2",
+              "answer": "don't you"
+            },
+            {
+              "label": "3",
+              "answer": "aren't they"
+            },
+            {
+              "label": "4",
+              "answer": "is he"
+            },
+            {
+              "label": "5",
+              "answer": "can't we"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i Choose the correct option for each question.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "a (something)"
+            },
+            {
+              "label": "2",
+              "answer": "b (am working)"
+            },
+            {
+              "label": "3",
+              "answer": "c (is doing)"
+            },
+            {
+              "label": "4",
+              "answer": "a (is)"
+            },
+            {
+              "label": "5",
+              "answer": "b (can't)"
+            },
+            {
+              "label": "6",
+              "answer": "b (anything)"
+            },
+            {
+              "label": "7",
+              "answer": "c (everything)"
+            },
+            {
+              "label": "8",
+              "answer": "a (us)"
+            },
+            {
+              "label": "9",
+              "answer": "a (must)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "j Read the text quickly and match the headings (1–6) to the paragraphs (A–E). One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "E"
+            },
+            {
+              "label": "2",
+              "answer": "A"
+            },
+            {
+              "label": "3",
+              "answer": "C"
+            },
+            {
+              "label": "4",
+              "answer": "Extra"
+            },
+            {
+              "label": "5",
+              "answer": "D"
+            },
+            {
+              "label": "6",
+              "answer": "B"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k Read the text again and find specific information in the text. Write the correct paragraph (A–E).",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "C"
+            },
+            {
+              "label": "2",
+              "answer": "E"
+            },
+            {
+              "label": "3",
+              "answer": "B"
+            },
+            {
+              "label": "4",
+              "answer": "D"
+            },
+            {
+              "label": "5",
+              "answer": "A"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "l Read the text carefully and write True (T), or False (F), for the statements below.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "T"
+            },
+            {
+              "label": "2",
+              "answer": "F"
+            },
+            {
+              "label": "3",
+              "answer": "T"
+            },
+            {
+              "label": "4",
+              "answer": "T"
+            },
+            {
+              "label": "5",
+              "answer": "F"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m Match the highlighted words and phrases in the text to the definitions below. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "pre-school"
+            },
+            {
+              "label": "2",
+              "answer": "extracurricular activities"
+            },
+            {
+              "label": "3",
+              "answer": "secondary education"
+            },
+            {
+              "label": "4",
+              "answer": "boarding schools"
+            },
+            {
+              "label": "5",
+              "answer": "educational system"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n Answer the questions and find the words in the word search puzzle.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "staff room"
+            },
+            {
+              "label": "2",
+              "answer": "dormitory"
+            },
+            {
+              "label": "3",
+              "answer": "playground"
+            },
+            {
+              "label": "4",
+              "answer": "stressed"
+            },
+            {
+              "label": "5",
+              "answer": "chess"
+            },
+            {
+              "label": "6",
+              "answer": "badminton"
+            },
+            {
+              "label": "7",
+              "answer": "volleyball"
+            },
+            {
+              "label": "8",
+              "answer": "art club"
+            },
+            {
+              "label": "9",
+              "answer": "IT club"
+            },
+            {
+              "label": "10",
+              "answer": "locker room"
+            },
+            {
+              "label": "11",
+              "answer": "kitchen"
+            },
+            {
+              "label": "12",
+              "answer": "diploma"
+            },
+            {
+              "label": "13",
+              "answer": "prayer room"
+            },
+            {
+              "label": "14",
+              "answer": "classwork"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Complete the dialogue",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "a (Rise and shine for school, dear!)"
+            },
+            {
+              "label": "2",
+              "answer": "e (Don't miss the school bus!)"
+            },
+            {
+              "label": "3",
+              "answer": "b (Don't skive off too often!)"
+            },
+            {
+              "label": "4",
+              "answer": "c (Don't be in a rush!)"
+            },
+            {
+              "label": "5",
+              "answer": "f (Let's catch up during lunch time!)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Write a short paragraph",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "Oakridge International School is a modern boarding school located in Hyderabad, India. It has fantastic facilities, including a large science laboratory, a digital library, an indoor sports arena, and a spacious green courtyard. Students can join various extracurricular clubs such as robotics, coding, drama, and traditional dance. I would love to study there because it offers an interactive and technology-enhanced learning environment alongside diverse cultural activities."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "videos (Checked)"
+            },
+            {
+              "label": "2.",
+              "answer": "games (Checked)"
+            },
+            {
+              "label": "3.",
+              "answer": "note-taking (Checked)"
+            },
+            {
+              "label": "4.",
+              "answer": "mind maps (Checked)"
+            },
+            {
+              "label": "5.",
+              "answer": "analysing (Checked)"
+            },
+            {
+              "label": "6.",
+              "answer": "brainstorming (Checked)"
+            },
+            {
+              "label": "7.",
+              "answer": "summarising (Checked)"
+            },
+            {
+              "label": "8.",
+              "answer": "role-play (Checked)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "A) personal accounts"
+            },
+            {
+              "label": "2.",
+              "answer": "B) upload their homework"
+            },
+            {
+              "label": "3.",
+              "answer": "C) many new exercises and games"
+            },
+            {
+              "label": "4.",
+              "answer": "B) short quizzes"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mr. Luke"
+            },
+            {
+              "label": "2.",
+              "answer": "Vocabulary exercises, quizzes and games."
+            },
+            {
+              "label": "3.",
+              "answer": "They type their answers using personal devices."
+            },
+            {
+              "label": "4.",
+              "answer": "Next week / In the next lesson."
+            },
+            {
+              "label": "5.",
+              "answer": "It checks and gives feedback."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "Listening and pronunciation practice activity."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "Tongue twisters practice activity."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "f",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "Dialogue 1 - 1",
+              "answer": "must"
+            },
+            {
+              "label": "Dialogue 1 - 2",
+              "answer": "should/ought to"
+            },
+            {
+              "label": "Dialogue 1 - 3",
+              "answer": "have to"
+            },
+            {
+              "label": "Dialogue 1 - 4",
+              "answer": "should/ought to"
+            },
+            {
+              "label": "Dialogue 1 - 5",
+              "answer": "can"
+            },
+            {
+              "label": "Dialogue 1 - 6",
+              "answer": "might"
+            },
+            {
+              "label": "Dialogue 1 - 7",
+              "answer": "might"
+            },
+            {
+              "label": "Dialogue 1 - 8",
+              "answer": "should/ought to"
+            },
+            {
+              "label": "Dialogue 2 - 1",
+              "answer": "must"
+            },
+            {
+              "label": "Dialogue 2 - 2",
+              "answer": "should/ought to"
+            },
+            {
+              "label": "Dialogue 2 - 3",
+              "answer": "have to"
+            },
+            {
+              "label": "Dialogue 2 - 4",
+              "answer": "should/ought to"
+            },
+            {
+              "label": "Dialogue 2 - 5",
+              "answer": "must"
+            },
+            {
+              "label": "Dialogue 2 - 6",
+              "answer": "can"
+            },
+            {
+              "label": "Dialogue 2 - 7",
+              "answer": "can"
+            },
+            {
+              "label": "Dialogue 2 - 8",
+              "answer": "might"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "You should ask yourself about your homework."
+            },
+            {
+              "label": "2.",
+              "answer": "The tablet on the desk is mine, but the phone is yours."
+            },
+            {
+              "label": "3.",
+              "answer": "The teacher's instructions are clear about the task."
+            },
+            {
+              "label": "4.",
+              "answer": "The group teaches themselves how to use the tool."
+            },
+            {
+              "label": "5.",
+              "answer": "The notebook is hers, but the pen is mine."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "is going to have"
+            },
+            {
+              "label": "2.",
+              "answer": "will order"
+            },
+            {
+              "label": "3.",
+              "answer": "is going to get"
+            },
+            {
+              "label": "4.",
+              "answer": "is going to rain"
+            },
+            {
+              "label": "5.",
+              "answer": "am going to buy"
+            },
+            {
+              "label": "6.",
+              "answer": "will answer"
+            },
+            {
+              "label": "7.",
+              "answer": "will take"
+            },
+            {
+              "label": "8.",
+              "answer": "am going to see"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Topic",
+              "answer": "3 Different ways of learning and studying"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Self-assessment"
+            },
+            {
+              "label": "2",
+              "answer": "Mind mapping"
+            },
+            {
+              "label": "3",
+              "answer": "Note-taking"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "True"
+            },
+            {
+              "label": "2",
+              "answer": "False"
+            },
+            {
+              "label": "3",
+              "answer": "True"
+            },
+            {
+              "label": "4",
+              "answer": "True"
+            },
+            {
+              "label": "5",
+              "answer": "Not Mentioned"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "l",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Short sentences, keywords, and clear headings make notes easier to read and use."
+            },
+            {
+              "label": "2",
+              "answer": "Colours, symbols, and pictures can make a mind map more engaging."
+            },
+            {
+              "label": "3",
+              "answer": "Learners use self-assessment to check their progress, analyse their strengths and weaknesses, build independence, and set goals."
+            },
+            {
+              "label": "4",
+              "answer": "They guide learners towards success by supporting focus, creativity, and reflection so they can manage their study habits effectively."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "summarise"
+            },
+            {
+              "label": "2",
+              "answer": "brainstorming"
+            },
+            {
+              "label": "3",
+              "answer": "analyse"
+            },
+            {
+              "label": "4",
+              "answer": "visualise"
+            },
+            {
+              "label": "5",
+              "answer": "connection"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "ACROSS 1",
+              "answer": "log out"
+            },
+            {
+              "label": "ACROSS 2",
+              "answer": "upload"
+            },
+            {
+              "label": "ACROSS 3",
+              "answer": "click"
+            },
+            {
+              "label": "ACROSS 5",
+              "answer": "switch on"
+            },
+            {
+              "label": "ACROSS 6",
+              "answer": "homepage"
+            },
+            {
+              "label": "DOWN 4",
+              "answer": "delete"
+            },
+            {
+              "label": "DOWN 7",
+              "answer": "keyboard"
+            },
+            {
+              "label": "DOWN 8",
+              "answer": "computer"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "o. Complete the dialogue with the sentences given below. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c"
+            },
+            {
+              "label": "2",
+              "answer": "d"
+            },
+            {
+              "label": "3",
+              "answer": "b"
+            },
+            {
+              "label": "4",
+              "answer": "a"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "p. Imagine your class has a social media account. Write a short post about how you learn in your classroom.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Post Example",
+              "answer": "Today in our classroom, we did role-play activities and worked in groups to share our ideas. I am a visual learner, so I used mind maps and tablets during the lesson. Next week, we are going to prepare a digital presentation about environmental issues. #LearningActivities #MindMapping"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "2 (Digital detox and outdoor activities)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b",
+              "answer": "2 (Two people discuss health, activities, and feeling better.)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Pam / She has a headache because of working long hours on the computer."
+            },
+            {
+              "label": "2.",
+              "answer": "Peter / He feels calm after jogging in the fresh air."
+            },
+            {
+              "label": "3.",
+              "answer": "Pam / She is cycling on the coast."
+            },
+            {
+              "label": "4.",
+              "answer": "Pam / She leaves her phone at home for the weekend / on Saturday."
+            },
+            {
+              "label": "5.",
+              "answer": "Peter / He is going to the coast on Sunday."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "She wants to have a digital detox and stay away from work stress."
+            },
+            {
+              "label": "2.",
+              "answer": "Jogging makes Peter feel refreshed, energetic, and calm."
+            },
+            {
+              "label": "3.",
+              "answer": "She meets her cycling group near the park."
+            },
+            {
+              "label": "4.",
+              "answer": "It reduces stress, clears the mind, and improves overall well-being."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "e",
+              "answer": "Reading practice activity (completed by student aloud)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Sound Category",
+            "Words in bold"
+          ],
+          "table_rows": [
+            [
+              "bed",
+              "health, pleasant, heavy, ready, breakfast"
+            ],
+            [
+              "me",
+              "green, feel, meeting"
+            ],
+            [
+              "fed",
+              "well, fresh, exercise"
+            ],
+            [
+              "leg",
+              "well, health"
+            ],
+            [
+              "hen",
+              "pen, spend"
+            ],
+            [
+              "gem",
+              "age, energy"
+            ],
+            [
+              "around",
+              "about, around, together"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "g",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "opens"
+            },
+            {
+              "label": "2",
+              "answer": "starts"
+            },
+            {
+              "label": "3",
+              "answer": "have"
+            },
+            {
+              "label": "4",
+              "answer": "arrive"
+            },
+            {
+              "label": "5",
+              "answer": "am meeting"
+            },
+            {
+              "label": "6",
+              "answer": "am helping"
+            },
+            {
+              "label": "7",
+              "answer": "have"
+            },
+            {
+              "label": "8",
+              "answer": "finish"
+            },
+            {
+              "label": "9",
+              "answer": "leaves"
+            },
+            {
+              "label": "10",
+              "answer": "finish"
+            },
+            {
+              "label": "11",
+              "answer": "is travelling"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "1 - a (You should practise speaking Spanish as much as possible.)"
+            },
+            {
+              "label": "2",
+              "answer": "2 - b (You shouldn't make so many phone calls. You can text your friends instead.)"
+            },
+            {
+              "label": "3",
+              "answer": "3 - d (You shouldn't eat heavy food late in the evening.)"
+            },
+            {
+              "label": "4",
+              "answer": "4 - c (You should talk to your manager about your problems.)"
+            },
+            {
+              "label": "5",
+              "answer": "5 - e (You shouldn't go out all the time. You need to spend more time at home.)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "boring"
+            },
+            {
+              "label": "2",
+              "answer": "amazed"
+            },
+            {
+              "label": "3",
+              "answer": "exhausting"
+            },
+            {
+              "label": "4",
+              "answer": "stressed"
+            },
+            {
+              "label": "5",
+              "answer": "relaxed"
+            },
+            {
+              "label": "6",
+              "answer": "exciting"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "as ... as"
+            },
+            {
+              "label": "2",
+              "answer": "like"
+            },
+            {
+              "label": "3",
+              "answer": "alike"
+            },
+            {
+              "label": "4",
+              "answer": "the same ... as"
+            },
+            {
+              "label": "5",
+              "answer": "alike"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "k",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Title",
+              "answer": "2 (Healthy Living for a Better Life)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Not Mentioned Topics",
+              "answer": "1, 2"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "self-care"
+            },
+            {
+              "label": "2",
+              "answer": "well-being"
+            },
+            {
+              "label": "3",
+              "answer": "dizzy"
+            },
+            {
+              "label": "4",
+              "answer": "painful"
+            },
+            {
+              "label": "5",
+              "answer": "ambitious"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "n",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Because it helps us pay attention to our needs, respond to warning signs, and avoid feeling weak and tired."
+            },
+            {
+              "label": "2",
+              "answer": "Feeling dizzy or having trouble breathing."
+            },
+            {
+              "label": "3",
+              "answer": "Because a lot of individuals want more happiness and balance, and it plays an important role in both the body and the mind."
+            },
+            {
+              "label": "4",
+              "answer": "It includes basic daily care such as getting enough sleep, drinking plenty of water, and eating regular meals."
+            },
+            {
+              "label": "5",
+              "answer": "They will help individuals live better and happier lives, leading to a healthier society."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "o",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "allergic reaction"
+            },
+            {
+              "label": "2",
+              "answer": "diabetes"
+            },
+            {
+              "label": "3",
+              "answer": "acne"
+            },
+            {
+              "label": "4",
+              "answer": "malaria"
+            },
+            {
+              "label": "5",
+              "answer": "chickenpox"
+            },
+            {
+              "label": "6",
+              "answer": "measles"
+            },
+            {
+              "label": "7",
+              "answer": "allergy"
+            },
+            {
+              "label": "8",
+              "answer": "sore throat"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "Exercise p",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a (At last, you're here in the flesh)"
+            },
+            {
+              "label": "2.",
+              "answer": "c (bad books)"
+            },
+            {
+              "label": "3.",
+              "answer": "d (fit as a fiddle)"
+            },
+            {
+              "label": "4.",
+              "answer": "e (feeling in the pink)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise q",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c (be angry with someone)"
+            },
+            {
+              "label": "2.",
+              "answer": "a (feel healthy and happy)"
+            },
+            {
+              "label": "3.",
+              "answer": "d (wish someone good luck)"
+            },
+            {
+              "label": "4.",
+              "answer": "b (see someone in person)"
+            },
+            {
+              "label": "5.",
+              "answer": "a (feel healthy and happy)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise r",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Dialogue Example",
+              "answer": "Ali: Hi, Cem! At last, you're here in the flesh. I was waiting for you.\nCem: Sorry I am late, Ali. I missed the bus.\nAli: That's okay. How are you feeling today?\nCem: I am feeling in the pink and ready for our cinema plan.\nAli: Great! Let's hurry up."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Mentioned"
+            },
+            {
+              "label": "2",
+              "answer": "Not mentioned"
+            },
+            {
+              "label": "3",
+              "answer": "Mentioned"
+            },
+            {
+              "label": "4",
+              "answer": "Mentioned"
+            },
+            {
+              "label": "5",
+              "answer": "Mentioned"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Category",
+            "Examples"
+          ],
+          "table_rows": [
+            [
+              "Types of Family",
+              "Nuclear family, Extended family"
+            ],
+            [
+              "Types of House",
+              "Detached house, Bungalow"
+            ],
+            [
+              "Hobbies and Interests",
+              "Badminton, Archery"
+            ],
+            [
+              "Film Genres",
+              "Thrillers, Horror films"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "B"
+            },
+            {
+              "label": "2",
+              "answer": "C"
+            },
+            {
+              "label": "3",
+              "answer": "A"
+            },
+            {
+              "label": "4",
+              "answer": "A"
+            },
+            {
+              "label": "5",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "Listening activity, no written answers required."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sample Answer",
+              "answer": "Joyful Jessica jumped joyfully, joining jolly junior judges."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "f",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "there was"
+            },
+            {
+              "label": "2",
+              "answer": "were"
+            },
+            {
+              "label": "3",
+              "answer": "were"
+            },
+            {
+              "label": "4",
+              "answer": "There was"
+            },
+            {
+              "label": "5",
+              "answer": "There was"
+            },
+            {
+              "label": "6",
+              "answer": "there were"
+            },
+            {
+              "label": "7",
+              "answer": "was"
+            },
+            {
+              "label": "8",
+              "answer": "was"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "a (was)"
+            },
+            {
+              "label": "2",
+              "answer": "a (was)"
+            },
+            {
+              "label": "3",
+              "answer": "c (used to wake up)"
+            },
+            {
+              "label": "4",
+              "answer": "b (could hear)"
+            },
+            {
+              "label": "5",
+              "answer": "b (used to do)"
+            },
+            {
+              "label": "6",
+              "answer": "b (used to milk)"
+            },
+            {
+              "label": "7",
+              "answer": "c (worked)"
+            },
+            {
+              "label": "8",
+              "answer": "a (didn't watch)"
+            },
+            {
+              "label": "9",
+              "answer": "c (sat)"
+            },
+            {
+              "label": "10",
+              "answer": "c (were)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "My grandfather could play the guitar very well when he was young."
+            },
+            {
+              "label": "2",
+              "answer": "Correct (✓)"
+            },
+            {
+              "label": "3",
+              "answer": "I didn't use to like broccoli, but now I love it."
+            },
+            {
+              "label": "4",
+              "answer": "They saw a very strange bird in the garden yesterday morning."
+            },
+            {
+              "label": "5",
+              "answer": "Correct (✓)"
+            },
+            {
+              "label": "6",
+              "answer": "Last night, I went to the cinema with my cousins, and we had fun."
+            },
+            {
+              "label": "7",
+              "answer": "Correct (✓)"
+            },
+            {
+              "label": "8",
+              "answer": "She couldn't swim when she was five years old."
+            },
+            {
+              "label": "9",
+              "answer": "We ate a delicious cake at the family gathering yesterday."
+            },
+            {
+              "label": "10",
+              "answer": "Jessica used to run errands when she was eight."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "i) Look at the photo and circle the best title.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "3 Family Life"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j) Read the text and tick ( ) the topics that are mentioned.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Family members (Checked)"
+            },
+            {
+              "label": "2",
+              "answer": "Daily routines and household chores (Checked)"
+            },
+            {
+              "label": "3",
+              "answer": "Different types of houses (Checked)"
+            },
+            {
+              "label": "5",
+              "answer": "Hobbies and free-time activities (Checked)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k) Match the highlighted words and phrases in the text to the definitions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "sibling"
+            },
+            {
+              "label": "2",
+              "answer": "detached house"
+            },
+            {
+              "label": "3",
+              "answer": "household chores"
+            },
+            {
+              "label": "4",
+              "answer": "farmhouse"
+            },
+            {
+              "label": "5",
+              "answer": "commute"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "l) Read the text again carefully and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "She lives with her parents and her brother, Tom."
+            },
+            {
+              "label": "2",
+              "answer": "They used to live in a detached house in the countryside."
+            },
+            {
+              "label": "3",
+              "answer": "Her father enjoys surfing; her mother practises archery."
+            },
+            {
+              "label": "4",
+              "answer": "Her favourite hobby is horse riding."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m) Complete the table with the hobbies of the family members.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Family Members",
+            "Past",
+            "Now"
+          ],
+          "table_rows": [
+            [
+              "Sue",
+              "Playing badminton",
+              "Horse riding"
+            ],
+            [
+              "Father",
+              "Going jogging",
+              "Surfing"
+            ],
+            [
+              "Mother",
+              "Gardening",
+              "Practising archery"
+            ],
+            [
+              "Brother",
+              "Playing badminton",
+              "Watching horror films and thrillers"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": "Completed based on the text reading."
+        },
+        {
+          "title": "n) Use the clues below to complete the crossword puzzle.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 1",
+              "answer": "nuclear family"
+            },
+            {
+              "label": "ACROSS 2",
+              "answer": "romantic comedy"
+            },
+            {
+              "label": "ACROSS 3",
+              "answer": "hiking"
+            },
+            {
+              "label": "ACROSS 4",
+              "answer": "treehouse"
+            },
+            {
+              "label": "ACROSS 5",
+              "answer": "boathouse"
+            },
+            {
+              "label": "ACROSS 6",
+              "answer": "sitcom"
+            },
+            {
+              "label": "DOWN 7",
+              "answer": "immediate family"
+            },
+            {
+              "label": "DOWN 8",
+              "answer": "archery"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "e"
+            },
+            {
+              "label": "2.",
+              "answer": "f"
+            },
+            {
+              "label": "3.",
+              "answer": "a"
+            },
+            {
+              "label": "4.",
+              "answer": "c"
+            },
+            {
+              "label": "5.",
+              "answer": "b"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "p",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Writing",
+              "answer": "When I was a child and teenager, I lived in a detached house with my parents and my younger brother in a quiet neighbourhood. My family had a routine of having dinner together every evening and going for long walks on Sundays. Regarding household chores, I was responsible for tidying up my room and helping my mother set the table. My hobbies included reading science fiction books, painting, and cycling with my friends after school. In my free time, I loved playing basketball and watching comedy films with my family."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "The audio is about community life, neighbourhood services, and social facilities."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Cost of living in the neighbourhood"
+            },
+            {
+              "label": "4",
+              "answer": "Rules for residents in shared spaces"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Social Spaces",
+              "answer": "gym, cinema, main square, open market area"
+            },
+            {
+              "label": "Services",
+              "answer": "health care, daily services, local transport options"
+            },
+            {
+              "label": "Activities",
+              "answer": "sports, fitness facilities, social events"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "A"
+            },
+            {
+              "label": "2",
+              "answer": "C"
+            },
+            {
+              "label": "3",
+              "answer": "A"
+            },
+            {
+              "label": "4",
+              "answer": "C"
+            },
+            {
+              "label": "5",
+              "answer": "D"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "Listening practice focusing on pronunciation of target sounds."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sample",
+              "answer": "Peter picked a peck of pickled peppers in the public park."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "g",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "decided"
+            },
+            {
+              "label": "2",
+              "answer": "decorated"
+            },
+            {
+              "label": "3",
+              "answer": "were cooking"
+            },
+            {
+              "label": "4",
+              "answer": "carried"
+            },
+            {
+              "label": "5",
+              "answer": "were playing"
+            },
+            {
+              "label": "6",
+              "answer": "were chatting"
+            },
+            {
+              "label": "7",
+              "answer": "were waiting"
+            },
+            {
+              "label": "8",
+              "answer": "was setting up"
+            },
+            {
+              "label": "9",
+              "answer": "got"
+            },
+            {
+              "label": "10",
+              "answer": "turned on"
+            },
+            {
+              "label": "11",
+              "answer": "looked"
+            },
+            {
+              "label": "12",
+              "answer": "filled"
+            },
+            {
+              "label": "13",
+              "answer": "began"
+            },
+            {
+              "label": "14",
+              "answer": "shared"
+            },
+            {
+              "label": "15",
+              "answer": "talked"
+            },
+            {
+              "label": "16",
+              "answer": "thanked"
+            },
+            {
+              "label": "17",
+              "answer": "cleaned"
+            },
+            {
+              "label": "18",
+              "answer": "brought"
+            },
+            {
+              "label": "19",
+              "answer": "strengthened"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "While I was walking my dog..."
+            },
+            {
+              "label": "2",
+              "answer": "...it started to rain heavily."
+            },
+            {
+              "label": "3",
+              "answer": "Then I stopped at a café..."
+            },
+            {
+              "label": "4",
+              "answer": "I was waiting for my tea when he saw..."
+            },
+            {
+              "label": "5",
+              "answer": "...when he ran into a rubbish bin."
+            },
+            {
+              "label": "6",
+              "answer": "You didn’t hurt yourself, did you?"
+            },
+            {
+              "label": "7",
+              "answer": "The children were playing in the park, weren't they?"
+            },
+            {
+              "label": "8",
+              "answer": "While I was trying to grab him, I slipped and fell..."
+            },
+            {
+              "label": "9",
+              "answer": "It was a hard day, wasn't it?"
+            },
+            {
+              "label": "10",
+              "answer": "Correction of tense usage consistency throughout the dialogue."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "I was reading a book when a bird landed on the window."
+            },
+            {
+              "label": "2",
+              "answer": "Harry was watching a film when someone knocked on the door."
+            },
+            {
+              "label": "3",
+              "answer": "Tim arrived home while his wife was sleeping on the sofa."
+            },
+            {
+              "label": "4",
+              "answer": "I was watering the plants while my neighbour was painting the fence."
+            },
+            {
+              "label": "5",
+              "answer": "They forgot to take the keys while they were leaving the house."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "j Read the text quickly and circle the best title for it.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "4 (How to Travel Wisely in Big Cities)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k Read the text again and complete the table below.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "City",
+            "Mode of Transport",
+            "Pros",
+            "Cons"
+          ],
+          "table_rows": [
+            [
+              "İstanbul",
+              "Ferries",
+              "Comfortable journey, impressive views of the Bosphorus, reduces crowded city road usage",
+              "Prone to delays and cancellations due to weather conditions"
+            ],
+            [
+              "Amsterdam",
+              "Bicycles",
+              "Eco-friendly, causes no air pollution, time-saving, affordable, fun, up to 400 km of bike lanes",
+              "Busy roads can make inexperienced cyclists feel unsafe, long rides can be uncomfortable"
+            ],
+            [
+              "New York City",
+              "Underground",
+              "Connects all five major parts of the city, efficient way to travel, feel like a local, unlimited ride card option",
+              "Unsafe very late at night or early in the morning, some lines experience delays"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l Read the text again and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Because each transport option has its own advantages and disadvantages in different cities."
+            },
+            {
+              "label": "2",
+              "answer": "Because ferry services are prone to delays and cancellations due to weather conditions."
+            },
+            {
+              "label": "3",
+              "answer": "Amsterdam has up to 400 kilometres of bike lanes leading to almost every part of the city, promoting a strong cycling culture."
+            },
+            {
+              "label": "4",
+              "answer": "Very late at night or early in the morning."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "m Match the highlighted words and phrases in the text to the definitions below. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "time-consuming"
+            },
+            {
+              "label": "2",
+              "answer": "prone to"
+            },
+            {
+              "label": "3",
+              "answer": "affordable"
+            },
+            {
+              "label": "4",
+              "answer": "eco-friendly"
+            },
+            {
+              "label": "5",
+              "answer": "time-saving"
+            },
+            {
+              "label": "6",
+              "answer": "efficient"
+            },
+            {
+              "label": "7",
+              "answer": "uncomfortable"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n Look at the photos and write the words in the crossword puzzle.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 2",
+              "answer": "CRUISE SHIP"
+            },
+            {
+              "label": "ACROSS 6",
+              "answer": "SCOOTER"
+            },
+            {
+              "label": "ACROSS 8",
+              "answer": "MOTORCYCLE"
+            },
+            {
+              "label": "ACROSS 9",
+              "answer": "PLANE"
+            },
+            {
+              "label": "DOWN 1",
+              "answer": "BICYCLE"
+            },
+            {
+              "label": "DOWN 3",
+              "answer": "FERRY"
+            },
+            {
+              "label": "DOWN 4",
+              "answer": "UNDERGROUND"
+            },
+            {
+              "label": "DOWN 5",
+              "answer": "TRAM"
+            },
+            {
+              "label": "DOWN 7",
+              "answer": "TAXI"
+            },
+            {
+              "label": "DOWN 10",
+              "answer": "TRUCK"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "Exercise o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "e"
+            },
+            {
+              "label": "2.",
+              "answer": "c"
+            },
+            {
+              "label": "3.",
+              "answer": "f"
+            },
+            {
+              "label": "4.",
+              "answer": "b"
+            },
+            {
+              "label": "5.",
+              "answer": "a"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise p",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "2.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "3.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "4.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "5.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "6.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "7.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "8.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "9.",
+              "answer": "Checked (Personal choice)"
+            },
+            {
+              "label": "10.",
+              "answer": "Checked (Personal choice)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise q",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Writing Task",
+              "answer": "Student's own dialogue incorporating city introduction, transport options, expressions from Exercise o, and selected activities."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fried rice with vegetables and chopsticks; East Asian origin."
+            },
+            {
+              "label": "2.",
+              "answer": "Tacos with vegetables and lime; Mexican origin."
+            },
+            {
+              "label": "3.",
+              "answer": "Traditional vegetable dish with oil and tomatoes; Mediterranean origin."
+            },
+            {
+              "label": "4.",
+              "answer": "Indian curry with spices; Indian origin."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1 Food cultures (Checked)"
+            },
+            {
+              "label": "2.",
+              "answer": "2 Cooking styles (Checked)"
+            },
+            {
+              "label": "3.",
+              "answer": "3 Food types (Checked)"
+            },
+            {
+              "label": "4.",
+              "answer": "4 Serving ways (Not checked / as appropriate)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Cultures",
+            "Effects on Food",
+            "Food Types"
+          ],
+          "table_rows": [
+            [
+              "Mediterranean culture",
+              "Uses fresh vegetables, olive oil, and herbs for healthy and light dishes.",
+              "Olive oil dishes, salads, seafood"
+            ],
+            [
+              "East Asian culture",
+              "Emphasizes balance of flavors, quick frying, and serving with rice.",
+              "Rice, stir-fried vegetables, noodles"
+            ],
+            [
+              "Indian culture",
+              "Uses rich spices, curries, and often vegetarian ingredients due to religious beliefs.",
+              "Curry, rice dishes, lentil soups"
+            ],
+            [
+              "Mexican culture",
+              "Combines native ingredients like corn, beans, chili peppers with vivid colors and spices.",
+              "Tacos, tortillas, dishes with beans and chili"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Because of differences in geography, climate, and cultural traditions."
+            },
+            {
+              "label": "2.",
+              "answer": "Climate provides the wet and warm conditions necessary for growing rice successfully."
+            },
+            {
+              "label": "3.",
+              "answer": "Beef and certain meats, as cows are considered sacred in Hinduism."
+            },
+            {
+              "label": "4.",
+              "answer": "Because it blends indigenous traditions with diverse ingredients and vibrant colors."
+            },
+            {
+              "label": "5.",
+              "answer": "Historical interactions, trade routes, and religion."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Word",
+            "Category (Long 'i' / /aɪ/ sound or short 'i' / /ɪ/ sound based on spelling patterns)"
+          ],
+          "table_rows": [
+            [
+              "quiet",
+              "long i (ai) / spelling pattern"
+            ],
+            [
+              "garden",
+              "short i"
+            ],
+            [
+              "school",
+              "short i"
+            ],
+            [
+              "reason",
+              "long i"
+            ],
+            [
+              "city",
+              "short i"
+            ],
+            [
+              "busy",
+              "short i"
+            ],
+            [
+              "design",
+              "long i"
+            ],
+            [
+              "hard",
+              "short i"
+            ],
+            [
+              "lesson",
+              "short i"
+            ],
+            [
+              "park",
+              "short i"
+            ],
+            [
+              "quantity",
+              "short i"
+            ],
+            [
+              "require",
+              "long i"
+            ],
+            [
+              "simple",
+              "short i"
+            ],
+            [
+              "table",
+              "long i"
+            ],
+            [
+              "time",
+              "long i"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Practiced for pronunciation of 'qu' and 'i' sounds."
+            },
+            {
+              "label": "2.",
+              "answer": "Practiced for 's' and 'sl' consonant clusters."
+            },
+            {
+              "label": "3.",
+              "answer": "Practiced for 't' and 'to' sounds."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "g",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "have lived"
+            },
+            {
+              "label": "2.",
+              "answer": "has changed"
+            },
+            {
+              "label": "3.",
+              "answer": "have spent"
+            },
+            {
+              "label": "4.",
+              "answer": "have had"
+            },
+            {
+              "label": "5.",
+              "answer": "have grown"
+            },
+            {
+              "label": "6.",
+              "answer": "has prepared"
+            },
+            {
+              "label": "7.",
+              "answer": "have enjoyed"
+            },
+            {
+              "label": "8.",
+              "answer": "has not missed"
+            },
+            {
+              "label": "9.",
+              "answer": "has not felt"
+            },
+            {
+              "label": "10.",
+              "answer": "Have... adapted"
+            },
+            {
+              "label": "11.",
+              "answer": "has brought"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "You need to choose a gluten-free snack for her."
+            },
+            {
+              "label": "2.",
+              "answer": "You needn't bring a bag; the supermarket provides free bags."
+            },
+            {
+              "label": "3.",
+              "answer": "You needn't add any salt; the soup is already salty enough."
+            },
+            {
+              "label": "4.",
+              "answer": "You need to follow the recipe carefully step by step."
+            },
+            {
+              "label": "5.",
+              "answer": "You needn't give any snacks to Melisa; dinner will be ready soon."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Now she is able to drive a car easily."
+            },
+            {
+              "label": "2.",
+              "answer": "When he was young, he was able to cook delicious meals."
+            },
+            {
+              "label": "3.",
+              "answer": "Recently, they have been able to shop online using a laptop."
+            },
+            {
+              "label": "4.",
+              "answer": "In the future, she will be able to ride a bicycle independently."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "j Read the text quickly and circle its main topic.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "4. Cultural breakfast habits"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k Read the text again and complete the table below.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Traditional Foods",
+            "Local Foods",
+            "Values"
+          ],
+          "table_rows": [
+            [
+              "cheese, olives, eggs, honey, jam, and bread",
+              "otlu peynir, freshly baked tandır bread, samovar tea",
+              "togetherness, hospitality, and family unity"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "l Read the text carefully and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "To share their culture, traditions, and customs around the world."
+            },
+            {
+              "label": "2.",
+              "answer": "It is famous for its variety, freshness, and rich culinary heritage."
+            },
+            {
+              "label": "3.",
+              "answer": "Because of the cultural traditions and local products."
+            },
+            {
+              "label": "4.",
+              "answer": "They reflect the region's natural resources and farming traditions."
+            },
+            {
+              "label": "5.",
+              "answer": "It emphasises togetherness, hospitality, and family unity."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m Match the words below to their definitions. One is extra.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "receipt"
+            },
+            {
+              "label": "2.",
+              "answer": "shelf"
+            },
+            {
+              "label": "3.",
+              "answer": "snack"
+            },
+            {
+              "label": "4.",
+              "answer": "trolley"
+            },
+            {
+              "label": "5.",
+              "answer": "cashier"
+            },
+            {
+              "label": "6.",
+              "answer": "shop"
+            },
+            {
+              "label": "7.",
+              "answer": "discount"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n Unscramble the words and write the letter in each number to find the message below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "LRFNEUTEEG",
+              "answer": "GLUTEN-FREE"
+            },
+            {
+              "label": "EARFYIERD",
+              "answer": "FAIR-FRIED"
+            },
+            {
+              "label": "ESFUERAGR",
+              "answer": "SUGAR-FREE"
+            },
+            {
+              "label": "ALLHA",
+              "answer": "HALAL"
+            },
+            {
+              "label": "LDIIESOCU",
+              "answer": "DELICIOUS"
+            },
+            {
+              "label": "DMOEHAEM",
+              "answer": "HOMEMADE"
+            },
+            {
+              "label": "EGRVANTIEA",
+              "answer": "VEGETARIAN"
+            },
+            {
+              "label": "NGVEA",
+              "answer": "VEGAN"
+            },
+            {
+              "label": "RILDLEG",
+              "answer": "GRILLED"
+            },
+            {
+              "label": "IDRFE",
+              "answer": "FRIED"
+            },
+            {
+              "label": "MESSAGE",
+              "answer": "EAT HEALTHY BE HAPPY."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "o Read the dialogue and complete it with the expressions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "f (Let’s eat out tonight!)"
+            },
+            {
+              "label": "2.",
+              "answer": "d (Do you want to grab a bite?)"
+            },
+            {
+              "label": "3.",
+              "answer": "c (I’m not into spicy food!)"
+            },
+            {
+              "label": "4.",
+              "answer": "a (I’ll pick up a salad!)"
+            },
+            {
+              "label": "5.",
+              "answer": "b (Could you lend a hand for this?)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "p Imagine you prepare the menu below for your foreign friend.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "For this traditional Turkish menu, I prepared lentil soup as a starter, followed by grilled meatballs (köfte) served with rice, fresh seasonal greens, and homemade ayran as a refreshing drink. This meal reflects the rich culinary heritage of Turkey, where sharing food with guests is a sign of hospitality and warmth. I personally love this menu because it balances savory flavors with fresh, healthy ingredients."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "a",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Global warming"
+            },
+            {
+              "label": "2.",
+              "answer": "Deforestation"
+            },
+            {
+              "label": "3.",
+              "answer": "hunger"
+            },
+            {
+              "label": "4.",
+              "answer": "responsible"
+            },
+            {
+              "label": "5.",
+              "answer": "speak up"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "True"
+            },
+            {
+              "label": "2.",
+              "answer": "False"
+            },
+            {
+              "label": "3.",
+              "answer": "True"
+            },
+            {
+              "label": "4.",
+              "answer": "False"
+            },
+            {
+              "label": "5.",
+              "answer": "True"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B"
+            },
+            {
+              "label": "2.",
+              "answer": "D"
+            },
+            {
+              "label": "3.",
+              "answer": "C"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "Wise wild woods witness warm wonderful water."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "f",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b"
+            },
+            {
+              "label": "2.",
+              "answer": "d"
+            },
+            {
+              "label": "3.",
+              "answer": "a"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "We face a severe energy crisis, so we use renewable resources."
+            },
+            {
+              "label": "2.",
+              "answer": "They have a big carbon footprint, so their car uses a lot of fuel."
+            },
+            {
+              "label": "3.",
+              "answer": "The soil on the farm is healthy, so the vegetables grow very well."
+            },
+            {
+              "label": "4.",
+              "answer": "Freshwater is limited / We need to save groundwater, so we must have shorter showers."
+            },
+            {
+              "label": "5.",
+              "answer": "The region has lost its forests, so there are more landslides."
+            },
+            {
+              "label": "6.",
+              "answer": "We want to limit waste, so we reuse glass jars and paper."
+            },
+            {
+              "label": "7.",
+              "answer": "Global warming is getting worse, so ice at the poles is disappearing."
+            },
+            {
+              "label": "8.",
+              "answer": "People cut down too many trees, so animals lose their habitats."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "who / that"
+            },
+            {
+              "label": "2.",
+              "answer": "which / that"
+            },
+            {
+              "label": "3.",
+              "answer": "who / that"
+            },
+            {
+              "label": "4.",
+              "answer": "who / that"
+            },
+            {
+              "label": "5.",
+              "answer": "who"
+            },
+            {
+              "label": "6.",
+              "answer": "which / that"
+            },
+            {
+              "label": "7.",
+              "answer": "who"
+            },
+            {
+              "label": "8.",
+              "answer": "which / that"
+            },
+            {
+              "label": "9.",
+              "answer": "which / that"
+            },
+            {
+              "label": "10.",
+              "answer": "which / that"
+            },
+            {
+              "label": "11.",
+              "answer": "who"
+            },
+            {
+              "label": "12.",
+              "answer": "who / that"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Main Idea",
+              "answer": "3"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Wind energy"
+            },
+            {
+              "label": "2",
+              "answer": "Geothermal energy"
+            },
+            {
+              "label": "3",
+              "answer": "Solar energy"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "T"
+            },
+            {
+              "label": "2",
+              "answer": "T"
+            },
+            {
+              "label": "3",
+              "answer": "NM"
+            },
+            {
+              "label": "4",
+              "answer": "F"
+            },
+            {
+              "label": "5",
+              "answer": "NM"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "l",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "greenhouse gases"
+            },
+            {
+              "label": "2",
+              "answer": "global warming"
+            },
+            {
+              "label": "3",
+              "answer": "climate change"
+            },
+            {
+              "label": "4",
+              "answer": "raise awareness"
+            },
+            {
+              "label": "5",
+              "answer": "carbon footprint"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 6",
+              "answer": "reuse"
+            },
+            {
+              "label": "ACROSS 7",
+              "answer": "urbanization"
+            },
+            {
+              "label": "ACROSS 8",
+              "answer": "industrialization"
+            },
+            {
+              "label": "ACROSS 9",
+              "answer": "deforestation"
+            },
+            {
+              "label": "DOWN 1",
+              "answer": "groundwater"
+            },
+            {
+              "label": "DOWN 2",
+              "answer": "overpopulation"
+            },
+            {
+              "label": "DOWN 3",
+              "answer": "poverty"
+            },
+            {
+              "label": "DOWN 4",
+              "answer": "limit"
+            },
+            {
+              "label": "DOWN 5",
+              "answer": "landslide"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "n",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c"
+            },
+            {
+              "label": "2.",
+              "answer": "e"
+            },
+            {
+              "label": "3.",
+              "answer": "a"
+            },
+            {
+              "label": "4.",
+              "answer": "d"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Writing Paragraph",
+              "answer": "Solar energy comes from the sun and wind energy comes from natural air currents. Both need specific weather conditions like sunny days for solar panels and windy areas for wind turbines. They help the environment by producing clean energy and significantly reducing the carbon footprint compared to fossil fuels."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "a Listen to the audio and match the days to the events below. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "b Day 11"
+            },
+            {
+              "label": "2",
+              "answer": "c Day 27"
+            },
+            {
+              "label": "3",
+              "answer": "a Day 1"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b Listen to the audio again and complete the report below.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "First Sighting",
+              "answer": "Day 41"
+            },
+            {
+              "label": "First Thought",
+              "answer": "It was a(n) asteroid."
+            },
+            {
+              "label": "Key Visual Features",
+              "answer": "It glowed brightly and later turned blue."
+            },
+            {
+              "label": "Sample Taking",
+              "answer": "We captured a piece by using a(n) robotic arm."
+            },
+            {
+              "label": "Analysis Result",
+              "answer": "It contains rare minerals."
+            },
+            {
+              "label": "Importance",
+              "answer": "It could change the way we generate energy on the Earth."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Listen to the audio again and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "To capture images of unknown celestial objects in space."
+            },
+            {
+              "label": "2",
+              "answer": "They began conducting experiments on Day 41."
+            },
+            {
+              "label": "3",
+              "answer": "The team studied the object for 40 days."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d Read the text aloud and write the number of the matching sound (1-5) in each box.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Matching Numbers",
+              "answer": "The boxes correspond to the sounds of the numbered words: next (1), example (2), yellow (3), rhythm (4), tiny (5)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e Listen to the tongue twisters...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "Speaking activity completed by listening and repeating the tongue twisters."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "f Circle the correct words or phrases in bold.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "explodes / will form"
+            },
+            {
+              "label": "2",
+              "answer": "detect / will investigate"
+            },
+            {
+              "label": "3",
+              "answer": "do not survive / do not get"
+            },
+            {
+              "label": "4",
+              "answer": "will need / live"
+            },
+            {
+              "label": "5",
+              "answer": "stops / creates"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g Complete the sentences using the correct form of the verb in brackets. Use the Zero and First Conditional.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "1 has, 2 will not support"
+            },
+            {
+              "label": "2",
+              "answer": "3 enters, 4 will burn"
+            },
+            {
+              "label": "3",
+              "answer": "5 will become, 6 develop"
+            },
+            {
+              "label": "4",
+              "answer": "7 float, 8 is"
+            },
+            {
+              "label": "5",
+              "answer": "9 do not wear, 10 will face"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h Correct the mistakes and rewrite the sentences below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "If a satellite detects unusual movement, it sends the data to the Earth."
+            },
+            {
+              "label": "2",
+              "answer": "Space missions fail if researchers do not test the spacecraft properly."
+            },
+            {
+              "label": "3",
+              "answer": "Astronauts lose contact with the mission centre if communication systems break."
+            },
+            {
+              "label": "4",
+              "answer": "If engineers use innovative materials, spacecraft will become lighter in the future."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i Complete the sentence halves to form meaningful sentences. Use the Zero and First Conditional.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "If humans build a colony on Mars, they will need advanced life support systems."
+            },
+            {
+              "label": "2",
+              "answer": "If space tourism becomes cheaper, more people will travel into space."
+            },
+            {
+              "label": "3",
+              "answer": "If astronauts do not exercise in space, they lose muscle mass."
+            },
+            {
+              "label": "4",
+              "answer": "If scientists discover a planet like the Earth, they will examine its atmosphere."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "j Read the text quickly and circle the best title.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "3 (Strange Planets in Our Solar System)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k Read the text carefully. Write Mercury (M), Venus (V), or Jupiter (J) for each.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "J"
+            },
+            {
+              "label": "2.",
+              "answer": "M"
+            },
+            {
+              "label": "3.",
+              "answer": "J"
+            },
+            {
+              "label": "4.",
+              "answer": "V"
+            },
+            {
+              "label": "5.",
+              "answer": "M"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l Read the text again and circle the correct answer for each.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "C"
+            },
+            {
+              "label": "2.",
+              "answer": "B"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "Exercise o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a"
+            },
+            {
+              "label": "2.",
+              "answer": "e"
+            },
+            {
+              "label": "3.",
+              "answer": "d"
+            },
+            {
+              "label": "4.",
+              "answer": "a"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise p",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b"
+            },
+            {
+              "label": "2.",
+              "answer": "d"
+            },
+            {
+              "label": "3.",
+              "answer": "a"
+            },
+            {
+              "label": "4.",
+              "answer": "c"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise q",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sample Answer",
+              "answer": "I stayed in a modular base camp on the planet's surface. When I landed, it felt like being a man on the moon! Everything was silent and endless. I discovered new crystal formations that glow in the dark. If I get a chance, I will definitely travel there again because this is a whole new world!"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
