@@ -664,7 +664,7 @@ const swUrl = withBase('/sw.js');
       // PWA Service Worker & Install Prompt
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-          navigator.serviceWorker.register(swUrl).catch(() => {});
+          navigator.serviceWorker.register(swUrl, { updateViaCache: 'none' }).catch(() => {});
         });
       }
 

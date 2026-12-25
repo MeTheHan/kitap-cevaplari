@@ -11,6 +11,7 @@ export function getStaticPaths() {
 
 const { gradeInfo } = Astro.props;
 const books = getBooksByGrade(gradeInfo.slug);
+const durumUrl = withBase('/durum/');
 ---
 
 <BaseLayout
@@ -37,7 +38,8 @@ const books = getBooksByGrade(gradeInfo.slug);
     {books.length === 0 ? (
       <div class="empty-box">
         <p class="muted" style="margin: 0;">
-          {gradeInfo.label} kitapları otomatik kuyrukta işleniyor. Çok yakında burada listelenecek.
+          {gradeInfo.label} kitapları yeni <strong>Gemini 3 Flash</strong> kuyruğunda işleniyor. Canlı sırayı{' '}
+          <a href={durumUrl}>İlerleme Durumu</a> sayfasından takip edebilirsin.
         </p>
       </div>
     ) : (
@@ -64,7 +66,7 @@ const books = getBooksByGrade(gradeInfo.slug);
     margin-top: 18px;
     padding: 18px;
     border: 1px dashed var(--border-strong);
-    border-radius: 8px;
+    border-radius: 12px;
     background: var(--bg);
   }
 
@@ -78,18 +80,22 @@ const books = getBooksByGrade(gradeInfo.slug);
     justify-content: space-between;
     align-items: center;
     gap: 14px;
-    padding: 14px 4px;
+    padding: 14px 8px;
     border-bottom: 1px solid var(--border);
     color: var(--text);
-    transition: background 0.12s ease, padding 0.12s ease;
+    border-radius: 10px;
+    transition: background 160ms var(--ease), transform 160ms var(--ease), padding 160ms var(--ease);
   }
 
   .book-row:hover {
-    background: var(--bg);
-    padding-left: 10px;
-    padding-right: 10px;
-    border-radius: 7px;
+    background: var(--surface-subtle);
+    padding-left: 14px;
+    padding-right: 14px;
     text-decoration: none;
+  }
+
+  .book-row:active {
+    transform: scale(0.99);
   }
 
   .book-info {
@@ -114,8 +120,8 @@ const books = getBooksByGrade(gradeInfo.slug);
     font-size: 0.78rem;
     color: var(--text-secondary);
     background: var(--surface-subtle);
-    padding: 3px 8px;
-    border-radius: 5px;
+    padding: 4px 9px;
+    border-radius: 999px;
     border: 1px solid var(--border);
   }
 
