@@ -338,18 +338,25 @@ const statusLabel = {
         return;
       }
 
-      const latest = runs[0];
-      const isRunning = latest.status === 'in_progress' || latest.status === 'queued';
+      const activeRun = runs.find((r) => r.status === 'in_progress');
+      const queuedRun = runs.find((r) => ['queued', 'pending', 'waiting'].includes(r.status));
+      const latest = activeRun || queuedRun || runs[0];
+      const isRunning = Boolean(activeRun);
+      const isQueuedOnly = !isRunning && Boolean(queuedRun);
 
-      if (isRunning) {
-        activeRunStartMs = new Date(latest.run_started_at || latest.created_at).getTime();
+      if (isRunning || isQueuedOnly) {
+        activeRunStartMs = isRunning ? new Date(latest.run_started_at || latest.created_at).getTime() : null;
         dot?.classList.remove('is-idle');
         dot?.classList.add('is-running');
         if (label) {
-          label.textContent =
-            latest.status === 'queued'
-              ? 'KUYRUKTA — İşlem başlamak üzere'
+          label.textContent = isQueuedOnly
+            ? 'SIRADA — İşlem başlamak üzere'
+            : queuedRun
+              ? 'ŞU AN ÇALIŞIYOR (+1 tur daha sırada bekliyor)'
               : 'ŞU AN ÇALIŞIYOR — Kitaplar cevaplanıyor';
+        }
+        if (isQueuedOnly && detail) {
+          detail.textContent = 'Yeni otomatik tur GitHub Actions kuyruğunda sıraya alındı, saniyeler içinde başlayacak.';
         }
         if (linkWrap && linkEl) {
           linkWrap.hidden = false;
@@ -380,19 +387,37 @@ const statusLabel = {
       if (listEl) {
         listEl.innerHTML = runs
           .map((r) => {
-            const running = r.status === 'in_progress' || r.status === 'queued';
+            const running = r.status === 'in_progress';
+            const waiting = ['queued', 'pending', 'waiting'].includes(r.status);
             const ok = r.conclusion === 'success';
+            const cancelled = r.conclusion === 'cancelled';
             const startMs = new Date(r.run_started_at || r.created_at).getTime();
-            const endMs = running ? Date.now() : new Date(r.updated_at).getTime();
-            const dur = formatDurationMs(endMs - startMs);
-            const badgeCls = running ? 'status-in_progress' : ok ? 'status-completed' : 'status-failed';
-            const badgeTxt = running ? 'Çalışıyor' : ok ? 'Başarılı' : 'Hata';
+            const endMs = running || waiting ? Date.now() : new Date(r.updated_at).getTime();
+            const dur = waiting ? 'Sırada bekliyor' : `Süre: ${formatDurationMs(endMs - startMs)}`;
+            const badgeCls = running
+              ? 'status-in_progress'
+              : waiting
+                ? 'status-queued'
+                : ok
+                  ? 'status-completed'
+                  : cancelled
+                    ? 'status-queued'
+                    : 'status-failed';
+            const badgeTxt = running
+              ? 'Çalışıyor'
+              : waiting
+                ? 'Sırada'
+                : ok
+                  ? 'Başarılı'
+                  : cancelled
+                    ? 'İptal'
+                    : 'Hata';
             const trigger = r.event === 'schedule' ? 'Otomatik (6 sa)' : 'Manuel Tetikleme';
 
             return `<a class="run-row" href="${esc(r.html_url)}" target="_blank" rel="noopener noreferrer">
               <div class="run-main">
                 <strong>#${esc(r.run_number)} • ${trigger}</strong>
-                <span class="queue-sub">${formatTrDateTime(r.created_at)} • Süre: ${dur}</span>
+                <span class="queue-sub">${formatTrDateTime(r.created_at)} • ${dur}</span>
               </div>
               <span class="status-pill mono ${badgeCls}">${badgeTxt}</span>
             </a>`;
