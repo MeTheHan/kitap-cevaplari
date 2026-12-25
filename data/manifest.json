@@ -124,6 +124,7 @@
         116,
         117,
         118,
+        119,
         120,
         121,
         122,
@@ -175,6 +176,7 @@
         168,
         169,
         170,
+        171,
         172,
         173,
         174,
@@ -197,8 +199,8 @@
         191,
         192
       ],
-      "completed": false,
-      "updated_at": "2026-12-25T21:28:20.866397+00:00"
+      "completed": true,
+      "updated_at": "2026-12-25T22:54:55.565229+00:00"
     },
     "10-sinif_cografya-meb-72": {
       "filename": "10-sinif_cografya_meb-72.pdf",
@@ -374,9 +376,11 @@
         166,
         167,
         168,
+        169,
         170,
         171,
         172,
+        173,
         174,
         175,
         176,
@@ -445,8 +449,8 @@
         239,
         240
       ],
-      "completed": false,
-      "updated_at": "2026-12-25T21:41:07.662464+00:00"
+      "completed": true,
+      "updated_at": "2026-12-25T22:55:14.902892+00:00"
     },
     "10-sinif_fizik-meb-74": {
       "filename": "10-sinif_fizik_meb-74.pdf",
@@ -1418,6 +1422,27 @@
       ],
       "completed": false,
       "updated_at": "2026-12-25T22:26:37.985687+00:00"
+    },
+    "10-sinif_din-kulturu-ve-ahlak-bilgisi-meb-35": {
+      "filename": "10-sinif_din-kulturu-ve-ahlak-bilgisi_meb-35.pdf",
+      "pdf_hash": "84fe5e0da0f50b09e60c722b53c8071bac6779816504071ab818babc57aee78c",
+      "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/din-kulturu-ve-ahlak-bilgisi-9sinif-ders-kitabi_20261003_185826_706.pdf",
+      "total_pdf_pages": 184,
+      "processed_pdf_pages": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "completed": false,
+      "updated_at": "2026-12-25T22:56:15.168624+00:00"
     }
   }
 }

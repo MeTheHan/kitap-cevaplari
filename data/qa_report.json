@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T22:34:08.451318+00:00",
-  "total_pages": 913,
+  "generated_at": "2026-12-25T22:56:46.686900+00:00",
+  "total_pages": 916,
   "clean_pages": 869,
-  "flagged_pages_count": 44,
+  "flagged_pages_count": 47,
   "qa_verified_pages": 0,
-  "quality_score_pct": 95.2,
+  "quality_score_pct": 94.9,
   "flagged": [
     {
       "book_id": "10-sinif_biyoloji-meb-71",
@@ -14,6 +14,15 @@
       "issues": [
         "[9. Etkinlik - Fermantasyon Deneyi ve Uygulama Basamakları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
         "[9. Etkinlik - Fermantasyon Deneyi ve Uygulama Basamakları] 7 ile 9 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_biyoloji-meb-71",
+      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "77",
+      "pdf_page": 77,
+      "issues": [
+        "[1. Tema Ölçme ve Değerlendirme Soruları] '4.' için kaçamak cevap ('Öğrencinin kendi görüşüne bağlıdır. (Örnek: Güneş panel...')."
       ]
     },
     {
@@ -257,6 +266,21 @@
     {
       "book_id": "10-sinif_kimya-meb-75",
       "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "20",
+      "pdf_page": 20,
+      "issues": [
+        "[Hazır mısınız?] '1. Fiziksel olaylar' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre işaretleyeceği...').",
+        "[Hazır mısınız?] '2. Kimyasal olaylar' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre işaretleyeceği...').",
+        "[Hazır mısınız?] '3. Sembolik gösterim' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre işaretleyeceği...').",
+        "[Hazır mısınız?] '4. Asitler ve bazlar' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre işaretleyeceği...').",
+        "[Hazır mısınız?] '5. Kütlenin korunumu kanunu' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre işaretleyeceği...').",
+        "[Hazır mısınız?] '6. Atom ve molekül' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre işaretleyeceği...').",
+        "[Hazır mısınız?] '7. Gaz hâli' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre işaretleyeceği...')."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
       "page_key": "50",
       "pdf_page": 50,
       "issues": [
@@ -371,6 +395,20 @@
       "pdf_page": 202,
       "issues": [
         "[Etkinlik - Neler Öğrenildi?] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "232",
+      "pdf_page": 232,
+      "issues": [
+        "[Hazır mısınız?] '1. Sürdürülebilirlik' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
+        "[Hazır mısınız?] '2. Su Tasarrufu' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
+        "[Hazır mısınız?] '3. Su Ayak İzi' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
+        "[Hazır mısınız?] '4. Karbon Ayak İzi' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
+        "[Hazır mısınız?] '5. Sera Etkisi' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
+        "[Hazır mısınız?] '6. Asit Yağmuru' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...')."
       ]
     },
     {

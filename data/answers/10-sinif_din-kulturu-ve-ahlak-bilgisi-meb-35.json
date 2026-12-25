@@ -1,0 +1,92 @@
+{
+  "grade": 10,
+  "grade_slug": "10-sinif",
+  "grade_label": "10. Sınıf",
+  "subject_slug": "din-kulturu-ve-ahlak-bilgisi",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "din-kulturu-ve-ahlak-bilgisi-meb-35",
+  "book_id": "10-sinif_din-kulturu-ve-ahlak-bilgisi-meb-35",
+  "title": "Din Kültürü Ve Ahlak Bilgisi 10.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/din-kulturu-ve-ahlak-bilgisi-9sinif-ders-kitabi_20261003_185826_706.pdf",
+  "pdf_hash": "84fe5e0da0f50b09e60c722b53c8071bac6779816504071ab818babc57aee78c",
+  "updated_at": "2026-12-25T22:56:15.168624+00:00",
+  "pages": {
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "Üniteye Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Vahiy yoluyla elde edilen bilgiler: Cennet, cehennem, melek gibi gayb âlemine ait hakikatler ve dinî hükümler. Akıl yoluyla elde edilen bilgiler: Evrendeki düzeni kavrama, ahlaki ve mantıksal çıkarsamalar. Duyular yoluyla elde edilen bilgiler: Fizikî dünyadaki nesnelerin renk, ses, şekil gibi gözlemlenebilir özellikleri.",
+              "alt_answers": [
+                "Bilgi kaynakları üçe ayrılır; vahiy gaybı bildirir, akıl soyut ve mantıksal gerçekleri kavrar, duyular ise fiziksel çevreyi algılar.",
+                "Dinî ve gaybî bilgiler vahiyden, akılla yapılan mantıksal çıkarımlar akıldan, maddî âlemdeki veriler ise salim duyulardan elde edilir."
+              ],
+              "explanation": "İslam düşüncesinde bilginin doğru kaynakları selim akıl, salim duyular ve sadık haber (vahiy) olarak kabul edilir; her kaynağın hitap ettiği alan farklıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İslam'a göre varlık, nesne, olay ve olgularla ilgili bilgileri nasıl elde edebilirim?",
+            "Elde ettiğim bilgilerin kaynağı niçin önemlidir?",
+            "İslam'ın bilgi anlayışı hakkında merak ettiklerim nelerdir?"
+          ],
+          "table_rows": [
+            [
+              "Salim duyular, salim akıl ve sadık haber (vahiy) yollarıyla elde edebilirim.",
+              "Bilginin doğru, güvenilir ve geçerli olmasını sağlayarak yanlış bilgiye ulaşmamızı önler.",
+              "İslam medeniyetinde akıl ve vahyin uyumu nasıl sağlanmıştır? Vahiy olmadan akıl tek başına yeterli midir?"
+            ]
+          ],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "Hz. Muhammed'in (sav) ilme verdiği önemle ilgili araştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed (sav) ilim öğrenmeyi her Müslüman'a farz kılkış, Bedir Savaşı sonrasında esirlerin okuma yazma öğretmesi karşılığında serbest bırakılmasını istemiş ve Mescid-i Nebevi yanında Suffe'yi kurarak eğitimi teşvik etmiştir.",
+              "alt_answers": [
+                "Peygamberimiz ilme büyük değer vermiş, ashabını eğitim ve öğretime yönlendirmiş, Suffe gibi eğitim yuvalarının kurulmasını sağlamıştır.",
+                "Hz. Muhammed ilmi ve alimleri yüceltmiş, okuma yazmaya ve yabancı dil öğrenimine önem verilmesini tavsiye etmiştir."
+              ],
+              "explanation": "Hz. Peygamber'in hayatı boyunca ilmin yayılmasına ve cehaletin giderilmesine öncülük ettiği tarihî ve sünnet kaynaklarıyla sabittir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T22:26:39.444672+00:00",
-  "total_books": 7,
+  "generated_at": "2026-12-25T22:56:27.412447+00:00",
+  "total_books": 8,
   "books": [
     {
       "book_id": "10-sinif_biyoloji-meb-71",
@@ -265,6 +265,25 @@
         225
       ],
       "updated_at": "2026-12-25T21:40:33.561310+00:00"
+    },
+    {
+      "book_id": "10-sinif_din-kulturu-ve-ahlak-bilgisi-meb-35",
+      "grade": 10,
+      "grade_slug": "10-sinif",
+      "grade_label": "10. Sınıf",
+      "subject_slug": "din-kulturu-ve-ahlak-bilgisi",
+      "subject": "Din Kültürü ve Ahlak Bilgisi",
+      "publisher_slug": "meb",
+      "publisher": "MEB Yayınları",
+      "book_slug": "din-kulturu-ve-ahlak-bilgisi-meb-35",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 10.Sınıf Ders Kitabı",
+      "answer_page_count": 3,
+      "pages": [
+        13,
+        14,
+        15
+      ],
+      "updated_at": "2026-12-25T22:56:15.168624+00:00"
     },
     {
       "book_id": "10-sinif_fizik-meb-74",
