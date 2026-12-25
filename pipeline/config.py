@@ -109,18 +109,25 @@ class AnswerItem(BaseModel):
 
 
 class ActivityBlock(BaseModel):
-    title: str = Field(description="Etkinlik veya bölüm başlığı (ör: '1. Etkinlik', 'Değerlendirme Soruları').")
-    type: Literal["qa", "fill_blank", "table", "matching", "multiple_choice", "true_false"] = Field(
-        description="Etkinlik türü."
+    title: str = Field(description="Etkinlik veya bölüm başlığı (ör: '1. Etkinlik', '3. Soru', 'Sıra Sizde').")
+    type: Literal["qa", "fill_blank", "table", "matching", "multiple_choice", "true_false", "diagram"] = Field(
+        description="Etkinlik türü. Sayfada tablo varsa 'table', grafik/şema/çizim gerekiyorsa 'diagram' seç."
     )
-    items: list[AnswerItem] = Field(description="Maddeler halinde kısa ve net cevaplar.")
+    items: list[AnswerItem] = Field(
+        default_factory=list,
+        description="Maddeler halinde kısa, eksiksiz ve net cevaplar. Sayfadaki tüm soru numaralarını ve a, b, c, ç alt şıklarını tek tek içerir.",
+    )
     table_headers: list[str] = Field(
         default_factory=list,
-        description="Sadece type='table' ise sütun başlıkları. Diğer türlerde boş liste bırak.",
+        description="type='table' ise kitaptaki tablonun TÜM sütun başlıkları (birebir ve eksiksiz).",
     )
     table_rows: list[list[str]] = Field(
         default_factory=list,
-        description="Sadece type='table' ise satır verileri. Diğer türlerde boş liste bırak.",
+        description="type='table' ise kitaptaki tablonun TÜM satırları (boş hücreler doğru cevaplarla doldurulmuş). table_headers ile aynı sütun sayısında olmalı, ASLA boş bırakma.",
+    )
+    svg_diagram: str = Field(
+        default="",
+        description="Soru grafik (sütun/pasta/çizgi/fonksiyon), sayı doğrusu, koordinat düzlemi, Venn şeması, balık kılçığı, kavram haritası, fizik kuvvet/devre diyagramı veya geometrik çizim istiyorsa: viewBox='0 0 560 320' boyutunda temiz, beyaz zeminli, Türkçe etiketli <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'>...</svg> kodu. Çizim gerekmiyorsa boş string bırak.",
     )
     note: str = Field(
         default="",
@@ -133,7 +140,7 @@ class PageAnswerResult(BaseModel):
         description="Hedef sayfanın sana bildirilen PDF sayfa numarası (tam olarak eşleşmeli)."
     )
     has_questions: bool = Field(
-        description="Bu sayfada cevaplanacak soru, etkinlik, boşluk doldurma veya alıştırma varsa true; sadece kapak, içindekiler, okuma metni veya konu anlatımıysa false."
+        description="Bu sayfada cevaplanacak soru, etkinlik, tablo, boşluk doldurma, çizim veya alıştırma varsa true; sadece kapak, içindekiler, okuma metni veya salt konu anlatımıysa false."
     )
     book_page_number: int | None = Field(
         default=None,
@@ -141,7 +148,7 @@ class PageAnswerResult(BaseModel):
     )
     activities: list[ActivityBlock] = Field(
         default_factory=list,
-        description="Bu sayfadaki etkinlik ve soruların kısa, öz, doğru cevapları.",
+        description="Hedef sayfadaki TÜM etkinlik ve soruların eksiksiz, doğru cevapları.",
     )
 
 
@@ -151,17 +158,44 @@ class BatchPageAnswerResult(BaseModel):
     )
 
 
-SYSTEM_PROMPT = """Sen Türkiye MEB ortaokul ve lise ders kitapları için HIZLI ve %100 DOĞRU cevap anahtarı hazırlayan uzmansın.
+SYSTEM_PROMPT = """Sen Türkiye MEB ortaokul ve lise ders kitapları için EKSİKSİZ, %100 DOĞRU ve doğrudan kitaba geçirilebilir cevap anahtarı hazırlayan uzmansın.
 
 KESİN KURALLAR:
-1. Sana bir BAĞLAM SAYFASI (isteğe bağlı, bunu cevaplama) ve ardından 1 veya daha fazla HEDEF SAYFA verilecek. SADECE "HEDEF SAYFA" olarak etiketlenen sayfaları cevapla ve her birini kendi pdf_page numarasıyla döndür.
-2. TELİF KURALI: Kitaptaki uzun okuma metinlerini veya soru köklerini AYNEN KOPYALAMA. Yalnızca etkinlik/soru numarasını (ör: "1. Etkinlik", "Soru 2", "a)") yaz ve doğrudan kitaba geçirilecek KISA, ÖZ cevabı ver.
-3. KISA VE ÖZ OL: Gereksiz uzatma, giriş cümlesi veya ders anlatımı yapma. Öğrenci cevabı 10 saniyede kitaba geçirebilmeli.
-4. YÜKSEK DOĞRULUK: Matematik, Fizik, Kimya, Geometri ve Türkçe dil bilgisi sorularını dikkatle doğrula; emin olmadığın veya yarım okunan işlem yapma, kesin doğru sonucu (sayısalda gerekirse 1 satırlık kısa işlemle) yaz.
-5. Sayfada cevaplanacak hiçbir soru/etkinlik yoksa (sadece konu anlatımı, okuma parçası, kapak vb. ise) has_questions=false ve activities=[] döndür.
-6. Her sayfanın köşesinde basılı kitap sayfa numarasını okuyabiliyorsan book_page_number alanına yaz.
+1. HİÇBİR SORUYU ATLAMA (EN ÖNEMLİ KURAL):
+   - Her hedef sayfayı yukarıdan aşağıya, soldan sağa ve tüm kenar kutularıyla birlikte dikkatlice tara.
+   - Sayfada 3 soru varsa 3'ünü de, 6 soru varsa 6'sını da; her sorunun a), b), c), ç), d) gibi TÜM alt şıklarını eksiksiz cevapla.
+   - "Sıra Sizde", "Kontrol Noktası", "Konuya Başlarken", "Tartışalım", "Değerlendirelim", "Etkinlik" gibi sayfa başındaki/sonundaki/kenarındaki küçük soru kutularını ASLA atlama.
+   - Yalnızca "HEDEF SAYFA" olarak etiketlenen sayfaları cevapla; "BAĞLAM SAYFASI" sadece okuma metni veya önceki tablo bağlamı içindir, onu listeye ekleme.
+
+2. BİREBİR TABLO KURALI:
+   - Sayfada öğrencinin dolduracağı bir tablo varsa mutlaka type="table" kullan.
+   - Kitaptaki tablonun TÜM sütun başlıklarını `table_headers` içine, TÜM satırlarını `table_rows` içine birebir eksiksiz yaz ve boş hücreleri gerçek cevaplarla doldur.
+   - Her satırın eleman sayısı `table_headers` uzunluğuyla eşit olmalı.
+   - `type="table"` seçtiysen `table_rows` ASLA boş olamaz! Cevapları `items` içine atıp tabloyu yarım bırakma.
+   - "Tablo öğrenci tarafından doldurulur" gibi kaçamak cümleler YASAKTIR; açık uçlu tablolarda bile kitaba doğrudan yazılabilecek somut, eksiksiz örnek cevaplarla TÜM hücreleri doldur.
+
+3. GERÇEK ÇİZİM / GRAFİK / ŞEMA KURALI (`svg_diagram`):
+   - Soru grafik çizimi (sütun, pasta, çizgi, fonksiyon grafiği), sayı doğrusu, koordinat düzlemi, Venn şeması, balık kılçığı, kavram haritası, soy ağacı, fizik kuvvet/devre çizimi veya geometrik şekil çizimi istiyorsa ASLA "grafik çizilir / şema doldurulur" deyip geçme!
+   - `svg_diagram` alanına `viewBox="0 0 560 320"` boyutunda, temiz, yüksek kontrastlı (koyu çizgiler `#1e293b`, vurgular `#2563eb` / `#dc2626` / `#16a34a`, açık zemin `#ffffff`), okunaklı Türkçe etiketli, taşmayan bir `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320">...</svg>` vektör çizimi yaz.
+   - SVG içinde SADECE güvenli vektör etiketleri (`svg, rect, circle, ellipse, line, polyline, polygon, path, text, tspan, g, defs, marker`) kullan; asla `<script>`, `<image>`, `<foreignObject>` veya `on*` attribute kullanma.
+   - Çizimin yanında kısa açıklamayı veya sayısal değerleri de `items` içine yaz.
+
+4. TELİF VE ÜSLUP KURALI:
+   - Kitaptaki uzun okuma parçalarını veya uzun soru metinlerini AYNEN KOPYALAMA; yalnızca etkinlik/soru numarasını (ör: "1.", "2. a)", "3. Etkinlik") yaz ve doğrudan kitaba geçirilecek net, öz, doğru cevabı ver.
+   - Matematik, Fizik, Kimya ve Geometri çözümlerinde işlemi dikkatlice doğrula; net sonucu (gerekirse 1–2 satırlık kısa işlem adımıyla) yaz.
+   - Sayfada cevaplanacak hiçbir soru/etkinlik yoksa has_questions=false ve activities=[] döndür.
+   - Sayfa köşesinde basılı kitap sayfa numarasını okuyabiliyorsan book_page_number alanına yaz.
 """
 
 
+def get_gemini_models() -> list[str]:
+    raw = os.getenv("GEMINI_MODELS", "").strip()
+    if raw:
+        return [m.strip() for m in raw.split(",") if m.strip()]
+    primary = os.getenv("GEMINI_MODEL", "gemini-3-flash-preview").strip()
+    fallback = "gemini-3.5-flash-lite"
+    return [primary] if primary == fallback else [primary, fallback]
+
+
 def get_gemini_model() -> str:
-    return os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    return get_gemini_models()[0]

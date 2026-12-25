@@ -8,10 +8,11 @@ export interface AnswerItem {
 
 export interface ActivityBlock {
   title: string;
-  type: 'qa' | 'fill_blank' | 'table' | 'matching' | 'multiple_choice' | 'true_false';
+  type: 'qa' | 'fill_blank' | 'table' | 'matching' | 'multiple_choice' | 'true_false' | 'diagram';
   items: AnswerItem[];
   table_headers?: string[];
   table_rows?: string[][];
+  svg_diagram?: string;
   note?: string;
 }
 

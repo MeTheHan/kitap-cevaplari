@@ -6,8 +6,25 @@ interface Props {
 }
 
 const { activity } = Astro.props;
+
+function sanitizeSvg(raw?: string): string {
+  if (!raw) return '';
+  let s = raw.trim();
+  const match = s.match(/<svg\b[\s\S]*?<\/svg>/i);
+  if (!match) return '';
+  s = match[0];
+  s = s.replace(/<\s*(script|foreignObject|iframe|object|embed|style|link)[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, '');
+  s = s.replace(/<\s*(script|foreignObject|iframe|object|embed|link)[^>]*\/?\s*>/gi, '');
+  s = s.replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '');
+  s = s.replace(/javascript\s*:/gi, '');
+  return s.trim();
+}
+
+const safeSvg = sanitizeSvg(activity.svg_diagram);
+const hasValidTable =
+  (activity.table_headers?.length || 0) > 0 && (activity.table_rows?.length || 0) > 0;
+const hasItems = (activity.items?.length || 0) > 0;
 const isCompactGrid = activity.type === 'multiple_choice' || activity.type === 'true_false';
-const isTable = activity.type === 'table' && (activity.table_headers?.length || 0) > 0;
 
 const typeLabels: Record<ActivityBlock['type'], string> = {
   qa: 'Soru-Cevap',
@@ -16,15 +33,18 @@ const typeLabels: Record<ActivityBlock['type'], string> = {
   matching: 'Eşleştirme',
   multiple_choice: 'Test',
   true_false: 'Doğru / Yanlış',
+  diagram: 'Çizim / Şema',
 };
 
-let plainText = `${activity.title}\n`;
-if (isTable && activity.table_headers && activity.table_rows) {
-  plainText += activity.table_headers.join(' | ') + '\n';
-  plainText += activity.table_rows.map((r) => r.join(' | ')).join('\n');
-} else {
-  plainText += (activity.items || []).map((i) => `${i.label} ${i.answer}`).join('\n');
+const copyParts: string[] = [activity.title];
+if (hasValidTable && activity.table_headers && activity.table_rows) {
+  copyParts.push(activity.table_headers.join(' | '));
+  copyParts.push(...activity.table_rows.map((r) => r.join(' | ')));
 }
+if (hasItems) {
+  copyParts.push(...activity.items.map((i) => `${i.label} ${i.answer}`));
+}
+const plainText = copyParts.join('\n');
 ---
 
 <section class="panel activity-panel">
@@ -44,7 +64,13 @@ if (isTable && activity.table_headers && activity.table_rows) {
 
   {activity.note && <p class="activity-note">{activity.note}</p>}
 
-  {isTable ? (
+  {safeSvg && (
+    <div class="diagram-wrap">
+      <div class="diagram-canvas" set:html={safeSvg} />
+    </div>
+  )}
+
+  {hasValidTable && (
     <div class="table-wrap">
       <table>
         <thead>
@@ -61,24 +87,28 @@ if (isTable && activity.table_headers && activity.table_rows) {
         </tbody>
       </table>
     </div>
-  ) : isCompactGrid ? (
-    <div class="compact-grid">
-      {activity.items.map((item) => (
-        <div class="compact-cell">
-          <span class="cell-label mono">{item.label}</span>
-          <strong class="cell-val mono">{item.answer}</strong>
-        </div>
-      ))}
-    </div>
-  ) : (
-    <ol class="answer-rows">
-      {activity.items.map((item) => (
-        <li class="answer-row">
-          <span class="row-label mono">{item.label}</span>
-          <span class="row-text">{item.answer}</span>
-        </li>
-      ))}
-    </ol>
+  )}
+
+  {hasItems && (
+    isCompactGrid ? (
+      <div class={`compact-grid ${hasValidTable || safeSvg ? 'has-top-border' : ''}`}>
+        {activity.items.map((item) => (
+          <div class="compact-cell">
+            <span class="cell-label mono">{item.label}</span>
+            <strong class="cell-val mono">{item.answer}</strong>
+          </div>
+        ))}
+      </div>
+    ) : (
+      <ol class={`answer-rows ${hasValidTable || safeSvg ? 'has-top-border' : ''}`}>
+        {activity.items.map((item) => (
+          <li class="answer-row">
+            <span class="row-label mono">{item.label}</span>
+            <span class="row-text">{item.answer}</span>
+          </li>
+        ))}
+      </ol>
+    )
   )}
 </section>
 
@@ -166,6 +196,31 @@ if (isTable && activity.table_headers && activity.table_rows) {
     margin: 0;
   }
 
+  .diagram-wrap {
+    padding: 16px 18px;
+    background: var(--bg);
+  }
+
+  .diagram-canvas {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    overflow-x: auto;
+  }
+
+  .diagram-canvas :global(svg) {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .has-top-border {
+    border-top: 1px solid var(--border);
+  }
+
   .answer-rows {
     list-style: none;
     padding: 0;
@@ -242,6 +297,7 @@ if (isTable && activity.table_headers && activity.table_rows) {
     border-right: 1px solid var(--border);
     padding: 10px 14px;
     text-align: left;
+    vertical-align: top;
   }
 
   th:last-child,
@@ -251,6 +307,10 @@ if (isTable && activity.table_headers && activity.table_rows) {
 
   tr:last-child td {
     border-bottom: none;
+  }
+
+  tbody tr:nth-child(even) td {
+    background: var(--bg);
   }
 
   th {
@@ -269,7 +329,8 @@ if (isTable && activity.table_headers && activity.table_rows) {
       grid-template-columns: 1fr;
       gap: 4px;
     }
-    .compact-grid {
+    .compact-grid,
+    .diagram-wrap {
       padding: 14px;
     }
   }

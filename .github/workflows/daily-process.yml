@@ -2,22 +2,26 @@ name: Daily Free PDF Answer Queue
 
 on:
   schedule:
-    # Her 6 saatte bir otomatik çalışır (günde 4 kez) — tamamlanmamış kitapları hızla bitirir
+    # Her 6 saatte bir otomatik çalışır (günde 4 kez)
     - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       max_requests:
-        description: "Bu çalıştırmada yapılacak maksimum API isteği (batch=5 ile 180 istek = ~900 sayfa)"
+        description: "Maksimum API isteği (batch=2 ile 180 istek = ~360 sayfa)"
         required: false
         default: "180"
       batch_size:
-        description: "Tek istekte işlenecek sayfa sayısı (önerilen: 5)"
+        description: "Tek istekte işlenecek sayfa sayısı (soru atlamamak için önerilen: 2)"
         required: false
-        default: "5"
+        default: "2"
       max_download:
         description: "İndirilecek maksimum tamamlanmamış kitap sayısı"
         required: false
-        default: "4"
+        default: "3"
+      reprocess_book_id:
+        description: "Baştan yenilenmesini istediğiniz kitap ID'si (opsiyonel, ör: 10-sinif_cografya-meb-72)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -41,6 +45,10 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r pipeline/requirements.txt
 
+      - name: Reset book if reprocess requested
+        if: ${{ github.event.inputs.reprocess_book_id != '' }}
+        run: python pipeline/process_pdfs.py --reprocess "${{ github.event.inputs.reprocess_book_id }}" --rebuild-index
+
       - name: Cache downloaded MEB PDFs
         uses: actions/cache@v4
         with:
@@ -51,14 +59,14 @@ jobs:
             meb-pdfs-
 
       - name: Sync TYMM MEB PDFs (next unfinished books)
-        run: python pipeline/meb_sync.py --skip-discover --max-download ${{ github.event.inputs.max_download || '4' }}
+        run: python pipeline/meb_sync.py --skip-discover --max-download ${{ github.event.inputs.max_download || '3' }}
 
-      - name: Process pages in 5-page Gemini batches
+      - name: Process pages with Gemini 3 Flash + Fallback (exact tables & SVG diagrams)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_MODELS: gemini-3-flash-preview,gemini-3.5-flash-lite
           MAX_REQUESTS_PER_RUN: ${{ github.event.inputs.max_requests || '180' }}
-          BATCH_SIZE: ${{ github.event.inputs.batch_size || '5' }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '2' }}
           REQUEST_DELAY_SECONDS: "4.2"
         run: python pipeline/process_pdfs.py
 
@@ -70,7 +78,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "Yeni değişiklik yok."
           else
-            git commit -m "chore: yeni kitap cevapları güncellendi (turbo batch)"
+            git commit -m "chore: yeni kitap cevapları güncellendi (Flash + tablo/SVG)"
             git pull --rebase origin main
             git push
           fi
