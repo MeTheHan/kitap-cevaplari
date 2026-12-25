@@ -34,8 +34,10 @@ jobs:
   process-books:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout latest main
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -96,7 +98,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "Yeni değişiklik yok."
           else
-            git commit -m "chore: yeni kitap cevapları güncellendi (Flash + tablo/SVG)"
-            git pull --rebase origin main
+            git commit -m "chore: yeni kitap cevapları güncellendi (4-kanal Flash + QA)"
+            git pull --rebase -X theirs origin main
             git push
           fi
