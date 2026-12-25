@@ -1,4 +1,5 @@
 ---
+import 'katex/dist/katex.min.css';
 import { ALL_GRADES, withBase } from '../lib/data';
 
 interface Props {
@@ -43,6 +44,8 @@ const swUrl = withBase('/sw.js');
           var saved = localStorage.getItem('hc_theme');
           var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
           document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+          var scale = localStorage.getItem('hc_font_scale');
+          if (scale) document.documentElement.style.setProperty('--answer-scale', scale);
         } catch (e) {}
       })();
     </script>
@@ -392,6 +395,16 @@ const swUrl = withBase('/sw.js');
         flex-wrap: wrap;
       }
 
+      .katex {
+        font-size: 1.04em;
+      }
+
+      .katex-display {
+        margin: 0.6em 0;
+        overflow-x: auto;
+        overflow-y: hidden;
+      }
+
       @media (max-width: 600px) {
         .panel {
           padding: 16px;
@@ -399,7 +412,8 @@ const swUrl = withBase('/sw.js');
         h1 {
           font-size: 1.32rem;
         }
-        .install-label {
+        .install-label,
+        .nav-label {
           display: none;
         }
       }
@@ -414,6 +428,15 @@ const swUrl = withBase('/sw.js');
         </a>
 
         <div class="header-actions">
+          <a href={withBase('/durum/')} class="icon-btn" title="Kitapların işlenme durumu ve kalite skoru">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="20" x2="18" y2="10" />
+              <line x1="12" y1="20" x2="12" y2="4" />
+              <line x1="6" y1="20" x2="6" y2="14" />
+            </svg>
+            <span class="nav-label">Durum</span>
+          </a>
+
           <button type="button" id="pwa-install-btn" class="icon-btn" hidden title="Telefonuna veya bilgisayarına uygulama olarak kur">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />

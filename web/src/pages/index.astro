@@ -1,14 +1,19 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { ALL_GRADES, getAllBooks, withBase } from '../lib/data';
+import { ALL_GRADES, getAllBooks, getPipelineStatus, withBase } from '../lib/data';
 
 const books = getAllBooks();
+const status = getPipelineStatus();
 const highGrades = ALL_GRADES.filter((g) => g.level === 'Lise');
 const middleGrades = ALL_GRADES.filter((g) => g.level === 'Ortaokul');
 const totalPages = books.reduce((sum, b) => sum + b.answer_page_count, 0);
+const pagefindUrl = withBase('/pagefind/pagefind.js');
+const durumUrl = withBase('/durum/');
 
 const searchableBooks = books.map((b) => ({
   grade: b.grade,
+  gradeSlug: b.grade_slug,
+  gradeLabel: b.grade_label,
   title: b.title,
   subject: b.subject,
   publisher: b.publisher,
@@ -28,14 +33,14 @@ const searchableBooks = books.map((b) => ({
       <div>
         <h1>Ders Kitabı Cevap Anahtarı</h1>
         <p class="muted" style="margin: 0;">
-          Sınıf, ders ve sayfa numarasını tek satırda yaz — doğrudan cevaba git.
+          Sayfa numarası (<code>10 fizik 45</code>) veya sorudan kelime (<code>serbest düşme</code>) yaz — doğrudan cevaba git.
         </p>
       </div>
-      <div class="stats-pill mono">
-        <span>{books.length} kitap</span>
+      <a href={durumUrl} class="stats-pill mono" title="Kitap ilerleme durumunu gör">
+        <span>{books.length}/{status.total_books} kitap</span>
         <span class="dot">·</span>
         <span>{totalPages} sayfa</span>
-      </div>
+      </a>
     </div>
 
     <div class="command-wrap">
@@ -46,13 +51,32 @@ const searchableBooks = books.map((b) => ({
       <input
         id="book-search"
         type="search"
-        placeholder='Örn: "9 matematik 45", "5 türkçe 14" veya ders adı...'
+        placeholder='Örn: "10 matematik 45", "glikoliz", "divan edebiyatı"...'
         autocomplete="off"
       />
       <kbd class="kbd-hint mono" aria-hidden="true">/</kbd>
     </div>
 
     <div id="search-results" class="search-results" hidden></div>
+
+    <!-- Sınıfımı Sabitle seçici -->
+    <div class="pin-bar">
+      <span class="pin-label">Sınıfımı sabitle:</span>
+      <div class="pin-pills" id="pin-pills">
+        {[9, 10, 11, 12, 5, 6, 7, 8].map((g) => (
+          <button type="button" class="pin-pill mono" data-pin-grade={g}>{g}.S</button>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Sabitlenen Sınıfın Kitapları (LocalStorage) -->
+  <section id="pinned-panel" class="panel" hidden>
+    <div class="section-kicker">
+      <span id="pinned-heading">Sınıfının Kitapları</span>
+      <button type="button" id="unpin-btn" class="clear-btn">Sabitlemeyi Kaldır</button>
+    </div>
+    <div id="pinned-list"></div>
   </section>
 
   <!-- Kaldığın Yerden Devam Et (LocalStorage) -->
@@ -112,10 +136,13 @@ const searchableBooks = books.map((b) => ({
   <section class="panel">
     <div class="section-kicker">
       <span>Yayındaki Kitaplar</span>
-      <span>{books.length} aktif kitap</span>
+      <a href={durumUrl} class="kicker-link">Tüm kuyruk ({status.total_books} kitap) →</a>
     </div>
     {books.length === 0 ? (
-      <p class="muted" style="margin: 0;">Kitaplar otomatik kuyrukta işleniyor...</p>
+      <p class="muted" style="margin: 0;">
+        Yeni Gemini 3 Flash motoru şu an lise kitaplarını hazırlıyor — canlı ilerlemeyi{' '}
+        <a href={durumUrl}>Durum sayfasından</a> takip edebilirsin.
+      </p>
     ) : (
       <div class="book-list">
         {books.map((book) => (
@@ -138,8 +165,7 @@ const searchableBooks = books.map((b) => ({
   </section>
 </BaseLayout>
 
-<script define:vars={{ searchableBooks }}>
-  // Türkçe aksan/harf normalize ("türkçe" == "turkce", "coğrafya" == "cografya")
+<script define:vars={{ searchableBooks, pagefindUrl, durumUrl }}>
   function norm(str) {
     return String(str || '')
       .toLocaleLowerCase('tr')
@@ -162,14 +188,90 @@ const searchableBooks = books.map((b) => ({
       .replace(/"/g, '&quot;');
   }
 
-  // 1) Akıllı Arama ("9 matematik 45", "5 turkce 14", "edebiyat", vb.)
+  // 1) Sınıfımı Sabitle (LocalStorage)
+  const pinKey = 'hc_pinned_grade';
+  const pinnedPanel = document.getElementById('pinned-panel');
+  const pinnedHeading = document.getElementById('pinned-heading');
+  const pinnedList = document.getElementById('pinned-list');
+  const pinButtons = document.querySelectorAll('.pin-pill[data-pin-grade]');
+
+  function renderPinned() {
+    let g = null;
+    try {
+      const saved = localStorage.getItem(pinKey);
+      if (saved) g = Number(saved);
+    } catch (e) {}
+
+    pinButtons.forEach((btn) => {
+      btn.classList.toggle('is-active', Number(btn.getAttribute('data-pin-grade')) === g);
+    });
+
+    if (!g) {
+      pinnedPanel.hidden = true;
+      return;
+    }
+
+    pinnedPanel.hidden = false;
+    pinnedHeading.textContent = `Sabitlenen Sınıfın — ${g}. Sınıf`;
+    const gradeBooks = searchableBooks.filter((b) => b.grade === g);
+    if (gradeBooks.length === 0) {
+      pinnedList.innerHTML = `<p class="muted" style="margin:0;">${g}. Sınıf kitapları kuyrukta işleniyor. <a href="${durumUrl}">Canlı ilerlemeyi gör →</a></p>`;
+      return;
+    }
+
+    pinnedList.innerHTML = `<div class="book-list">${gradeBooks
+      .map(
+        (b) => `<a href="${escHtml(b.bookUrl)}" class="book-row">
+          <div class="book-main">
+            <span class="grade-tag mono">${b.grade}.S</span>
+            <div>
+              <strong>${escHtml(b.title)}</strong>
+              <div class="book-sub">${escHtml(b.publisher)}</div>
+            </div>
+          </div>
+          <div class="book-right">
+            <span class="page-count mono">${b.pagesCount} sayfa</span>
+            <span class="row-arrow">→</span>
+          </div>
+        </a>`
+      )
+      .join('')}</div>`;
+  }
+
+  pinButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const g = Number(btn.getAttribute('data-pin-grade'));
+      try {
+        const cur = Number(localStorage.getItem(pinKey) || '0');
+        if (cur === g) localStorage.removeItem(pinKey);
+        else localStorage.setItem(pinKey, String(g));
+      } catch (e) {}
+      renderPinned();
+    });
+  });
+
+  document.getElementById('unpin-btn')?.addEventListener('click', () => {
+    try {
+      localStorage.removeItem(pinKey);
+    } catch (e) {}
+    renderPinned();
+  });
+
+  renderPinned();
+
+  // 2) Hibrit Arama: Anlık Kitap/Sayfa + Pagefind Tam Metin Cevap İçi Arama
   const input = document.getElementById('book-search');
   const resultsEl = document.getElementById('search-results');
   let topResultUrl = null;
+  let pfModule = null;
+  let searchSeq = 0;
 
-  // '/' kısayolu ile arama kutusuna odaklan
   window.addEventListener('keydown', (e) => {
-    if (e.key === '/' && document.activeElement !== input && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName || '')) {
+    if (
+      e.key === '/' &&
+      document.activeElement !== input &&
+      !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName || '')
+    ) {
       e.preventDefault();
       input?.focus();
     }
@@ -192,21 +294,30 @@ const searchableBooks = books.map((b) => ({
         pageFilter = nums[nums.length - 1];
       }
     } else if (nums.length === 1) {
-      // Tek sayı varsa: 5-12 arasıysa ve metnin başındaysa sınıf olabilir, yoksa sayfa olabilir
       const n = nums[0];
       const startsWithNum = /^\d+/.test(cleaned);
-      if (startsWithNum && n >= 5 && n <= 12) {
-        gradeFilter = n;
-      } else {
-        pageFilter = n;
-      }
+      if (startsWithNum && n >= 5 && n <= 12) gradeFilter = n;
+      else pageFilter = n;
     }
 
     return { gradeFilter, pageFilter, words };
   }
 
-  function renderSearch() {
+  async function loadPagefind() {
+    if (pfModule) return pfModule;
+    try {
+      const mod = await import(/* @vite-ignore */ pagefindUrl);
+      await mod.init();
+      pfModule = mod;
+      return pfModule;
+    } catch {
+      return null;
+    }
+  }
+
+  async function renderSearch() {
     const raw = input?.value.trim() || '';
+    const mySeq = ++searchSeq;
     if (!raw) {
       resultsEl.hidden = true;
       resultsEl.innerHTML = '';
@@ -215,25 +326,15 @@ const searchableBooks = books.map((b) => ({
     }
 
     const { gradeFilter, pageFilter, words } = parseQuery(raw);
-
-    const matched = searchableBooks.filter((b) => {
+    const matchedBooks = searchableBooks.filter((b) => {
       if (gradeFilter !== null && b.grade !== gradeFilter) return false;
       const hay = norm(`${b.grade} ${b.title} ${b.subject} ${b.publisher}`);
       return words.every((w) => hay.includes(w));
     });
 
-    resultsEl.hidden = false;
-
-    if (matched.length === 0) {
-      topResultUrl = null;
-      resultsEl.innerHTML = '<div class="search-empty">Eşleşen kitap bulunamadı. Farklı bir ders veya sınıf deneyin.</div>';
-      return;
-    }
-
-    const rows = matched.slice(0, 8).map((b) => {
+    const bookRows = matchedBooks.slice(0, 6).map((b) => {
       if (pageFilter !== null) {
-        const hasExact = b.pages.includes(pageFilter);
-        if (hasExact) {
+        if (b.pages.includes(pageFilter)) {
           const url = `${b.baseUrl}/sayfa-${pageFilter}/`;
           return {
             url,
@@ -246,7 +347,6 @@ const searchableBooks = books.map((b) => ({
             </a>`,
           };
         }
-        // En yakın cevaplı sayfayı bul
         const nearest = b.pages.reduce(
           (best, cur) => (Math.abs(cur - pageFilter) < Math.abs(best - pageFilter) ? cur : best),
           b.pages[0]
@@ -262,7 +362,6 @@ const searchableBooks = books.map((b) => ({
           </a>`,
         };
       }
-
       return {
         url: b.bookUrl,
         html: `<a class="search-item" href="${b.bookUrl}">
@@ -275,11 +374,59 @@ const searchableBooks = books.map((b) => ({
       };
     });
 
-    topResultUrl = rows[0]?.url || null;
-    resultsEl.innerHTML = rows.map((r) => r.html).join('');
+    resultsEl.hidden = false;
+    topResultUrl = bookRows[0]?.url || null;
+
+    let html = bookRows.map((r) => r.html).join('');
+    if (!html && raw.length < 3) {
+      resultsEl.innerHTML = '<div class="search-empty">Eşleşen kitap bulunamadı.</div>';
+      return;
+    }
+
+    if (html) {
+      resultsEl.innerHTML = html;
+    }
+
+    // Tam metin arama (en az 3 harf ve doğrudan sayfa numarası değilse)
+    if (raw.length >= 3 && pageFilter === null) {
+      const pf = await loadPagefind();
+      if (!pf || mySeq !== searchSeq) return;
+      const pfRes = await pf.search(raw);
+      if (mySeq !== searchSeq) return;
+
+      const topHits = await Promise.all((pfRes.results || []).slice(0, 5).map((r) => r.data()));
+      if (mySeq !== searchSeq) return;
+
+      if (topHits.length > 0) {
+        if (!topResultUrl) topResultUrl = topHits[0].url;
+        const hitHtml =
+          `<div class="search-divider mono">Cevapların İçinde Eşleşenler</div>` +
+          topHits
+            .map(
+              (h) => `<a class="search-item" href="${escHtml(h.url)}">
+                <div>
+                  <strong>${escHtml(h.meta?.title || h.url)}</strong>
+                  <span class="search-excerpt">${h.excerpt || ''}</span>
+                </div>
+                <span class="search-count mono">Aç →</span>
+              </a>`
+            )
+            .join('');
+        resultsEl.innerHTML = html + hitHtml;
+      } else if (!html) {
+        resultsEl.innerHTML = '<div class="search-empty">Eşleşen kitap veya cevap bulunamadı.</div>';
+      }
+    } else if (!html) {
+      resultsEl.innerHTML = '<div class="search-empty">Eşleşen kitap bulunamadı.</div>';
+    }
   }
 
-  input?.addEventListener('input', renderSearch);
+  let debounceTimer = null;
+  input?.addEventListener('input', () => {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(renderSearch, 90);
+  });
+
   input?.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && topResultUrl) {
       e.preventDefault();
@@ -287,7 +434,7 @@ const searchableBooks = books.map((b) => ({
     }
   });
 
-  // 2) Kaldığın Yerden Devam Et (LocalStorage)
+  // 3) Kaldığın Yerden Devam Et (LocalStorage)
   const recentPanel = document.getElementById('recent-panel');
   const recentList = document.getElementById('recent-list');
   const clearBtn = document.getElementById('clear-recent');
@@ -337,6 +484,15 @@ const searchableBooks = books.map((b) => ({
     margin-bottom: 16px;
   }
 
+  .search-head code {
+    font-family: var(--font-mono);
+    font-size: 0.82em;
+    background: var(--surface-subtle);
+    padding: 1px 5px;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+  }
+
   .stats-pill {
     display: inline-flex;
     align-items: center;
@@ -348,6 +504,12 @@ const searchableBooks = books.map((b) => ({
     padding: 5px 10px;
     border-radius: 6px;
     white-space: nowrap;
+  }
+
+  .stats-pill:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+    text-decoration: none;
   }
 
   .dot {
@@ -399,12 +561,65 @@ const searchableBooks = books.map((b) => ({
     pointer-events: none;
   }
 
+  .pin-bar {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .pin-label {
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .pin-pills {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+
+  .pin-pill {
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text-secondary);
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+
+  .pin-pill:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .pin-pill.is-active {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+  }
+
   .search-results {
     margin-top: 10px;
     border: 1px solid var(--border);
     border-radius: 9px;
     overflow: hidden;
     background: var(--surface);
+  }
+
+  :global(.search-divider) {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    background: var(--surface-subtle);
+    padding: 6px 14px;
+    border-bottom: 1px solid var(--border);
   }
 
   :global(.search-item) {
@@ -430,11 +645,19 @@ const searchableBooks = books.map((b) => ({
     background: var(--accent-soft);
   }
 
-  :global(.search-sub) {
+  :global(.search-sub),
+  :global(.search-excerpt) {
     display: block;
     font-size: 0.8rem;
     color: var(--muted);
     margin-top: 2px;
+  }
+
+  :global(.search-excerpt mark) {
+    background: var(--accent-soft);
+    color: var(--text);
+    padding: 0 2px;
+    border-radius: 3px;
   }
 
   :global(.direct-badge) {
@@ -473,6 +696,14 @@ const searchableBooks = books.map((b) => ({
   .clear-btn:hover {
     color: var(--text);
     text-decoration: underline;
+  }
+
+  .kicker-link {
+    font-family: var(--font-sans);
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.8rem;
+    font-weight: 600;
   }
 
   .recent-grid {
@@ -579,11 +810,11 @@ const searchableBooks = books.map((b) => ({
     color: var(--muted);
   }
 
-  .book-list {
+  :global(.book-list) {
     border-top: 1px solid var(--border);
   }
 
-  .book-row {
+  :global(.book-row) {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -594,7 +825,7 @@ const searchableBooks = books.map((b) => ({
     transition: background 0.12s ease, padding 0.12s ease;
   }
 
-  .book-row:hover {
+  :global(.book-row:hover) {
     background: var(--bg);
     padding-left: 10px;
     padding-right: 10px;
@@ -602,13 +833,13 @@ const searchableBooks = books.map((b) => ({
     text-decoration: none;
   }
 
-  .book-main {
+  :global(.book-main) {
     display: flex;
     align-items: center;
     gap: 12px;
   }
 
-  .grade-tag {
+  :global(.grade-tag) {
     font-size: 0.74rem;
     font-weight: 600;
     color: var(--text-secondary);
@@ -619,19 +850,19 @@ const searchableBooks = books.map((b) => ({
     flex-shrink: 0;
   }
 
-  .book-sub {
+  :global(.book-sub) {
     font-size: 0.8rem;
     color: var(--muted);
   }
 
-  .book-right {
+  :global(.book-right) {
     display: flex;
     align-items: center;
     gap: 10px;
     flex-shrink: 0;
   }
 
-  .page-count {
+  :global(.page-count) {
     font-size: 0.78rem;
     color: var(--text-secondary);
     background: var(--surface-subtle);
@@ -640,7 +871,7 @@ const searchableBooks = books.map((b) => ({
     border: 1px solid var(--border);
   }
 
-  .row-arrow {
+  :global(.row-arrow) {
     color: var(--muted);
   }
 

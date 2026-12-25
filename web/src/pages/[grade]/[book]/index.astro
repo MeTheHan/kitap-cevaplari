@@ -34,7 +34,7 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
   <section class="panel">
     <div class="section-kicker">
       <span>{book.grade_label} • {book.publisher}</span>
-      <span>{book.answer_page_count} cevaplı sayfa</span>
+      <span id="done-counter">{book.answer_page_count} cevaplı sayfa</span>
     </div>
     <h1>{book.title}</h1>
     <p class="muted" style="margin: 0 0 16px;">
@@ -62,15 +62,19 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
     </div>
     <div class="page-grid">
       {book.pages.map((p) => (
-        <a href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${p}/`)} class="page-tile mono">
-          {p}
+        <a
+          href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${p}/`)}
+          class="page-tile mono"
+          data-page={p}
+        >
+          <span>{p}</span>
         </a>
       ))}
     </div>
   </section>
 </BaseLayout>
 
-<script define:vars={{ validPages: book.pages, baseBookUrl }}>
+<script define:vars={{ validPages: book.pages, baseBookUrl, bookId: book.book_id }}>
   const form = document.getElementById('jump-form');
   const input = document.getElementById('page-input');
   const errEl = document.getElementById('jump-error');
@@ -85,6 +89,22 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
       errEl.textContent = `Sayfa ${num} için etkinlik/soru cevabı bulunamadı (yalnızca konu anlatımı olabilir).`;
     }
   });
+
+  // "Kitaba Geçirdim" işaretli sayfaları dizinde göster
+  try {
+    const doneMap = JSON.parse(localStorage.getItem('hc_done_pages') || '{}');
+    const doneSet = new Set(doneMap[bookId] || []);
+    if (doneSet.size > 0) {
+      document.querySelectorAll('.page-tile[data-page]').forEach((el) => {
+        const p = Number(el.getAttribute('data-page'));
+        if (doneSet.has(p)) el.classList.add('is-done');
+      });
+      const counter = document.getElementById('done-counter');
+      if (counter) {
+        counter.textContent = `${doneSet.size} / ${validPages.length} sayfa geçirildi`;
+      }
+    }
+  } catch (e) {}
 </script>
 
 <style>
@@ -124,6 +144,7 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
   }
 
   .page-tile {
+    position: relative;
     text-align: center;
     padding: 10px 6px;
     border: 1px solid var(--border);
@@ -133,6 +154,20 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
     background: var(--bg);
     color: var(--text);
     transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  }
+
+  .page-tile.is-done {
+    border-color: var(--wa-border);
+    background: var(--wa-soft);
+    color: var(--wa);
+  }
+
+  .page-tile.is-done::after {
+    content: '✓';
+    position: absolute;
+    top: 2px;
+    right: 4px;
+    font-size: 0.62rem;
   }
 
   .page-tile:hover {

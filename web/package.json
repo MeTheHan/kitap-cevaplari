@@ -4,11 +4,16 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
-    "astro": "^5.5.0"
+    "astro": "^5.5.0",
+    "katex": "^0.19.2"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "pagefind": "^1.6.0"
   }
 }

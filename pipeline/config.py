@@ -105,7 +105,11 @@ def parse_pdf_filename(filename: str) -> dict:
 # Structured output schema for Gemini
 class AnswerItem(BaseModel):
     label: str = Field(description="Soru/madde numarası veya kısa etiketi (ör: '1.', 'a)', 'Soru 3', '1. Boşluk').")
-    answer: str = Field(description="Doğrudan kitaba geçirilecek kısa, öz ve kesin doğru cevap.")
+    answer: str = Field(description="Doğrudan kitaba geçirilecek kısa, öz ve kesin doğru cevap. Matematik/Fizik/Kimya formüllerinde gerektiğinde $...$ LaTeX kullan.")
+    explanation: str = Field(
+        default="",
+        description="Meraklısına: Cevaba nasıl ulaşıldığını, işlem mantığını veya dil bilgisi/bilimsel kuralını anlatan 1-3 cümlelik kısa, anlaşılır açıklama. Çok basit tek kelimelik boşluklarda boş bırakılabilir.",
+    )
 
 
 class ActivityBlock(BaseModel):
@@ -180,9 +184,10 @@ KESİN KURALLAR:
    - SVG içinde SADECE güvenli vektör etiketleri (`svg, rect, circle, ellipse, line, polyline, polygon, path, text, tspan, g, defs, marker`) kullan; asla `<script>`, `<image>`, `<foreignObject>` veya `on*` attribute kullanma.
    - Çizimin yanında kısa açıklamayı veya sayısal değerleri de `items` içine yaz.
 
-4. TELİF VE ÜSLUP KURALI:
-   - Kitaptaki uzun okuma parçalarını veya uzun soru metinlerini AYNEN KOPYALAMA; yalnızca etkinlik/soru numarasını (ör: "1.", "2. a)", "3. Etkinlik") yaz ve doğrudan kitaba geçirilecek net, öz, doğru cevabı ver.
-   - Matematik, Fizik, Kimya ve Geometri çözümlerinde işlemi dikkatlice doğrula; net sonucu (gerekirse 1–2 satırlık kısa işlem adımıyla) yaz.
+4. TELİF, FORMÜL VE MERAKLISINA KURALI:
+   - Kitaptaki uzun okuma parçalarını veya uzun soru metinlerini AYNEN KOPYALAMA; yalnızca etkinlik/soru numarasını (ör: "1.", "2. a)", "3. Etkinlik") yaz ve doğrudan kitaba geçirilecek net, öz, doğru cevabı `answer` alanına ver.
+   - `explanation` (Meraklısına) alanı: Öğrenci cevabı okuyup "bunu nasıl bulduk?" diye merak ederse açabileceği kısa (1–3 cümle) çözüm mantığı / işlem adımı / kural açıklaması yaz. Ana `answer` alanı her zaman kısa ve net kalsın!
+   - Matematik, Fizik ve Kimya formüllerinde (kesir, üs, kök, tepkime oku) temiz LaTeX (`$\\frac{3x+1}{2}$`, `$x^2 - 4 = 0$`, `$\\text{H}_2\\text{O}$`) kullan.
    - Sayfada cevaplanacak hiçbir soru/etkinlik yoksa has_questions=false ve activities=[] döndür.
    - Sayfa köşesinde basılı kitap sayfa numarasını okuyabiliyorsan book_page_number alanına yaz.
 """

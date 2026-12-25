@@ -1,5 +1,6 @@
 ---
 import type { ActivityBlock } from '../lib/data';
+import { renderRichText } from '../lib/math';
 
 interface Props {
   activity: ActivityBlock;
@@ -45,6 +46,10 @@ if (hasItems) {
   copyParts.push(...activity.items.map((i) => `${i.label} ${i.answer}`));
 }
 const plainText = copyParts.join('\n');
+
+const compactWithExplanations = isCompactGrid
+  ? (activity.items || []).filter((i) => (i.explanation || '').trim().length > 0)
+  : [];
 ---
 
 <section class="panel activity-panel">
@@ -62,7 +67,7 @@ const plainText = copyParts.join('\n');
     </button>
   </div>
 
-  {activity.note && <p class="activity-note">{activity.note}</p>}
+  {activity.note && <p class="activity-note" set:html={renderRichText(activity.note)} />}
 
   {safeSvg && (
     <div class="diagram-wrap">
@@ -75,13 +80,13 @@ const plainText = copyParts.join('\n');
       <table>
         <thead>
           <tr>
-            {activity.table_headers?.map((h) => <th>{h}</th>)}
+            {activity.table_headers?.map((h) => <th set:html={renderRichText(h)} />)}
           </tr>
         </thead>
         <tbody>
           {activity.table_rows?.map((row) => (
             <tr>
-              {row.map((cell) => <td>{cell}</td>)}
+              {row.map((cell) => <td set:html={renderRichText(cell)} />)}
             </tr>
           ))}
         </tbody>
@@ -91,20 +96,45 @@ const plainText = copyParts.join('\n');
 
   {hasItems && (
     isCompactGrid ? (
-      <div class={`compact-grid ${hasValidTable || safeSvg ? 'has-top-border' : ''}`}>
-        {activity.items.map((item) => (
-          <div class="compact-cell">
-            <span class="cell-label mono">{item.label}</span>
-            <strong class="cell-val mono">{item.answer}</strong>
+      <div class={hasValidTable || safeSvg ? 'has-top-border' : ''}>
+        <div class="compact-grid">
+          {activity.items.map((item) => (
+            <div class="compact-cell">
+              <span class="cell-label mono">{item.label}</span>
+              <strong class="cell-val mono" set:html={renderRichText(item.answer)} />
+            </div>
+          ))}
+        </div>
+        {compactWithExplanations.length > 0 && (
+          <div class="compact-why-wrap">
+            <details class="why-box">
+              <summary>Meraklısına — Çözüm Mantığı ({compactWithExplanations.length} soru)</summary>
+              <ul class="why-list">
+                {compactWithExplanations.map((item) => (
+                  <li>
+                    <span class="mono why-lbl">{item.label}</span>
+                    <span set:html={renderRichText(item.explanation)} />
+                  </li>
+                ))}
+              </ul>
+            </details>
           </div>
-        ))}
+        )}
       </div>
     ) : (
       <ol class={`answer-rows ${hasValidTable || safeSvg ? 'has-top-border' : ''}`}>
         {activity.items.map((item) => (
           <li class="answer-row">
             <span class="row-label mono">{item.label}</span>
-            <span class="row-text">{item.answer}</span>
+            <div class="row-content">
+              <div class="row-text" set:html={renderRichText(item.answer)} />
+              {item.explanation && item.explanation.trim().length > 0 && (
+                <details class="why-box">
+                  <summary>Meraklısına</summary>
+                  <div class="why-body" set:html={renderRichText(item.explanation)} />
+                </details>
+              )}
+            </div>
           </li>
         ))}
       </ol>
@@ -247,10 +277,99 @@ const plainText = copyParts.join('\n');
     white-space: nowrap;
   }
 
+  .row-content {
+    min-width: 0;
+  }
+
   .row-text {
-    font-size: 0.96rem;
+    font-size: calc(0.96rem * var(--answer-scale, 1));
     color: var(--text);
-    line-height: 1.6;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+
+  .why-box {
+    margin-top: 8px;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+  }
+
+  .why-box summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--muted);
+    list-style: none;
+    user-select: none;
+    padding: 2px 0;
+  }
+
+  .why-box summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .why-box summary::before {
+    content: '+';
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    height: 15px;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    line-height: 1;
+    color: var(--muted);
+  }
+
+  .why-box[open] summary::before {
+    content: '−';
+  }
+
+  .why-box summary:hover {
+    color: var(--text);
+  }
+
+  .why-body {
+    margin-top: 7px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    line-height: 1.55;
+  }
+
+  .compact-why-wrap {
+    padding: 0 18px 14px;
+  }
+
+  .why-list {
+    list-style: none;
+    padding: 10px 12px;
+    margin: 7px 0 0;
+    border-radius: 7px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .why-list li {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+
+  .why-lbl {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.78rem;
+    flex-shrink: 0;
   }
 
   .compact-grid {
@@ -288,7 +407,7 @@ const plainText = copyParts.join('\n');
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 0.9rem;
+    font-size: calc(0.9rem * var(--answer-scale, 1));
   }
 
   th,
@@ -332,6 +451,9 @@ const plainText = copyParts.join('\n');
     .compact-grid,
     .diagram-wrap {
       padding: 14px;
+    }
+    .compact-why-wrap {
+      padding: 0 14px 14px;
     }
   }
 </style>

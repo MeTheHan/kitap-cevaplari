@@ -1,0 +1,303 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPipelineStatus, withBase } from '../lib/data';
+
+const status = getPipelineStatus();
+const overallPct =
+  status.total_books > 0
+    ? Math.round((status.completed_books / status.total_books) * 100)
+    : 0;
+
+const statusLabel = {
+  completed: 'Tamamlandı',
+  in_progress: 'İşleniyor',
+  queued: 'Kuyrukta',
+};
+---
+
+<BaseLayout
+  title="Canlı Kitap İlerleme Durumu — HızlıCevap"
+  description="Ortaokul ve Lise MEB ders kitaplarının otomatik cevaplanma durumu, kuyruk sırası ve kalite kontrol skoru."
+>
+  <nav class="breadcrumb">
+    <a href={withBase('/')}>Ana Sayfa</a>
+    <span>/</span>
+    <span>İlerleme Durumu</span>
+  </nav>
+
+  <section class="panel">
+    <div class="section-kicker">
+      <span>Otomatik Kuyruk & Kalite Takibi</span>
+      <span>Her 6 saatte bir güncellenir</span>
+    </div>
+    <h1>Canlı Kitap İlerleme Durumu</h1>
+    <p class="muted" style="margin: 0 0 18px;">
+      Lise (9–12) kitapları öncelikli olarak işlenir; tamamlanan kitaplar MEB yeni PDF yüklemedikçe tekrar taranmaz.
+    </p>
+
+    <div class="stat-grid">
+      <div class="stat-box">
+        <span class="stat-label">Tamamlanan Kitap</span>
+        <strong class="stat-val mono">{status.completed_books} / {status.total_books}</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">İşleniyor</span>
+        <strong class="stat-val mono">{status.in_progress_books}</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Yayındaki Sayfa</span>
+        <strong class="stat-val mono">{status.total_answer_pages}</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Kalite Skoru</span>
+        <strong class="stat-val mono">
+          {status.qa_score_pct !== null ? `%${status.qa_score_pct}` : 'Hazırlanıyor'}
+        </strong>
+      </div>
+    </div>
+
+    <div class="progress-wrap" aria-label={`Genel ilerleme %${overallPct}`}>
+      <div class="progress-bar" style={`width: ${overallPct}%`}></div>
+    </div>
+    <div class="progress-caption mono">
+      <span>Genel Tamamlanma: %{overallPct}</span>
+      <span>Kuyrukta: {status.queued_books} kitap</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="filter-bar" role="tablist" aria-label="Kitap filtreleri">
+      <button type="button" class="filter-tab is-active" data-filter="all">Tümü ({status.total_books})</button>
+      <button type="button" class="filter-tab" data-filter="lise">Lise (9–12)</button>
+      <button type="button" class="filter-tab" data-filter="ortaokul">Ortaokul (5–8)</button>
+      <button type="button" class="filter-tab" data-filter="live">Yayında ({status.completed_books + status.in_progress_books})</button>
+      <button type="button" class="filter-tab" data-filter="queued">Kuyrukta ({status.queued_books})</button>
+    </div>
+
+    <div class="queue-list" id="queue-list">
+      {status.items.map((item, idx) => {
+        const level = item.grade >= 9 ? 'lise' : 'ortaokul';
+        const isLive = item.answer_page_count > 0;
+        const href = isLive ? withBase(`/${item.grade_slug}/${item.book_slug}/`) : null;
+        return (
+          <div
+            class="queue-row"
+            data-level={level}
+            data-status={item.status}
+            data-live={isLive ? '1' : '0'}
+          >
+            <span class="queue-rank mono">#{idx + 1}</span>
+            <div class="queue-info">
+              {href ? (
+                <a href={href} class="queue-title">{item.title}</a>
+              ) : (
+                <span class="queue-title is-muted">{item.title}</span>
+              )}
+              <span class="queue-sub">
+                {item.grade_label} • {item.answer_page_count > 0 ? `${item.answer_page_count} cevaplı sayfa` : 'Henüz işlenmedi'}
+              </span>
+            </div>
+            <span class={`status-pill mono status-${item.status}`}>
+              {item.status === 'in_progress' && item.pct > 0
+                ? `%${item.pct} İşleniyor`
+                : statusLabel[item.status]}
+            </span>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const tabs = document.querySelectorAll('.filter-tab');
+  const rows = document.querySelectorAll('.queue-row');
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      tabs.forEach((t) => t.classList.remove('is-active'));
+      tab.classList.add('is-active');
+      const f = tab.getAttribute('data-filter');
+
+      rows.forEach((row) => {
+        const level = row.getAttribute('data-level');
+        const status = row.getAttribute('data-status');
+        const live = row.getAttribute('data-live') === '1';
+
+        let show = true;
+        if (f === 'lise' || f === 'ortaokul') show = level === f;
+        else if (f === 'live') show = live || status !== 'queued';
+        else if (f === 'queued') show = status === 'queued';
+
+        row.hidden = !show;
+      });
+    });
+  });
+</script>
+
+<style>
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .stat-box {
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .stat-label {
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+
+  .stat-val {
+    font-size: 1.15rem;
+    color: var(--text);
+  }
+
+  .progress-wrap {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+
+  .progress-bar {
+    height: 100%;
+    background: var(--text);
+    border-radius: 999px;
+    min-width: 2px;
+  }
+
+  .progress-caption {
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+
+  .filter-bar {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+
+  .filter-tab {
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text-secondary);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 11px;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+
+  .filter-tab:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .filter-tab.is-active {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+  }
+
+  .queue-list {
+    border-top: 1px solid var(--border);
+  }
+
+  .queue-row {
+    display: grid;
+    grid-template-columns: 40px 1fr auto;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 4px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .queue-row[hidden] {
+    display: none;
+  }
+
+  .queue-rank {
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+
+  .queue-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .queue-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text);
+  }
+
+  .queue-title.is-muted {
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  .queue-sub {
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+
+  .status-pill {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 5px;
+    white-space: nowrap;
+    border: 1px solid var(--border);
+  }
+
+  .status-completed {
+    color: var(--wa);
+    background: var(--wa-soft);
+    border-color: var(--wa-border);
+  }
+
+  .status-in_progress {
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-color: rgba(30, 79, 214, 0.25);
+  }
+
+  .status-queued {
+    color: var(--muted);
+    background: var(--surface-subtle);
+  }
+
+  @media (max-width: 640px) {
+    .stat-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .queue-row {
+      grid-template-columns: 32px 1fr;
+    }
+    .status-pill {
+      grid-column: 2;
+      justify-self: start;
+      margin-top: 4px;
+    }
+  }
+</style>
