@@ -75,6 +75,19 @@ jobs:
           REQUEST_DELAY_SECONDS: "4.2"
         run: python pipeline/process_pdfs.py
 
+      - name: Run 2-layer QA audit and auto-fix flagged pages
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_MODELS: gemini-3-flash-preview,gemini-3.5-flash-lite
+          QA_MAX_FIXES: "40"
+          REQUEST_DELAY_SECONDS: "4.2"
+        run: python pipeline/qa_audit.py --fix
+
       - name: Commit generated answers
         run: |
           git config user.name "github-actions[bot]"
