@@ -533,20 +533,21 @@ const searchableBooks = books.map((b) => ({
 
   #book-search {
     width: 100%;
-    padding: 12px 42px 12px 40px;
+    padding: 13px 44px 13px 42px;
     font-family: var(--font-sans);
     font-size: 0.94rem;
     border: 1px solid var(--border-strong);
-    border-radius: 9px;
+    border-radius: 12px;
     outline: none;
     background: var(--bg);
     color: var(--text);
-    transition: border-color 0.14s ease, background 0.14s ease;
+    transition: border-color 180ms var(--ease), background 180ms var(--ease), box-shadow 180ms var(--ease);
   }
 
   #book-search:focus {
     border-color: var(--accent);
     background: var(--surface);
+    box-shadow: 0 0 0 4px var(--accent-soft);
   }
 
   .kbd-hint {
@@ -583,33 +584,42 @@ const searchableBooks = books.map((b) => ({
 
   .pin-pill {
     border: 1px solid var(--border);
-    background: var(--bg);
+    background: var(--surface-subtle);
     color: var(--text-secondary);
-    font-size: 0.74rem;
-    font-weight: 600;
-    padding: 3px 8px;
-    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 999px;
     cursor: pointer;
-    transition: all 0.12s ease;
+    transition: transform 150ms var(--ease), background 160ms var(--ease), color 160ms var(--ease), border-color 160ms var(--ease);
   }
 
   .pin-pill:hover {
-    border-color: var(--border-strong);
-    color: var(--text);
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+    transform: translateY(-1px);
+  }
+
+  .pin-pill:active {
+    transform: scale(0.95);
   }
 
   .pin-pill.is-active {
-    background: var(--text);
-    border-color: var(--text);
-    color: var(--bg);
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+    box-shadow: 0 2px 8px -2px var(--accent-ring);
   }
 
   .search-results {
     margin-top: 10px;
     border: 1px solid var(--border);
-    border-radius: 9px;
+    border-radius: 12px;
     overflow: hidden;
     background: var(--surface);
+    box-shadow: var(--shadow-md);
+    animation: panelIn 220ms var(--ease) both;
   }
 
   :global(.search-divider) {
@@ -766,24 +776,30 @@ const searchableBooks = books.map((b) => ({
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 13px;
+    padding: 14px;
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: 12px;
     background: var(--bg);
     color: var(--text);
-    transition: border-color 0.14s ease, background 0.14s ease;
+    transition: transform 180ms var(--ease), border-color 180ms var(--ease), background 180ms var(--ease), box-shadow 200ms var(--ease);
   }
 
   .grade-tile:hover {
-    border-color: var(--text);
+    border-color: var(--accent);
     background: var(--surface);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
     text-decoration: none;
   }
 
+  .grade-tile:active {
+    transform: scale(0.98);
+  }
+
   .grade-num {
-    width: 34px;
-    height: 34px;
-    border-radius: 7px;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
     background: var(--surface);
     border: 1px solid var(--border);
     display: inline-flex;
@@ -791,8 +807,15 @@ const searchableBooks = books.map((b) => ({
     justify-content: center;
     font-size: 0.92rem;
     font-weight: 600;
-    color: var(--text);
+    color: var(--accent);
     flex-shrink: 0;
+    transition: background 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+  }
+
+  .grade-tile:hover .grade-num {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
   }
 
   .grade-info {

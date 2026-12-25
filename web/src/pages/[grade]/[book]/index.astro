@@ -220,6 +220,7 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
     if (!info) return;
     try {
       await navigator.clipboard.writeText(info.abs);
+      window.hcToast?.('Ödev paketi linki kopyalandı ✓');
       const old = paketCopy.textContent;
       paketCopy.textContent = 'Kopyalandı ✓';
       setTimeout(() => (paketCopy.textContent = old), 1500);
@@ -334,14 +335,14 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
   .page-tile {
     position: relative;
     text-align: center;
-    padding: 10px 6px;
+    padding: 11px 6px;
     border: 1px solid var(--border);
-    border-radius: 7px;
-    font-weight: 600;
+    border-radius: 10px;
+    font-weight: 500;
     font-size: 0.88rem;
     background: var(--bg);
     color: var(--text);
-    transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    transition: transform 160ms var(--ease), background 160ms var(--ease), border-color 160ms var(--ease), color 160ms var(--ease), box-shadow 180ms var(--ease);
   }
 
   .page-tile.is-done {
@@ -354,7 +355,7 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
     content: '✓';
     position: absolute;
     top: 2px;
-    right: 4px;
+    right: 5px;
     font-size: 0.62rem;
   }
 
@@ -362,13 +363,20 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
     background: var(--accent);
     border-color: var(--accent);
     color: #ffffff;
+    box-shadow: 0 3px 10px -2px var(--accent-ring);
   }
 
   .page-tile:hover {
-    background: var(--text);
-    border-color: var(--text);
-    color: var(--bg);
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px -4px var(--accent-ring);
     text-decoration: none;
+  }
+
+  .page-tile:active {
+    transform: scale(0.95);
   }
 
   .page-tile.is-selected:hover {

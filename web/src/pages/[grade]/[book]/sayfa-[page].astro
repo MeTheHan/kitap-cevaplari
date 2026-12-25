@@ -239,14 +239,16 @@ const breadcrumbJsonLd = {
   doneBtn?.addEventListener('click', () => {
     const map = getDoneMap();
     const list = new Set(map[historyRecord.bookId] || []);
-    if (list.has(historyRecord.page)) list.delete(historyRecord.page);
-    else list.add(historyRecord.page);
+    const nowDone = !list.has(historyRecord.page);
+    if (nowDone) list.add(historyRecord.page);
+    else list.delete(historyRecord.page);
     map[historyRecord.bookId] = Array.from(list);
     try {
       localStorage.setItem(doneKey, JSON.stringify(map));
     } catch (e) {}
     updateDoneUi();
     renderOdevBanner();
+    window.hcToast?.(nowDone ? `Sayfa ${historyRecord.page} geçirildi olarak işaretlendi ✓` : 'İşaret kaldırıldı');
   });
   updateDoneUi();
 
@@ -343,6 +345,9 @@ const breadcrumbJsonLd = {
     const span = btn.querySelector('span');
     if (span) span.textContent = `Farklı İfade (${next + 1}/${total})`;
     btn.classList.toggle('is-alt', next !== 0);
+    btn.classList.remove('is-spinning');
+    void btn.offsetWidth;
+    btn.classList.add('is-spinning');
     syncActivityCopyText(row.closest('.activity-panel'));
   }
 
@@ -354,9 +359,14 @@ const breadcrumbJsonLd = {
   });
 
   document.getElementById('cycle-all-alts-btn')?.addEventListener('click', () => {
+    let changed = 0;
     document.querySelectorAll('.answer-row').forEach((row) => {
-      if (row.querySelector('.alt-btn')) cycleRowVariant(row);
+      if (row.querySelector('.alt-btn')) {
+        cycleRowVariant(row);
+        changed++;
+      }
     });
+    if (changed > 0) window.hcToast?.(`${changed} sorunun ifadesi değiştirildi`);
   });
 
   // 5) Yazı boyutu A- / A+
@@ -399,6 +409,7 @@ const breadcrumbJsonLd = {
   copyLinkBtn?.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(window.location.href);
+      window.hcToast?.('Sayfa linki kopyalandı ✓');
       const span = copyLinkBtn.querySelector('span');
       if (span) {
         const old = span.textContent;
@@ -420,6 +431,7 @@ const breadcrumbJsonLd = {
       const text = btn.getAttribute('data-copy') || '';
       try {
         await navigator.clipboard.writeText(text);
+        window.hcToast?.('Cevaplar panoya kopyalandı ✓');
         const span = btn.querySelector('span');
         btn.classList.add('copied');
         if (span) span.textContent = 'Kopyalandı';
@@ -525,11 +537,12 @@ const breadcrumbJsonLd = {
   .page-badge {
     font-size: 0.72rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
-    background: var(--text);
-    color: var(--bg);
-    padding: 3px 8px;
-    border-radius: 5px;
+    letter-spacing: 0.05em;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--accent-ring);
+    padding: 3px 9px;
+    border-radius: 999px;
   }
 
   .verified-pill {
