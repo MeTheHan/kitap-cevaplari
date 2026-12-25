@@ -285,11 +285,16 @@ def process_all_pdfs(
         sys.exit(1)
 
     models = get_gemini_models()
-    # Önce TÜM anahtarlarda tam Flash, ardından tüm anahtarlarda yedek model (kalite öncelikli sıra!)
-    combos = [(m, idx, k) for m in models for idx, k in enumerate(api_keys, start=1)] if not dry_run else []
-    combo_idx = 0
+    model_idx = 0
+    valid_keys = list(enumerate(api_keys, start=1))  # [(1, key1), (2, key2), ...]
+    active_keys = list(valid_keys)
+    rr_cursor = 0
     clients_by_key = {k: genai.Client(api_key=k) for k in api_keys} if not dry_run else {}
-    print(f"Aktif modeller: {models} | API anahtar sayısı: {len(api_keys)} | batch_size={batch_size} | dpi=140")
+    effective_delay_init = max(1.0, delay / max(1, len(active_keys)))
+    print(
+        f"Aktif modeller: {models} | API anahtar sayısı: {len(api_keys)} (Round-Robin) | "
+        f"batch_size={batch_size} | dpi=140 | istek arası ~{effective_delay_init:.2f}sn"
+    )
 
     PDF_DIR.mkdir(parents=True, exist_ok=True)
     ANSWERS_DIR.mkdir(parents=True, exist_ok=True)
@@ -309,48 +314,72 @@ def process_all_pdfs(
     pages_processed = 0
     quota_exhausted = False
 
+    def current_sleep() -> float:
+        return max(1.0, delay / max(1, len(active_keys)))
+
     def invoke_with_fallback(target_payload, context_img, book_title, extra_instruction=""):
-        nonlocal combo_idx, requests_used, quota_exhausted
-        while combo_idx < len(combos):
-            current_model, key_num, current_key = combos[combo_idx]
+        nonlocal model_idx, active_keys, valid_keys, rr_cursor, requests_used, quota_exhausted
+        while model_idx < len(models):
+            current_model = models[model_idx]
+            if not active_keys:
+                model_idx += 1
+                if model_idx >= len(models) or not valid_keys:
+                    print("  [GÜNLÜK KOTA DOLDU] Tüm anahtar ve modellerin kotası doldu; ilerleme kaydedildi.")
+                    quota_exhausted = True
+                    return None, "none"
+                active_keys = list(valid_keys)
+                rr_cursor = 0
+                print(f"  [MODEL GEÇİŞİ] Tüm anahtarların {current_model} kotası bitti -> {models[model_idx]} ({len(active_keys)} anahtar) geçiliyor...")
+                continue
+
+            rr_cursor = rr_cursor % len(active_keys)
+            key_num, current_key = active_keys[rr_cursor]
             client = clients_by_key[current_key]
             tag = f"{current_model}#Key{key_num}"
-            retries = 0
-            while retries < 2:
-                try:
-                    res = call_gemini_batch(
-                        client, types, current_model, target_payload, context_img, book_title, extra_instruction
-                    )
-                    requests_used += 1
-                    return res, tag
-                except Exception as exc:
-                    msg = str(exc)
-                    if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
-                        retries += 1
-                        if retries >= 2:
-                            if combo_idx + 1 < len(combos):
-                                nxt_m, nxt_k, _ = combos[combo_idx + 1]
-                                print(f"  [ROTASYON] {tag} kotası doldu -> {nxt_m}#Key{nxt_k} geçiliyor...")
-                                combo_idx += 1
-                                break
-                            print("  [GÜNLÜK KOTA DOLDU] Tüm anahtar ve modellerin kotası doldu; ilerleme kaydedildi.")
-                            quota_exhausted = True
-                            return None, tag
-                        wait_s = 15 * retries
-                        print(f"  [HIZ LİMİTİ - {tag}] {wait_s}sn bekleniyor...")
-                        time.sleep(wait_s)
-                    elif "404" in msg or "NOT_FOUND" in msg or "401" in msg or "403" in msg or "API_KEY_INVALID" in msg:
-                        if combo_idx + 1 < len(combos):
-                            nxt_m, nxt_k, _ = combos[combo_idx + 1]
-                            print(f"  [ANAHTAR/MODEL ATLANDI] {tag} hatası -> {nxt_m}#Key{nxt_k} geçiliyor...")
-                            combo_idx += 1
-                            break
-                        print(f"  [KRİTİK API HATASI] Tüm anahtarlar tükendi: {exc}")
-                        quota_exhausted = True
+
+            try:
+                res = call_gemini_batch(
+                    client, types, current_model, target_payload, context_img, book_title, extra_instruction
+                )
+                requests_used += 1
+                rr_cursor = (rr_cursor + 1) % len(active_keys)
+                return res, tag
+            except Exception as exc:
+                msg = str(exc)
+                if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                    # Bir kez kısa bekleyip tekrar dene; yine 429 ise bu anahtarı mevcut model havuzundan çıkar
+                    print(f"  [429 - {tag}] 8sn beklenip tekrar deneniyor...")
+                    time.sleep(8)
+                    try:
+                        res = call_gemini_batch(
+                            client, types, current_model, target_payload, context_img, book_title, extra_instruction
+                        )
+                        requests_used += 1
+                        rr_cursor = (rr_cursor + 1) % len(active_keys)
+                        return res, tag
+                    except Exception as exc2:
+                        if "429" in str(exc2) or "RESOURCE_EXHAUSTED" in str(exc2):
+                            print(f"  [KOTA BİTTİ - {tag}] Bu anahtar {current_model} havuzundan çıkarıldı.")
+                            active_keys.pop(rr_cursor)
+                            continue
+                        print(f"  [API HATA - {tag}] {exc2}")
+                        rr_cursor = (rr_cursor + 1) % max(1, len(active_keys))
                         return None, tag
-                    else:
-                        print(f"  [API HATA - {tag}] {exc}")
-                        return None, tag
+                elif "404" in msg or "NOT_FOUND" in msg:
+                    print(f"  [MODEL YOK] {current_model} bulunamadı -> sonraki modele geçiliyor...")
+                    active_keys = []
+                    continue
+                elif "401" in msg or "403" in msg or "API_KEY_INVALID" in msg:
+                    print(f"  [GEÇERSİZ ANAHTAR - Key{key_num}] Kalıcı olarak devre dışı bırakıldı.")
+                    active_keys.pop(rr_cursor)
+                    valid_keys = [(n, k) for n, k in valid_keys if n != key_num]
+                    continue
+                else:
+                    print(f"  [API HATA - {tag}] {exc}")
+                    rr_cursor = (rr_cursor + 1) % max(1, len(active_keys))
+                    return None, tag
+
+        quota_exhausted = True
         return None, "none"
 
     for pdf_path in pdf_files:
@@ -500,7 +529,7 @@ def process_all_pdfs(
                     f"  [OK - {used_model}] PDF {batch_nums[0]}–{batch_nums[-1]} -> "
                     f"{answered_in_batch} cevaplı, {len(retry_indices)} tekrar kontrol (istek #{requests_used})"
                 )
-                time.sleep(delay)
+                time.sleep(current_sleep())
             else:
                 retry_indices = [(i, "Önceki toplu istek başarısız oldu; bu sayfayı tekil olarak eksiksiz cevapla.") for i in batch_indices]
 
@@ -528,7 +557,7 @@ def process_all_pdfs(
                     entry["updated_at"] = datetime.now(timezone.utc).isoformat()
                     save_json(MANIFEST_PATH, manifest)
                     print(f"    ✓ [DÜZELTİLDİ - {s_model}] PDF {p_num}")
-                time.sleep(delay)
+                time.sleep(current_sleep())
 
         if not dry_run and len(processed_set) >= total_pdf_pages:
             entry["completed"] = True
