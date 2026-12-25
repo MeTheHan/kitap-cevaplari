@@ -307,7 +307,7 @@
           "type": "table",
           "items": [],
           "table_headers": [
-            "Gözlem\nSonucu\n\nDeney",
+            "Gözlem Sonucu / Deney",
             "1. Deney",
             "2. Deney",
             "3. Deney"
@@ -315,33 +315,33 @@
           "table_rows": [
             [
               "Renk değişimi",
-              "",
-              "",
+              "—",
+              "—",
               "✓"
             ],
             [
               "Gaz çıkışı",
-              "",
+              "—",
               "✓",
-              ""
+              "—"
             ],
             [
               "Isı değişimi (Sıcaklık değişimi)",
               "✓",
               "✓",
-              ""
+              "—"
             ],
             [
               "Çökelek oluşumu",
-              "",
-              "",
+              "—",
+              "—",
               "✓"
             ],
             [
               "Köpürme / Kabarcık oluşumu",
               "✓",
               "✓",
-              ""
+              "—"
             ]
           ],
           "svg_diagram": "",
@@ -352,7 +352,7 @@
           "type": "qa",
           "items": [
             {
-              "label": "Kimyasal değişimlerde gözlemlenemez değişimler var mิดir?",
+              "label": "Kimyasal değişimlerde gözlemlenemez değişimler var mıdır?",
               "answer": "Evet, vardır. Gözle görülemeyen atomlar arası bağların kopması, yeni bağların oluşması ve elektron alışverişi veya ortaklaşması gibi mikroskobik düzeydeki değişimler doğrudan gözlemlenemez."
             },
             {
@@ -1174,7 +1174,7 @@
           "items": [
             {
               "label": "1. Soru",
-              "answer": "İki farklı maddenin tanecik sayı اینکه in (örneğin 1'er molünün) eşit olması, atom veya molekül kütleleri farklı olduğu için kütle olarak eşit oldukları anlamına gelmez."
+              "answer": "İki farklı maddenin tanecik sayılarının (örneğin 1'er molünün) eşit olması, atom veya molekül kütleleri farklı olduğu için kütle olarak eşit oldukları anlamına gelmez."
             },
             {
               "label": "2. Soru",

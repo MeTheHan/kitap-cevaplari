@@ -88,12 +88,25 @@ def extract_leading_letter(label: str) -> str | None:
     return None
 
 
-def audit_page_deterministic(page_obj: dict) -> list[str]:
+FOREIGN_SCRIPT_RE = re.compile(
+    r"[\u0400-\u04ff\u0590-\u06ff\u0900-\u0e7f\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]"
+)
+FOREIGN_SCRIPT_NO_ARABIC_RE = re.compile(
+    r"[\u0400-\u04ff\u0900-\u0e7f\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]"
+)
+
+
+def audit_page_deterministic(page_obj: dict, book_id: str = "") -> list[str]:
     """Tek bir cevap sayfası üzerinde 0 API maliyetli kalite kontrol kurallarını çalıştırır."""
     issues: list[str] = []
     activities = page_obj.get("activities") or []
     if not activities:
         return ["Sayfada hiç etkinlik yok."]
+
+    raw_dump = json.dumps(activities, ensure_ascii=False)
+    check_re = FOREIGN_SCRIPT_NO_ARABIC_RE if "arapca" in book_id else FOREIGN_SCRIPT_RE
+    if check_re.search(raw_dump):
+        issues.append("Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi.")
 
     for act in activities:
         title = act.get("title") or "Adsız Etkinlik"
@@ -184,7 +197,7 @@ def scan_all_books() -> dict:
             total_pages += 1
             if page_obj.get("qa_verified"):
                 verified_pages += 1
-            issues = audit_page_deterministic(page_obj)
+            issues = audit_page_deterministic(page_obj, book_id=book_id)
             if issues:
                 flagged.append(
                     {

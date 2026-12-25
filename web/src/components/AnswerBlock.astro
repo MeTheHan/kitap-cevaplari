@@ -86,7 +86,13 @@ const compactWithExplanations = isCompactGrid
         <tbody>
           {activity.table_rows?.map((row) => (
             <tr>
-              {row.map((cell) => <td set:html={renderRichText(cell)} />)}
+              {row.map((cell) =>
+                String(cell ?? '').trim() ? (
+                  <td set:html={renderRichText(cell)} />
+                ) : (
+                  <td class="cell-empty" aria-label="Boş">—</td>
+                )
+              )}
             </tr>
           ))}
         </tbody>
@@ -551,6 +557,12 @@ const compactWithExplanations = isCompactGrid
     font-weight: 700;
     font-size: 0.82rem;
     color: var(--text-secondary);
+  }
+
+  .cell-empty {
+    color: var(--muted);
+    opacity: 0.55;
+    user-select: none;
   }
 
   @media (max-width: 600px) {

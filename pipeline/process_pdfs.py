@@ -92,11 +92,26 @@ def sanitize_svg(raw_svg: str) -> str:
     return svg.strip()
 
 
-def validate_page_result(res: PageAnswerResult) -> list[str]:
-    """Eksik/bozuk tablo veya boş etkinlikleri yakalar."""
+FOREIGN_SCRIPT_RE = re.compile(
+    r"[\u0400-\u04ff\u0590-\u06ff\u0900-\u0e7f\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]"
+)
+
+
+def validate_page_result(res: PageAnswerResult, allow_arabic: bool = False) -> list[str]:
+    """Eksik/bozuk tablo, boş etkinlik veya yabancı alfabe (Tayca/Farsça/Çince vb.) kaymasını yakalar."""
     issues: list[str] = []
     if not res.has_questions:
         return issues
+
+    raw_dump = json.dumps(res.model_dump(), ensure_ascii=False)
+    check_re = (
+        re.compile(r"[\u0400-\u04ff\u0900-\u0e7f\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
+        if allow_arabic
+        else FOREIGN_SCRIPT_RE
+    )
+    if check_re.search(raw_dump):
+        issues.append("Yanıtta yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi; tamamını temiz Türkçe yaz.")
+
     for act in res.activities:
         if act.type == "table":
             if not act.table_headers or not act.table_rows:
@@ -121,6 +136,8 @@ def normalize_activities(res: PageAnswerResult) -> list[dict]:
     for act in res.activities:
         d = act.model_dump()
         d["svg_diagram"] = sanitize_svg(d.get("svg_diagram", ""))
+        if d.get("table_headers"):
+            d["table_headers"] = [re.sub(r"\s*\n+\s*", " / ", str(h).strip()) for h in d["table_headers"]]
         if d.get("table_headers") and d.get("table_rows"):
             col_n = len(d["table_headers"])
             fixed_rows = []
@@ -599,7 +616,7 @@ def process_all_pdfs(
                             if res is None:
                                 retry_items.append((single_idx, "Bu sayfa toplu yanıtta atlandı, tüm soruları eksiksiz cevapla."))
                                 continue
-                            issues = validate_page_result(res)
+                            issues = validate_page_result(res, allow_arabic=("arapca" in book_id))
                             if issues:
                                 retry_items.append((single_idx, " ".join(issues)))
                                 continue

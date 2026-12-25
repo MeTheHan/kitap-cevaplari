@@ -178,7 +178,9 @@ KESİN KURALLAR:
 2. BİREBİR TABLO KURALI:
    - Sayfada öğrencinin dolduracağı bir tablo varsa mutlaka type="table" kullan.
    - Kitaptaki tablonun TÜM sütun başlıklarını `table_headers` içine, TÜM satırlarını `table_rows` içine birebir eksiksiz yaz ve boş hücreleri gerçek cevaplarla doldur.
-   - Her satırın eleman sayısı `table_headers` uzunluğuyla eşit olmalı.
+   - Her satırın eleman sayısı `table_headers` uzunluğuyla eşit olmalı; başlıklarda gereksiz `\n\n` satır atlaması kullanma ("Gözlem Sonucu / Deney" gibi tek satır yaz).
+   - İşaretlemeli tablolarda boş kalan/gözlenmeyen hücreleri boş string `""` bırakma, mutlaka `"—"` veya `"Gözlenmedi"` yaz ki tablo eksik görünmesin.
+   - SADECE düzgün Türkçe (ve İngilizce/Almanca dersindeyse ilgili dil) kullan; asla yabancı alfabe (Tayca, Farsça, Kiril, Çince vb.) karakter üretme.
    - `type="table"` seçtiysen `table_rows` ASLA boş olamaz! Cevapları `items` içine atıp tabloyu yarım bırakma.
    - "Tablo öğrenci tarafından doldurulur" gibi kaçamak cümleler YASAKTIR; açık uçlu tablolarda bile kitaba doğrudan yazılabilecek somut, eksiksiz örnek cevaplarla TÜM hücreleri doldur.
 

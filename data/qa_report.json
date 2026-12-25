@@ -1,0 +1,414 @@
+{
+  "generated_at": "2026-12-25T22:34:08.451318+00:00",
+  "total_pages": 913,
+  "clean_pages": 869,
+  "flagged_pages_count": 44,
+  "qa_verified_pages": 0,
+  "quality_score_pct": 95.2,
+  "flagged": [
+    {
+      "book_id": "10-sinif_biyoloji-meb-71",
+      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "68",
+      "pdf_page": 68,
+      "issues": [
+        "[9. Etkinlik - Fermantasyon Deneyi ve Uygulama Basamakları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[9. Etkinlik - Fermantasyon Deneyi ve Uygulama Basamakları] 7 ile 9 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_biyoloji-meb-71",
+      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "99",
+      "pdf_page": 99,
+      "issues": [
+        "[1. Etkinlik Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir).",
+        "[1. Etkinlik Soruları] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_biyoloji-meb-71",
+      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "143",
+      "pdf_page": 143,
+      "issues": [
+        "[6. Etkinlik] 1 ile 3 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_biyoloji-meb-71",
+      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "154",
+      "pdf_page": 154,
+      "issues": [
+        "[7. Etkinlik - Ekolojik Ayak İzi Performans Görevi] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_biyoloji-meb-71",
+      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "155",
+      "pdf_page": 155,
+      "issues": [
+        "[7. Etkinlik - Devamı] 5 ile 9 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_biyoloji-meb-71",
+      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "168",
+      "pdf_page": 168,
+      "issues": [
+        "[9. Etkinlik - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[9. Etkinlik - Soru 3 ve 4] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_cografya-meb-72",
+      "title": "Coğrafya Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "43",
+      "pdf_page": 43,
+      "issues": [
+        "[5. Soru] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_cografya-meb-72",
+      "title": "Coğrafya Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "164",
+      "pdf_page": 164,
+      "issues": [
+        "[9. Soru] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_cografya-meb-72",
+      "title": "Coğrafya Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "165",
+      "pdf_page": 165,
+      "issues": [
+        "[10. Soru] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "96",
+      "pdf_page": 96,
+      "issues": [
+        "[Öz Değerlendirme Formu] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "102",
+      "pdf_page": 102,
+      "issues": [
+        "[2.5. Soru] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "105",
+      "pdf_page": 105,
+      "issues": [
+        "[2.6. Soru] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "106",
+      "pdf_page": 106,
+      "issues": [
+        "[2.7. Soru] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[2.8. Soru] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "146",
+      "pdf_page": 146,
+      "issues": [
+        "[2.23. Soru] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "159",
+      "pdf_page": 159,
+      "issues": [
+        "[7. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "206",
+      "pdf_page": 206,
+      "issues": [
+        "[3.11. Soru Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "217",
+      "pdf_page": 217,
+      "issues": [
+        "[3.4. Etkinlik - Değerlendirme (Devamı)] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "233",
+      "pdf_page": 233,
+      "issues": [
+        "[9. Soru] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "256",
+      "pdf_page": 256,
+      "issues": [
+        "[2. Çalışma Yaprağı Sorusu] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "267",
+      "pdf_page": 267,
+      "issues": [
+        "[4.4. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "49",
+      "pdf_page": 49,
+      "issues": [
+        "[Exercise g] '1' test şıkkı belirsiz: 'Student's own quiz choice (A, '."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "50",
+      "pdf_page": 50,
+      "issues": [
+        "[a Read the text quickly and circle the best title.] 'Answer' test şıkkı belirsiz: '3 (A Digital Platform for Engl'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "64",
+      "pdf_page": 64,
+      "issues": [
+        "[b] 'Answer' test şıkkı belirsiz: '4 Archery Art'.",
+        "[c] 1 ile 3 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "102",
+      "pdf_page": 102,
+      "issues": [
+        "[a] '1' test şıkkı belirsiz: 'Cultural activities'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "30",
+      "pdf_page": 30,
+      "issues": [
+        "[j) Read the text and tick ( ) the topics that are mentioned.] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "34",
+      "pdf_page": 34,
+      "issues": [
+        "[b] 1 ile 4 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "54",
+      "pdf_page": 54,
+      "issues": [
+        "[j Read the text quickly and circle the best title.] '1.' test şıkkı belirsiz: '3 (Strange Planets in Our Sola'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "50",
+      "pdf_page": 50,
+      "issues": [
+        "[Değerlendirme - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Değerlendirme - 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "55",
+      "pdf_page": 55,
+      "issues": [
+        "[Atomun Kütlesi Etkinliği - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Atomun Kütlesi Etkinliği - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "56",
+      "pdf_page": 56,
+      "issues": [
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "66",
+      "pdf_page": 66,
+      "issues": [
+        "[Kontrol Noktası] 1 ile 3 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "79",
+      "pdf_page": 79,
+      "issues": [
+        "[Çok Farklıyız - Etkinlik Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "82",
+      "pdf_page": 82,
+      "issues": [
+        "[Kontrol Noktası - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "98",
+      "pdf_page": 98,
+      "issues": [
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "107",
+      "pdf_page": 107,
+      "issues": [
+        "[Kontrol Noktası 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "108",
+      "pdf_page": 108,
+      "issues": [
+        "[2. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "148",
+      "pdf_page": 148,
+      "issues": [
+        "[1. Etkinlik - Çözünme (Soru 2)] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "171",
+      "pdf_page": 171,
+      "issues": [
+        "[Kontrol Noktası - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "175",
+      "pdf_page": 175,
+      "issues": [
+        "[2. Etkinlik - b) ve c) ve ç) Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "202",
+      "pdf_page": 202,
+      "issues": [
+        "[Etkinlik - Neler Öğrenildi?] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "235",
+      "pdf_page": 235,
+      "issues": [
+        "[Bulgular ve Sonuç] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "236",
+      "pdf_page": 236,
+      "issues": [
+        "[Değerlendirme Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "61",
+      "pdf_page": 61,
+      "issues": [
+        "[6. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "75",
+      "pdf_page": 75,
+      "issues": [
+        "[Alıştırmalar 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Alıştırmalar 3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    }
+  ]
+}
