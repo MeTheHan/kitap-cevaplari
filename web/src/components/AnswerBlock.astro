@@ -1,6 +1,6 @@
 ---
 import type { ActivityBlock } from '../lib/data';
-import { renderRichText } from '../lib/math';
+import { normalizePlainText, renderRichText } from '../lib/math';
 import ChartBlock from './ChartBlock.astro';
 
 interface Props {
@@ -31,13 +31,13 @@ const typeLabels: Record<ActivityBlock['type'], string> = {
   diagram: 'Grafik / Şema',
 };
 
-const copyParts: string[] = [activity.title];
+const copyParts: string[] = [normalizePlainText(activity.title)];
 if (hasValidTable && activity.table_headers && activity.table_rows) {
-  copyParts.push(activity.table_headers.join(' | '));
-  copyParts.push(...activity.table_rows.map((r) => r.join(' | ')));
+  copyParts.push(activity.table_headers.map((h) => normalizePlainText(h)).join(' | '));
+  copyParts.push(...activity.table_rows.map((r) => r.map((c) => normalizePlainText(c)).join(' | ')));
 }
 if (hasItems) {
-  copyParts.push(...activity.items.map((i) => `${i.label} ${i.answer}`));
+  copyParts.push(...activity.items.map((i) => `${i.label} ${normalizePlainText(i.answer)}`));
 }
 const plainText = copyParts.join('\n');
 
@@ -133,7 +133,7 @@ const compactWithExplanations = isCompactGrid
                     <span
                       class="variant-text"
                       data-v-idx={vIdx}
-                      data-raw={variant}
+                      data-raw={normalizePlainText(variant)}
                       hidden={vIdx !== 0}
                       set:html={renderRichText(variant)}
                     />
