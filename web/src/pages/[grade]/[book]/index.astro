@@ -20,7 +20,7 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
 
 <BaseLayout
   title={`${book.title} Cevapları — HızlıCevap`}
-  description={`${book.title} tüm sayfaların kısa, öz ve doğru cevap anahtarı. Aradığınız sayfa numarasını seçip hemen ulaşın.`}
+  description={`${book.title} tüm sayfaların kısa, öz ve doğru cevap anahtarı. Aradığınız sayfa numarasını seçip hemen ulaşın veya sınıfınız için Ödev Paketi oluşturun.`}
   activeGrade={book.grade_slug}
 >
   <nav class="breadcrumb">
@@ -38,29 +38,58 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
     </div>
     <h1>{book.title}</h1>
     <p class="muted" style="margin: 0 0 16px;">
-      Sayfa numarasını yazıp Enter'a bas veya aşağıdaki dizinden seç.
+      Sayfa numarasını yazıp Enter'a bas, dizinden seç veya sınıf grubun için birden fazla sayfayı seçip <strong>Ödev Paketi</strong> linki oluştur.
     </p>
 
-    <form id="jump-form" class="jump-form">
-      <input
-        id="page-input"
-        type="number"
-        inputmode="numeric"
-        min="1"
-        placeholder={`Sayfa no... (${book.pages[0]}–${book.pages[book.pages.length - 1]})`}
-        required
-      />
-      <button type="submit" class="btn btn-primary">Git</button>
-    </form>
+    <div class="book-controls">
+      <form id="jump-form" class="jump-form">
+        <input
+          id="page-input"
+          type="number"
+          inputmode="numeric"
+          min="1"
+          placeholder={`Sayfa no... (${book.pages[0]}–${book.pages[book.pages.length - 1]})`}
+          required
+        />
+        <button type="submit" class="btn btn-primary">Git</button>
+      </form>
+
+      <button type="button" id="paket-mode-btn" class="btn">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+          <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+          <line x1="12" y1="22.08" x2="12" y2="12" />
+        </svg>
+        <span>Ödev Paketi Oluştur</span>
+      </button>
+    </div>
     <p id="jump-error" class="jump-error" hidden></p>
+
+    <!-- Ödev Paketi Seçim Barı -->
+    <div id="paket-bar" class="paket-bar" hidden>
+      <div class="paket-top">
+        <div>
+          <strong class="paket-title">Ödev Paketi Modu</strong>
+          <p id="paket-summary" class="paket-sub">Aşağıdan ödev verilen sayfalara tıkla (ör: 42, 43, 46).</p>
+        </div>
+        <button type="button" id="paket-clear" class="clear-link">Temizle</button>
+      </div>
+      <div class="paket-actions">
+        <a id="paket-wa-btn" class="btn btn-wa is-disabled" href="#" target="_blank" rel="noopener noreferrer">
+          WhatsApp'ta Paylaş
+        </a>
+        <button type="button" id="paket-copy-btn" class="btn" disabled>Linki Kopyala</button>
+        <a id="paket-open-btn" class="btn btn-primary is-disabled" href="#">Paketi Aç →</a>
+      </div>
+    </div>
   </section>
 
   <section class="panel">
     <div class="section-kicker">
       <span>Sayfa Dizini</span>
-      <span>Sadece etkinlik / soru içeren sayfalar</span>
+      <span id="grid-hint">Sadece etkinlik / soru içeren sayfalar</span>
     </div>
-    <div class="page-grid">
+    <div class="page-grid" id="page-grid">
       {book.pages.map((p) => (
         <a
           href={withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${p}/`)}
@@ -74,7 +103,7 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
   </section>
 </BaseLayout>
 
-<script define:vars={{ validPages: book.pages, baseBookUrl, bookId: book.book_id }}>
+<script define:vars={{ validPages: book.pages, baseBookUrl, bookId: book.book_id, bookTitle: book.title }}>
   const form = document.getElementById('jump-form');
   const input = document.getElementById('page-input');
   const errEl = document.getElementById('jump-error');
@@ -105,12 +134,112 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
       }
     }
   } catch (e) {}
+
+  // Ödev Paketi Oluşturucu
+  let paketMode = false;
+  const selectedPages = new Set();
+  const modeBtn = document.getElementById('paket-mode-btn');
+  const paketBar = document.getElementById('paket-bar');
+  const paketSummary = document.getElementById('paket-summary');
+  const paketWa = document.getElementById('paket-wa-btn');
+  const paketCopy = document.getElementById('paket-copy-btn');
+  const paketOpen = document.getElementById('paket-open-btn');
+  const paketClear = document.getElementById('paket-clear');
+  const gridHint = document.getElementById('grid-hint');
+  const tiles = document.querySelectorAll('.page-tile[data-page]');
+
+  function buildPaketUrl() {
+    const sorted = Array.from(selectedPages).sort((a, b) => a - b);
+    if (sorted.length === 0) return null;
+    const first = sorted[0];
+    const query = sorted.join(',');
+    return {
+      sorted,
+      rel: `${baseBookUrl}/sayfa-${first}/?odev=${query}`,
+      abs: `${window.location.origin}${baseBookUrl}/sayfa-${first}/?odev=${query}`,
+    };
+  }
+
+  function updatePaketUi() {
+    const info = buildPaketUrl();
+    if (!info) {
+      paketSummary.textContent = 'Aşağıdan ödev verilen sayfalara tıkla (ör: 42, 43, 46).';
+      paketWa.classList.add('is-disabled');
+      paketWa.setAttribute('href', '#');
+      paketOpen.classList.add('is-disabled');
+      paketOpen.setAttribute('href', '#');
+      paketCopy.disabled = true;
+      return;
+    }
+
+    const listStr = info.sorted.join(', ');
+    paketSummary.textContent = `Seçilen ${info.sorted.length} sayfa: Sayfa ${listStr}`;
+    paketWa.classList.remove('is-disabled');
+    const waText = `${bookTitle} — Ödev Paketi (Sayfa ${listStr})\n${info.abs}`;
+    paketWa.setAttribute('href', `https://wa.me/?text=${encodeURIComponent(waText)}`);
+    paketOpen.classList.remove('is-disabled');
+    paketOpen.setAttribute('href', info.rel);
+    paketCopy.disabled = false;
+  }
+
+  modeBtn?.addEventListener('click', () => {
+    paketMode = !paketMode;
+    modeBtn.classList.toggle('is-active-mode', paketMode);
+    paketBar.hidden = !paketMode;
+    gridHint.textContent = paketMode
+      ? 'Ödev Paketi için sayfalara tıkla (seç / kaldır)'
+      : 'Sadece etkinlik / soru içeren sayfalar';
+    const span = modeBtn.querySelector('span');
+    if (span) span.textContent = paketMode ? 'Seçim Modunu Kapat' : 'Ödev Paketi Oluştur';
+  });
+
+  tiles.forEach((tile) => {
+    tile.addEventListener('click', (e) => {
+      if (!paketMode) return;
+      e.preventDefault();
+      const p = Number(tile.getAttribute('data-page'));
+      if (selectedPages.has(p)) {
+        selectedPages.delete(p);
+        tile.classList.remove('is-selected');
+      } else {
+        selectedPages.add(p);
+        tile.classList.add('is-selected');
+      }
+      updatePaketUi();
+    });
+  });
+
+  paketClear?.addEventListener('click', () => {
+    selectedPages.clear();
+    tiles.forEach((t) => t.classList.remove('is-selected'));
+    updatePaketUi();
+  });
+
+  paketCopy?.addEventListener('click', async () => {
+    const info = buildPaketUrl();
+    if (!info) return;
+    try {
+      await navigator.clipboard.writeText(info.abs);
+      const old = paketCopy.textContent;
+      paketCopy.textContent = 'Kopyalandı ✓';
+      setTimeout(() => (paketCopy.textContent = old), 1500);
+    } catch (e) {}
+  });
 </script>
 
 <style>
+  .book-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
   .jump-form {
     display: flex;
     gap: 8px;
+    flex: 1 1 240px;
     max-width: 340px;
   }
 
@@ -129,6 +258,65 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
   .jump-form input:focus {
     border-color: var(--accent);
     background: var(--surface);
+  }
+
+  #paket-mode-btn.is-active-mode {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .paket-bar {
+    margin-top: 16px;
+    padding: 14px;
+    border: 1px solid var(--accent);
+    border-radius: 9px;
+    background: var(--accent-soft);
+  }
+
+  .paket-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .paket-title {
+    font-size: 0.92rem;
+    display: block;
+  }
+
+  .paket-sub {
+    margin: 2px 0 0;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+  }
+
+  .clear-link {
+    border: none;
+    background: none;
+    color: var(--muted);
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .clear-link:hover {
+    color: var(--text);
+    text-decoration: underline;
+  }
+
+  .paket-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .is-disabled {
+    opacity: 0.45;
+    pointer-events: none;
   }
 
   .jump-error {
@@ -170,10 +358,22 @@ const baseBookUrl = withBase(`/${book.grade_slug}/${book.book_slug}`);
     font-size: 0.62rem;
   }
 
+  .page-tile.is-selected {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
   .page-tile:hover {
     background: var(--text);
     border-color: var(--text);
     color: var(--bg);
     text-decoration: none;
+  }
+
+  .page-tile.is-selected:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: #ffffff;
   }
 </style>

@@ -4,6 +4,7 @@ import path from 'node:path';
 export interface AnswerItem {
   label: string;
   answer: string;
+  alt_answers?: string[];
   explanation?: string;
 }
 

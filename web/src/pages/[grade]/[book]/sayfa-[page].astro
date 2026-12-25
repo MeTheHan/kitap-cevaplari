@@ -66,6 +66,10 @@ const currentPageUrl = withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${p
 const prevUrl = prevPage !== null ? withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${prevPage}/`) : null;
 const nextUrl = nextPage !== null ? withBase(`/${book.grade_slug}/${book.book_slug}/sayfa-${nextPage}/`) : null;
 
+const hasAnyAltAnswers = pageData.activities.some((a) =>
+  (a.items || []).some((i) => (i.alt_answers || []).some((s) => s && s.trim() && s.trim() !== i.answer.trim()))
+);
+
 const historyRecord = {
   bookId: book.book_id,
   title: book.title,
@@ -103,6 +107,21 @@ const breadcrumbJsonLd = {
     <span class="mono">Sayfa {pageData.page}</span>
   </nav>
 
+  <!-- Ödev Paketi Adım Çubuğu (?odev=42,43,46,48 ile açıldığında görünür) -->
+  <section id="odev-banner" class="panel odev-banner" hidden>
+    <div class="odev-head">
+      <div class="odev-title-row">
+        <span class="odev-tag mono">ÖDEV PAKETİ</span>
+        <strong id="odev-step-text" class="mono">1 / 1</strong>
+      </div>
+      <div class="odev-head-actions">
+        <a id="odev-next-btn" class="btn btn-primary btn-sm" href="#" hidden>Sonraki Ödev →</a>
+        <a id="odev-exit-btn" class="odev-exit" href={currentPageUrl} title="Ödev paketinden çık">Çık</a>
+      </div>
+    </div>
+    <div id="odev-steps" class="odev-steps"></div>
+  </section>
+
   <article data-pagefind-body>
     <span data-pagefind-meta="title" hidden>{`${book.title} — Sayfa ${pageData.page}`}</span>
 
@@ -123,6 +142,16 @@ const breadcrumbJsonLd = {
           </svg>
           <span>Kitaba Geçirdim</span>
         </button>
+
+        {hasAnyAltAnswers && (
+          <button type="button" id="cycle-all-alts-btn" class="btn" title="Bu sayfadaki tüm sözel cevapların ifadesini değiştir">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="23 4 23 10 17 10" />
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+            </svg>
+            <span>Farklı İfade</span>
+          </button>
+        )}
 
         <a id="wa-share-btn" class="btn btn-wa" href="#" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
@@ -179,7 +208,7 @@ const breadcrumbJsonLd = {
   </div>
 </BaseLayout>
 
-<script define:vars={{ historyRecord, baseBookUrl, shareTitle: pageTitle, prevUrl, nextUrl }}>
+<script define:vars={{ historyRecord, baseBookUrl, shareTitle: pageTitle, prevUrl, nextUrl, validPages: book.pages }}>
   // 1) Son bakılan kitap & sayfa geçmişini kaydet
   try {
     const key = 'hc_recent_pages';
@@ -217,10 +246,120 @@ const breadcrumbJsonLd = {
       localStorage.setItem(doneKey, JSON.stringify(map));
     } catch (e) {}
     updateDoneUi();
+    renderOdevBanner();
   });
   updateDoneUi();
 
-  // 3) Yazı boyutu A- / A+
+  // 3) Ödev Paketi (?odev=42,43,46,48) adım çubuğu
+  let activePrevUrl = prevUrl;
+  let activeNextUrl = nextUrl;
+
+  function renderOdevBanner() {
+    const params = new URLSearchParams(window.location.search);
+    const rawOdev = params.get('odev');
+    const banner = document.getElementById('odev-banner');
+    if (!rawOdev || !banner) return;
+
+    const pages = Array.from(
+      new Set(
+        rawOdev
+          .split(',')
+          .map((x) => Number(x.trim()))
+          .filter((n) => Number.isFinite(n) && validPages.includes(n))
+      )
+    );
+    if (pages.length === 0) return;
+
+    const queryStr = pages.join(',');
+    const curIdx = pages.indexOf(historyRecord.page);
+    const doneSet = new Set(getDoneMap()[historyRecord.bookId] || []);
+
+    banner.hidden = false;
+    const stepText = document.getElementById('odev-step-text');
+    if (stepText) {
+      stepText.textContent = curIdx >= 0 ? `${curIdx + 1} / ${pages.length}` : `${pages.length} sayfa`;
+    }
+
+    const stepsEl = document.getElementById('odev-steps');
+    if (stepsEl) {
+      stepsEl.innerHTML = pages
+        .map((p) => {
+          const isCur = p === historyRecord.page;
+          const isDone = doneSet.has(p);
+          const cls = `odev-chip mono ${isCur ? 'is-current' : ''} ${isDone ? 'is-done' : ''}`;
+          return `<a class="${cls}" href="${baseBookUrl}/sayfa-${p}/?odev=${queryStr}">s.${p}${isDone ? ' ✓' : ''}</a>`;
+        })
+        .join('');
+    }
+
+    const nextOdevBtn = document.getElementById('odev-next-btn');
+    if (curIdx >= 0 && curIdx + 1 < pages.length) {
+      const nxt = pages[curIdx + 1];
+      activeNextUrl = `${baseBookUrl}/sayfa-${nxt}/?odev=${queryStr}`;
+      if (nextOdevBtn) {
+        nextOdevBtn.hidden = false;
+        nextOdevBtn.setAttribute('href', activeNextUrl);
+        nextOdevBtn.textContent = `Sonraki Ödev (s.${nxt}) →`;
+      }
+    } else if (nextOdevBtn) {
+      nextOdevBtn.hidden = true;
+    }
+
+    if (curIdx > 0) {
+      activePrevUrl = `${baseBookUrl}/sayfa-${pages[curIdx - 1]}/?odev=${queryStr}`;
+    }
+  }
+  renderOdevBanner();
+
+  // 4) "Farklı İfade" (soru bazlı + sayfa bazlı)
+  function syncActivityCopyText(panel) {
+    const copyBtn = panel?.querySelector('.copy-btn');
+    if (!copyBtn) return;
+    const rows = panel.querySelectorAll('.answer-row');
+    if (rows.length === 0) return;
+    const title = panel.getAttribute('data-activity-title') || '';
+    const lines = [title];
+    rows.forEach((row) => {
+      const lbl = row.getAttribute('data-item-label') || '';
+      const vIdx = row.getAttribute('data-variant-idx') || '0';
+      const activeSpan = row.querySelector(`.variant-text[data-v-idx="${vIdx}"]`);
+      const txt = activeSpan?.getAttribute('data-raw') || activeSpan?.textContent || '';
+      lines.push(`${lbl} ${txt}`);
+    });
+    copyBtn.setAttribute('data-copy', lines.join('\n'));
+  }
+
+  function cycleRowVariant(row) {
+    const btn = row.querySelector('.alt-btn');
+    if (!btn) return;
+    const total = Number(btn.getAttribute('data-variant-count') || '1');
+    if (total <= 1) return;
+    const cur = Number(row.getAttribute('data-variant-idx') || '0');
+    const next = (cur + 1) % total;
+    row.setAttribute('data-variant-idx', String(next));
+    row.querySelectorAll('.variant-text').forEach((sp) => {
+      sp.hidden = Number(sp.getAttribute('data-v-idx')) !== next;
+    });
+    const span = btn.querySelector('span');
+    if (span) span.textContent = `Farklı İfade (${next + 1}/${total})`;
+    btn.classList.toggle('is-alt', next !== 0);
+    syncActivityCopyText(row.closest('.activity-panel'));
+  }
+
+  document.querySelectorAll('.alt-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const row = btn.closest('.answer-row');
+      if (row) cycleRowVariant(row);
+    });
+  });
+
+  document.getElementById('cycle-all-alts-btn')?.addEventListener('click', () => {
+    document.querySelectorAll('.answer-row').forEach((row) => {
+      if (row.querySelector('.alt-btn')) cycleRowVariant(row);
+    });
+  });
+
+  // 5) Yazı boyutu A- / A+
   const scaleKey = 'hc_font_scale';
   function getScale() {
     try {
@@ -240,22 +379,22 @@ const breadcrumbJsonLd = {
   document.getElementById('font-dec')?.addEventListener('click', () => setScale(getScale() - 0.1));
   document.getElementById('font-inc')?.addEventListener('click', () => setScale(getScale() + 0.1));
 
-  // 4) Klavye ok tuşları (← / →) ile sayfa geçişi
+  // 6) Klavye ok tuşları (← / →) ile sayfa geçişi
   window.addEventListener('keydown', (e) => {
     if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName || '')) return;
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.key === 'ArrowLeft' && prevUrl) window.location.href = prevUrl;
-    if (e.key === 'ArrowRight' && nextUrl) window.location.href = nextUrl;
+    if (e.key === 'ArrowLeft' && activePrevUrl) window.location.href = activePrevUrl;
+    if (e.key === 'ArrowRight' && activeNextUrl) window.location.href = activeNextUrl;
   });
 
-  // 5) WhatsApp paylaşım linki
+  // 7) WhatsApp paylaşım linki
   const waBtn = document.getElementById('wa-share-btn');
   if (waBtn) {
     const text = `${shareTitle}\n${window.location.href}`;
     waBtn.setAttribute('href', `https://wa.me/?text=${encodeURIComponent(text)}`);
   }
 
-  // 6) Sayfa linkini kopyala
+  // 8) Sayfa linkini kopyala
   const copyLinkBtn = document.getElementById('copy-link-btn');
   copyLinkBtn?.addEventListener('click', async () => {
     try {
@@ -269,13 +408,13 @@ const breadcrumbJsonLd = {
     } catch (e) {}
   });
 
-  // 7) Hızlı sayfa seçici
+  // 9) Hızlı sayfa seçici
   const pageSelect = document.getElementById('quick-page-select');
   pageSelect?.addEventListener('change', () => {
     window.location.href = `${baseBookUrl}/sayfa-${pageSelect.value}/`;
   });
 
-  // 8) Etkinlik kopyalama butonları
+  // 10) Etkinlik kopyalama butonları
   document.querySelectorAll('.copy-btn').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const text = btn.getAttribute('data-copy') || '';
@@ -294,6 +433,87 @@ const breadcrumbJsonLd = {
 </script>
 
 <style>
+  .odev-banner {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    padding: 14px 16px;
+  }
+
+  .odev-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+
+  .odev-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .odev-tag {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    background: var(--accent);
+    color: #ffffff;
+    padding: 2px 7px;
+    border-radius: 5px;
+  }
+
+  .odev-head-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btn-sm {
+    padding: 6px 11px;
+    font-size: 0.8rem;
+  }
+
+  .odev-exit {
+    font-size: 0.8rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .odev-steps {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  :global(.odev-chip) {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 6px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text-secondary);
+  }
+
+  :global(.odev-chip:hover) {
+    text-decoration: none;
+    border-color: var(--text);
+    color: var(--text);
+  }
+
+  :global(.odev-chip.is-done) {
+    border-color: var(--wa-border);
+    color: var(--wa);
+  }
+
+  :global(.odev-chip.is-current) {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+  }
+
   .header-meta {
     display: flex;
     align-items: center;

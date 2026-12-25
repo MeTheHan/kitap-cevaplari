@@ -52,7 +52,7 @@ const compactWithExplanations = isCompactGrid
   : [];
 ---
 
-<section class="panel activity-panel">
+<section class="panel activity-panel" data-activity-title={activity.title}>
   <div class="activity-head">
     <div class="activity-title-group">
       <h2>{activity.title}</h2>
@@ -123,20 +123,56 @@ const compactWithExplanations = isCompactGrid
       </div>
     ) : (
       <ol class={`answer-rows ${hasValidTable || safeSvg ? 'has-top-border' : ''}`}>
-        {activity.items.map((item) => (
-          <li class="answer-row">
-            <span class="row-label mono">{item.label}</span>
-            <div class="row-content">
-              <div class="row-text" set:html={renderRichText(item.answer)} />
-              {item.explanation && item.explanation.trim().length > 0 && (
-                <details class="why-box">
-                  <summary>Meraklısına</summary>
-                  <div class="why-body" set:html={renderRichText(item.explanation)} />
-                </details>
-              )}
-            </div>
-          </li>
-        ))}
+        {activity.items.map((item) => {
+          const alts = (item.alt_answers || []).filter((s) => s && s.trim() && s.trim() !== item.answer.trim());
+          const allVariants = [item.answer, ...alts];
+          const hasAlts = allVariants.length > 1;
+          const hasWhy = Boolean(item.explanation && item.explanation.trim().length > 0);
+          return (
+            <li class="answer-row" data-item-label={item.label} data-variant-idx="0">
+              <span class="row-label mono">{item.label}</span>
+              <div class="row-content">
+                <div class="row-text">
+                  {allVariants.map((variant, vIdx) => (
+                    <span
+                      class="variant-text"
+                      data-v-idx={vIdx}
+                      data-raw={variant}
+                      hidden={vIdx !== 0}
+                      set:html={renderRichText(variant)}
+                    />
+                  ))}
+                </div>
+
+                {(hasAlts || hasWhy) && (
+                  <div class="row-tools">
+                    {hasAlts && (
+                      <button
+                        type="button"
+                        class="alt-btn mono"
+                        data-variant-count={allVariants.length}
+                        title="Aynı doğru cevabı farklı kelimelerle göster"
+                      >
+                        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <polyline points="23 4 23 10 17 10" />
+                          <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+                        </svg>
+                        <span>Farklı İfade (1/{allVariants.length})</span>
+                      </button>
+                    )}
+
+                    {hasWhy && (
+                      <details class="why-box">
+                        <summary>Meraklısına</summary>
+                        <div class="why-body" set:html={renderRichText(item.explanation)} />
+                      </details>
+                    )}
+                  </div>
+                )}
+              </div>
+            </li>
+          );
+        })}
       </ol>
     )
   )}
@@ -288,10 +324,53 @@ const compactWithExplanations = isCompactGrid
     overflow-wrap: anywhere;
   }
 
-  .why-box {
+  .variant-text[hidden] {
+    display: none;
+  }
+
+  .row-tools {
     margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px 14px;
+  }
+
+  .alt-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text-secondary);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  }
+
+  .alt-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .alt-btn.is-alt {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .why-box {
     font-size: 0.84rem;
     color: var(--text-secondary);
+    flex: 1 1 100%;
+  }
+
+  .row-tools .why-box {
+    margin-top: 0;
   }
 
   .why-box summary {
