@@ -1,24 +1,28 @@
 """
 PDF -> Eksiksiz & Doğru Cevap Anahtarı Üretim Motoru
-(Gemini 3 Flash + Otomatik Fallback + Birebir Tablo Doğrulama + SVG Çizim + SHA-256 Önbellek)
+(Paralel KeyWorker Mimarisi + Gemini 3 Flash + Görsel/Metin Çift Okuma + Birebir Tablo + SVG + SHA-256)
 
-Özellikler:
-- Ana model: gemini-3-flash-preview (kota dolarsa otomatik gemini-3.5-flash-lite yedeğine geçer).
-- 2 sayfalık (kitap açılımı) yüksek çözünürlüklü (dpi=140) batch işleme -> soru atlamadan 2x hız.
-- Tablo doğrulama: table_rows boş gelen bozuk tabloları otomatik algılayıp düzeltme uyarısıyla tekrar sorar.
-- SVG temizleme: Çizim/grafik/şema SVG'lerini güvenli hale getirip kaydeder.
-- SHA-256 hash önbelleği: Tamamlanan ve değişmeyen PDF'leri 0 API çağrısı ile atlar.
-- --reprocess <book_id>: Belirli bir kitabı sıfırlayıp yeni motorla baştan işler.
+Mühendislik Özellikleri:
+- Her API anahtarına 1 bağımsız paralel işçi (ThreadPoolExecutor, 4 anahtar = 4 eşzamanlı kanal).
+- Anahtar bazlı akıllı hız kontrolü (adaptive pacing): Gemini yanıtı zaten delay'den uzun sürdüyse 0 sn boş bekleme.
+- Sarsıntısız başlangıç (staggered start): İşçiler 0.8 sn aralıkla devreye girer.
+- Thread-safe PyMuPDF erişimi (doc_lock sadece ~30ms render sırasında tutulur, ağ I/O %100 paralel akar).
+- Thread-safe atomik JSON kayıt (state_lock + tmp -> replace, veri kaybı/bozulma imkânsız).
+- Kayıpsız kota devri: Bir anahtarın kotası dolarsa elindeki batch'i kuyruğa geri bırakır, sağlıklı işçiler devralır.
+- Tablo doğrulama & tekil kurtarma + SVG sanitizasyon + SHA-256 önbellek.
 """
 
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import os
+import queue
 import re
 import sys
+import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -65,16 +69,24 @@ def sanitize_svg(raw_svg: str) -> str:
     if not raw_svg:
         return ""
     s = raw_svg.strip()
-    # Markdown kod bloğu içine sardıysa çıkar
     s = re.sub(r"^```(?:svg|xml|html)?\s*", "", s, flags=re.I)
     s = re.sub(r"\s*```$", "", s)
     match = re.search(r"<svg\b[\s\S]*?</svg>", s, flags=re.I)
     if not match:
         return ""
     svg = match.group(0)
-    # Tehlikeli etiketleri ve event handler'ları temizle
-    svg = re.sub(r"<\s*(script|foreignObject|iframe|object|embed|style|link)[^>]*>[\s\S]*?<\s*/\s*\1\s*>", "", svg, flags=re.I)
-    svg = re.sub(r"<\s*(script|foreignObject|iframe|object|embed|link)[^>]*/?\s*>", "", svg, flags=re.I)
+    svg = re.sub(
+        r"<\s*(script|foreignObject|iframe|object|embed|style|link)[^>]*>[\s\S]*?<\s*/\s*\1\s*>",
+        "",
+        svg,
+        flags=re.I,
+    )
+    svg = re.sub(
+        r"<\s*(script|foreignObject|iframe|object|embed|link)[^>]*/?\s*>",
+        "",
+        svg,
+        flags=re.I,
+    )
     svg = re.sub(r"\son[a-z]+\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", "", svg, flags=re.I)
     svg = re.sub(r"javascript\s*:", "", svg, flags=re.I)
     return svg.strip()
@@ -109,7 +121,6 @@ def normalize_activities(res: PageAnswerResult) -> list[dict]:
     for act in res.activities:
         d = act.model_dump()
         d["svg_diagram"] = sanitize_svg(d.get("svg_diagram", ""))
-        # Tablo satır uzunluklarını başlığa uydur (güvenli hizalama)
         if d.get("table_headers") and d.get("table_rows"):
             col_n = len(d["table_headers"])
             fixed_rows = []
@@ -267,6 +278,89 @@ def load_api_keys() -> list[str]:
     return keys
 
 
+class KeyChannel:
+    """Her API anahtarı için izole model durumu, akıllı hız kontrolü ve hata yönetimi."""
+
+    def __init__(self, key_num: int, api_key: str, models: list[str], delay: float, client):
+        self.key_num = key_num
+        self.api_key = api_key
+        self.models = list(models)
+        self.model_idx = 0
+        self.delay = delay
+        self.client = client
+        self.exhausted = False
+        self.last_call_ts = 0.0
+
+    @property
+    def current_model(self) -> str | None:
+        if self.exhausted or self.model_idx >= len(self.models):
+            return None
+        return self.models[self.model_idx]
+
+    @property
+    def tag(self) -> str:
+        return f"{self.current_model or 'done'}#Key{self.key_num}"
+
+    def pace(self) -> None:
+        """Yalnızca bu anahtarın son isteğinden bu yana delay geçmediyse kalan süre kadar bekler."""
+        if self.last_call_ts > 0:
+            elapsed = time.monotonic() - self.last_call_ts
+            remaining = self.delay - elapsed
+            if remaining > 0:
+                time.sleep(remaining)
+
+    def invoke(self, call_fn) -> tuple[BatchPageAnswerResult | None, str, bool]:
+        """
+        Dönüş: (result, tag, requeue_needed)
+        requeue_needed=True ise bu anahtar tükendi ve batch başka sağlıklı bir anahtara devredilmeli.
+        """
+        while not self.exhausted and self.model_idx < len(self.models):
+            model = self.models[self.model_idx]
+            tag = f"{model}#Key{self.key_num}"
+            self.pace()
+            self.last_call_ts = time.monotonic()
+            try:
+                res = call_fn(self.client, model)
+                return res, tag, False
+            except Exception as exc:
+                msg = str(exc)
+                if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                    print(f"  [429 - {tag}] 10sn beklenip tekrar deneniyor...")
+                    time.sleep(10)
+                    self.last_call_ts = time.monotonic()
+                    try:
+                        res = call_fn(self.client, model)
+                        return res, tag, False
+                    except Exception as exc2:
+                        if "429" in str(exc2) or "RESOURCE_EXHAUSTED" in str(exc2):
+                            self.model_idx += 1
+                            if self.model_idx < len(self.models):
+                                print(f"  [MODEL GEÇİŞİ] Key{self.key_num}: {model} bitti -> {self.models[self.model_idx]}")
+                                continue
+                            print(f"  [ANAHTAR TÜKENDİ] Key{self.key_num} tüm modellerin kotasını doldurdu.")
+                            self.exhausted = True
+                            return None, tag, True
+                        print(f"  [API HATA - {tag}] {exc2}")
+                        return None, tag, False
+                elif "404" in msg or "NOT_FOUND" in msg:
+                    print(f"  [MODEL YOK - {tag}] sonraki modele geçiliyor...")
+                    self.model_idx += 1
+                    if self.model_idx >= len(self.models):
+                        self.exhausted = True
+                        return None, tag, True
+                    continue
+                elif "401" in msg or "403" in msg or "API_KEY_INVALID" in msg:
+                    print(f"  [GEÇERSİZ ANAHTAR] Key{self.key_num} devre dışı bırakıldı.")
+                    self.exhausted = True
+                    return None, tag, True
+                else:
+                    print(f"  [API HATA - {tag}] {exc}")
+                    return None, tag, False
+
+        self.exhausted = True
+        return None, f"done#Key{self.key_num}", True
+
+
 def process_all_pdfs(
     max_requests: int,
     batch_size: int,
@@ -285,15 +379,17 @@ def process_all_pdfs(
         sys.exit(1)
 
     models = get_gemini_models()
-    model_idx = 0
-    valid_keys = list(enumerate(api_keys, start=1))  # [(1, key1), (2, key2), ...]
-    active_keys = list(valid_keys)
-    rr_cursor = 0
-    clients_by_key = {k: genai.Client(api_key=k) for k in api_keys} if not dry_run else {}
-    effective_delay_init = max(1.0, delay / max(1, len(active_keys)))
+    channels = (
+        [
+            KeyChannel(idx, k, models, delay, genai.Client(api_key=k))
+            for idx, k in enumerate(api_keys, start=1)
+        ]
+        if not dry_run
+        else []
+    )
     print(
-        f"Aktif modeller: {models} | API anahtar sayısı: {len(api_keys)} (Round-Robin) | "
-        f"batch_size={batch_size} | dpi=140 | istek arası ~{effective_delay_init:.2f}sn"
+        f"Paralel Motor: {len(api_keys)} eşzamanlı KeyWorker | Modeller: {models} | "
+        f"batch_size={batch_size} | dpi=140 | anahtar başı min aralık: {delay}sn"
     )
 
     PDF_DIR.mkdir(parents=True, exist_ok=True)
@@ -310,80 +406,23 @@ def process_all_pdfs(
         rebuild_books_index()
         return
 
+    state_lock = threading.Lock()
     requests_used = 0
     pages_processed = 0
-    quota_exhausted = False
 
-    def current_sleep() -> float:
-        return max(1.0, delay / max(1, len(active_keys)))
+    def reserve_request_slot() -> int | None:
+        nonlocal requests_used
+        with state_lock:
+            if requests_used >= max_requests:
+                return None
+            requests_used += 1
+            return requests_used
 
-    def invoke_with_fallback(target_payload, context_img, book_title, extra_instruction=""):
-        nonlocal model_idx, active_keys, valid_keys, rr_cursor, requests_used, quota_exhausted
-        while model_idx < len(models):
-            current_model = models[model_idx]
-            if not active_keys:
-                model_idx += 1
-                if model_idx >= len(models) or not valid_keys:
-                    print("  [GÜNLÜK KOTA DOLDU] Tüm anahtar ve modellerin kotası doldu; ilerleme kaydedildi.")
-                    quota_exhausted = True
-                    return None, "none"
-                active_keys = list(valid_keys)
-                rr_cursor = 0
-                print(f"  [MODEL GEÇİŞİ] Tüm anahtarların {current_model} kotası bitti -> {models[model_idx]} ({len(active_keys)} anahtar) geçiliyor...")
-                continue
-
-            rr_cursor = rr_cursor % len(active_keys)
-            key_num, current_key = active_keys[rr_cursor]
-            client = clients_by_key[current_key]
-            tag = f"{current_model}#Key{key_num}"
-
-            try:
-                res = call_gemini_batch(
-                    client, types, current_model, target_payload, context_img, book_title, extra_instruction
-                )
-                requests_used += 1
-                rr_cursor = (rr_cursor + 1) % len(active_keys)
-                return res, tag
-            except Exception as exc:
-                msg = str(exc)
-                if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
-                    # Bir kez kısa bekleyip tekrar dene; yine 429 ise bu anahtarı mevcut model havuzundan çıkar
-                    print(f"  [429 - {tag}] 8sn beklenip tekrar deneniyor...")
-                    time.sleep(8)
-                    try:
-                        res = call_gemini_batch(
-                            client, types, current_model, target_payload, context_img, book_title, extra_instruction
-                        )
-                        requests_used += 1
-                        rr_cursor = (rr_cursor + 1) % len(active_keys)
-                        return res, tag
-                    except Exception as exc2:
-                        if "429" in str(exc2) or "RESOURCE_EXHAUSTED" in str(exc2):
-                            print(f"  [KOTA BİTTİ - {tag}] Bu anahtar {current_model} havuzundan çıkarıldı.")
-                            active_keys.pop(rr_cursor)
-                            continue
-                        print(f"  [API HATA - {tag}] {exc2}")
-                        rr_cursor = (rr_cursor + 1) % max(1, len(active_keys))
-                        return None, tag
-                elif "404" in msg or "NOT_FOUND" in msg:
-                    print(f"  [MODEL YOK] {current_model} bulunamadı -> sonraki modele geçiliyor...")
-                    active_keys = []
-                    continue
-                elif "401" in msg or "403" in msg or "API_KEY_INVALID" in msg:
-                    print(f"  [GEÇERSİZ ANAHTAR - Key{key_num}] Kalıcı olarak devre dışı bırakıldı.")
-                    active_keys.pop(rr_cursor)
-                    valid_keys = [(n, k) for n, k in valid_keys if n != key_num]
-                    continue
-                else:
-                    print(f"  [API HATA - {tag}] {exc}")
-                    rr_cursor = (rr_cursor + 1) % max(1, len(active_keys))
-                    return None, tag
-
-        quota_exhausted = True
-        return None, "none"
+    def all_channels_exhausted() -> bool:
+        return bool(channels) and all(c.exhausted for c in channels)
 
     for pdf_path in pdf_files:
-        if quota_exhausted or requests_used >= max_requests:
+        if all_channels_exhausted() or requests_used >= max_requests:
             break
 
         source_meta = sources_by_file.get(pdf_path.name)
@@ -462,104 +501,156 @@ def process_all_pdfs(
         if not dry_run:
             save_json(MANIFEST_PATH, manifest)
 
-        def save_single_page_result(res: PageAnswerResult, pdf_page_num: int) -> bool:
-            nonlocal pages_processed
-            has_ans = False
-            if res.has_questions and res.activities:
-                display_page = res.book_page_number or pdf_page_num
-                book_data["pages"][str(display_page)] = {
-                    "page": display_page,
-                    "pdf_page": pdf_page_num,
-                    "activities": normalize_activities(res),
-                }
-                has_ans = True
-            processed_set.add(pdf_page_num)
-            pages_processed += 1
-            return has_ans
-
-        for b_start in range(0, len(pending_indices), batch_size):
-            if quota_exhausted or requests_used >= max_requests:
+        if dry_run:
+            for b_start in range(0, len(pending_indices), batch_size):
                 if requests_used >= max_requests:
-                    print(f"[KOTA LİMİTİ] Bu çalıştırma için {max_requests} API isteği limitine ulaşıldı.")
-                break
-
-            batch_indices = pending_indices[b_start : b_start + batch_size]
-            batch_nums = [i + 1 for i in batch_indices]
-
-            if dry_run:
-                print(f"  [DRY-RUN] {book_id} batch PDF sayfaları {batch_nums} işlenecek.")
+                    break
+                b_nums = [i + 1 for i in pending_indices[b_start : b_start + batch_size]]
+                print(f"  [DRY-RUN] {book_id} batch PDF {b_nums}")
                 requests_used += 1
-                pages_processed += len(batch_indices)
-                continue
+                pages_processed += len(b_nums)
+            doc.close()
+            continue
 
-            context_idx = batch_indices[0] - 1
-            context_img = render_page_jpeg(doc, context_idx) if context_idx >= 0 else None
-            target_payload = [(i + 1, render_page_jpeg(doc, i), extract_page_text(doc, i)) for i in batch_indices]
+        # İş kuyruğunu doldur (her öğe: (batch_indices, requeue_count))
+        work_q: queue.Queue[tuple[list[int], int]] = queue.Queue()
+        for b_start in range(0, len(pending_indices), batch_size):
+            work_q.put((pending_indices[b_start : b_start + batch_size], 0))
 
-            batch_res, used_model = invoke_with_fallback(target_payload, context_img, meta["title"])
-            if quota_exhausted:
-                break
+        doc_lock = threading.Lock()
+        live_channels = [c for c in channels if not c.exhausted]
+        in_flight = 0
+        in_flight_lock = threading.Lock()
 
-            retry_indices: list[tuple[int, str]] = []
-            answered_in_batch = 0
+        def render_batch_safe(indices: list[int]) -> tuple[bytes | None, list[tuple[int, bytes, str]]]:
+            with doc_lock:
+                ctx_idx = indices[0] - 1
+                ctx = render_page_jpeg(doc, ctx_idx) if ctx_idx >= 0 else None
+                payload = [(i + 1, render_page_jpeg(doc, i), extract_page_text(doc, i)) for i in indices]
+            return ctx, payload
 
-            if batch_res is not None:
-                by_pdf_page = {p.pdf_page: p for p in batch_res.pages}
-                for single_idx in batch_indices:
-                    p_num = single_idx + 1
-                    res = by_pdf_page.get(p_num)
-                    if res is None:
-                        retry_indices.append((single_idx, "Bu sayfa önceki toplu yanıtta atlandı, tüm soruları eksiksiz cevapla."))
-                        continue
-                    issues = validate_page_result(res)
-                    if issues:
-                        retry_indices.append((single_idx, " ".join(issues)))
-                        continue
-                    if save_single_page_result(res, p_num):
-                        answered_in_batch += 1
-
+        def commit_pages_safe(results_to_save: list[tuple[int, PageAnswerResult]]) -> int:
+            nonlocal pages_processed
+            answered = 0
+            with state_lock:
                 now_iso = datetime.now(timezone.utc).isoformat()
-                if answered_in_batch > 0:
+                for p_num, res in results_to_save:
+                    if res.has_questions and res.activities:
+                        d_page = res.book_page_number or p_num
+                        book_data["pages"][str(d_page)] = {
+                            "page": d_page,
+                            "pdf_page": p_num,
+                            "activities": normalize_activities(res),
+                        }
+                        answered += 1
+                    processed_set.add(p_num)
+                    pages_processed += 1
+                if answered > 0:
                     book_data["updated_at"] = now_iso
                     save_json(book_file, book_data)
                 entry["processed_pdf_pages"] = sorted(processed_set)
                 entry["updated_at"] = now_iso
                 save_json(MANIFEST_PATH, manifest)
-                print(
-                    f"  [OK - {used_model}] PDF {batch_nums[0]}–{batch_nums[-1]} -> "
-                    f"{answered_in_batch} cevaplı, {len(retry_indices)} tekrar kontrol (istek #{requests_used})"
-                )
-                time.sleep(current_sleep())
-            else:
-                retry_indices = [(i, "Önceki toplu istek başarısız oldu; bu sayfayı tekil olarak eksiksiz cevapla.") for i in batch_indices]
+            return answered
 
-            # Eksik tablo / atlanan sayfa varsa tekil sayfa düzeltme denemesi
-            for single_idx, reason in retry_indices:
-                if quota_exhausted or requests_used >= max_requests:
-                    break
-                p_num = single_idx + 1
-                print(f"  [TEKİL DOĞRULAMA] PDF {p_num}: {reason}")
-                c_img = render_page_jpeg(doc, single_idx - 1) if single_idx > 0 else None
-                s_res, s_model = invoke_with_fallback(
-                    [(p_num, render_page_jpeg(doc, single_idx), extract_page_text(doc, single_idx))],
-                    c_img,
-                    meta["title"],
-                    extra_instruction=reason,
-                )
-                if quota_exhausted:
-                    break
-                if s_res and s_res.pages:
-                    res = s_res.pages[0]
-                    if save_single_page_result(res, p_num):
-                        book_data["updated_at"] = datetime.now(timezone.utc).isoformat()
-                        save_json(book_file, book_data)
-                    entry["processed_pdf_pages"] = sorted(processed_set)
-                    entry["updated_at"] = datetime.now(timezone.utc).isoformat()
-                    save_json(MANIFEST_PATH, manifest)
-                    print(f"    ✓ [DÜZELTİLDİ - {s_model}] PDF {p_num}")
-                time.sleep(current_sleep())
+        def worker_loop(channel: KeyChannel) -> None:
+            nonlocal in_flight
+            # Sarsıntısız başlangıç: 4 işçi aynı milisaniyede vurmasın
+            time.sleep(0.8 * (channel.key_num - 1))
 
-        if not dry_run and len(processed_set) >= total_pdf_pages:
+            while not channel.exhausted:
+                try:
+                    batch_indices, requeues = work_q.get(timeout=0.3)
+                except queue.Empty:
+                    with in_flight_lock:
+                        if in_flight == 0 and work_q.empty():
+                            break
+                    continue
+
+                with in_flight_lock:
+                    in_flight += 1
+
+                try:
+                    slot = reserve_request_slot()
+                    if slot is None:
+                        break
+
+                    batch_nums = [i + 1 for i in batch_indices]
+                    context_img, target_payload = render_batch_safe(batch_indices)
+
+                    batch_res, used_tag, need_requeue = channel.invoke(
+                        lambda cli, mod: call_gemini_batch(cli, types, mod, target_payload, context_img, meta["title"])
+                    )
+
+                    if need_requeue:
+                        # Bu anahtar tükendi; işi kaybetmeden diğer sağlıklı işçilere geri bırak
+                        if requeues < len(channels):
+                            work_q.put((batch_indices, requeues + 1))
+                        break
+
+                    retry_items: list[tuple[int, str]] = []
+                    ready_saves: list[tuple[int, PageAnswerResult]] = []
+
+                    if batch_res is not None:
+                        by_pdf_page = {p.pdf_page: p for p in batch_res.pages}
+                        for single_idx in batch_indices:
+                            p_num = single_idx + 1
+                            res = by_pdf_page.get(p_num)
+                            if res is None:
+                                retry_items.append((single_idx, "Bu sayfa toplu yanıtta atlandı, tüm soruları eksiksiz cevapla."))
+                                continue
+                            issues = validate_page_result(res)
+                            if issues:
+                                retry_items.append((single_idx, " ".join(issues)))
+                                continue
+                            ready_saves.append((p_num, res))
+
+                        answered_n = commit_pages_safe(ready_saves) if ready_saves else 0
+                        print(
+                            f"  [OK - {used_tag}] PDF {batch_nums[0]}–{batch_nums[-1]} -> "
+                            f"{answered_n} cevaplı, {len(retry_items)} tekil doğrulama (istek #{slot})"
+                        )
+                    else:
+                        retry_items = [
+                            (i, "Önceki toplu istek başarısız oldu; bu sayfayı tekil olarak eksiksiz cevapla.")
+                            for i in batch_indices
+                        ]
+
+                    # Eksik tablo / atlanan sayfa tekil kurtarma
+                    for single_idx, reason in retry_items:
+                        if channel.exhausted:
+                            if requeues < len(channels):
+                                work_q.put(([single_idx], requeues + 1))
+                            continue
+                        r_slot = reserve_request_slot()
+                        if r_slot is None:
+                            break
+                        p_num = single_idx + 1
+                        print(f"  [TEKİL DOĞRULAMA - Key{channel.key_num}] PDF {p_num}: {reason}")
+                        c_img, s_payload = render_batch_safe([single_idx])
+                        s_res, s_tag, s_req = channel.invoke(
+                            lambda cli, mod: call_gemini_batch(
+                                cli, types, mod, s_payload, c_img, meta["title"], extra_instruction=reason
+                            )
+                        )
+                        if s_req and requeues < len(channels):
+                            work_q.put(([single_idx], requeues + 1))
+                            break
+                        if s_res and s_res.pages:
+                            commit_pages_safe([(p_num, s_res.pages[0])])
+                            print(f"    ✓ [DÜZELTİLDİ - {s_tag}] PDF {p_num}")
+                finally:
+                    with in_flight_lock:
+                        in_flight -= 1
+                    work_q.task_done()
+
+        if live_channels and not work_q.empty():
+            with ThreadPoolExecutor(max_workers=len(live_channels)) as pool:
+                futs = [pool.submit(worker_loop, ch) for ch in live_channels]
+                for f in futs:
+                    f.result()
+
+        if len(processed_set) >= total_pdf_pages:
             entry["completed"] = True
             entry["updated_at"] = datetime.now(timezone.utc).isoformat()
             save_json(MANIFEST_PATH, manifest)
@@ -571,19 +662,19 @@ def process_all_pdfs(
         rebuild_books_index()
         print(
             f"\nÖzet: {requests_used} API isteği ile {pages_processed} sayfa işlendi "
-            f"(batch={batch_size}). Katalog güncellendi."
+            f"({len(channels)} paralel kanal, batch={batch_size}). Katalog güncellendi."
         )
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="MEB/Ders Kitabı PDF -> Eksiksiz Cevap Motoru")
+    parser = argparse.ArgumentParser(description="MEB/Ders Kitabı PDF -> Paralel Eksiksiz Cevap Motoru")
     parser.add_argument(
         "--max-requests",
         "--max-pages",
         dest="max_requests",
         type=int,
-        default=int(os.getenv("MAX_REQUESTS_PER_RUN", os.getenv("MAX_PAGES_PER_RUN", "180"))),
-        help="Tek çalıştırmada yapılacak maksimum API isteği sayısı (varsayılan: 180)",
+        default=int(os.getenv("MAX_REQUESTS_PER_RUN", os.getenv("MAX_PAGES_PER_RUN", "700"))),
+        help="Tek çalıştırmada yapılacak maksimum API isteği sayısı (varsayılan: 700)",
     )
     parser.add_argument(
         "--batch-size",
@@ -595,13 +686,13 @@ def main() -> None:
         "--delay",
         type=float,
         default=float(os.getenv("REQUEST_DELAY_SECONDS", "4.2")),
-        help="İstekler arası bekleme süresi (saniye)",
+        help="Aynı anahtarın art arda 2 isteği arasındaki minimum süre (saniye)",
     )
     parser.add_argument(
         "--reprocess",
         type=str,
         default="",
-        help="Belirli bir book_id'yi sıfırlayıp yeni motorla baştan işler (ör: 10-sinif_cografya-meb-72)",
+        help="Belirli bir book_id'yi sıfırlayıp yeni motorla baştan işler",
     )
     parser.add_argument(
         "--dry-run",

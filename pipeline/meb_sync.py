@@ -13,8 +13,10 @@ Kaynak: https://tymm.meb.gov.tr/ders-kitaplari/temel-egitim ve /ortaogretim
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import re
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin
@@ -229,18 +231,48 @@ def discover_tymm_books() -> list[dict]:
     return ordered
 
 
-def download_pending_pdfs(max_download: int = 3, grades: list[int] | None = None) -> int:
+def _download_one_pdf(item: dict) -> bool:
+    pdf_url = item["pdf_url"]
+    filename = item["filename"]
+    target = PDF_DIR / filename
+
+    session = requests.Session()
+    session.headers.update(HEADERS)
+
+    for attempt in range(1, 3):
+        try:
+            print(f"[İNDİRİLİYOR] {item['title']} -> {filename}")
+            resp = session.get(pdf_url, timeout=120, stream=True)
+            resp.raise_for_status()
+            tmp = target.with_suffix(f".pdf.part.{attempt}")
+            with tmp.open("wb") as f:
+                for chunk in resp.iter_content(chunk_size=1024 * 256):
+                    if chunk:
+                        f.write(chunk)
+            tmp.replace(target)
+            print(f"  ✓ İndirildi: {filename} ({target.stat().st_size // 1024} KB)")
+            return True
+        except Exception as exc:
+            print(f"  [UYARI - deneme {attempt}/2] {filename} indirilemedi: {exc}")
+            if attempt < 2:
+                time.sleep(3)
+    return False
+
+
+def download_pending_pdfs(
+    max_download: int = 3,
+    grades: list[int] | None = None,
+    workers: int = 3,
+) -> int:
     data = load_json(SOURCES_PATH, {"sources": []})
     sources = data.get("sources", [])
     manifest = load_json(MANIFEST_PATH, {"books": {}})
 
     PDF_DIR.mkdir(parents=True, exist_ok=True)
-    session = requests.Session()
-    session.headers.update(HEADERS)
+    to_download: list[dict] = []
 
-    downloaded = 0
     for item in sources:
-        if downloaded >= max_download:
+        if len(to_download) >= max_download:
             break
         if not item.get("enabled", True):
             continue
@@ -261,22 +293,23 @@ def download_pending_pdfs(max_download: int = 3, grades: list[int] | None = None
         if target.exists() and target.stat().st_size > 10_000:
             continue
 
-        print(f"[İNDİRİLİYOR] {item['title']} -> {filename}")
-        try:
-            resp = session.get(pdf_url, timeout=90, stream=True)
-            resp.raise_for_status()
-            tmp = target.with_suffix(".pdf.part")
-            with tmp.open("wb") as f:
-                for chunk in resp.iter_content(chunk_size=1024 * 256):
-                    if chunk:
-                        f.write(chunk)
-            tmp.replace(target)
-            downloaded += 1
-            print(f"  ✓ İndirildi ({target.stat().st_size // 1024} KB)")
-        except Exception as exc:
-            print(f"  [HATA] İndirilemedi ({pdf_url}): {exc}")
+        to_download.append(item)
 
-    print(f"İndirme tamamlandı. Yeni indirilen PDF: {downloaded}")
+    if not to_download:
+        print("İndirilecek yeni PDF yok (tüm hedefler zaten önbellekte veya tamamlandı).")
+        return 0
+
+    max_w = max(1, min(workers, len(to_download), 3))
+    print(f"{len(to_download)} PDF, {max_w} paralel kanaldan indiriliyor...")
+    downloaded = 0
+
+    with ThreadPoolExecutor(max_workers=max_w) as pool:
+        futures = [pool.submit(_download_one_pdf, item) for item in to_download]
+        for fut in as_completed(futures):
+            if fut.result():
+                downloaded += 1
+
+    print(f"İndirme tamamlandı. Yeni indirilen PDF: {downloaded}/{len(to_download)}")
     return downloaded
 
 
