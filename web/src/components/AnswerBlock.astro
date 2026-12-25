@@ -1,6 +1,7 @@
 ---
 import type { ActivityBlock } from '../lib/data';
 import { renderRichText } from '../lib/math';
+import ChartBlock from './ChartBlock.astro';
 
 interface Props {
   activity: ActivityBlock;
@@ -8,20 +9,13 @@ interface Props {
 
 const { activity } = Astro.props;
 
-function sanitizeSvg(raw?: string): string {
-  if (!raw) return '';
-  let s = raw.trim();
-  const match = s.match(/<svg\b[\s\S]*?<\/svg>/i);
-  if (!match) return '';
-  s = match[0];
-  s = s.replace(/<\s*(script|foreignObject|iframe|object|embed|style|link)[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, '');
-  s = s.replace(/<\s*(script|foreignObject|iframe|object|embed|link)[^>]*\/?\s*>/gi, '');
-  s = s.replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '');
-  s = s.replace(/javascript\s*:/gi, '');
-  return s.trim();
-}
-
-const safeSvg = sanitizeSvg(activity.svg_diagram);
+const hasChart = Boolean(
+  activity.chart &&
+    Array.isArray(activity.chart.labels) &&
+    Array.isArray(activity.chart.values) &&
+    activity.chart.labels.length >= 2 &&
+    activity.chart.labels.length === activity.chart.values.length
+);
 const hasValidTable =
   (activity.table_headers?.length || 0) > 0 && (activity.table_rows?.length || 0) > 0;
 const hasItems = (activity.items?.length || 0) > 0;
@@ -34,7 +28,7 @@ const typeLabels: Record<ActivityBlock['type'], string> = {
   matching: 'Eşleştirme',
   multiple_choice: 'Test',
   true_false: 'Doğru / Yanlış',
-  diagram: 'Çizim / Şema',
+  diagram: 'Grafik / Şema',
 };
 
 const copyParts: string[] = [activity.title];
@@ -69,11 +63,7 @@ const compactWithExplanations = isCompactGrid
 
   {activity.note && <p class="activity-note" set:html={renderRichText(activity.note)} />}
 
-  {safeSvg && (
-    <div class="diagram-wrap">
-      <div class="diagram-canvas" set:html={safeSvg} />
-    </div>
-  )}
+  {hasChart && activity.chart && <ChartBlock chart={activity.chart} />}
 
   {hasValidTable && (
     <div class="table-wrap">
@@ -102,7 +92,7 @@ const compactWithExplanations = isCompactGrid
 
   {hasItems && (
     isCompactGrid ? (
-      <div class={hasValidTable || safeSvg ? 'has-top-border' : ''}>
+      <div class={hasValidTable || hasChart ? 'has-top-border' : ''}>
         <div class="compact-grid">
           {activity.items.map((item) => (
             <div class="compact-cell">
@@ -128,7 +118,7 @@ const compactWithExplanations = isCompactGrid
         )}
       </div>
     ) : (
-      <ol class={`answer-rows ${hasValidTable || safeSvg ? 'has-top-border' : ''}`}>
+      <ol class={`answer-rows ${hasValidTable || hasChart ? 'has-top-border' : ''}`}>
         {activity.items.map((item) => {
           const alts = (item.alt_answers || []).filter((s) => s && s.trim() && s.trim() !== item.answer.trim());
           const allVariants = [item.answer, ...alts];

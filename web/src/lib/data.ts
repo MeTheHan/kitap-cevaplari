@@ -8,13 +8,23 @@ export interface AnswerItem {
   explanation?: string;
 }
 
+export interface ChartData {
+  kind: 'bar' | 'line' | 'pie';
+  title: string;
+  x_label?: string;
+  y_label?: string;
+  labels: string[];
+  values: number[];
+  unit?: string;
+}
+
 export interface ActivityBlock {
   title: string;
   type: 'qa' | 'fill_blank' | 'table' | 'matching' | 'multiple_choice' | 'true_false' | 'diagram';
   items: AnswerItem[];
   table_headers?: string[];
   table_rows?: string[][];
-  svg_diagram?: string;
+  chart?: ChartData | null;
   note?: string;
 }
 

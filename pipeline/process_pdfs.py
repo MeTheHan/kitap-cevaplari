@@ -123,10 +123,13 @@ def validate_page_result(res: PageAnswerResult, allow_arabic: bool = False) -> l
                         issues.append(f"'{act.title}' tablosunda sütun sayısı uyuşmuyor.")
                         break
         elif act.type == "diagram":
-            if not sanitize_svg(act.svg_diagram) and not act.items:
-                issues.append(f"'{act.title}' çizim olarak işaretlendi ama svg_diagram boş.")
+            if act.chart is not None:
+                if len(act.chart.labels) < 2 or len(act.chart.labels) != len(act.chart.values):
+                    issues.append(f"'{act.title}' grafiğinde labels/values uzunlukları uyuşmuyor.")
+            elif not act.items and not act.table_rows:
+                issues.append(f"'{act.title}' grafik/şema etkinliği ama chart ve items boş.")
         else:
-            if not act.items and not sanitize_svg(act.svg_diagram) and not act.table_rows:
+            if not act.items and act.chart is None and not act.table_rows:
                 issues.append(f"'{act.title}' etkinliğinin içeriği tamamen boş.")
     return issues
 
@@ -135,7 +138,6 @@ def normalize_activities(res: PageAnswerResult) -> list[dict]:
     cleaned = []
     for act in res.activities:
         d = act.model_dump()
-        d["svg_diagram"] = sanitize_svg(d.get("svg_diagram", ""))
         if d.get("table_headers"):
             d["table_headers"] = [re.sub(r"\s*\n+\s*", " / ", str(h).strip()) for h in d["table_headers"]]
         if d.get("table_headers") and d.get("table_rows"):
@@ -253,7 +255,7 @@ def call_gemini_batch(
         f"Kitap: {book_title}. Aşağıdaki {len(target_pages)} HEDEF SAYFAYI (PDF sayfa numaraları: {page_nums}) "
         "hem GÖRSEL hem HAM METİN üzerinden eksiksiz tara. Metinde veya görselde geçen HİÇBİR soru numarasını "
         "(1., 2., 3. ...) veya a, b, c, ç alt şıkkını atlama; tablo varsa TÜM sütun ve satırları birebir doldur; "
-        "çizim/grafik/şema isteniyorsa svg_diagram alanına temiz vektör SVG çiz:"
+        "sayısal sütun/çizgi/pasta grafiği isteniyorsa chart alanını kesin verilerle doldur:"
     )
     if extra_instruction:
         prompt_line += f"\nDİKKAT (DÜZELTME): {extra_instruction}"

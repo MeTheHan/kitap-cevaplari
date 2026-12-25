@@ -9,11 +9,9 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
-    "astro": "^5.5.0",
-    "katex": "^0.19.2"
+    "astro": "^5.5.0"
   },
   "devDependencies": {
-    "@types/katex": "^0.16.8",
     "pagefind": "^1.6.0"
   }
 }

@@ -105,7 +105,7 @@ def parse_pdf_filename(filename: str) -> dict:
 # Structured output schema for Gemini
 class AnswerItem(BaseModel):
     label: str = Field(description="Soru/madde numarası veya kısa etiketi (ör: '1.', 'a)', 'Soru 3', '1. Boşluk').")
-    answer: str = Field(description="Doğrudan kitaba geçirilecek kısa, öz ve kesin doğru cevap. Matematik/Fizik/Kimya formüllerinde gerektiğinde $...$ LaTeX kullan.")
+    answer: str = Field(description="Doğrudan kitaba geçirilecek kısa, öz ve kesin doğru cevap. Matematik/Fizik/Kimya ifadelerinde temiz Unicode kullan (ör: x², √5, 35/4, H₂O → H₂ + O₂, ≤, ≥, °, π); ham LaTeX dolar işareti ($...$) KULLANMA.")
     alt_answers: list[str] = Field(
         default_factory=list,
         description="Yalnızca sözel ve cümle gerektiren açık uçlu sorularda aynı doğru anlamı farklı kelimelerle ifade eden 2 doğal öğrenci cümlesi (sınıfta herkesin defteri birebir aynı olmasın diye). Sayısal sonuç (x=5), test şıkkı (C) veya tek kelimelik boşluklarda BOŞ LİSTE bırak.",
@@ -116,10 +116,22 @@ class AnswerItem(BaseModel):
     )
 
 
+class ChartData(BaseModel):
+    kind: Literal["bar", "line", "pie"] = Field(
+        description="Grafik türü: sütun grafiği ('bar'), çizgi/zaman grafiği ('line') veya pasta/dağılım grafiği ('pie')."
+    )
+    title: str = Field(description="Kısa, net grafik başlığı (ör: 'Sektörlere Göre Çalışan Dağılımı').")
+    x_label: str = Field(default="", description="Yatay eksen adı (bar/line için, ör: 'Yıllar').")
+    y_label: str = Field(default="", description="Dikey eksen adı (bar/line için, ör: 'Oran (%)').")
+    labels: list[str] = Field(description="Veri etiketleri listesi (en az 2, en fazla 10 öğe).")
+    values: list[float] = Field(description="Her etikete karşılık gelen sayısal değerler (labels ile aynı uzunlukta).")
+    unit: str = Field(default="", description="Değer birimi (ör: '%', 'cm', 'm/s', 'kişi').")
+
+
 class ActivityBlock(BaseModel):
     title: str = Field(description="Etkinlik veya bölüm başlığı (ör: '1. Etkinlik', '3. Soru', 'Sıra Sizde').")
     type: Literal["qa", "fill_blank", "table", "matching", "multiple_choice", "true_false", "diagram"] = Field(
-        description="Etkinlik türü. Sayfada tablo varsa 'table', grafik/şema/çizim gerekiyorsa 'diagram' seç."
+        description="Etkinlik türü. Sayfada tablo varsa 'table', sayısal grafik çizimi gerekiyorsa 'diagram' seç."
     )
     items: list[AnswerItem] = Field(
         default_factory=list,
@@ -133,9 +145,9 @@ class ActivityBlock(BaseModel):
         default_factory=list,
         description="type='table' ise kitaptaki tablonun TÜM satırları (boş hücreler doğru cevaplarla doldurulmuş). table_headers ile aynı sütun sayısında olmalı, ASLA boş bırakma.",
     )
-    svg_diagram: str = Field(
-        default="",
-        description="Soru grafik (sütun/pasta/çizgi/fonksiyon), sayı doğrusu, koordinat düzlemi, Venn şeması, balık kılçığı, kavram haritası, fizik kuvvet/devre diyagramı veya geometrik çizim istiyorsa: viewBox='0 0 560 320' boyutunda temiz, beyaz zeminli, Türkçe etiketli <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'>...</svg> kodu. Çizim gerekmiyorsa boş string bırak.",
+    chart: ChartData | None = Field(
+        default=None,
+        description="Yalnızca soru gerçekten sayısal bir sütun/çizgi/pasta grafiği çizimi istiyorsa doldur (sitede yüksek kaliteli vektör grafik olarak çizilir). Sayısal grafik gerekmiyorsa null bırak.",
     )
     note: str = Field(
         default="",
@@ -185,17 +197,15 @@ KESİN KURALLAR:
    - `type="table"` seçtiysen `table_rows` ASLA boş olamaz! Cevapları `items` içine atıp tabloyu yarım bırakma.
    - "Tablo öğrenci tarafından doldurulur" gibi kaçamak cümleler YASAKTIR; açık uçlu tablolarda bile kitaba doğrudan yazılabilecek somut, eksiksiz örnek cevaplarla TÜM hücreleri doldur.
 
-3. GERÇEK ÇİZİM / GRAFİK / ŞEMA KURALI (`svg_diagram`):
-   - Soru grafik çizimi (sütun, pasta, çizgi, fonksiyon grafiği), sayı doğrusu, koordinat düzlemi, Venn şeması, balık kılçığı, kavram haritası, soy ağacı, fizik kuvvet/devre çizimi veya geometrik şekil çizimi istiyorsa ASLA "grafik çizilir / şema doldurulur" deyip geçme!
-   - `svg_diagram` alanına `viewBox="0 0 560 320"` boyutunda, temiz, yüksek kontrastlı (koyu çizgiler `#1e293b`, vurgular `#2563eb` / `#dc2626` / `#16a34a`, açık zemin `#ffffff`), okunaklı Türkçe etiketli, taşmayan bir `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320">...</svg>` vektör çizimi yaz.
-   - SVG içinde SADECE güvenli vektör etiketleri (`svg, rect, circle, ellipse, line, polyline, polygon, path, text, tspan, g, defs, marker`) kullan; asla `<script>`, `<image>`, `<foreignObject>` veya `on*` attribute kullanma.
-   - Çizimin yanında kısa açıklamayı veya sayısal değerleri de `items` içine yaz.
+3. GRAFİK VE ŞEMA KURALI (`chart` & Tablo):
+   - Soru gerçekten sayısal bir **sütun grafiği, çizgi grafiği veya pasta grafiği** çizimi istiyorsa `chart` alanını (`kind`, `title`, `labels`, `values`, `unit`) kesin verilerle doldur (site bunu otomatik olarak profesyonel vektör grafiğe dönüştürür). Asla ham SVG kodu yazma!
+   - Tanılayıcı dallanmış ağaç, kavram haritası, balık kılçığı, Venn şeması veya sınıflandırma sorusuysa bunları düzenli **tablo (`type="table"`)** veya net maddeler (`items`) şeklinde ver; asla "şema doldurulur / çizilir" deyip geçme.
 
-4. TELİF, FORMÜL, FARKLI İFADE VE MERAKLISINA KURALI:
+4. TELİF, TEMİZ MATEMATİK, FARKLI İFADE VE MERAKLISINA KURALI:
    - Kitaptaki uzun okuma parçalarını veya uzun soru metinlerini AYNEN KOPYALAMA; yalnızca etkinlik/soru numarasını (ör: "1.", "2. a)", "3. Etkinlik") yaz ve doğrudan kitaba geçirilecek net, öz, doğru cevabı `answer` alanına ver.
    - `alt_answers` (Farklı İfade) alanı: Sözel veya yorum gerektiren cümle cevaplarında (Edebiyat, Tarih, Coğrafya, Din, Felsefe, Biyoloji yorum vb.) aynı doğru anlamı farklı cümle yapısıyla veren **2 kısa, doğal alternatif ifade** yaz. Sadece sayı (`x = 7`), test şıkkı (`C`) veya tek kelimelik boşluk doldurmada `alt_answers=[]` bırak.
    - `explanation` (Meraklısına) alanı: Öğrenci cevabı okuyup "bunu nasıl bulduk?" diye merak ederse açabileceği kısa (1–3 cümle) çözüm mantığı / işlem adımı / kural açıklaması yaz. Ana `answer` alanı her zaman kısa ve net kalsın!
-   - Matematik, Fizik ve Kimya formüllerinde (kesir, üs, kök, tepkime oku) temiz LaTeX (`$\\frac{3x+1}{2}$`, `$x^2 - 4 = 0$`, `$\\text{H}_2\\text{O}$`) kullan.
+   - Matematik, Fizik ve Kimya formüllerinde ham LaTeX (`$...$`, `\frac`) yerine doğrudan temiz, okunaklı Unicode kullan: `x²`, `x³`, `10⁻³`, `√5`, `(3x+1)/2`, `H₂O → H₂ + ½O₂`, `°`, `≠`, `≤`, `≥`, `π`, `α`, `Δ`.
    - Sayfada cevaplanacak hiçbir soru/etkinlik yoksa has_questions=false ve activities=[] döndür.
    - Sayfa köşesinde basılı kitap sayfa numarasını okuyabiliyorsan book_page_number alanına yaz.
 """

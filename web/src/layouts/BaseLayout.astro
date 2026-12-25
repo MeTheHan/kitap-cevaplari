@@ -1,5 +1,4 @@
 ---
-import 'katex/dist/katex.min.css';
 import { ALL_GRADES, withBase } from '../lib/data';
 
 interface Props {
@@ -520,14 +519,15 @@ const swUrl = withBase('/sw.js');
         flex-wrap: wrap;
       }
 
-      .katex {
-        font-size: 1.04em;
+      .math-inline {
+        font-family: var(--font-sans);
+        font-weight: 500;
       }
 
-      .katex-display {
-        margin: 0.6em 0;
-        overflow-x: auto;
-        overflow-y: hidden;
+      .math-inline sup,
+      .math-inline sub {
+        font-size: 0.72em;
+        line-height: 0;
       }
 
       @media (prefers-reduced-motion: reduce) {
