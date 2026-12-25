@@ -1,12 +1,40 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getPipelineStatus, withBase } from '../lib/data';
+import { ALL_GRADES, getPipelineStatus, withBase } from '../lib/data';
 
 const status = getPipelineStatus();
 const overallPct =
   status.total_books > 0
     ? Math.round((status.completed_books / status.total_books) * 100)
     : 0;
+
+const highSchoolItems = status.items.filter((i) => i.grade >= 9);
+const highCompleted = highSchoolItems.filter((i) => i.status === 'completed').length;
+const highRemaining = highSchoolItems.length - highCompleted;
+const totalRemaining = status.total_books - status.completed_books;
+
+// 4 anahtar Round-Robin + 6 saatte bir (günde 4 tur, tur başına ~3-4 kitap ≈ günde ~12-14 kitap)
+const BOOKS_PER_DAY = 12;
+function formatEta(remaining: number): string {
+  if (remaining <= 0) return 'Tamamlandı ✓';
+  const hours = Math.ceil((remaining / BOOKS_PER_DAY) * 24);
+  if (hours < 24) return `~${hours} saat`;
+  const days = Math.floor(hours / 24);
+  const remH = hours % 24;
+  return remH > 0 ? `~${days} gün ${remH} sa` : `~${days} gün`;
+}
+
+const highEta = formatEta(highRemaining);
+const totalEta = formatEta(totalRemaining);
+
+const gradeStats = [9, 10, 11, 12, 5, 6, 7, 8].map((g) => {
+  const info = ALL_GRADES.find((x) => x.grade === g)!;
+  const gItems = status.items.filter((i) => i.grade === g);
+  const done = gItems.filter((i) => i.status === 'completed').length;
+  const inProg = gItems.filter((i) => i.status === 'in_progress').length;
+  const pct = gItems.length > 0 ? Math.round(((done + inProg * 0.5) / gItems.length) * 100) : 0;
+  return { ...info, total: gItems.length, done, inProg, pct };
+});
 
 const statusLabel = {
   completed: 'Tamamlandı',
@@ -16,24 +44,62 @@ const statusLabel = {
 ---
 
 <BaseLayout
-  title="Canlı Kitap İlerleme Durumu — HızlıCevap"
-  description="Ortaokul ve Lise MEB ders kitaplarının otomatik cevaplanma durumu, kuyruk sırası ve kalite kontrol skoru."
+  title="Canlı Motor & Kitap İlerleme Durumu — HızlıCevap"
+  description="Ortaokul ve Lise MEB ders kitaplarının canlı işlenme durumu, sıradaki otomatik tur geri sayımı, tahmini bitiş süresi ve kalite kontrol skoru."
 >
   <nav class="breadcrumb">
     <a href={withBase('/')}>Ana Sayfa</a>
     <span>/</span>
-    <span>İlerleme Durumu</span>
+    <span>Canlı Durum</span>
   </nav>
 
+  <!-- CANLI MOTOR DURUMU KARTI -->
+  <section class="panel live-engine-panel">
+    <div class="live-top">
+      <div class="live-badge-wrap">
+        <span id="live-dot" class="live-dot is-idle" aria-hidden="true"></span>
+        <span id="live-status-label" class="live-status-text">Motor durumu kontrol ediliyor...</span>
+      </div>
+      <span id="tr-clock" class="clock-pill mono" title="Türkiye Saati (TSİ)">TSİ --:--:--</span>
+    </div>
+
+    <p id="live-detail-text" class="live-detail">
+      GitHub Actions üzerindeki 4 anahtarlı Gemini 3 Flash kuyruğu sorgulanıyor...
+    </p>
+
+    <div class="live-metrics">
+      <div class="metric-card">
+        <span class="metric-label">Sıradaki Otomatik Tur</span>
+        <strong id="next-run-countdown" class="metric-val mono">-- sa -- dk -- sn</strong>
+        <span id="next-run-clock" class="metric-sub">Her 6 saatte bir (03:00, 09:00, 15:00, 21:00 TSİ)</span>
+      </div>
+
+      <div class="metric-card">
+        <span class="metric-label">Lise (9–12) Tahmini Bitiş</span>
+        <strong class="metric-val mono">{highEta}</strong>
+        <span class="metric-sub">{highCompleted}/{highSchoolItems.length} lise kitabı bitti ({highRemaining} kaldı)</span>
+      </div>
+
+      <div class="metric-card">
+        <span class="metric-label">Tüm Kitaplar Tahmini Bitiş</span>
+        <strong class="metric-val mono">{totalEta}</strong>
+        <span class="metric-sub">{status.completed_books}/{status.total_books} toplam kitap ({totalRemaining} kaldı)</span>
+      </div>
+    </div>
+
+    <div id="live-run-link-wrap" class="live-footer" hidden>
+      <a id="live-run-link" href="#" target="_blank" rel="noopener noreferrer" class="live-link">
+        Aktif çalışmanın canlı loglarını GitHub'da izle →
+      </a>
+    </div>
+  </section>
+
+  <!-- GENEL İLERLEME & KALİTE -->
   <section class="panel">
     <div class="section-kicker">
-      <span>Otomatik Kuyruk & Kalite Takibi</span>
-      <span>Her 6 saatte bir güncellenir</span>
+      <span>Genel İlerleme & Kalite Kontrolü</span>
+      <span>4 Anahtar • Gemini 3 Flash • 2 Katmanlı QA</span>
     </div>
-    <h1>Canlı Kitap İlerleme Durumu</h1>
-    <p class="muted" style="margin: 0 0 18px;">
-      Lise (9–12) kitapları öncelikli olarak işlenir; tamamlanan kitaplar MEB yeni PDF yüklemedikçe tekrar taranmaz.
-    </p>
 
     <div class="stat-grid">
       <div class="stat-box">
@@ -41,7 +107,7 @@ const statusLabel = {
         <strong class="stat-val mono">{status.completed_books} / {status.total_books}</strong>
       </div>
       <div class="stat-box">
-        <span class="stat-label">İşleniyor</span>
+        <span class="stat-label">Şu An İşlenen</span>
         <strong class="stat-val mono">{status.in_progress_books}</strong>
       </div>
       <div class="stat-box">
@@ -49,9 +115,9 @@ const statusLabel = {
         <strong class="stat-val mono">{status.total_answer_pages}</strong>
       </div>
       <div class="stat-box">
-        <span class="stat-label">Kalite Skoru</span>
+        <span class="stat-label">QA Kalite Skoru</span>
         <strong class="stat-val mono">
-          {status.qa_score_pct !== null ? `%${status.qa_score_pct}` : 'Hazırlanıyor'}
+          {status.qa_score_pct !== null ? `%${status.qa_score_pct}` : 'İlk tur sonrası'}
         </strong>
       </div>
     </div>
@@ -65,6 +131,48 @@ const statusLabel = {
     </div>
   </section>
 
+  <!-- SINIF BAZLI İLERLEME -->
+  <section class="panel">
+    <div class="section-kicker">
+      <span>Sınıf Bazlı İlerleme</span>
+      <span>Önce Lise (9–12), sonra Ortaokul (5–8)</span>
+    </div>
+    <div class="grade-progress-grid">
+      {gradeStats.map((g) => (
+        <a href={withBase(`/${g.slug}/`)} class="gp-card">
+          <div class="gp-top">
+            <strong>{g.label}</strong>
+            <span class="mono gp-count">{g.done}/{g.total}</span>
+          </div>
+          <div class="gp-bar-wrap">
+            <div class="gp-bar" style={`width: ${g.pct}%`}></div>
+          </div>
+          <span class="gp-sub">
+            {g.done === g.total && g.total > 0
+              ? 'Tamamlandı ✓'
+              : g.inProg > 0
+                ? `${g.inProg} kitap işleniyor`
+                : g.done > 0
+                  ? `${g.total - g.done} kitap kaldı`
+                  : 'Kuyrukta bekliyor'}
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- SON 5 OTOMATİK TUR GEÇMİŞİ (CANLI GITHUB API) -->
+  <section class="panel">
+    <div class="section-kicker">
+      <span>Son Otomatik Turlar</span>
+      <span id="runs-sync-note">Canlı GitHub Actions verisi</span>
+    </div>
+    <div id="recent-runs-list" class="runs-list">
+      <div class="muted" style="padding: 8px 0;">Son turlar yükleniyor...</div>
+    </div>
+  </section>
+
+  <!-- DETAYLI 74 KİTAP KUYRUĞU -->
   <section class="panel">
     <div class="filter-bar" role="tablist" aria-label="Kitap filtreleri">
       <button type="button" class="filter-tab is-active" data-filter="all">Tümü ({status.total_books})</button>
@@ -94,7 +202,12 @@ const statusLabel = {
                 <span class="queue-title is-muted">{item.title}</span>
               )}
               <span class="queue-sub">
-                {item.grade_label} • {item.answer_page_count > 0 ? `${item.answer_page_count} cevaplı sayfa` : 'Henüz işlenmedi'}
+                {item.grade_label}
+                {item.total_pdf_pages > 0
+                  ? ` • ${item.processed_pages}/${item.total_pdf_pages} PDF sayfası tarandı (${item.answer_page_count} cevaplı)`
+                  : item.answer_page_count > 0
+                    ? ` • ${item.answer_page_count} cevaplı sayfa`
+                    : ' • Sırada bekliyor'}
               </span>
             </div>
             <span class={`status-pill mono status-${item.status}`}>
@@ -110,6 +223,7 @@ const statusLabel = {
 </BaseLayout>
 
 <script>
+  // 1) Filtre sekmeleri
   const tabs = document.querySelectorAll('.filter-tab');
   const rows = document.querySelectorAll('.queue-row');
 
@@ -133,9 +247,278 @@ const statusLabel = {
       });
     });
   });
+
+  // 2) Canlı Türkiye Saati + Sonraki 6 saatlik Cron Geri Sayımı (00:00, 06:00, 12:00, 18:00 UTC = 03:00, 09:00, 15:00, 21:00 TSİ)
+  let activeRunStartMs = null;
+
+  function pad(n) {
+    return String(n).padStart(2, '0');
+  }
+
+  function formatDurationMs(ms) {
+    const totalSec = Math.max(0, Math.floor(ms / 1000));
+    const h = Math.floor(totalSec / 3600);
+    const m = Math.floor((totalSec % 3600) / 60);
+    const s = totalSec % 60;
+    if (h > 0) return `${h} sa ${pad(m)} dk ${pad(s)} sn`;
+    return `${m} dk ${pad(s)} sn`;
+  }
+
+  function getNextCronUtc(now) {
+    const next = new Date(now.getTime());
+    const curHour = next.getUTCHours();
+    const nextSlot = Math.floor(curHour / 6) * 6 + 6;
+    next.setUTCMinutes(0, 0, 0);
+    next.setUTCHours(nextSlot);
+    return next;
+  }
+
+  function tickClocks() {
+    const now = new Date();
+    // Türkiye saati (UTC+3)
+    const trNow = new Date(now.getTime() + 3 * 3600 * 1000);
+    const clockEl = document.getElementById('tr-clock');
+    if (clockEl) {
+      clockEl.textContent = `TSİ ${pad(trNow.getUTCHours())}:${pad(trNow.getUTCMinutes())}:${pad(trNow.getUTCSeconds())}`;
+    }
+
+    const nextCron = getNextCronUtc(now);
+    const nextTr = new Date(nextCron.getTime() + 3 * 3600 * 1000);
+    const diffMs = nextCron.getTime() - now.getTime();
+    const cdEl = document.getElementById('next-run-countdown');
+    const nextClockEl = document.getElementById('next-run-clock');
+    if (cdEl) cdEl.textContent = formatDurationMs(diffMs);
+    if (nextClockEl) {
+      nextClockEl.textContent = `Sonraki planlı tur: ${pad(nextTr.getUTCHours())}:00 TSİ (her 6 saatte bir)`;
+    }
+
+    // Eğer aktif çalışma varsa geçen süreyi canlı güncelle
+    if (activeRunStartMs) {
+      const detailEl = document.getElementById('live-detail-text');
+      if (detailEl) {
+        detailEl.textContent = `4 anahtarlı Gemini 3 Flash + 2 katmanlı QA motoru şu an sıradaki lise kitaplarını işliyor • Geçen süre: ${formatDurationMs(now.getTime() - activeRunStartMs)}`;
+      }
+    }
+  }
+
+  tickClocks();
+  setInterval(tickClocks, 1000);
+
+  // 3) Canlı GitHub Actions API'den gerçek çalışma durumu ve son 5 turu çek
+  function esc(s) {
+    return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  function formatTrDateTime(iso) {
+    const d = new Date(new Date(iso).getTime() + 3 * 3600 * 1000);
+    return `${pad(d.getUTCDate())}.${pad(d.getUTCMonth() + 1)} ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())} TSİ`;
+  }
+
+  async function fetchLiveActions() {
+    const dot = document.getElementById('live-dot');
+    const label = document.getElementById('live-status-label');
+    const detail = document.getElementById('live-detail-text');
+    const linkWrap = document.getElementById('live-run-link-wrap');
+    const linkEl = document.getElementById('live-run-link');
+    const listEl = document.getElementById('recent-runs-list');
+
+    try {
+      const resp = await fetch(
+        'https://api.github.com/repos/MeTheHan/kitap-cevaplari/actions/workflows/daily-process.yml/runs?per_page=5',
+        { headers: { Accept: 'application/vnd.github+json' } }
+      );
+      if (!resp.ok) throw new Error('API limit');
+      const data = await resp.json();
+      const runs = data.workflow_runs || [];
+
+      if (runs.length === 0) {
+        if (label) label.textContent = 'Beklemede — İlk otomatik tur bekleniyor';
+        if (detail) detail.textContent = 'Henüz kayıtlı bir çalışma yok.';
+        if (listEl) listEl.innerHTML = '<div class="muted">Kayıtlı çalışma bulunamadı.</div>';
+        return;
+      }
+
+      const latest = runs[0];
+      const isRunning = latest.status === 'in_progress' || latest.status === 'queued';
+
+      if (isRunning) {
+        activeRunStartMs = new Date(latest.run_started_at || latest.created_at).getTime();
+        dot?.classList.remove('is-idle');
+        dot?.classList.add('is-running');
+        if (label) {
+          label.textContent =
+            latest.status === 'queued'
+              ? 'KUYRUKTA — İşlem başlamak üzere'
+              : 'ŞU AN ÇALIŞIYOR — Kitaplar cevaplanıyor';
+        }
+        if (linkWrap && linkEl) {
+          linkWrap.hidden = false;
+          linkEl.setAttribute('href', latest.html_url);
+        }
+        tickClocks();
+      } else {
+        activeRunStartMs = null;
+        dot?.classList.remove('is-running');
+        dot?.classList.add('is-idle');
+        const ok = latest.conclusion === 'success';
+        const durMs = new Date(latest.updated_at).getTime() - new Date(latest.run_started_at || latest.created_at).getTime();
+        if (label) {
+          label.textContent = ok
+            ? 'BEKLEMEDE — Son tur başarıyla tamamlandı'
+            : 'BEKLEMEDE — Son turda uyarı oluştu';
+        }
+        if (detail) {
+          detail.textContent = `Son çalışma: ${formatTrDateTime(latest.updated_at)} (${formatDurationMs(durMs)} sürdü). Sıradaki tur otomatik başlayacak.`;
+        }
+        if (linkWrap && linkEl) {
+          linkWrap.hidden = false;
+          linkEl.setAttribute('href', latest.html_url);
+          linkEl.textContent = 'Son çalışmanın detaylarını GitHub\'da gör →';
+        }
+      }
+
+      if (listEl) {
+        listEl.innerHTML = runs
+          .map((r) => {
+            const running = r.status === 'in_progress' || r.status === 'queued';
+            const ok = r.conclusion === 'success';
+            const startMs = new Date(r.run_started_at || r.created_at).getTime();
+            const endMs = running ? Date.now() : new Date(r.updated_at).getTime();
+            const dur = formatDurationMs(endMs - startMs);
+            const badgeCls = running ? 'status-in_progress' : ok ? 'status-completed' : 'status-failed';
+            const badgeTxt = running ? 'Çalışıyor' : ok ? 'Başarılı' : 'Hata';
+            const trigger = r.event === 'schedule' ? 'Otomatik (6 sa)' : 'Manuel Tetikleme';
+
+            return `<a class="run-row" href="${esc(r.html_url)}" target="_blank" rel="noopener noreferrer">
+              <div class="run-main">
+                <strong>#${esc(r.run_number)} • ${trigger}</strong>
+                <span class="queue-sub">${formatTrDateTime(r.created_at)} • Süre: ${dur}</span>
+              </div>
+              <span class="status-pill mono ${badgeCls}">${badgeTxt}</span>
+            </a>`;
+          })
+          .join('');
+      }
+    } catch {
+      if (label) label.textContent = 'Otomatik Zamanlama Aktif (Her 6 Saatte Bir)';
+      if (detail) {
+        detail.textContent =
+          'Canlı GitHub API geçici olarak yanıt vermedi; geri sayım sayacı ve kitap listesi yerel veriden gösteriliyor.';
+      }
+      if (listEl) {
+        listEl.innerHTML =
+          '<a href="https://github.com/MeTheHan/kitap-cevaplari/actions" target="_blank" rel="noopener noreferrer">Tüm çalışma geçmişini GitHub Actions üzerinde gör →</a>';
+      }
+    }
+  }
+
+  fetchLiveActions();
 </script>
 
 <style>
+  .live-engine-panel {
+    border-color: var(--accent-ring);
+  }
+
+  .live-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+
+  .live-badge-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .live-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
+
+  .live-dot.is-running {
+    background: var(--wa);
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.5);
+    animation: pulseLive 1.6s infinite;
+  }
+
+  .live-dot.is-idle {
+    background: var(--accent);
+  }
+
+  @keyframes pulseLive {
+    0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55); }
+    70% { box-shadow: 0 0 0 9px rgba(22, 163, 74, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+  }
+
+  .live-status-text {
+    font-weight: 700;
+    font-size: 0.96rem;
+    color: var(--text);
+  }
+
+  .clock-pill {
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  .live-detail {
+    margin: 0 0 16px;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+  }
+
+  .live-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .metric-card {
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .metric-label {
+    font-size: 0.74rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .metric-val {
+    font-size: 1.06rem;
+    color: var(--text);
+  }
+
+  .metric-sub {
+    font-size: 0.74rem;
+    color: var(--muted);
+  }
+
+  .live-footer {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 0.84rem;
+    font-weight: 600;
+  }
+
   .stat-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -146,7 +529,7 @@ const statusLabel = {
   .stat-box {
     padding: 13px;
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: 10px;
     background: var(--bg);
     display: flex;
     flex-direction: column;
@@ -181,12 +564,8 @@ const statusLabel = {
   }
 
   @keyframes barGrow {
-    from {
-      transform: scaleX(0);
-    }
-    to {
-      transform: scaleX(1);
-    }
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
   }
 
   .progress-caption {
@@ -195,6 +574,91 @@ const statusLabel = {
     justify-content: space-between;
     font-size: 0.76rem;
     color: var(--muted);
+  }
+
+  /* Grade Progress Grid */
+  .grade-progress-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .gp-card {
+    padding: 12px 13px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    transition: transform 160ms var(--ease), border-color 160ms var(--ease), box-shadow 180ms var(--ease);
+  }
+
+  .gp-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+    color: var(--text);
+  }
+
+  .gp-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.88rem;
+  }
+
+  .gp-count {
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+
+  .gp-bar-wrap {
+    height: 6px;
+    border-radius: 999px;
+    background: var(--surface-subtle);
+    overflow: hidden;
+  }
+
+  .gp-bar {
+    height: 100%;
+    background: var(--accent);
+    border-radius: 999px;
+  }
+
+  .gp-sub {
+    font-size: 0.73rem;
+    color: var(--muted);
+  }
+
+  /* Recent Runs */
+  .runs-list {
+    border-top: 1px solid var(--border);
+  }
+
+  :global(.run-row) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 6px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    transition: background 140ms var(--ease);
+  }
+
+  :global(.run-row:hover) {
+    background: var(--surface-subtle);
+    color: var(--text);
+  }
+
+  :global(.run-main) {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 0.88rem;
   }
 
   .filter-bar {
@@ -274,45 +738,55 @@ const statusLabel = {
     font-weight: 500;
   }
 
-  .queue-sub {
+  :global(.queue-sub) {
     font-size: 0.78rem;
     color: var(--muted);
   }
 
-  .status-pill {
+  :global(.status-pill) {
     font-size: 0.72rem;
     font-weight: 600;
-    padding: 3px 8px;
-    border-radius: 5px;
+    padding: 3px 9px;
+    border-radius: 999px;
     white-space: nowrap;
     border: 1px solid var(--border);
   }
 
-  .status-completed {
+  :global(.status-completed) {
     color: var(--wa);
     background: var(--wa-soft);
     border-color: var(--wa-border);
   }
 
-  .status-in_progress {
+  :global(.status-in_progress) {
     color: var(--accent);
     background: var(--accent-soft);
-    border-color: rgba(30, 79, 214, 0.25);
+    border-color: var(--accent-ring);
   }
 
-  .status-queued {
+  :global(.status-queued) {
     color: var(--muted);
     background: var(--surface-subtle);
   }
 
-  @media (max-width: 640px) {
-    .stat-grid {
+  :global(.status-failed) {
+    color: #dc2626;
+    background: rgba(220, 38, 38, 0.1);
+    border-color: rgba(220, 38, 38, 0.25);
+  }
+
+  @media (max-width: 720px) {
+    .live-metrics {
+      grid-template-columns: 1fr;
+    }
+    .stat-grid,
+    .grade-progress-grid {
       grid-template-columns: repeat(2, 1fr);
     }
     .queue-row {
       grid-template-columns: 32px 1fr;
     }
-    .status-pill {
+    .queue-row .status-pill {
       grid-column: 2;
       justify-self: start;
       margin-top: 4px;
