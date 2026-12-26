@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T05:42:10.308478+00:00",
-  "total_pages": 1047,
-  "clean_pages": 979,
-  "flagged_pages_count": 68,
+  "generated_at": "2026-12-26T13:15:14.686730+00:00",
+  "total_pages": 1875,
+  "clean_pages": 1746,
+  "flagged_pages_count": 129,
   "qa_verified_pages": 0,
-  "quality_score_pct": 93.5,
+  "quality_score_pct": 93.1,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -192,73 +192,6 @@
     {
       "book_id": "10-sinif_fizik-meb-74",
       "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "31",
-      "pdf_page": 31,
-      "issues": [
-        "[4. Soru] 'b)' için kaçamak cevap ('Konumlar sırasıyla t=0 için 0, t=3 için 45, t=5 için 91...')."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "39",
-      "pdf_page": 39,
-      "issues": [
-        "[1.8. Soru] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "63",
-      "pdf_page": 63,
-      "issues": [
-        "[3. Soru b)] Grafik/şema etkinliği ama içerik boş.",
-        "[3. Soru b)] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "65",
-      "pdf_page": 65,
-      "issues": [
-        "[5. Soru Grafik Çizimi] Grafik/şema etkinliği ama içerik boş.",
-        "[5. Soru Grafik Çizimi] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "66",
-      "pdf_page": 66,
-      "issues": [
-        "[6. Soru] 'b)' için kaçamak cevap ('Aracın (0-4) s arasında a = 2 m/s² sabit, (4-6) s arası...')."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "78",
-      "pdf_page": 78,
-      "issues": [
-        "[7. Soru Grafik ve İş Hesabı] Grafik/şema etkinliği ama içerik boş.",
-        "[7. Soru Grafik ve İş Hesabı] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "79",
-      "pdf_page": 79,
-      "issues": [
-        "[Değerlendirme 1] Grafik/şema etkinliği ama içerik boş.",
-        "[Değerlendirme 1] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
       "page_key": "96",
       "pdf_page": 96,
       "issues": [
@@ -314,16 +247,6 @@
     {
       "book_id": "10-sinif_fizik-meb-74",
       "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "176",
-      "pdf_page": 176,
-      "issues": [
-        "[4. Soru (Kavram Haritası)] Grafik/şema etkinliği ama içerik boş.",
-        "[4. Soru (Kavram Haritası)] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_fizik-meb-74",
-      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
       "page_key": "206",
       "pdf_page": 206,
       "issues": [
@@ -364,16 +287,6 @@
       "pdf_page": 267,
       "issues": [
         "[4.4. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "10-sinif_ingilizce-meb-412",
-      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "41",
-      "pdf_page": 41,
-      "issues": [
-        "[Effective Study Habits] Grafik/şema etkinliği ama içerik boş.",
-        "[Effective Study Habits] Etkinlik içeriği tamamen boş."
       ]
     },
     {
@@ -541,26 +454,6 @@
     {
       "book_id": "10-sinif_kimya-meb-75",
       "title": "Kimya 10.Sınıf Ders Kitabı",
-      "page_key": "129",
-      "pdf_page": 129,
-      "issues": [
-        "[45. Soru] Grafik/şema etkinliği ama içerik boş.",
-        "[45. Soru] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_kimya-meb-75",
-      "title": "Kimya 10.Sınıf Ders Kitabı",
-      "page_key": "135",
-      "pdf_page": 135,
-      "issues": [
-        "[58. Soru] Grafik/şema etkinliği ama içerik boş.",
-        "[58. Soru] Etkinlik içeriği tamamen boş."
-      ]
-    },
-    {
-      "book_id": "10-sinif_kimya-meb-75",
-      "title": "Kimya 10.Sınıf Ders Kitabı",
       "page_key": "148",
       "pdf_page": 148,
       "issues": [
@@ -643,6 +536,665 @@
       "issues": [
         "[Alıştırmalar 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
         "[Alıştırmalar 3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "28",
+      "pdf_page": 28,
+      "issues": [
+        "[Sıra Sizde - 2. a)] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Sıra Sizde - 2. b)] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "29",
+      "pdf_page": 29,
+      "issues": [
+        "[Dilimizin İncelikleri - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "64",
+      "pdf_page": 64,
+      "issues": [
+        "[Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "66",
+      "pdf_page": 66,
+      "issues": [
+        "[Masal Anlatma Geleneğinin Kaybı] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Anlatıcının Özellikleri] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "67",
+      "pdf_page": 67,
+      "issues": [
+        "[2. Çıkarımlar] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "136",
+      "pdf_page": 136,
+      "issues": [
+        "[2. Tema Söyleşi Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "161",
+      "pdf_page": 161,
+      "issues": [
+        "[Metin İçi Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "172",
+      "pdf_page": 172,
+      "issues": [
+        "[Sıra Sizde] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "189",
+      "pdf_page": 189,
+      "issues": [
+        "[2. Sıra Sizde] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Sıra Sizde] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "192",
+      "pdf_page": 192,
+      "issues": [
+        "[2. Harnâme’deki eşeğin duyguları] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. T diyagramı] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "195",
+      "pdf_page": 195,
+      "issues": [
+        "[2. Harnâme Özetleme Etkinliği] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "202",
+      "pdf_page": 202,
+      "issues": [
+        "[Sıra Sizde - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "211",
+      "pdf_page": 211,
+      "issues": [
+        "[Sıra Sizde - Sorular] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "251",
+      "pdf_page": 251,
+      "issues": [
+        "[Metin İnceleme ve Tartışma Çalışmaları] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "262",
+      "pdf_page": 262,
+      "issues": [
+        "[2. Değerlendirme] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "270",
+      "pdf_page": 270,
+      "issues": [
+        "[Sıra Sizde] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "275",
+      "pdf_page": 275,
+      "issues": [
+        "[Metin Değerlendirme Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "277",
+      "pdf_page": 277,
+      "issues": [
+        "[Sıra Sizde] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "279",
+      "pdf_page": 279,
+      "issues": [
+        "[Değerlendirme Ölçeği (Hürriyet Kasîdesi)] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
+      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
+      "page_key": "285",
+      "pdf_page": 285,
+      "issues": [
+        "[Metin İnceleme Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "55",
+      "pdf_page": 55,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "105",
+      "pdf_page": 105,
+      "issues": [
+        "[2. Hikâye haritasında belirlediğiniz unsurları aşağıdaki başlıklara göre örnekteki gibi açıklayınız.] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "111",
+      "pdf_page": 111,
+      "issues": [
+        "[Ders Dışı Etkinlik] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "124",
+      "pdf_page": 124,
+      "issues": [
+        "[Sıra Sizde] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "125",
+      "pdf_page": 125,
+      "issues": [
+        "[Sıra Sizde] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "132",
+      "pdf_page": 132,
+      "issues": [
+        "[Düşünelim Paylaşalım - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Düşünelim Paylaşalım - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "133",
+      "pdf_page": 133,
+      "issues": [
+        "[Konuşma Planı ve Uygulama Çalışmaları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "146",
+      "pdf_page": 146,
+      "issues": [
+        "[Çalışma Kâğıdı Değerlendirmesi] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "176",
+      "pdf_page": 176,
+      "issues": [
+        "[Metni Anlayalım] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "188",
+      "pdf_page": 188,
+      "issues": [
+        "[3. Soru] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "189",
+      "pdf_page": 189,
+      "issues": [
+        "[Düşünelim Paylaşalım - Eşleş] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Düşünelim Paylaşalım - Paylaş] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "202",
+      "pdf_page": 202,
+      "issues": [
+        "[Sıra Sizde 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "211",
+      "pdf_page": 211,
+      "issues": [
+        "[3. Roman Kişisi Seçimi] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "219",
+      "pdf_page": 219,
+      "issues": [
+        "[Metni Anlayalım] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[Metni Anlayalım] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "239",
+      "pdf_page": 239,
+      "issues": [
+        "[Metin İnceleme ve Değerlendirme Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "242",
+      "pdf_page": 242,
+      "issues": [
+        "[Metin İnceleme ve Rol Paylaşımı] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "268",
+      "pdf_page": 268,
+      "issues": [
+        "[Düşünelim Paylaşalım - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "279",
+      "pdf_page": 279,
+      "issues": [
+        "[Birlikte Çalışalım - Beyin Fırtınası] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "281",
+      "pdf_page": 281,
+      "issues": [
+        "[Sorular] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
+      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
+      "page_key": "286",
+      "pdf_page": 286,
+      "issues": [
+        "[Dinleme / İzleme Etkinliği] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "12",
+      "pdf_page": 12,
+      "issues": [
+        "[2. İşlem Sonucu] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "14",
+      "pdf_page": 14,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "27",
+      "pdf_page": 27,
+      "issues": [
+        "[7. Uygulama - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "30",
+      "pdf_page": 30,
+      "issues": [
+        "[8. Uygulama - 3, 4 ve 5. Sorular] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "33",
+      "pdf_page": 33,
+      "issues": [
+        "[9. Uygulama - Sorular] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "70",
+      "pdf_page": 70,
+      "issues": [
+        "[2. b) Birleşme Özelliği] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. b) Etkisiz Eleman Özelliği] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "91",
+      "pdf_page": 91,
+      "issues": [
+        "[Konuya Başlarken - 1] 'a)' için kaçamak cevap ('f(x) = 10x fonksiyonu için uygun x değerleri seçilerek ...')."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "92",
+      "pdf_page": 92,
+      "issues": [
+        "[1. Uygulama - Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "93",
+      "pdf_page": 93,
+      "issues": [
+        "[2. Soru - Devamı (b, c, ç)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "117",
+      "pdf_page": 117,
+      "issues": [
+        "[3. Alıştırma] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "121",
+      "pdf_page": 121,
+      "issues": [
+        "[1. Soru Devamı] 'ç)' için kaçamak cevap ('Grafik 2 üzerinde orijinden geçen ve x < 0 için y = -x,...').",
+        "[1. Soru Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "126",
+      "pdf_page": 126,
+      "issues": [
+        "[3. Elde ettiğiniz nitel özelliklerden yararlanarak g ve h mutlak değer fonksiyonlarının parçalı gösterimine dair çıkarımlarınızı açıklayınız.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "39",
+      "pdf_page": 39,
+      "issues": [
+        "[Okuma Öncesi Devamı] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "49",
+      "pdf_page": 49,
+      "issues": [
+        "[Metin ve Zihniyet Çalışmaları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "57",
+      "pdf_page": 57,
+      "issues": [
+        "[Dinleme/İzleme Sonrası] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "89",
+      "pdf_page": 89,
+      "issues": [
+        "[Ders İçi Çalışma] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "128",
+      "pdf_page": 128,
+      "issues": [
+        "[1. Etkinlik b, c, ç] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "134",
+      "pdf_page": 134,
+      "issues": [
+        "[Metni Anlayalım] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "152",
+      "pdf_page": 152,
+      "issues": [
+        "[Temaya Başlarken - Sorular] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "174",
+      "pdf_page": 174,
+      "issues": [
+        "[Ders İçi Çalışma] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "191",
+      "pdf_page": 191,
+      "issues": [
+        "[Metin Türü Tespiti - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Metin Türü Tespiti - 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "206",
+      "pdf_page": 206,
+      "issues": [
+        "[Yazma Aşamaları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "224",
+      "pdf_page": 224,
+      "issues": [
+        "[Dârülmuallimât Dönemi] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "225",
+      "pdf_page": 225,
+      "issues": [
+        "[Doktor Hayrullah Bey'in Etkisi] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "239",
+      "pdf_page": 239,
+      "issues": [
+        "[Ders İçi Çalışma] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "240",
+      "pdf_page": 240,
+      "issues": [
+        "[Çalıkuşu Romanı Karakter Analizi] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "263",
+      "pdf_page": 263,
+      "issues": [
+        "[3. Söz Varlığımız] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "266",
+      "pdf_page": 266,
+      "issues": [
+        "[5. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "269",
+      "pdf_page": 269,
+      "issues": [
+        "[Devam Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "280",
+      "pdf_page": 280,
+      "issues": [
+        "[Konuşma Süreci ve Sonrası] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "281",
+      "pdf_page": 281,
+      "issues": [
+        "[Konuya Başlarken 2.] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
+      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
+      "page_key": "294",
+      "pdf_page": 294,
+      "issues": [
+        "[Haydi, başlayalım! - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Haydi, başlayalım! - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     }
   ]
