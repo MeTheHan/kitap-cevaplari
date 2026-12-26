@@ -1,11 +1,101 @@
 {
-  "generated_at": "2026-12-25T22:56:46.686900+00:00",
-  "total_pages": 916,
-  "clean_pages": 869,
-  "flagged_pages_count": 47,
+  "generated_at": "2026-12-26T05:42:10.308478+00:00",
+  "total_pages": 1047,
+  "clean_pages": 979,
+  "flagged_pages_count": 68,
   "qa_verified_pages": 0,
-  "quality_score_pct": 94.9,
+  "quality_score_pct": 93.5,
   "flagged": [
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "31",
+      "pdf_page": 31,
+      "issues": [
+        "[15. Etkinlik (Çoktan Seçmeli)] '1.' test şıkkı belirsiz: 'ب) هذه'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "33",
+      "pdf_page": 33,
+      "issues": [
+        "[19. Etkinlik] '1.' test şıkkı belirsiz: 'الصَّباح'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "47",
+      "pdf_page": 47,
+      "issues": [
+        "[3. اخْتَرِ الإجَابَةَ الصَّحِيحَةَ لِلْحِوَارِ.] '1.' test şıkkı belirsiz: 'ت'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "76",
+      "pdf_page": 76,
+      "issues": [
+        "[4. Etkinlik] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "82",
+      "pdf_page": 82,
+      "issues": [
+        "[15. Etkinlik] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "103",
+      "pdf_page": 103,
+      "issues": [
+        "[6. Etkinlik] '1.' test şıkkı belirsiz: 'Sağdaki resim (Peynirli/sarıms'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "133",
+      "pdf_page": 133,
+      "issues": [
+        "[14. Etkinlik] '1.' test şıkkı belirsiz: 'جسر'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "139",
+      "pdf_page": 139,
+      "issues": [
+        "[١. ضَعْ دَائِرَةً حَوْلَ أَضْدَادِ الكَلِمَاتِ الَّتِي تَحْتَهَا خَطٌّ، كَمَا فِي المِثَالِ] 1 ile 3 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "152",
+      "pdf_page": 152,
+      "issues": [
+        "[29. Etkinlik] 14 ile 16 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "154",
+      "pdf_page": 154,
+      "issues": [
+        "[1. Etkinlik] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
     {
       "book_id": "10-sinif_biyoloji-meb-71",
       "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
@@ -102,6 +192,73 @@
     {
       "book_id": "10-sinif_fizik-meb-74",
       "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "31",
+      "pdf_page": 31,
+      "issues": [
+        "[4. Soru] 'b)' için kaçamak cevap ('Konumlar sırasıyla t=0 için 0, t=3 için 45, t=5 için 91...')."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "39",
+      "pdf_page": 39,
+      "issues": [
+        "[1.8. Soru] Etkinlik içeriği tamamen boş."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "63",
+      "pdf_page": 63,
+      "issues": [
+        "[3. Soru b)] Grafik/şema etkinliği ama içerik boş.",
+        "[3. Soru b)] Etkinlik içeriği tamamen boş."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "65",
+      "pdf_page": 65,
+      "issues": [
+        "[5. Soru Grafik Çizimi] Grafik/şema etkinliği ama içerik boş.",
+        "[5. Soru Grafik Çizimi] Etkinlik içeriği tamamen boş."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "66",
+      "pdf_page": 66,
+      "issues": [
+        "[6. Soru] 'b)' için kaçamak cevap ('Aracın (0-4) s arasında a = 2 m/s² sabit, (4-6) s arası...')."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "78",
+      "pdf_page": 78,
+      "issues": [
+        "[7. Soru Grafik ve İş Hesabı] Grafik/şema etkinliği ama içerik boş.",
+        "[7. Soru Grafik ve İş Hesabı] Etkinlik içeriği tamamen boş."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "79",
+      "pdf_page": 79,
+      "issues": [
+        "[Değerlendirme 1] Grafik/şema etkinliği ama içerik boş.",
+        "[Değerlendirme 1] Etkinlik içeriği tamamen boş."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
       "page_key": "96",
       "pdf_page": 96,
       "issues": [
@@ -157,6 +314,16 @@
     {
       "book_id": "10-sinif_fizik-meb-74",
       "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "176",
+      "pdf_page": 176,
+      "issues": [
+        "[4. Soru (Kavram Haritası)] Grafik/şema etkinliği ama içerik boş.",
+        "[4. Soru (Kavram Haritası)] Etkinlik içeriği tamamen boş."
+      ]
+    },
+    {
+      "book_id": "10-sinif_fizik-meb-74",
+      "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
       "page_key": "206",
       "pdf_page": 206,
       "issues": [
@@ -197,6 +364,16 @@
       "pdf_page": 267,
       "issues": [
         "[4.4. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "41",
+      "pdf_page": 41,
+      "issues": [
+        "[Effective Study Habits] Grafik/şema etkinliği ama içerik boş.",
+        "[Effective Study Habits] Etkinlik içeriği tamamen boş."
       ]
     },
     {
@@ -359,6 +536,26 @@
       "pdf_page": 108,
       "issues": [
         "[2. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "129",
+      "pdf_page": 129,
+      "issues": [
+        "[45. Soru] Grafik/şema etkinliği ama içerik boş.",
+        "[45. Soru] Etkinlik içeriği tamamen boş."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "135",
+      "pdf_page": 135,
+      "issues": [
+        "[58. Soru] Grafik/şema etkinliği ama içerik boş.",
+        "[58. Soru] Etkinlik içeriği tamamen boş."
       ]
     },
     {
