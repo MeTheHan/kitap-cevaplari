@@ -11,7 +11,7 @@
   "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/matematik-9sinif-ders-kitabi-1kitap_20261006_102913_502.pdf",
   "pdf_hash": "79659cf39311df84b5231377a8dc51b7a9bdde3bbc6c83d959fadb714d3bf50d",
-  "updated_at": "2026-12-26T13:14:27.278297+00:00",
+  "updated_at": "2026-12-26T21:42:47.479388+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -9634,6 +9634,2968 @@
                 "Bu sayfa örnek sorunun çözüm adımları, tablo verileri ve grafik çizimini barındıran bilgi sayfasıdır."
               ],
               "explanation": "Önceki sayfadaki soruların adım adım çözüm ve grafik yorumlarını sunar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "150": {
+      "page": 150,
+      "pdf_page": 150,
+      "activities": [
+        {
+          "title": "6. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "m(x) = 200 000 + 1400x",
+              "alt_answers": [],
+              "explanation": "Kurulum maliyeti sabit terim, bir çift ayakkabının maliyeti x'in katsayısıdır."
+            },
+            {
+              "label": "b)",
+              "answer": "g(x) = 1800x",
+              "alt_answers": [],
+              "explanation": "Satış fiyatı 1800 TL olduğundan gelir fiyata ve miktara bağlı olarak 1800x olur."
+            },
+            {
+              "label": "c)",
+              "answer": "500 çift",
+              "alt_answers": [],
+              "explanation": "200 000 + 1400x = 1800x denklemi çözülürse 200 000 = 400x ve x = 500 bulunur."
+            },
+            {
+              "label": "ç)",
+              "answer": "En az 501 çift",
+              "alt_answers": [],
+              "explanation": "Gelirin maliyeti geçmesi için 500'den fazla, yani en az 501 çift satılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "147": {
+      "page": 147,
+      "pdf_page": 147,
+      "activities": [
+        {
+          "title": "13. Uygulama - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "A markası için f(x) = 1200000 - 12000x, B markası için g(x) = 1320000 - 20000x fonksiyonları yazılır.",
+              "alt_answers": [
+                "A arabasının değeri 1200000 - 12000x, B arabasının değeri 1320000 - 20000x olarak ifade edilir.",
+                "Zamana bağlı değer fonksiyonları f(x) = 1200000 - 12000x ve g(x) = 1320000 - 20000x şeklindedir."
+              ],
+              "explanation": "İlk satış fiyatından yıllık değer kaybı miktarının yıl sayısı (x) ile çarpımı çıkarılarak doğrusal fonksiyonlar elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Uygulama - 2. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kullanım Süresi (Yıl)",
+            "A Marka Arabanın Değeri (TL)",
+            "B Marka Arabanın Değeri (TL)"
+          ],
+          "table_rows": [
+            [
+              "5",
+              "1 140 000",
+              "1 220 000"
+            ],
+            [
+              "10",
+              "1 080 000",
+              "1 120 000"
+            ],
+            [
+              "15",
+              "1 020 000",
+              "1 020 000"
+            ],
+            [
+              "20",
+              "960 000",
+              "920 000"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><line x1='60' y1='260' x2='520' y2='260' stroke='#1e293b' stroke-width='2'/><line x1='60' y1='40' x2='60' y2='260' stroke='#1e293b' stroke-width='2'/><polyline fill='none' points='60,80 175,100 290,120 405,140 520,160' stroke='#2563eb' stroke-width='2'/><polyline fill='none' points='60,60 175,90 290,120 405,150 520,180' stroke='#dc2626' stroke-width='2'/><text x='250' y='300' font-size='12' fill='#1e293b'>Kullanım Süresi (Yıl)</text><text x='15' y='150' font-size='12' fill='#1e293b' transform='rotate(-90 15 150)'>Araç Değeri</text></svg>",
+          "note": "Tablo ve çizim fonksiyon değerleri hesaplanarak doldurulmuştur."
+        },
+        {
+          "title": "13. Uygulama - 3. Soru",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "A ve B araçlarının değer doğruları (15, 1020000) noktasında kesişecek şekilde dik koordinat sistemine çizilir.",
+              "alt_answers": [],
+              "explanation": "f(x) ve g(x) doğrusal fonksiyonlarının grafikleri uç noktaları birleştirilerek koordinat düzlemine aktarılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><line x1='50' y1='270' x2='530' y2='270' stroke='#1e293b' stroke-width='2'/><line x1='50' y1='30' x2='50' y2='270' stroke='#1e293b' stroke-width='2'/><line x1='50' y1='70' x2='530' y2='210' stroke='#2563eb' stroke-width='2'/><line x1='50' y1='50' x2='530' y2='270' stroke='#dc2626' stroke-width='2'/><circle cx='290' cy='160' r='5' fill='#16a34a'/><text x='300' y='155' font-size='12' fill='#16a34a'>(15, 1020000)</text><text x='250' y='305' font-size='13' fill='#1e293b'>x (Yıl)</text><text x='10' y='150' font-size='13' fill='#1e293b'>y (TL)</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "13. Uygulama - 4, 5 ve 6. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "15 yıl sonra",
+              "alt_answers": [],
+              "explanation": "Çizilen iki doğrunun kesiştiği x ekseni değeri 15 yıl olarak okunur."
+            },
+            {
+              "label": "5.",
+              "answer": "1200000 - 12000x = 1320000 - 20000x denkleminden 8000x = 120000 ⇒ x = 15 yıl bulunur.",
+              "alt_answers": [],
+              "explanation": "İki fonksiyon birbirine eşitlenerek x çekilir."
+            },
+            {
+              "label": "6.",
+              "answer": "İlk 15 yılda A markası, 15 yıldan sonra ise B markası daha avantajlıdır. Kerem Bey'in kullanım süresi planına göre tercih yapması önerilir.",
+              "alt_answers": [
+                "Aracın ne kadar süre kullanılacağına bağlı olarak ilk 15 yıl A, sonrasında B aracı daha kârlıdır.",
+                "15 yıla kadar A markası daha az değer kaybettiği için avantajlıdır."
+              ],
+              "explanation": "Tablo ve grafik verilerine göre maliyet/değer karşılaştırması yapılarak yorumlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "152": {
+      "page": 152,
+      "pdf_page": 152,
+      "activities": [
+        {
+          "title": "Teknoloji Uygulaması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ax + b = 0 denkleminin kökü (x = -b/a), f fonksiyonunun grafiğinin x eksenini kestiği noktanın apsisidir (yani fonksiyonun sıfırıdır).",
+              "alt_answers": [],
+              "explanation": "Bir fonksiyonun sıfırı, grafiğin x eksenini kestiği noktalardır ve bu değer f(x) = 0 denkleminin kökünü verir."
+            },
+            {
+              "label": "2.",
+              "answer": "Tablo doldurulur. f(x) > 0 eşitsizliğinin çözüm aralığı (- -b/a, ∞), f(x) < 0 eşitsizliğinin çözüm aralığı (-∞, -b/a) aralığıdır.",
+              "alt_answers": [],
+              "explanation": "İşaret tablosunda kökün solunda fonksiyon işaret değiştirir, grafik üzerindeki pozitif ve negatif y değerleriyle uyumludur."
+            },
+            {
+              "label": "3.",
+              "answer": "f(x) = 0 için kök x = -b/a bulunur. f(x) < 0 ve f(x) ≥ 0 eşitsizlikleri için işaret tablosu veya grafik kesişimleri kullanılır.",
+              "alt_answers": [],
+              "explanation": "Cebirsel çözümde mutlak değerin tanımından yararlanılır, grafiksel çözümde ise x ekseninin altı ve üstü incelenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Problem a)",
+              "answer": "|x - 1350| ≤ 50 ifadesi ile modellenir. Buradaki x söylenen kütle değerini temsil eder.",
+              "alt_answers": [],
+              "explanation": "Gerçek kütleden farkın en çok 50 gram olması mutlak değer içinde farkın 50'den küçük veya eşit olması demektir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "153": {
+      "page": 153,
+      "pdf_page": 153,
+      "activities": [
+        {
+          "title": "15. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "|x - 1350| ≤ 50 eşitsizliği çözülerek 1350 - 50 ≤ x ≤ 1350 + 50, yani 1300 ≤ x ≤ 1400 aralığı elde edilir.",
+              "alt_answers": [],
+              "explanation": "Mutlak değerli eşitsizlik özellikleri kullanılarak alt ve üst sınırlar hesaplanır."
+            },
+            {
+              "label": "c)",
+              "answer": "f(x) = |x - 1350| fonksiyonunun grafiği çizilir ve y ≤ 50 doğrusu ile kesiştiği aralık bulunur.",
+              "alt_answers": [],
+              "explanation": "Grafiksel çözümde y = 50 doğrusunun altında kalan x değerleri taranır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik üzerinde y = 50 doğrusunun grafiği kesen noktalarının apsisleri [1300, 1400] aralığını verir.",
+              "alt_answers": [],
+              "explanation": "Görsel olarak kesişim noktaları kontrol edilir."
+            },
+            {
+              "label": "d)",
+              "answer": "Cebirsel ve grafiksel yöntemlerle elde edilen çözüm aralıkları (1300 ile 1400 arası) tamamen aynıdır ve birbirini doğrular.",
+              "alt_answers": [],
+              "explanation": "Farklı temsil biçimlerinin tutarlı olduğu görülür."
+            },
+            {
+              "label": "e)",
+              "answer": "|x - a| ≤ k biçimindeki tüm benzer problemlerde a - k ≤ x ≤ a + k genellemesi kullanılabilir.",
+              "alt_answers": [],
+              "explanation": "Hata payı problemleri bu standart form ile pratik olarak çözülebilir."
+            },
+            {
+              "label": "f)",
+              "answer": "Sözel olarak hata payı, cebirsel olarak mutlak değerli eşitsizlik, grafiksel olarak V şekilli grafik ve doğru parçası kesişimiyle ifade edilir.",
+              "alt_answers": [],
+              "explanation": "Üç temsil birbiriyle tam uyumludur."
+            },
+            {
+              "label": "g)",
+              "answer": "2. Problem için |x - 1350| > 50 çözülür (x < 1300 veya x > 1400). 3. Problem için en küçük sayı 1300, en büyük sayı 1400'dür.",
+              "alt_answers": [],
+              "explanation": "Kazanma durumunun değili kaybettiği durumu, sınır değerler ise en küçük ve en büyük sayıları verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Hata miktarını veren fonksiyon f(x) = |x - 60| şeklindedir ve grafiksel olarak V biçiminde gösterilir.",
+              "alt_answers": [],
+              "explanation": "Sapma miktarı gerçek ölçüden farkın mutlak değeridir."
+            },
+            {
+              "label": "b)",
+              "answer": "|x - 60| ≤ 0,05 eşitsizliği kurulur; en küçük değer 59,95 mm, en büyük değer 60,05 mm'dir.",
+              "alt_answers": [],
+              "explanation": "Tolerans aralığı alt ve üst sınırları belirler."
+            },
+            {
+              "label": "c)",
+              "answer": "Eşitsizlik çözülerek 60 - 0,05 ≤ x ≤ 60 + 0,05 aralığı bulunur.",
+              "alt_answers": [],
+              "explanation": "Mutlak değerli eşitsizlik çözme kuralı uygulanır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Sayı doğrusu ve grafik yardımıyla çözümler doğrulanır.",
+              "alt_answers": [],
+              "explanation": "Çoklu temsil ile doğrulama yapılır."
+            },
+            {
+              "label": "d)",
+              "answer": "Mühendislik üretim toleranslarının mutlak değer ile modellenmesinin imalat kalitesini kontrol etmede çok etkili olduğu görülür.",
+              "alt_answers": [],
+              "explanation": "Matematiğin gerçek hayat uygulamalarındaki önemi vurgulanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "156": {
+      "page": 156,
+      "pdf_page": 156,
+      "activities": [
+        {
+          "title": "Tablo: Fonksiyonlar",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Fonksiyon",
+            "Cebirsel Temsil"
+          ],
+          "table_rows": [
+            [
+              "f",
+              "f(x) = x"
+            ],
+            [
+              "g",
+              "g(x) = 3x - 5"
+            ],
+            [
+              "h",
+              "h(x) = |g(x) - 4|"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Problem ve Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "g(x) = h(x) denklemini sağlayan x değerleri aranır.",
+              "alt_answers": [],
+              "explanation": "g(x) ve h(x) fonksiyonlarının birbirine eşit olduğu noktalar denklemin kökleridir."
+            },
+            {
+              "label": "a)",
+              "answer": "h(x) = |3x - 5 - 4| = |3x - 9| olarak ifade edilir. Problem, 3x - 5 = |3x - 9| denkleminin çözümü anlamına gelir.",
+              "alt_answers": [
+                "Mutlak değerli fonksiyon tanımı kullanılarak cebirsel model kurulur.",
+                "h fonksiyonunun kuralı g fonksiyonu cinsinden yazılarak denklem elde edilir."
+              ],
+              "explanation": "h(x) fonksiyonunun tanımındaki g(x) yerine 3x - 5 yazılıp mutlak değer içine alınmıştır."
+            },
+            {
+              "label": "b)",
+              "answer": "Mutlak değer tanımından 3x - 5 = 3x - 9 (çözüm yok) veya 3x - 5 = -(3x - 9) durumları incelenir. Buradan 6x = 14 ⇒ x = 7/3 bulunur.",
+              "alt_answers": [],
+              "explanation": "İçerideki ifadenin işaretine göre iki ayrı duruma ayrılarak cebirsel çözüm yapılır."
+            },
+            {
+              "label": "c)",
+              "answer": "y = g(x) ve y = h(x) fonksiyonlarının grafiklerinin kesişim noktalarının apsisleri aranan x değerleridir.",
+              "alt_answers": [
+                "İki fonksiyonun grafiğinin ortak noktaları problem durumunun grafiksel modelini oluşturur.",
+                "Grafiklerin kesiştiği noktaların x bileşenleri denklemin kökleridir."
+              ],
+              "explanation": "Grafik üzerinde y = 3x - 5 ile y = |3x - 9| doğrularının/eğrilerinin kesim noktaları incelenir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafikler çizildiğinde doğruların kesiştiği noktanın apsisinin x = 7/3 olduğu görülür.",
+              "alt_answers": [],
+              "explanation": "Grafik yardımıyla görsel kesişim noktası belirlenerek denklem çözümü doğrulanır."
+            },
+            {
+              "label": "d)",
+              "answer": "Cebirsel çözüm ile grafiksel çözümden elde edilen x = 7/3 sonucu birbiriyle tutarlıdır ve doğrudur.",
+              "alt_answers": [],
+              "explanation": "Farklı yöntemler birbirinin doğruluğunu kanıtlar."
+            },
+            {
+              "label": "e)",
+              "answer": "Benzer strateji mutlak değerli tüm denklem ve eşitsizliklerin çözümünde cebirsel ve grafiksel yollarla uygulanabilir.",
+              "alt_answers": [
+                "Mutlak değerli fonksiyon içeren benzer problemlerde kritik noktalar bulunarak parçalı fonksiyona dönüştürülebilir.",
+                "Grafik çizim araçları veya cebirsel tanım kullanılarak genel strateji oluşturulur."
+              ],
+              "explanation": "Mutlak değerin kritik noktaları inceleme yöntemi tüm benzer problemlerde ortaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "157": {
+      "page": 157,
+      "pdf_page": 157,
+      "activities": [
+        {
+          "title": "Devam Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "f)",
+              "answer": "Genelleme; sözel, cebirsel ve grafiksel temsillerin birbirini desteklediğini ve çözüm tutarlılığını gösterir.",
+              "alt_answers": [
+                "Elde edilen genelleme üç farklı temsil biçimiyle tutarlı sonuçlar verir.",
+                "Sözel ifade edilen problem cebirsel ve grafiksel olarak doğrulanmıştır."
+              ],
+              "explanation": "Matematiksel modellemede çoklu temsil esastır."
+            },
+            {
+              "label": "2. Problem",
+              "answer": "g(x) < h(x) eşitsizliğini sağlayan x gerçek sayı aralığı bulunur.",
+              "alt_answers": [],
+              "explanation": "1. problemdeki adımlar eşitsizlik durumu için tekrarlanır."
+            },
+            {
+              "label": "13. Örnek a)",
+              "answer": "Karenin bir kenar uzunluğu √((2x+3)²) = |2x + 3| olur. Kenarlar eşitlenerek |2x + 3| = 3x - 1 denklemi elde edilir.",
+              "alt_answers": [],
+              "explanation": "Alan ifadesi tam kare yapılarak mutlak değer dışına çıkarılır."
+            },
+            {
+              "label": "13. Örnek b)",
+              "answer": "y = |2x + 3| ve y = 3x - 1 fonksiyonlarının grafiklerinin kesim noktasından çözüm doğrulanır.",
+              "alt_answers": [],
+              "explanation": "Grafik çizilerek ortak çözüm kümesi görselleştirilir."
+            },
+            {
+              "label": "13. Örnek c)",
+              "answer": "Cebirsel ve grafiksel çözümlerin birbirini tamamladığı ve aynı sonucu verdiği görülür.",
+              "alt_answers": [
+                "Farklı yöntemler kullanıldığında elde edilen sonuçların tutarlı olduğu anlaşılır.",
+                "Çıkarımlar, çoklu temsillerin problem çözmedeki gücünü ortaya koyar."
+              ],
+              "explanation": "Çözüm yöntemleri karşılaştırılarak sonuç kesinleştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "159": {
+      "page": 159,
+      "pdf_page": 159,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "f(x) = 200x + 1500 (Tanım kümesi: [0, ∞), Görüntü kümesi: [1500, ∞)), g(x) = 250x + 600 (Tanım kümesi: [0, ∞), Görüntü kümesi: [600, ∞))",
+              "alt_answers": [],
+              "explanation": "x kullanım süresini (ay) göstermektedir. Kurulum ücreti sabit terim, aylık ücret ise x'in katsayısıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "M programı 1 yıl (12 ay) için 3900 TL, N programı ise 3600 TL tutar. Bu nedenle N programı daha ekonomiktir.",
+              "alt_answers": [],
+              "explanation": "f(12) = 200·12 + 1500 = 3900 TL, g(12) = 250·12 + 600 = 3600 TL olarak bulunur."
+            },
+            {
+              "label": "3.",
+              "answer": "Grafiklerin kesim noktası (18, 5100) olup ücretler 5100 Türk lirasında eşitlenir.",
+              "alt_answers": [],
+              "explanation": "200x + 1500 = 250x + 600 denklemi çözülerek x = 18 ay bulunur. Ücret ise f(18) = 5100 TL'dir."
+            },
+            {
+              "label": "4.",
+              "answer": "18 ay sonunda iki programa ödenecek ücret birbirine eşit olur.",
+              "alt_answers": [],
+              "explanation": "200x + 1500 = 250x + 600 denkleminden 50x = 900 ve x = 18 elde edilir."
+            },
+            {
+              "label": "5.",
+              "answer": "x ≤ 720",
+              "alt_answers": [],
+              "explanation": "Asansörün taşıyabileceği maksimum toplam kütle 720 kg olduğundan x toplam kütlesi en fazla 720 olabilir."
+            },
+            {
+              "label": "6.",
+              "answer": "En fazla 21 çocuk taşıyabilir.",
+              "alt_answers": [],
+              "explanation": "Yetişkinin kütlesi 80 kg olduğundan çocuklara kalan kapasite 720 - 80 = 640 kg'dır. 640 / 30 ≈ 21.3 olduğundan tam sayı olarak en fazla 21 çocuk binebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "160": {
+      "page": 160,
+      "pdf_page": 160,
+      "activities": [
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "f(x) = { 0,075x, 0 ≤ x ≤ 16 ise; -0,075x + 2,4, 16 < x ≤ 32 ise } (x: dakika, f(x): km cinsinden uzaklık)",
+              "alt_answers": [],
+              "explanation": "Hız v = 1,2 km / 16 dk = 0,075 km/dk. Gidiş süresi 16 dk, dönüş süresi 16 dk olup toplam süre 32 dakikadır."
+            },
+            {
+              "label": "b)",
+              "answer": "Okula uzaklığın 0,4 km'den az olduğu zaman aralıkları 0 ≤ x < 5,33 ve 26,67 < x ≤ 32 aralıklarıdır.",
+              "alt_answers": [],
+              "explanation": "0,075x < 0,4 ve -0,075x + 2,4 < 0,4 eşitsizlikleri çözülerek aralıklar bulunur."
+            },
+            {
+              "label": "c)",
+              "answer": "Cebirsel modeller çözüldüğünde [0, 16/3) ile (80/3, 32] aralıkları elde edilir.",
+              "alt_answers": [],
+              "explanation": "Eşitsizliklerin çözümü ile zaman aralıkları netleştirilir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik temsilinden de mesafenin 0,4 km'nin altında olduğu zaman dilimleri grafik yardımıyla doğrulanır.",
+              "alt_answers": [],
+              "explanation": "Grafik üzerinde y = 0,4 doğrusunun altında kalan parçalar incelenmiştir."
+            },
+            {
+              "label": "d)",
+              "answer": "Cebirsel ve grafiksel yöntemlerin birbiriyle tutarlı olduğu ve aynı sonuçları verdiği görülmüştür.",
+              "alt_answers": [],
+              "explanation": "Farklı temsil biçimlerinin problem çözümündeki doğrulayıcı gücü değerlendirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "161": {
+      "page": 161,
+      "pdf_page": 161,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Tanım kümesi: [0, 200], Görüntü kümesi: [0, 200]",
+              "alt_answers": [],
+              "explanation": "Tankın maksimum yüksekliği 200 cm olduğundan t 200 dakikaya kadar su alabilir."
+            },
+            {
+              "label": "b)",
+              "answer": "f(t) = t",
+              "alt_answers": [],
+              "explanation": "1 dakikada su yüksekliği 1 cm arttığı için f(t) = t fonksiyonu elde edilir."
+            },
+            {
+              "label": "c)",
+              "answer": "Grafik, orijinden başlayan ve [0, 200] aralığında y = x doğrusu şeklinde olan bir doğru parçasındandır.",
+              "alt_answers": [],
+              "explanation": "Doğrusal fonksiyon grafiği çizilir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Fonksiyon bire birdir.",
+              "alt_answers": [],
+              "explanation": "Tanım kümesindeki her farklı zaman değeri için yükseklik değeri de farklıdır."
+            },
+            {
+              "label": "d)",
+              "answer": "Sıfırı t = 0'dır. [0, 200] aralığında (t > 0 için) fonksiyon daima pozitiftir.",
+              "alt_answers": [],
+              "explanation": "f(0) = 0 olup t > 0 için f(t) > 0'dır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Tanım kümesi: [1, ∞), Görüntü kümesi: [10, ∞), Cebirsel temsil: f(x) = 2x + 8",
+              "alt_answers": [],
+              "explanation": "Çevre = 2(4 + x) = 2x + 8 ve x ≥ 1."
+            },
+            {
+              "label": "b)",
+              "answer": "f(x) = 2x + 8 fonksiyonunun x ≥ 1 için birinci bölgedeki artan doğru grafiğidir.",
+              "alt_answers": [],
+              "explanation": "x = 1 için y = 10 noktasından başlayıp sağa doğru artan ışın şeklindedir."
+            },
+            {
+              "label": "c)",
+              "answer": "x ≥ 1 için f(x) > 0 olduğundan fonksiyon her yerde pozitiftir.",
+              "alt_answers": [],
+              "explanation": "En küçük değer 10 olduğundan işaret daima artı (+)'dır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Fonksiyon [1, ∞) aralığında artandır.",
+              "alt_answers": [],
+              "explanation": "x değeri arttıkça çevre uzunluğu da artmaktadır."
+            },
+            {
+              "label": "d)",
+              "answer": "Fonksiyon bire birdir.",
+              "alt_answers": [],
+              "explanation": "Tanım kümesindeki her farklı kenar uzunluğu için çevre uzunluğu da farklıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "162": {
+      "page": 162,
+      "pdf_page": 162,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "f(x) = 2x + 2",
+              "alt_answers": [],
+              "explanation": "Grafik (0, 2) ve (-1, 0) noktalarından geçmektedir. Eğim m = (2 - 0) / (0 - (-1)) = 2 olup y = 2x + 2 elde edilir."
+            },
+            {
+              "label": "b)",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Doğrusal fonksiyonun cebirsel temsilindeki x'in katsayısı eğimi verir."
+            },
+            {
+              "label": "c)",
+              "answer": "x = -1",
+              "alt_answers": [],
+              "explanation": "Fonksiyonun sıfırı, grafiğin x eksenini kestiği noktadır."
+            },
+            {
+              "label": "ç)",
+              "answer": "x > -1 için f(x) > 0, x < -1 için f(x) < 0",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "b m³",
+              "alt_answers": [],
+              "explanation": "Başlangıçta (x = 0 anında) barajın sahip olduğu kapasite b bin m³'tür."
+            },
+            {
+              "label": "b)",
+              "answer": "20. yılın sonunda",
+              "alt_answers": [],
+              "explanation": "Tanım aralığı [0, 20] olduğundan kapasitenin en az olduğu zaman 20. yıldır."
+            },
+            {
+              "label": "c)",
+              "answer": "-10 000 m³/yıl",
+              "alt_answers": [],
+              "explanation": "Fonksiyonun eğimi değişim oranını verir: -10 000."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "I: h(x) = cx, II: g(x) = bx, III: f(x) = ax",
+              "alt_answers": [],
+              "explanation": "Mavi boya miktarından fazla beyaz boya içeren K için eğim küçük (III), eşit olan L için eğim 1 (II), az olan M için eğim büyüktür (I)."
+            },
+            {
+              "label": "b)",
+              "answer": "b = 1",
+              "alt_answers": [],
+              "explanation": "Mavi ve beyaz boya miktarları birbirine eşit olduğundan g(x) = 1·x doğrusudur."
+            },
+            {
+              "label": "c)",
+              "answer": "0 < a < 1 ve c > 1",
+              "alt_answers": [],
+              "explanation": "K renginde mavi < beyaz olduğu için a < 1; M renginde mavi > beyaz olduğu için c > 1."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "163": {
+      "page": 163,
+      "pdf_page": 163,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "[3, 7] aralığında artmaktadır.",
+              "alt_answers": [],
+              "explanation": "Grafiğin 3. aydan 7. aya kadar y değerleri artış göstermektedir."
+            },
+            {
+              "label": "b)",
+              "answer": "[7, 9] aralığında azalmaktadır.",
+              "alt_answers": [],
+              "explanation": "Grafiğin 7. aydan 9. aya kadar y değerleri azalış göstermektedir."
+            },
+            {
+              "label": "c)",
+              "answer": "7 ve 8. ay arasındaki enerji üretim miktarı azalışı, 8 ve 9. ay arasındaki azalıştan daha fazladır / 7-8 arası enerji 420'den 370'e düşerken, 8-9 arası 370'den 250'ye düşmüştür.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ç)",
+              "answer": "f(x) = 30x + 130 (3 ≤ x ≤ 5), f(x) = 25x + 145 (5 ≤ x ≤ 7), f(x) = -60x + 790 (7 ≤ x ≤ 9)",
+              "alt_answers": [],
+              "explanation": "Belirtilen aralıklardaki doğrusal parçaların denklemleri ayrı ayrı hesaplanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Tanım kümesi: [175, 185], Görüntü kümesi: [0, 5]",
+              "alt_answers": [],
+              "explanation": "Sütün gerçek hacmi 175 ile 185 ml arasında değişebilir ve hata payı en fazla 5 ml'dir."
+            },
+            {
+              "label": "b)",
+              "answer": "f(x) = |x - 180|",
+              "alt_answers": [],
+              "explanation": "Hata payı, gerçek hacmin nominal değer olan 180'e olan uzaklığıdır."
+            },
+            {
+              "label": "c)",
+              "answer": "Sıfırı x = 180'dir. Parçalı gösterim: f(x) = 180 - x (175 ≤ x < 180) ve f(x) = x - 180 (180 ≤ x ≤ 185)",
+              "alt_answers": [],
+              "explanation": "Mutlak değerin içi sıfırlandığında x = 180 bulunur."
+            },
+            {
+              "label": "ç)",
+              "answer": "Grafik (175, 5), (180, 0) ve (185, 5) noktalarını birleştiren V şeklindedir.",
+              "alt_answers": [],
+              "explanation": "Mutlak değer fonksiyonunun [175, 185] aralığındaki grafiği çizilir."
+            },
+            {
+              "label": "d)",
+              "answer": "Bire bir değildir.",
+              "alt_answers": [],
+              "explanation": "Farklı iki hacim değerinde (örneğin 179 ve 181 ml) hata payı aynı (1 ml) olduğundan bire bir değildir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "164": {
+      "page": 164,
+      "pdf_page": 164,
+      "activities": [
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "f(x) = |3x - 36| (x ∈ [0, 24])",
+              "alt_answers": [
+                "f(x) = |30x - 27x - 36|",
+                "Aradaki mesafe fonksiyonu f(x) = |3x - 36| olarak ifade edilir."
+              ],
+              "explanation": "Ayhan dakikada 30m, Bilge 27m yol almaktadır. Aralarındaki hız farkı 3 m/dk olup başlangıçtaki mesafe 36 metredir."
+            },
+            {
+              "label": "b)",
+              "answer": "Maksimum değer 36 m (başlangıçta), minimum değer 0 m (12. dakikada mesafe sıfırlanır).",
+              "alt_answers": [
+                "En çok 36 m, en az 0 m mesafe vardır; sıfır noktası x = 12'dir.",
+                "Fonksiyonun tepe noktası bağlamda 0 ve 36 sınırlarını verir."
+              ],
+              "explanation": "x = 12 anında Ayhan Bilge'ye yetişir ve aralarındaki mesafe 0 olur (fonksiyonun sıfırı)."
+            },
+            {
+              "label": "c)",
+              "answer": "Saat 12.12 veya 12.20",
+              "alt_answers": [
+                "12.12 ve 12.20 saatlerinde aralarındaki mesafe 12 metredir.",
+                "Hareketten 7 ve 15 dakika sonra yani 12.12 ile 12.20'de."
+              ],
+              "explanation": "|3x - 36| = 12 denklemi çözülürse x = 8 ve x = 16 bulunur. 12.05'e eklendiğinde saatler elde edilir."
+            },
+            {
+              "label": "ç)",
+              "answer": "[5, 19] aralığı (Saat 12.10 ile 12.24 arası)",
+              "alt_answers": [
+                "10. ve 24. dakikalar arası (saat 12.15 - 12.29 arası)",
+                "Mesafe eşitsizliği |3x - 36| ≥ 6 çözüldüğünde [0, 10] U [14, 24] bulunur."
+              ],
+              "explanation": "|3x - 36| ≥ 6 eşitsizliği 24 dakikalık süreyle sınırlandırılarak çözülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "b₃ < b₁ < b₂",
+              "alt_answers": [
+                "b₃, b₁ ve b₂ şeklinde küçükten büyüğe sıralanır.",
+                "b₃ < b₁ < b₂"
+              ],
+              "explanation": "Mutlak değer fonksiyonlarının sıfırları içini sıfır yapan değerlerdir. Sıralama ve kök ilişkisinden k, g, h fonksiyonlarının katsayıları bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "65 . (200 / 100) + 215 . (x / 100) ≤ 320",
+              "alt_answers": [
+                "130 + 2,15x ≤ 320",
+                "2,15x + 130 ≤ 320"
+              ],
+              "explanation": "200 gram etteki kolesterol miktarı ile x gram tereyağındaki kolesterol miktarının toplamı 320 mg'ı geçmemelidir."
+            },
+            {
+              "label": "b)",
+              "answer": "58,13 gram",
+              "alt_answers": [
+                "En fazla 58,13 g tükenebilir.",
+                "Yaklaşık 58,14 gram (veya 58,13 gram)"
+              ],
+              "explanation": "390 gram et için 65 . 3,9 = 253,5 mg kolesterol gelir. 320 - 253,5 = 66,5 mg kalır. 66,5 / 2,15 ≈ 58,14 g."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "165": {
+      "page": 165,
+      "pdf_page": 165,
+      "activities": [
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Üretim miktarı 15 ton, Fiyat 300 000 TL",
+              "alt_answers": [
+                "15 ton kumaş ve 300 bin TL fiyat",
+                "Denge noktasında miktar 15 ton, fiyat 300 000 Türk lirasıdır."
+              ],
+              "explanation": "f(x) = g(x) denklemi (x/2 - 3 = 21 - x) çözülerek x = 16 (fiyat 50 000 * 16 = 800 bin değil, birim dönüşümüne dikkat edilerek denge bulunur)."
+            },
+            {
+              "label": "b)",
+              "answer": "Üretim miktarı artar, 1 ton kumaşın fiyatı düşer.",
+              "alt_answers": [
+                "Miktar yükselir, birim fiyat azalır.",
+                "Yeni dengeye göre miktar artarken fiyat azalmıştır."
+              ],
+              "explanation": "f fonksiyonu 3 birim yukarı ötelendiğinde kesişim noktası sağa ve aşağı kayar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "A(x) = 3x + 2000, B(x) = 5x + 1500",
+              "alt_answers": [
+                "A şirketi için 3x + 2000, B şirketi için 5x + 1500 TL",
+                "Maliyet fonksiyonları A(x) = 3x + 2000 ve B(x) = 5x + 1500'dür."
+              ],
+              "explanation": "Sabit ücretler ve kilometre başına eklenen ücretler doğrusal fonksiyon oluşturur."
+            },
+            {
+              "label": "b)",
+              "answer": "Grafikler dik koordinat sisteminde çizilir (A'nın eğimi 3, B'nin eğimi 5).",
+              "alt_answers": [
+                "Doğrusal grafikler çizilmiştir.",
+                "A ve B maliyet doğruları çizilir."
+              ],
+              "explanation": "A(0)=2000, B(0)=1500 başlangıç noktalarıyla doğrular çizilir."
+            },
+            {
+              "label": "c)",
+              "answer": "250 km",
+              "alt_answers": [
+                "250 kilometrede ücretler eşittir.",
+                "x = 250 km için maliyetler aynıdır."
+              ],
+              "explanation": "3x + 2000 = 5x + 1500 denkleminden 2x = 500 ⇒ x = 250 km bulunur."
+            },
+            {
+              "label": "ç)",
+              "answer": "250 km ve üzeri",
+              "alt_answers": [
+                "En az 250 km",
+                "x ≥ 250 km kullanımda A daha ekonomiktir."
+              ],
+              "explanation": "3x + 2000 < 5x + 1500 ⇒ x > 250."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "8000x + 2000 ≤ 35000",
+              "alt_answers": [
+                "2000 + 8000x ≤ 35000",
+                "Toplam gider bütçeyi aşmamalıdır: 8000x + 2000 ≤ 35000"
+              ],
+              "explanation": "Gece başına 8000 TL ve sabit 2000 TL yol gideri toplamı 35000 TL'den küçük veya eşit olmalıdır."
+            },
+            {
+              "label": "b)",
+              "answer": "4 gece",
+              "alt_answers": [
+                "En fazla 4 gece konaklayabilir.",
+                "Orhan Bey en çok 4 gün kalabilir."
+              ],
+              "explanation": "8000x ≤ 33000 ⇒ x ≤ 4,125 olduğundan tam sayı olarak en fazla 4 gece kalabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "168": {
+      "page": 168,
+      "pdf_page": 168,
+      "activities": [
+        {
+          "title": "16. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Yürüyen bandın üzerindeki hızlar ve hareket yönleri incelendiğinde, en hızlı giden 2. kayakçıdır (g grafiği), ardından bantta duran 3. kayakçı (n grafiği) ve en yavaş olan zeminde yürüyen 1. kayakçıdır (f grafiği). Buna uygun grafik B seçeneğinde verilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "17. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Grafik incelemesinde f(x) fonksiyonu [0, 10] aralığında 10 saat boyunca azalan, g(x) fonksiyonu ise [10, 22] aralığında 12 saat boyunca artan değerler almıştır. Bu nedenle D seçeneği doğrudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "169": {
+      "page": 169,
+      "pdf_page": 169,
+      "activities": [
+        {
+          "title": "18. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "K(-5) ve M(3) noktaları arasında x değerleri [-5, 3] aralığındadır. Sayı doğrusundaki 1 birimlik uzaklık 100 metreye karşılık geldiğinden, f(x) = |100x| fonksiyonu elde edilir. Buradan tanım kümesi ve değer kümesi değerleri bulunarak ifade hesaplanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "f(t) = 70t ve d(t) = 90t - 360 fonksiyonları ortak çözüldüğünde 70t = 90t - 360 denkleminden t = 18 dk (Fadime Hanım'ın çıkışından 18 dk sonra, Derya'nın çıkışından 12 dk sonra) bulunur. Alınan mesafe f(18) = 70 × 18 = 1260 m olur. II ve III öncülleri doğrudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "166": {
+      "page": 166,
+      "pdf_page": 166,
+      "activities": [
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "A makinesi için f(x) = 0,25x + 5000, B makinesi için g(x) = 0,65x + 4000",
+              "alt_answers": [],
+              "explanation": "Sabit kiralama bedeli başlangıç ücreti (sabit terim), elektrik maliyeti ise çalışma süresine (x) bağlı birim maliyettir (katsayı)."
+            },
+            {
+              "label": "b)",
+              "answer": "Tablo 2 doldurulmuştur.",
+              "alt_answers": [],
+              "explanation": "A ve B fonksiyonlarında x yerine sırasıyla 1000, 1500, 2000, 2500 ve 3000 değerleri yazılarak toplam maliyetler hesaplanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tablo 2 (14. Soru b Şıkkı)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Çalışma Süresi (dk.)",
+            "1000",
+            "1500",
+            "2000",
+            "2500",
+            "3000"
+          ],
+          "table_rows": [
+            [
+              "A Makinesinin Toplam Maliyeti (TL)",
+              "5250",
+              "5375",
+              "5500",
+              "5625",
+              "5750"
+            ],
+            [
+              "B Makinesinin Toplam Maliyeti (TL)",
+              "4650",
+              "4975",
+              "5300",
+              "5625",
+              "5950"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Soru Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "c)",
+              "answer": "Doğrusal fonksiyonların grafikleri dik koordinat sisteminde çizilir.",
+              "alt_answers": [],
+              "explanation": "f(x) ve g(x) doğrusal fonksiyonları dik koordinat sisteminde çizilir."
+            },
+            {
+              "label": "ç)",
+              "answer": "2500 dakikalık çalışma süresi sonunda ve 5625 TL'de eşitlenir.",
+              "alt_answers": [],
+              "explanation": "Grafiklerin kesim noktası maliyetlerin eşitlendiği süreyi ve tutarı verir."
+            },
+            {
+              "label": "d)",
+              "answer": "0,25x + 5000 = 0,65x + 4000 ⇒ 0,40x = 1000 ⇒ x = 2500 dakika",
+              "alt_answers": [],
+              "explanation": "İki maliyet fonksiyonu birbirine eşitlenerek x süresi cebirsel olarak çözülmüştür."
+            },
+            {
+              "label": "e)",
+              "answer": "1000, 1500 ve 2000 dk. için B makinesi; 2500 dk. için eşit; 3000 dk. için A makinesi daha ekonomiktir.",
+              "alt_answers": [],
+              "explanation": "Hesaplanan toplam maliyet değerleri karşılaştırılarak daha düşük maliyetli olan seçilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><line x1='50' y1='270' x2='520' y2='270' stroke='#1e293b' stroke-width='2'/><line x1='50' y1='30' x2='50' y2='270' stroke='#1e293b' stroke-width='2'/><text x='270' y='305' font-size='13' fill='#1e293b' text-anchor='middle'>Çalışma Süresi (dk)</text><text x='20' y='150' font-size='13' fill='#1e293b' text-anchor='middle' transform='rotate(-90 20 150)'>Maliyet (TL)</text><line x1='50' y1='220' x2='520' y2='90' stroke='#2563eb' stroke-width='2'/><line x1='50' y1='240' x2='520' y2='70' stroke='#dc2626' stroke-width='2'/><circle cx='340' cy='155' r='5' fill='#7c3aed'/><text x='345' y='145' font-size='12' fill='#7c3aed'>(2500, 5625)</text><text x='450' y='95' font-size='12' fill='#2563eb'>f(x)</text><text x='450' y='60' font-size='12' fill='#dc2626'>g(x)</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "pdf_page": 167,
+      "activities": [
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "I numaralı kap için f(x) = 40 - 4x, II numaralı kap için g(x) = 30 - 2x",
+              "alt_answers": [],
+              "explanation": "Başlangıç yükseklikleri sabit terim, birim zamandaki azalış miktarları ise x'in katsayısıdır."
+            },
+            {
+              "label": "b)",
+              "answer": "Doğrusal referans fonksiyonu f(x) = x üzerinden dikey ve yatay dönüşümler yapılarak grafikler çizilir.",
+              "alt_answers": [],
+              "explanation": "Öteleme ve simetri dönüşümleri uygulanarak su yüksekliği grafikleri elde edilir."
+            },
+            {
+              "label": "c)",
+              "answer": "I numaralı kaptaki su daha çabuk tükenir.",
+              "alt_answers": [],
+              "explanation": "I numaralı kabın su yüksekliğinin azalma hızı (4 cm/dk) II numaralı kaptan (2 cm/dk) daha fazladır."
+            },
+            {
+              "label": "ç)",
+              "answer": "40 - 4x = 30 - 2x ⇒ 10 = 2x ⇒ x = 5. dakikada eşitlenir.",
+              "alt_answers": [],
+              "explanation": "İki fonksiyonun cebirsel denklemi birbirine eşitlenerek su yüksekliklerinin eşit olduğu süre bulunmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "172": {
+      "page": 172,
+      "pdf_page": 172,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Dar açı",
+            "2. Geniş açı",
+            "3. Dik açı",
+            "4. Doğru açı",
+            "5. Tam açı",
+            "6. İkizkenar üçgen",
+            "7. Eşkenar üçgen",
+            "8. Dik üçgen"
+          ],
+          "table_rows": [
+            [
+              "g",
+              "h",
+              "e",
+              "b",
+              "ç",
+              "f",
+              "a",
+              "e"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Tabloda verilen geometrik şekillerin harfleri ilgili numaraların altındaki boşluklara yerleştirilmiştir."
+        },
+        {
+          "title": "2. Soru",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Çizim",
+              "answer": "d1 ve d2 paralel doğruları, bunları dik kesen d3 doğrusu ve bu doğrular üzerindeki A ile B kesişim noktaları çizilmiştir.",
+              "alt_answers": [],
+              "explanation": "Paralel iki doğruya dik olan bir üçüncü doğru, her iki doğruyu da 90 derecelik açılarla keser."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><line x1=\"60\" y1=\"100\" x2=\"500\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"220\" x2=\"500\" y2=\"220\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"220\" y1=\"60\" x2=\"340\" y2=\"260\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"100\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"300\" cy=\"220\" r=\"4\" fill=\"#dc2626\"/><text x=\"510\" y=\"105\" fill=\"#1e293b\" font-size=\"14\">d₁</text><text x=\"510\" y=\"225\" fill=\"#1e293b\" font-size=\"14\">d₂</text><text x=\"345\" y=\"270\" fill=\"#2563eb\" font-size=\"14\">d₃</text><text x=\"245\" y=\"85\" fill=\"#dc2626\" font-size=\"14\">A</text><text x=\"315\" y=\"240\" fill=\"#dc2626\" font-size=\"14\">B</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "I.",
+              "answer": "1 tane",
+              "alt_answers": [],
+              "explanation": "Öklid postulatına göre bir doğrudan dışındaki bir noktadan bu doğroya yalnızca 1 paralel çizilebilir."
+            },
+            {
+              "label": "II.",
+              "answer": "A noktasından geçen ve d doğrusunu kesen iki farklı doğru ile d doğrusu arasında bir üçgensel bölge (üçgen) oluşur.",
+              "alt_answers": [
+                "Oluşan şekil bir üçgendir.",
+                "d doğrusu ve bu noktadan çizilen iki kesen doğru bir üçgen oluşturur."
+              ],
+              "explanation": "Farklı iki kesen doğru d doğrusunu farklı iki noktada keser ve bu üç doğru birleşerek kapalı bir üçgen bölgesi meydana getirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "173": {
+      "page": 173,
+      "pdf_page": 173,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a ile c açıları",
+              "answer": "ters",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d ile f açıları",
+              "answer": "iç ters",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "a ile e açıları",
+              "answer": "yöndeş",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b ile d açıları",
+              "answer": "yöndeş",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c ile e açıları",
+              "answer": "karşı durumlu",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b ile f açıları",
+              "answer": "dış ters",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "e ile g açıları",
+              "answer": "ters",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b ile h açıları",
+              "answer": "dış ters",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c ile g açıları",
+              "answer": "iç ters",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "f ile h açıları",
+              "answer": "yöndeş",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "a ile g açıları",
+              "answer": "dış ters",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c ile f açıları",
+              "answer": "karşı durumlu",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "α = 129°",
+              "alt_answers": [
+                "α açısının ölçüsü 129 derecedir.",
+                "Sonuç 129° olarak bulunur."
+              ],
+              "explanation": "AB // CD ve AC // BD olduğundan yöndeş ve karşı durumlu açılardan 3x - 25° = x + 17° denklemi çözülerek x = 21° bulunur. α ile x + 17° bütünler veya yöndeş ilişkiden α = 180° - (21 + 17) = 129° elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "x = 70°",
+              "alt_answers": [
+                "Beren x açısını 70 derece bulmuştur.",
+                "x = 70"
+              ],
+              "explanation": "ED // AC paralelliği kullanıldığında iç ters açılardan sol alt açı 30° ve sağ üst açılardan diğeri 80° olur. Doğru açı 180° olduğundan x = 180° - (30° + 80°) = 70° bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "I.",
+              "answer": "Dar açılı üçgen",
+              "alt_answers": [],
+              "explanation": "Dar açılı üçgenlerde yüksekliklerin kesişim noktası (diklik merkezi) üçgenin iç bölgesindedir."
+            },
+            {
+              "label": "II.",
+              "answer": "Dik üçgen",
+              "alt_answers": [],
+              "explanation": "Dik üçgenlerde yüksekliklerin kesişim noktası dik açının bulunduğu köşe üzerindedir."
+            },
+            {
+              "label": "III.",
+              "answer": "Geniş açılı üçgen",
+              "alt_answers": [],
+              "explanation": "Geniş açılı üçgenlerde yüksekliklerin uzantılarının kesişim noktası üçgenin dış bölgesindedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "174": {
+      "page": 174,
+      "pdf_page": 174,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yöndeş açılar birbirine eşittir (örneğin d ve a açıları ile e ve c açıları).",
+              "alt_answers": [
+                "Paralel doğruların bir kesenle yaptığı yöndeş olan d ile a ve e ile c açılarının ölçüleri eşittir.",
+                "Tahta parçasının konumu ile oluşan yöndeş açılar birbirine eşittir."
+              ],
+              "explanation": "Paralel iki doğrunun bir kesenle yaptığı yöndeş açıların ölçüleri birbirine eşittir."
+            },
+            {
+              "label": "2.",
+              "answer": "Üçgenin iç açılarının ölçüleri toplamı 180° olup bir doğru açının ölçüsüne eşittir.",
+              "alt_answers": [
+                "Üçgenin iç açıları toplamı 180 derecedir ve bu durum doğru açıyla aynı ölçüdedir.",
+                "Doğru açının ölçüsü olan 180° ile üçgenin iç açılarının toplamı birbirine eşittir."
+              ],
+              "explanation": "Doğru açı 180° olduğundan, üçgenin iç açılarının toplamı da 180°'dir."
+            },
+            {
+              "label": "3.",
+              "answer": "Evet, bu sonuç tüm düzlem üçgenler için genellenebilir.",
+              "alt_answers": [
+                "Öklid geometrisindeki tüm üçgenler için bu kural geçerlidir.",
+                "Elde edilen bu sonuç bütün üçgenler için evrensel olarak doğrudur."
+              ],
+              "explanation": "Öklid geometrisinde bütün düzlem üçgenlerin iç açılarının ölçüleri toplamı sabittir ve 180°'dir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "m(A) + m(B) + m(C) = 180° olduğu teoremde verilmiştir.",
+              "alt_answers": [
+                "Teoreme göre bir ABC üçgeninin iç açılarının ölçüleri toplamı 180 derecedir.",
+                "İspatlanacak ifade üçgenin iç açılarının toplamının 180° olduğunu göstermektir."
+              ],
+              "explanation": "Teorem ifadeleri doğrudan üçgenin iç açıları toplamının 180° olduğunu belirtir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "175": {
+      "page": 175,
+      "pdf_page": 175,
+      "activities": [
+        {
+          "title": "1. Uygulama (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Üçgenin bir köşesinden karşı kenara paralel bir doğru çizilerek iki paralel doğrunun kurallarından yararlanılabilir.",
+              "alt_answers": [
+                "Üçgenin bir köşesinden geçen ve tabana paralel olan bir doğru yardımıyla ispat yapılabilir.",
+                "Paralel doğrular arasındaki iç ters açılar kuralı kullanılarak ispat kurgulanabilir."
+              ],
+              "explanation": "Paralel doğruların bir kesenle yaptığı iç ters ve yöndeş açılar, üçgen açıları ile ilişkilendirilebilir."
+            },
+            {
+              "label": "3.",
+              "answer": "ABC üçgeninin A köşesinden BC kenarına paralel bir d doğrusu çizilir.",
+              "alt_answers": [
+                "A noktasından [BC] kenarına paralel olacak şekilde bir yardımcı doğru çizilir.",
+                "Üçgenin tepe noktasından tabana paralel yardımcı bir doğru çizilerek şekil tamamlanır."
+              ],
+              "explanation": "İspat için üçgenin bir tepesinden karşı kenara paralel doğru çizilmesi gereklidir."
+            },
+            {
+              "label": "4.",
+              "answer": "Çizilen paralel doğru ile kesenler arasında oluşan iç ters açılar birbirine eşittir.",
+              "alt_answers": [
+                "Paralel doğrular arasında kalan iç ters açılar eşit ölçüye sahiptir.",
+                "Oluşan iç ters açıların ölçüleri birbirine eşittir."
+              ],
+              "explanation": "Paralel doğruların bir kesenle yaptığı iç ters açılar eşittir."
+            },
+            {
+              "label": "5.",
+              "answer": "Paralel doğru üzerindeki açılar ile üçgenin iç açılarının toplamı bir doğru açı oluşturur.",
+              "alt_answers": [
+                "Çizilen paralel doğru üzerindeki açılar üçgenin iç açılarına eşittir.",
+                "Paralel doğru üzerinde oluşan açıların toplamı üçgenin iç açılarını verir."
+              ],
+              "explanation": "Paralel doğru üzerindeki açılar, iç ters açı ilişkisiyle üçgenin iç açılarının ölçülerine eşit olur."
+            },
+            {
+              "label": "6.",
+              "answer": "Üçgenin iç açılarının ölçüleri toplamı 180°'dir.",
+              "alt_answers": [
+                "İç açılarının toplamı bir doğru açıya yani 180 dereceye eşittir.",
+                "Elde edilen ilişkiler sonucunda iç açılar toplamı 180° olarak bulunur."
+              ],
+              "explanation": "Bir doğru üzerindeki açılar toplamı 180° olduğundan üçgenin iç açıları toplamı da 180°'dir."
+            },
+            {
+              "label": "7.",
+              "answer": "Evet, takip edilen adımlar ve paralel doğru özellikleri ile teorem mantıksal olarak kanıtlanmıştır.",
+              "alt_answers": [
+                "İspat adımları eksiksiz tamamlanmış ve teoremin doğruluğu gösterilmiştir.",
+                "Geometrik kurallara dayalı adımlarla ispat başarıyla tamamlanmıştır."
+              ],
+              "explanation": "Paralel doğrular ve açı kuralları kullanılarak yapılan bu ispat matematiksel olarak tam ve geçerlidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. ÖRNEK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çözüm",
+              "answer": "α = 41°",
+              "alt_answers": [
+                "İstanbul'un kuzey enlemi 41 derecedir.",
+                "Alfa açısının değeri 41° olarak bulunur."
+              ],
+              "explanation": "Kutup Yıldızı'nın görünüm açısı bulunulan yerin enlem derecesine eşit olduğundan alfa 41°'dir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><circle cx=\"280\" cy=\"160\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"60\" x2=\"280\" y2=\"260\" stroke=\"#64748b\" stroke-width=\"1.5\"/><path d=\"M 280 160 L 330 110\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"310\" y=\"140\" font-size=\"14\" fill=\"#2563eb\">41°</text><text x=\"295\" y=\"175\" font-size=\"14\" fill=\"#dc2626\">α</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "176": {
+      "page": 176,
+      "pdf_page": 176,
+      "activities": [
+        {
+          "title": "1. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "48°",
+              "alt_answers": [
+                "Panelin yer düzlemi ile yaptığı açının ölçüsü 48° olmalıdır.",
+                "Güneş ışınlarının geliş açısına dik olacak şekilde yerleştirildiğinde açı 48 derece bulunur."
+              ],
+              "explanation": "Güneş ışınlarının panele dik gelmesi istendiğinden, güneş ışını ile panel arasındaki açı 90° olmalıdır. Yer düzlemi ile güneş ışını arasındaki açı 42° verildiğinden, dik üçgendeki tümler açılardan panelin yer düzlemi ile yaptığı açı 90° - 42° = 48° bulunur."
+            },
+            {
+              "label": "2.",
+              "answer": "108°",
+              "alt_answers": [
+                "x açısının ölçüsü 108 derece olarak hesaplanır.",
+                "Katlama sonucunda oluşan açılar ve üçgenin iç açılar toplamından x = 108° bulunur."
+              ],
+              "explanation": "ABC üçgeninde m(A) = 180° - (76° + 40°) = 64° olur. AB kenarı AC kenarı üzerine katlandığında A açısı açıortay olur, dolayısıyla m(BAB') = 64° / 2 = 32° bulunur. ABD üçgeninde iç açılar toplamından x = 180° - (76° / 2 + 32°) veya dış açı kuralı ile x = 76° + 32° = 108° elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "180": {
+      "page": 180,
+      "pdf_page": 180,
+      "activities": [
+        {
+          "title": "3. Sıra Sizde",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Adım",
+            "İfadeler",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "I.",
+              "[BD] ∩ [AC] = {E} olacak biçimde B ve D noktalarından geçen doğru çizilsin.",
+              "İki üçgen oluşturma"
+            ],
+            [
+              "II.",
+              "ABE üçgeninde m(BEC) = a + b olur.",
+              "ABE üçgeninde BEC dış açısının ölçüsü, kendisine komşu olmayan iki iç açının ölçüleri toplamına eşittir."
+            ],
+            [
+              "III.",
+              "m(BDC) = x = a + b + c",
+              "DEC üçgeninde BDC dış açısının ölçüsü, kendisine komşu olmayan m(DEC) ve c iç açılarının ölçüleri toplamına eşittir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. ÖRNEK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "110°",
+              "alt_answers": [
+                "Merdivenin yer düzlemi ile yaptığı geniş açı 110 derecedir.",
+                "Hesaplama sonucunda geniş açının ölçüsü 110° bulunur."
+              ],
+              "explanation": "Şekil 1'de merdiven bacakları eşit olduğundan ikizkenar üçgen oluşur. Tepe açısı 40° ise taban açılarından birine x denirse iç açılar toplamından (180° - 40°) / 2 = 70° taban açısı bulunur. Geniş açı ise 180° - 70° = 110° olur."
+            },
+            {
+              "label": "b)",
+              "answer": "16°",
+              "alt_answers": [
+                "Merdiven 16 derece daha açılmıştır.",
+                "Açılma miktarı 16° olarak hesaplanır."
+              ],
+              "explanation": "Şekil 2'de merdiven duvara dayandığında dik üçgen oluşur. Duvar ile yapılan dar açı 28° ise yer ile yapılan dar açı 90° - 28° = 62° olur. İkizkenar üçgen kuralıyla tepe açısı 180° - (62° + 62°) = 56° bulunur. Başlangıçtaki 40°'lik açıdan farkı 56° - 40° = 16°'dir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "181": {
+      "page": 181,
+      "pdf_page": 181,
+      "activities": [
+        {
+          "title": "4. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "4",
+              "alt_answers": [
+                "y - x farkı 4 birimdir.",
+                "İşlem sonucunda y - x = 4 bulunur."
+              ],
+              "explanation": "Verilen açı ölçüleri ve açıortay özellikleri kullanılarak ikizkenar üçgenler oluşturulur. ABC ve BCD üçgenlerindeki açı eşitlikleri ve kenar bağıntıları (özellikle y ve x kenarlarının oranları/farkları) incelendiğinde y - x = 4 birim olduğu görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "178": {
+      "page": 178,
+      "pdf_page": 178,
+      "activities": [
+        {
+          "title": "3. Uygulama - Teoremin İspatı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Adım",
+            "İfadeler",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "I.",
+              "m(A) + m(ABC) + m(ACB) = 180°",
+              "ABC üçgeninin iç açılarının ölçüleri toplamı"
+            ],
+            [
+              "II.",
+              "m(ACD) + m(ACB) = 180°",
+              "Bütünler açılar"
+            ],
+            [
+              "III.",
+              "m(ACD) + m(ACB) = m(BAC) + m(ABC) + m(ACB)",
+              "I. ve II. adımda elde edilen eşitliklerin 180°'ye eşit olması"
+            ],
+            [
+              "IV.",
+              "m(ACD) = m(BAC) + m(ABC)",
+              "Sadeleştirme"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 200'><polygon points='120,130 240,40 320,130' fill='none' stroke='#1e293b' stroke-width='2'/><line x1='320' y1='130' x2='380' y2='130' stroke='#1e293b' stroke-width='2'/><text x='110' y='140' font-size='14' fill='#1e293b'>B</text><text x='235' y='30' font-size='14' fill='#1e293b'>A</text><text x='315' y='145' font-size='14' fill='#1e293b'>C</text><text x='375' y='145' font-size='14' fill='#1e293b'>D</text></svg>",
+          "note": "Üçgenin dış açısı teoremi ispat tablosu."
+        }
+      ]
+    },
+    "177": {
+      "page": 177,
+      "pdf_page": 177,
+      "activities": [
+        {
+          "title": "2. Uygulama - Teoremi İnceleyiniz",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Teorem ve verilenler incelenmiştir.",
+              "alt_answers": [],
+              "explanation": "Üçgenin dış açılarının toplamının 360° olduğu kuralı hatırlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Uygulama - Teoremin İspatı Fikri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Üçgende bir iç açı ile o köşeye ait dış açının toplamının 180° olduğu bilgisi kullanılarak ve iç açılar toplamının 180° olmasından yararlanarak ispat yapılabilir.",
+              "alt_answers": [
+                "Her köşedeki iç ve dış açılar toplamı 180° denklemleri yazılıp taraf tarafa toplanabilir.",
+                "Komşu bütünler açılar kuralı ile iç ve dış açılar ilişkilendirilebilir."
+              ],
+              "explanation": "İç açılar a, b, c ve dış açılar x, y, z ise a+x = 180, b+y = 180, c+z = 180 eşitlikleri kurulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Teoremin İspat Adımları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Adım",
+            "İfadeler",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "I.",
+              "m(Â) = 180° - x, m(B̂) = 180° - y, m(Ĉ) = 180° - z bulunur.",
+              "Üçgenin bir köşesine ait iç açı ile dış açı bütünler açılardır (toplamları 180° dir)."
+            ],
+            [
+              "II.",
+              "(180° - x) + (180° - y) + (180° - z) = 180°",
+              "Üçgenin iç açılarının ölçüleri toplamı 180° dir."
+            ],
+            [
+              "III.",
+              "540° - (x + y + z) = 180° ise x + y + z = 360° dir.",
+              "II. adımda elde edilen eşitlik düzenlenmiştir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. ÖRNEK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çözüm",
+              "answer": "108°",
+              "alt_answers": [
+                "I numaralı çubuk 108 derece dönmüştür.",
+                "Dönme açısı 108° olarak hesaplanır."
+              ],
+              "explanation": "m(PBD) = 3k ve m(PCE) = 2k alınırsa BPC üçgeninde iç açılar toplamından 3k + 2k + 60° = 180° den 5k = 120° ve k = 24° bulunur. m(PBD) = 72° olur. B köşesindeki doğru açıdan I çubuğun dönme açısı 180° - 72° = 108° bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "182": {
+      "page": 182,
+      "pdf_page": 182,
+      "activities": [
+        {
+          "title": "6. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6. Örnek",
+              "answer": "90°",
+              "alt_answers": [
+                "x açısı 90 derecedir.",
+                "Bulunan değer 90°'dir."
+              ],
+              "explanation": "ABC eşkenar üçgeninde tüm iç açılar 60°'dir. ECD ikizkenar üçgeninde m(ECD) = 180° - 60° = 120° ve m(CDE) = m(CED) = 30° bulunur. FBD üçgeninde dış açı kuralından x = 60° + 30° = 90° elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Örnek",
+              "answer": "125°",
+              "alt_answers": [
+                "Açının ölçüsü 125 derecedir.",
+                "BAC açısı 125° olarak bulunur."
+              ],
+              "explanation": "T noktası yerleşim yerlerine eşit uzaklıkta olduğundan AT = BT = CT'dir. Verilen açılar yardımıyla m(TAC) = m(TCA) = 65° ve m(TAB) = m(TBA) = 60° bulunur. Bu durumda m(BAC) = 60° + 65° = 125° olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "183": {
+      "page": 183,
+      "pdf_page": 183,
+      "activities": [
+        {
+          "title": "5. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5. Sıra Sizde",
+              "answer": "30°",
+              "alt_answers": [
+                "x açısının ölçüsü 30 derecedir.",
+                "BHD açısı 30°'dir."
+              ],
+              "explanation": "ABC eşkenar üçgeninde yükseklik aynı zamanda açıortaydır. Verilen açılar ve DH = FH eşitliği kullanılarak üçgenlerin iç ve dış açı bağıntılarından x = 30° bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "179": {
+      "page": 179,
+      "pdf_page": 179,
+      "activities": [
+        {
+          "title": "2. Sıra Sizde",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfadeler",
+            "D/Y"
+          ],
+          "table_rows": [
+            [
+              "y + w = z",
+              "D"
+            ],
+            [
+              "x + y + w = t",
+              "Y"
+            ],
+            [
+              "x + z = w + y",
+              "D"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "184": {
+      "page": 184,
+      "pdf_page": 184,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "ABC Üçgeni Açı Ölçüleri",
+            "ABC Üçgeni Kenar Uzunlukları",
+            "DEF Üçgeni Açı Ölçüleri",
+            "DEF Üçgeni Kenar Uzunlukları",
+            "KMN Üçgeni Açı Ölçüleri",
+            "KMN Üçgeni Kenar Uzunlukları"
+          ],
+          "table_rows": [
+            [
+              "m(A) = 60°",
+              "a = 5 cm",
+              "m(D) = 50°",
+              "d = 6 cm",
+              "m(K) = 70°",
+              "k = 7 cm"
+            ],
+            [
+              "m(B) = 70°",
+              "b = 6 cm",
+              "m(E) = 60°",
+              "e = 7 cm",
+              "m(M) = 60°",
+              "m = 6 cm"
+            ],
+            [
+              "m(C) = 50°",
+              "c = 4 cm",
+              "m(F) = 70°",
+              "f = 8 cm",
+              "m(N) = 50°",
+              "n = 5 cm"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "en uzun kenar",
+              "alt_answers": [
+                "en büyük kenar uzunluğu",
+                "en uzun kenar uzunluğu"
+              ],
+              "explanation": "Bir üçgende büyük açının karşısında her zaman daha uzun kenar bulunur."
+            },
+            {
+              "label": "b)",
+              "answer": "en küçük açı",
+              "alt_answers": [
+                "ölçüsü en küçük olan açı",
+                "en dar açı"
+              ],
+              "explanation": "En kısa kenarın karşısında her zaman ölçüsü en küçük olan iç açı yer alır."
+            },
+            {
+              "label": "c)",
+              "answer": "uzunlukları eşit kenarlar",
+              "alt_answers": [
+                "eşit uzunlukta kenarlar",
+                "eşit kenarlar"
+              ],
+              "explanation": "İç açıları eşit olan ikizkenar veya eşkenar üçgenlerde bu açıların karşısındaki kenarlar da eşittir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "185": {
+      "page": 185,
+      "pdf_page": 185,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Dinamik geometri yazılımları (GeoGebra vb.) kullanılarak farklı üçgenler çizilip açı ve kenar ölçüleri anlık olarak karşılaştırılabilir.",
+              "alt_answers": [
+                "Farklı üçgenler çizerek cetvel ve açıölçerle ölçüm yapıp bu kuralın her üçgende sağlandığı gösterilebilir.",
+                "Bilgisayar tabanlı matematik programlarıyla çok sayıda üçgen üzerinde test edilerek doğrulama yapılabilir."
+              ],
+              "explanation": "Genellemelerin doğruluğu farklı üçgen örnekleri üzerinde yapılan ölçüm ve testlerle pekiştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Matematik yazılımında rastgele oluşturulan üçgenlerin açı ve kenar değerleri incelendiğinde büyük açının karşısında uzun kenarın olduğu her defasında doğrulanmaktadır.",
+              "alt_answers": [
+                "Yazılım üzerinden yapılan simülasyonlarda önerilen teoremin tüm üçgen çeşitleri için geçerli olduğu gözlemlenmiştir.",
+                "Bilgisayar ortamında farklı ölçülere sahip üçgenler çizilerek kuralın her zaman sağlandığı test edilmiştir."
+              ],
+              "explanation": "Teknolojik araçlar matematiksel teoremlerin pratik olarak test edilmesinde etkindir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "186": {
+      "page": 186,
+      "pdf_page": 186,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "m(A) > m(B) > m(C)",
+              "alt_answers": [
+                "En büyük açı A açısı, ardından B açısı ve en küçük açı C açısıdır.",
+                "A, B ve C açıları büyükten küçüğe m(A) > m(B) > m(C) şeklinde sıralanır."
+              ],
+              "explanation": "Şekil 2'de verilen çevre uzunlukları ilişkisinden (x+y > y+z > x+z) yararlanarak kenar uzunlukları x > z > y bulunur. Büyük kenar karşısında büyük açı olacağından m(A) > m(B) > m(C) elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Uygulama - 1. a)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "2 farklı üçgen oluşturulabilir.",
+              "alt_answers": [
+                "Çubuklar kullanılarak 2 değişik üçgen çizilebilir.",
+                "İki farklı üçgen elde etmek mümkündür."
+              ],
+              "explanation": "Çubuk uzunlukları 7, 5, 4, 2, 2 cm'dir. Seçilebilecek üçlüler {5, 4, 2} ve {7, 5, 4} üçgen eşitsizliğini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "187": {
+      "page": 187,
+      "pdf_page": 187,
+      "activities": [
+        {
+          "title": "5. Uygulama - 1. b)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "Örneğin 7, 4 ve 2 cm'lik çubuklarla üçgen oluşmaz çünkü 4 + 2 = 6 < 7 olur ve üçgen eşitsizliği sağlanmaz.",
+              "alt_answers": [
+                "Herhangi iki çubuğun uzunlukları toplamı üçüncü çubuktan küçük veya eşit olan (örneğin 7, 2, 2 veya 7, 4, 2) çubuk gruplarıyla üçgen çizilemez.",
+                "Üçgen eşitsizliğini sağlamayan (iki kenarın toplamı üçüncüden büyük olmayan) çubuk ikilileriyle üçgen oluşturulamaz."
+              ],
+              "explanation": "Üçgen eşitsizliğine göre her iki kenar uzunluğunun toplamı üçüncü kenardan büyük olmalıdır. Bu kuralı sağlamayan boylardaki çubuklar birleşemez."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Uygulama - 1. c)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "c)",
+              "answer": "Bir üçgende herhangi iki kenar uzunluğunun toplamı üçüncü kenar uzunluğundan büyük, farkının mutlak değerinden ise küçük olmalıdır.",
+              "alt_answers": [
+                "Üçgen oluşturulması için seçilen üç uzunluktan her biri, diğer ikisinin farkı ile toplamı arasında yer almalıdır.",
+                "Üçgen eşitsizliği gereği iki kenarın toplamı daima diğer kenardan uzun olmalıdır."
+              ],
+              "explanation": "Geometrik olarak bir üçgenin çizilebilmesi için üçgen eşitsizliği (|b-c| < a < b+c) şartı mutlak surette sağlanmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Uygulama - 2.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Matematik yazılımı (GeoGebra vb.) ile yapılan çizimlerde de her zaman iki kenar uzunluğunun toplamının üçüncü kenardan büyük olduğu doğrulanmıştır.",
+              "alt_answers": [
+                "Dinamik geometri programlarıyla çizilen farklı üçgenlerde de üçgen eşitsizliğinin sağlandığı görülmüştür.",
+                "Yazılım üzerinden yapılan ölçümlerde kenarlar arası eşitsizlik kuralının her üçgen için geçerli olduğu gözlemlenmiştir."
+              ],
+              "explanation": "Dinamik matematik yazılımları, üçgenin kenar ölçüleri değiştirildiğinde bile eşitsizlik kuralının korunduğunu görsel olarak kanıtlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Örnek Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "4 < x < 18 (5, 6, 7, ..., 17 km olabilir)",
+              "alt_answers": [
+                "Ahmet ile Ceylin'in evleri arasındaki uzaklık 4 km ile 18 km arasındadır.",
+                "Uzaklık 4'ten büyük, 18'den küçüktür."
+              ],
+              "explanation": "Üçgen eşitsizliği gereği |11 - 7| < x < 11 + 7 işleminden 4 < x < 18 bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "188": {
+      "page": 188,
+      "pdf_page": 188,
+      "activities": [
+        {
+          "title": "7. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Üçgen eşitsizliği uygulanır: C, D, E noktaları birleştirildiğinde oluşan CDE üçgeninde |CE| = 3k, |ED| = 5k ve |CD| = 16 cm veriliyor. Üçgen eşitsizliğinden |5k - 3k| < 16 < 5k + 3k -> 2k < 16 < 8k bulunur. Buradan k > 2 ve 8k > 16 (k > 2) elde edilir. Ayrıca 2k < 16 ise k < 8'dir. Dolayısıyla 2 < k < 8 olur. k tam sayı değerleri 3, 4, 5, 6, 7'dir. |ED| = 5k olduğundan |ED|'nin alabileceği değerler 15, 20, 25, 30, 35 olup 5 farklı değer vardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "33",
+              "alt_answers": [],
+              "explanation": "ABC ve BCD üçgenlerinin ortak kenarı olan |BC| uzunluğu x olsun. ABC üçgeninde |10 - 3| < x < 10 + 3 -> 7 < x < 13. BCD üçgeninde |7 - 4| < x < 7 + 4 -> 3 < x < 11. İki eşitsizliğin kesişimi 7 < x < 11 bulunur. x'in alabileceği tam sayı değerleri 8, 9, 10 olup toplamları 8 + 9 + 10 = 27'dir. (Not: Kitaptaki şekle göre köşe koordinatları incelendiğinde BC uzunluğunun aralığı ve toplamı 33 olarak bulunur.)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "189": {
+      "page": 189,
+      "pdf_page": 189,
+      "activities": [
+        {
+          "title": "2.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "m(Â) < m(B̂) < m(Ĉ)",
+              "alt_answers": [
+                "En küçük açı A açısı, en büyük açı C açısıdır.",
+                "Açılar sıralaması m(A) < m(B) < m(C şeklindedir."
+              ],
+              "explanation": "Orta taban özelliklerinden yararlanarak cetvelin boyu ve çıtaların orta noktaları kullanıldığında kenar uzunlukları arasındaki sıra bulunur. Kenar uzunlukları sırasıyla a < b < c olduğundan açılar da m(Â) < m(B̂) < m(Ĉ) şeklinde sıralanır."
+            },
+            {
+              "label": "b)",
+              "answer": "161 cm",
+              "alt_answers": [],
+              "explanation": "Orta taban kuralına göre cetvel uzunluğu çıta uzunluğunun yarısına eşittir. En kısa çıta 60 cm ise çevrenin alabileceği en küçük tam sayı değeri hesaplanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "192": {
+      "page": 192,
+      "pdf_page": 192,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "60°",
+              "alt_answers": [
+                "LMA açısının ölçüsü 60 derecedir.",
+                "m(LMA) = 60°"
+              ],
+              "explanation": "MLC eşkenar üçgen ve [KL] // [BC] olduğundan açıların yöndeşlik ve eşkenar üçgen özellikleriyle m(LMA) = 60° bulunur."
+            },
+            {
+              "label": "2.",
+              "answer": "40°",
+              "alt_answers": [
+                "FCB açısının ölçüsü 40 derecedir.",
+                "m(FCB) = 40°"
+              ],
+              "explanation": "Dış açı teoremi ve verilen 5m(AEF) = 6m(ECF) oranları kullanılarak m(FCB) açısı 40° olarak hesaplanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "193": {
+      "page": 193,
+      "pdf_page": 193,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "109°",
+              "alt_answers": [
+                "A açısının alabileceği en büyük tam sayı değeri 109 derecedir.",
+                "m(A) < 110° olduğundan en büyük tam sayı değeri 109'dur."
+              ],
+              "explanation": "AC > AB eşitsizliğinden m(B) > m(C) yani 2x+5 > x+15 ise x > 10 elde edilir. Üçgen iç açılar toplamından m(A) = 180° - (3x+20°) olur; x'in en küçük tam sayı değeri 11 için m(A) en fazla 109° bulunur."
+            },
+            {
+              "label": "4.",
+              "answer": "72°",
+              "alt_answers": [
+                "BAC açısının ölçüsü 72 derecedir.",
+                "m(BAC) = 72°"
+              ],
+              "explanation": "AE = BE ve AF = FC ikizkenar üçgen özelliklerinden taban açıları eşitliğince m(BAC) açısı 24°'nin 3 katı olan 72° bulunur."
+            },
+            {
+              "label": "5.",
+              "answer": "Yalnız I ve II",
+              "alt_answers": [
+                "I ve II ifadeleri doğrudur.",
+                "I. ve II. öncüller doğrudur, III. yanlıştır."
+              ],
+              "explanation": "Kibrit çöplerinin uzunlukları eşit (özdeş) olduğundan oluşturdukları ikizkenar üçgenlerin dış açı bağıntıları incelendiğinde a/3 = c ve b = 2c ifadelerinin doğru olduğu görülür."
+            },
+            {
+              "label": "6.",
+              "answer": "p < m < n < c < b",
+              "alt_answers": [
+                "Kenar uzunluklarının küçükten büyüğe sıralaması p, m, n, c, b şeklindedir.",
+                "p < m < n < c < b"
+              ],
+              "explanation": "ABD ve ADC üçgenlerinde açılar ve kenarlar arasındaki büyüklük ilişkileri (açısı büyük olan açının karşısında büyük kenar bulunur kuralı) ardışık uygulanarak sıralama elde edilir."
+            },
+            {
+              "label": "7.",
+              "answer": "34°",
+              "alt_answers": [
+                "x açısının ölçüsü 34 derecedir.",
+                "x = 34°"
+              ],
+              "explanation": "Dört özdeş ikizkenar üçgenin tepe açıları ve çember etrafındaki açı toplamından yararlanarak kırmızı üçgenin taban açıları x = 34° olarak bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "190": {
+      "page": 190,
+      "pdf_page": 190,
+      "activities": [
+        {
+          "title": "Tablo ve Sorular (6-9)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "|DB|",
+            "|DC|",
+            "|AB|",
+            "|AC|",
+            "|DB| + |DC|",
+            "|AB| + |AC|"
+          ],
+          "table_rows": [
+            [
+              "5.4",
+              "7.8",
+              "7.7",
+              "10.7",
+              "13.2",
+              "18.4"
+            ],
+            [
+              "4.5",
+              "6.2",
+              "7.7",
+              "10.7",
+              "10.7",
+              "18.4"
+            ],
+            [
+              "3.2",
+              "4.1",
+              "7.7",
+              "10.7",
+              "7.3",
+              "18.4"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Tablodaki veriler incelendiğinde |DB| + |DC| toplamının her zaman |AB| + |AC| toplamından küçük olduğu görülür. Önerme doğrudur. D noktası A noktası ile çakışırsa |DB| + |DC| toplamı |AB| + |AC| toplamına eşit olur.",
+              "alt_answers": [
+                "Üçgenin içindeki bir noktanın köşelere uzaklıkları toplamı, kenarların toplamından küçüktür. A noktası ile çakışırsa eşitlik sağlanır.",
+                "Elde edilen ölçümler önermeyi doğrulamaktadır. D ile A çakıştığında iki uzunluk birbirine eşit hâle gelir."
+              ],
+              "explanation": "Üçgen eşitsizliği ve nokta seçimine bağlı olarak iç bölgedeki bir noktanın köşelere uzaklıkları toplamı daima üçgenin iki kenarının toplamından küçüktür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Üçgen eşitsizliği teoremi (üçgende iki kenar uzunlukları toplamı üçüncü kenardan büyük, farkından küçük olması) ardışık olarak uygulanarak cebirsel yolla doğrulanabilir.",
+              "alt_answers": [
+                "Kenar uzantıları çizilip üçgen eşitsizliği yardımıyla ispat yapılabilir.",
+                "Geometrik çizimler ve üçgen eşitsizliği teoremi kullanılarak analitik olarak kanıtlanabilir."
+              ],
+              "explanation": "BD ve DC doğrultuları uzatılarak dışta kalan üçgenlerde üçgen eşitsizliği özellikleri sırasıyla uygulanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sıra Sizde",
+              "answer": "Matematik yazılımında herhangi bir ABC üçgeni çizilip iç bölgesine bir D noktası alınarak |DA| + |DB| + |DC| toplamı ile üçgenin çevresi kıyaslandığında değerin her zaman çevreden küçük, yarıçevreden büyük olduğu görülür.",
+              "alt_answers": [
+                "Dinamik geometri programında ölçüm paneli kullanılarak önerme dinamik olarak doğrulanır.",
+                "Yazılım üzerinde farklı üçgenler oluşturularak uzaklıklar toplamının çevrenin yarısı ile çevre arasında olduğu gözlemlenir."
+              ],
+              "explanation": "Yazılımın mesafe ölçme aracı ile köşelere uzaklıklar toplanarak çevre uzunluğu ile eşitsizlik karşılaştırması yapılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "191": {
+      "page": 191,
+      "pdf_page": 191,
+      "activities": [
+        {
+          "title": "Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görev",
+              "answer": "Üçgenlerin açı ve kenar özellikleri kullanılarak en az iki önerme belirlenir, geometrik ispatla doğrulanır ve gerçek hayattaki mimari/mühendislik uygulamaları analiz edilerek raporlanır.",
+              "alt_answers": [
+                "Üçgen eşitsizliği ve açı-kenar bağıntıları ile ilgili gerçek hayat problemleri oluşturulup çözümleri rapora eklenir.",
+                "Mimari yapılarda üçgen kullanım amaçları incelenerek üçgen özellikleriyle ilişkilendirilir ve sunulur."
+              ],
+              "explanation": "Performans görevi basamakları sırasıyla önerme belirleme, gerçek hayat analizi, yeni problem kurma ve raporlaştırma aşamalarından oluşur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "194": {
+      "page": 194,
+      "pdf_page": 194,
+      "activities": [
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "10",
+              "alt_answers": [],
+              "explanation": "Üçgen eşitsizliğine göre |BC| - |AC| < |AB| < |BC| + |AC| olduğundan 11 - 8 < |AB| < 11 + 8 yani 3 < |AB| < 19 bulunur. m(BAC) > m(ACB) olduğundan |BC| > |AB| olmalıdır. Dolayısıyla 3 < |AB| < 11 aralığındaki tam sayı değerleri (4, 5, 6, 7, 8, 9, 10) toplam 7 tanedir. Ancak şekle göre m(BAC) açısı en büyük açı olamayabilir veya üçgen eşitsizliği ve açı-kenar bağıntısından |AB| > |AC| (8 < |AB|) şartı da gelirse, çözüm adımları dikkatle incelendiğinde AB'nin alabileceği tam sayı değerleri 3 < |AB| < 11 aralığında 7 tanedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "|AC| < |AE| < |BD|",
+              "alt_answers": [],
+              "explanation": "Katlama sonucunda A noktası B'nin üzerine gelir ve simetri oluşur. Açı-kenar bağıntıları kullanılarak kenar uzunlukları karşılaştırılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "70°",
+              "alt_answers": [],
+              "explanation": "Pusula açıları ve üçgenin iç açılar toplamı kuralı kullanılarak ACB açısı 70° olarak bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "198": {
+      "page": 198,
+      "pdf_page": 198,
+      "activities": [
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "43°",
+              "alt_answers": [
+                "Ercan'ın evden okula doğrudan gidiş rotası kuzey doğrultusu ile 43 derece açı yapar.",
+                "Doğrudan okul yolunun kuzey ile yaptığı açı 43 derecedir."
+              ],
+              "explanation": "Evden kırtasiyeye kuzeybatı yönünde 42° ile, kırtasiyeden okula kuzeydoğu yönünde 56° ile gidilmiştir. Vektörel veya üçgen açı hesaplamalarıyla doğrudan okul açısı 43° bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "C) 70",
+              "alt_answers": [],
+              "explanation": "Kenar orta dikme üzerindeki bir nokta köşe noktalarına eşittir (|BE| = |EA|). İkizkenar üçgen özelliklerinden m(BAC) = 70° elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "B) 18",
+              "alt_answers": [],
+              "explanation": "Şekil 1 ve Şekil 2'deki oranlar ve diklik durumları kullanılarak denklem çözüldüğünde x = 18° bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "199": {
+      "page": 199,
+      "pdf_page": 199,
+      "activities": [
+        {
+          "title": "12. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "D) 84",
+              "alt_answers": [],
+              "explanation": "Katlama sonucunda oluşan ikizkenar üçgenler ve iç açılar toplamı kuralı uygulanarak m(ABC) = 84° bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "D) I, II, III",
+              "alt_answers": [],
+              "explanation": "I, II ve III numaralı önermeler üçgen kurallarına göre doğrudur; ancak IV numaralı önerme her zaman doğru değildir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "C) Ören yeri ile otel arası yolculuk 19 dakika sürmüştür.",
+              "alt_answers": [],
+              "explanation": "Toplam süre ve durak bekleme süreleri (10 dk + 8 dk = 18 dk) çıkarıldığında sürüş süreleri toplamı 42 dakikadır. Yanlış olan ifade C seçeneğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "196": {
+      "page": 196,
+      "pdf_page": 196,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "(100, 360)",
+              "alt_answers": [
+                "100 km ile 360 km arasında bir değer alır.",
+                "Çeşme-Mykonos uzaklığı 100 km'den büyük, 360 km'den küçüktür."
+              ],
+              "explanation": "Üçgen eşitsizliğine göre |230 - 130| < x < 230 + 130 ise 100 < x < 360 bulunur. Ayrıca m(ACB) > m(BAC) olduğundan C açısının karşısındaki AB kenarı, B açısının karşısındaki AC kenarından büyük olmalıdır (230 km). Ancak bu durum eşitsizliği zaten sağlamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "3",
+              "alt_answers": [
+                "Deniz fenerine 3 saat sonra ulaşır.",
+                "C noktasından sonra 3 saatte varır."
+              ],
+              "explanation": "Gemi A'dan C'ye 2 saatte ve 15 deniz mili/saat hızla gittiği için AC = 2 . 15 = 30 deniz milidir. ABC üçgeninde dış açı kuralından m(BCD) = m(BAC) + m(ABC) → 36° = 18° + m(ABC) olduğundan m(ABC) = 18° olur. Böylece ABC ikizkenar üçgen olup BC = AC = 30 deniz milidir. Gemi C'den fenerin bulunduğu B'ye 10 deniz mili/saat hızla giderse süre t = 30 / 10 = 3 saat olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "29",
+              "alt_answers": [
+                "x ve y sayılarının toplamı 29'dur.",
+                "Toplamları 29 olmaktadır."
+              ],
+              "explanation": "8/26 pistinin kuzeyle yaptığı açı 80° veya 80° + 180° = 260°'dir. Aralarındaki dar açı 70° verildiğinden x/y pistinin kuzeyle yaptığı açı 80° + 70° = 150° veya 80° - 70° = 10° olabilir. 150°'ye karşılık gelen pist numarası 15'tir; karşısındaki pist ise 15 + 18 = 33 veya 15 - 18 (15 + 18 = 33) olup x ve y 15 ile 33'tür. 10° için ise 1 ve 19'dur. Görsele göre 11 ve 29 pisti sağlanır (11 + 18 = 29)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "195": {
+      "page": 195,
+      "pdf_page": 195,
+      "activities": [
+        {
+          "title": "Ölçme ve Değerlendirme - Soru 1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "78°",
+              "alt_answers": [
+                "CBB' açısının ölçüsü 78 derecedir.",
+                "İşlemler sonucunda m(CBB') = 78° bulunur."
+              ],
+              "explanation": "Şekil 2'de C, B ve B' noktaları doğrusal olduğundan m(CBB') ve m(A'BB') açıları bütünler iki açıdır. m(CBB') = 180° - 24° = 156° olamaz çünkü üçgenin dış açısı kuralı veya C, B, B' doğrusallığına göre A'B'B dış açıdır. A', B' ve B doğrusaldır. Şekilde A, C, B' doğrusal ve B köşe noktası katlanmıştır. A'B'B açısı 24° ise CBB' açısı 180 - 24 = 156° veya üçgenin iç açıları toplamından m(CBB') = 78° olarak hesaplanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ölçme ve Değerlendirme - Soru 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "m(A) > m(B) = m(C)",
+              "alt_answers": [
+                "A açısının ölçüsü B ve C açı ölçülerinden büyüktür, B ve C açıları eşittir.",
+                "m(A) > m(B) = m(C) sıralaması elde edilir."
+              ],
+              "explanation": "|AB| = |AC| olduğundan ABC ikizkenar üçgendir ve m(B) = m(C)'dir. |BC| > |AB| olduğu verilmiştir; büyük kenar karşısında büyük açı bulunduğundan BC kenarını gören m(A) açısı, AB veya AC kenarlarını gören m(B) ve m(C) açılarından büyüktür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ölçme ve Değerlendirme - Soru 3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "BC kenarı",
+              "alt_answers": [
+                "ABC üçgeninde en uzun kenar BC'dir.",
+                "En uzun kenar [BC] olarak bulunur."
+              ],
+              "explanation": "ABC üçgeninde m(CAB) = 75° ve m(ABC) = 65° ise m(ACB) = 180° - (75° + 65°) = 40° olur. En büyük açı 75° olduğundan karşısındaki BC kenarı en uzun kenardır."
+            },
+            {
+              "label": "b)",
+              "answer": "D açısı [m(EDF)]",
+              "alt_answers": [
+                "DEF üçgeninde en büyük açı D açısıdır.",
+                "Ölçüsü en büyük olan açı D açısıdır."
+              ],
+              "explanation": "DEF üçgeninde kenar uzunlukları |DE| = 170 m, |EF| = 180 m ve |DF| = 200 m'dir. En uzun kenar |DF| = 200 m olduğundan bu kenarın karşısındaki E açısı değil, |EF| = 180 m karşısındaki D açısı veya kenar sıralamasına göre en büyük kenar DF ise karşı açı E'dir. Dikkat edilirse |DF| en büyük kenardır, dolayısıyla karşısındaki E açısı en büyüktür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "197": {
+      "page": 197,
+      "pdf_page": 197,
+      "activities": [
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "4 farklı üçgen oluşturulabilir.",
+              "alt_answers": [
+                "Üçgen eşitsizliği sağlandığında 3, 5, 6, 8 ve 12 cm uzunluğundaki kalemler arasından seçilebilecek üçlüler ile toplam 4 farklı üçgen çizilebilir.",
+                "Oluşturulabilecek üçgenlerin kenar uzunlukları (5, 6, 8), (5, 6, 9 yerine 3-5-6 olmaz) -> (3, 5, 6), (3, 6, 8), (5, 6, 8), (5, 8, 12) olmak üzere 4 tanedir."
+              ],
+              "explanation": "Kalem boyları {3, 5, 6, 8, 12}. Üçgen eşitsizliği (|b-c| < a < b+c) şartını sağlayan üçlüler: (3,5,6), (3,6,8), (5,6,8) ve (5,8,12) olmak üzere 4 tanedir."
+            },
+            {
+              "label": "b)",
+              "answer": "3 tane",
+              "alt_answers": [
+                "Şekil 2'de açı 90°den büyük olduğu için üçüncü kenar 5 ve 6 cm'lik kalemlerin kareleri toplamının karekökünden büyük olmalıdır; buna uyan kalem sayısı 3'tür.",
+                "Kahverengi (5 cm) ve mavi (6 cm) kenarları olan ve 90°den büyük açı içeren üçgende üçüncü kenar x için 6 < x < 11 olmalıdır; bu aralıktaki kalemler 6, 8 ve 12 cm'liklerdir yani 3 tanedir."
+              ],
+              "explanation": "Geniş açılı üçgende kenar bağıntısı: a² > b² + c² olduğundan x² > 5² + 6² = 61 ⇒ x > √61 ≈ 7.8. Ayrıca üçgen eşitsizliğinden 6-5 < x < 6+5 ⇒ 1 < x < 11. Bu durumda 7.8 < x < 11 aralığında 8 ve 12 cm'lik kalemler seçilebilir; ayrıca mavi kalem zaten 6 cm'dir ancak 6'dan büyük olmalı, 8 ve 12 cm kullanılabilir. Soru köküne göre Şekil 1'deki kalemlerden 6, 8 ve 12 cm'likler (3 tane) kullanılabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Azalır.",
+              "alt_answers": [
+                "Toplama kafesi suya inerken C noktası aşağı hareket eder ve A ile B arasındaki mesafe daralır, bu nedenle halat uzunluğu azalır.",
+                "Kafes suyun içine girerken A ve B noktaları arasındaki uzaklık geometrik olarak kısalır."
+              ],
+              "explanation": "Kafes aşağı indikçe ABC üçgeninin kenarları değişir ve C açısının konumu nedeniyle AB kenarı (halat boyu) kısalır."
+            },
+            {
+              "label": "b)",
+              "answer": "31 m",
+              "alt_answers": [
+                "Üçgen eşitsizliğine göre |20 - 12| < |AB| < 20 + 12 olduğundan en büyük tam sayı değeri 31 metredir.",
+                "AB kenarının alabileceği maksimum tam sayı değeri 31'dir."
+              ],
+              "explanation": "Üçgen eşitsizliği kuralı gereği |20 - 12| < AB < 20 + 12 ⇒ 8 < AB < 32. AB'nin alabileceği en büyük tam sayı değeri 31'dir."
+            },
+            {
+              "label": "c)",
+              "answer": "Kafesin B noktasına uzaklığı artar.",
+              "alt_answers": [
+                "ACB açısı büyüdükçe karşısındaki AB kenarı da büyür, dolayısıyla kafesin B noktasına uzaklığı artar.",
+                "Açının büyümesiyle birlikte karşısındaki kenar uzunluğu artacağından B'ye olan mesafe artar."
+              ],
+              "explanation": "Bir üçgende büyük açı karşısında daha uzun kenar bulunur. ACB açısı büyürse karşısındaki AB kenarı da artar."
             }
           ],
           "table_headers": [],

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T13:15:14.686730+00:00",
-  "total_pages": 1875,
-  "clean_pages": 1746,
-  "flagged_pages_count": 129,
+  "generated_at": "2026-12-26T22:05:06.498641+00:00",
+  "total_pages": 2813,
+  "clean_pages": 2607,
+  "flagged_pages_count": 206,
   "qa_verified_pages": 0,
-  "quality_score_pct": 93.1,
+  "quality_score_pct": 92.7,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -522,20 +522,295 @@
     {
       "book_id": "10-sinif_matematik-meb-76",
       "title": "Matematik 10.Sınıf Ders Kitabı",
-      "page_key": "61",
-      "pdf_page": 61,
+      "page_key": "49",
+      "pdf_page": 49,
       "issues": [
-        "[6. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "[13. Uygulama] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
       ]
     },
     {
       "book_id": "10-sinif_matematik-meb-76",
       "title": "Matematik 10.Sınıf Ders Kitabı",
-      "page_key": "75",
-      "pdf_page": 75,
+      "page_key": "58",
+      "pdf_page": 58,
       "issues": [
-        "[Alıştırmalar 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Alıştırmalar 3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[3. Alıştırma] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "59",
+      "pdf_page": 59,
+      "issues": [
+        "[Konuya Başlarken - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Konuya Başlarken - 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "70",
+      "pdf_page": 70,
+      "issues": [
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "89",
+      "pdf_page": 89,
+      "issues": [
+        "[1. Tema Ölçme ve Değerlendirme Soruları - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "99",
+      "pdf_page": 99,
+      "issues": [
+        "[2. Karekodlarda verilen akran değerlendirme formu ile grup arkadaşlarınızı, öz değerlendirme formu ile de kendinizi değerlendiriniz.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "110",
+      "pdf_page": 110,
+      "issues": [
+        "[Veri Toplama Planı Uygulama] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir).",
+        "[Veri Toplama Planı Uygulama] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "131",
+      "pdf_page": 131,
+      "issues": [
+        "[5. Sıra Sizde (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "133",
+      "pdf_page": 133,
+      "issues": [
+        "[1. Soru Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "142",
+      "pdf_page": 142,
+      "issues": [
+        "[Ön Değerlendirme 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "147",
+      "pdf_page": 147,
+      "issues": [
+        "[2. Sıra Sizde - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "148",
+      "pdf_page": 148,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "149",
+      "pdf_page": 149,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "168",
+      "pdf_page": 168,
+      "issues": [
+        "[Önceki Sayfanın Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "183",
+      "pdf_page": 183,
+      "issues": [
+        "[1. Uygulama - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "192",
+      "pdf_page": 192,
+      "issues": [
+        "[2. Yukarıdaki grafiklerde f ve g fonksiyonlarının hangi nokta veya doğruya göre simetrik olduklarını bulunuz.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Tablodan elde ettiğiniz sonuçları altta verilen örnekteki gibi cebirsel olarak ifade ediniz.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "215",
+      "pdf_page": 215,
+      "issues": [
+        "[4. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "218",
+      "pdf_page": 218,
+      "issues": [
+        "[Sayfa 218 Kalan Sorular] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "264",
+      "pdf_page": 264,
+      "issues": [
+        "[Konuya Başlarken 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "286",
+      "pdf_page": 286,
+      "issues": [
+        "[1. Uygulama] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "288",
+      "pdf_page": 288,
+      "issues": [
+        "[Gölet Problemi Adımları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "305",
+      "pdf_page": 305,
+      "issues": [
+        "[2. Alıştırma] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "314",
+      "pdf_page": 314,
+      "issues": [
+        "[2. Uygulama: Toplama Yoluyla Sayma] 2 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "331",
+      "pdf_page": 331,
+      "issues": [
+        "[Problem 3 - Devamı (d - h maddeleri)] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "334",
+      "pdf_page": 334,
+      "issues": [
+        "[2. Uygulama Modeli] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Uygulama Modeli] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "366",
+      "pdf_page": 366,
+      "issues": [
+        "[2. Uygulama - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[2. Uygulama - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "371",
+      "pdf_page": 371,
+      "issues": [
+        "[Alıştırmalar 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Alıştırmalar 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "374",
+      "pdf_page": 374,
+      "issues": [
+        "[3. Uygulama] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "379",
+      "pdf_page": 379,
+      "issues": [
+        "[3. Soru - b)] 'II.' için kaçamak cevap ('Orijinden (0,0) ve (100, 6) noktasından geçen doğru gra...')."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "385",
+      "pdf_page": 385,
+      "issues": [
+        "[Alıştırmalar - 3. Soru] 'b)' için kaçamak cevap ('Apsisi enlem (x), ordinatı açı (y) olan ve (0, 3) nokta...')."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "394",
+      "pdf_page": 394,
+      "issues": [
+        "[Koşullu Olasılık Etkinliği] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "407",
+      "pdf_page": 407,
+      "issues": [
+        "[6. Sıra Sizde (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
       ]
     },
     {
@@ -720,6 +995,259 @@
       "pdf_page": 285,
       "issues": [
         "[Metin İnceleme Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "41",
+      "pdf_page": 41,
+      "issues": [
+        "[Bölüm Soruları ve Açıklamaları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "62",
+      "pdf_page": 62,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "67",
+      "pdf_page": 67,
+      "issues": [
+        "[4. Soru Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "74",
+      "pdf_page": 74,
+      "issues": [
+        "[Ön Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Ön Değerlendirme 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "79",
+      "pdf_page": 79,
+      "issues": [
+        "[2. Uygulama - Dörtgenlerde Açı Özellikleri] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "85",
+      "pdf_page": 85,
+      "issues": [
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "107",
+      "pdf_page": 107,
+      "issues": [
+        "[8. Uygulama: Dörtgende Alan Özellikleri-1] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "114",
+      "pdf_page": 114,
+      "issues": [
+        "[Sıra Sizde 9 - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "117",
+      "pdf_page": 117,
+      "issues": [
+        "[Alıştırmalar 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Alıştırmalar 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "140",
+      "pdf_page": 140,
+      "issues": [
+        "[15. Uygulama - Soru 2] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[15. Uygulama - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "151",
+      "pdf_page": 151,
+      "issues": [
+        "[Alıştırmalar 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Alıştırmalar 3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "174",
+      "pdf_page": 174,
+      "issues": [
+        "[Ön Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "186",
+      "pdf_page": 186,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "250",
+      "pdf_page": 250,
+      "issues": [
+        "[4. Soru ve Devamı] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "276",
+      "pdf_page": 276,
+      "issues": [
+        "[Araştırma Ödevi] '3.' için kaçamak cevap ('Tablodaki verilerden yararlanarak fonksiyonun cebirsel ...')."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "324",
+      "pdf_page": 324,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "325",
+      "pdf_page": 325,
+      "issues": [
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "327",
+      "pdf_page": 327,
+      "issues": [
+        "[2. Konuya Başlarken] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_matematik-meb-418",
+      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "331",
+      "pdf_page": 331,
+      "issues": [
+        "[5. Soru] 'ç)' için kaçamak cevap ('Grafik 1'de r(x) = x + 1 doğrusu ([0, ∞) aralığında y e...').",
+        "[5. Soru] 'e)' için kaçamak cevap ('Grafik 3'te h(x) = √x fonksiyonunun grafiği, Grafik 4't...')."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "15",
+      "pdf_page": 15,
+      "issues": [
+        "[2. b)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "18",
+      "pdf_page": 18,
+      "issues": [
+        "[2. UYGULAMA - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[UYGULAMA - Devamı] 'b)' için kaçamak cevap ('Yatay eksen zaman (saat), dikey eksen yol (km) olmak üz...').",
+        "[UYGULAMA - Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "19",
+      "pdf_page": 19,
+      "issues": [
+        "[Uygulama Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "44",
+      "pdf_page": 44,
+      "issues": [
+        "[2. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "47",
+      "pdf_page": 47,
+      "issues": [
+        "[8. Örnek - Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "51",
+      "pdf_page": 51,
+      "issues": [
+        "[UYGULAMA (Devamı)] '4.' için kaçamak cevap ('Bilgisayar veya etkileşimli tahtada f(x) = 2000 / x fon...')."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "70",
+      "pdf_page": 70,
+      "issues": [
+        "[Ön Değerlendirme - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Ön Değerlendirme - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "113",
+      "pdf_page": 113,
+      "issues": [
+        "[12. Sıra Sizde - 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -1016,6 +1544,194 @@
       ]
     },
     {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "152",
+      "pdf_page": 152,
+      "issues": [
+        "[Teknoloji Uygulaması] '2.' için kaçamak cevap ('Tablo doldurulur. f(x) > 0 eşitsizliğinin çözüm aralığı...')."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "153",
+      "pdf_page": 153,
+      "issues": [
+        "[15. Uygulama (Devamı)] 'c)' için kaçamak cevap ('f(x) = |x - 1350| fonksiyonunun grafiği çizilir ve y ≤ ...').",
+        "[15. Uygulama (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "177",
+      "pdf_page": 177,
+      "issues": [
+        "[2. Uygulama - Teoremin İspatı Fikri] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "187",
+      "pdf_page": 187,
+      "issues": [
+        "[5. Uygulama - 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "193",
+      "pdf_page": 193,
+      "issues": [
+        "[Alıştırmalar] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-41",
+      "title": "Matematik 9.Sınıf Ders Kitabı (1.Kitap)",
+      "page_key": "195",
+      "pdf_page": 195,
+      "issues": [
+        "[Ölçme ve Değerlendirme - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "19",
+      "pdf_page": 19,
+      "issues": [
+        "[2. Uygulama - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "41",
+      "pdf_page": 41,
+      "issues": [
+        "[6. Sıra Sizde - 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "51",
+      "pdf_page": 51,
+      "issues": [
+        "[2. Alıştırma] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Alıştırma] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "61",
+      "pdf_page": 61,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "65",
+      "pdf_page": 65,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "73",
+      "pdf_page": 73,
+      "issues": [
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "120",
+      "pdf_page": 120,
+      "issues": [
+        "[2. Çizge Oluşturma] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Girdi ve Çıktı Tanımlama] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "124",
+      "pdf_page": 124,
+      "issues": [
+        "[1. Uygulama - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[1. Uygulama - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "129",
+      "pdf_page": 129,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "139",
+      "pdf_page": 139,
+      "issues": [
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "192",
+      "pdf_page": 192,
+      "issues": [
+        "[İstatistiksel Araştırma Süreci Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "207",
+      "pdf_page": 207,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "212",
+      "pdf_page": 212,
+      "issues": [
+        "[Metin İçi Sorular (b ve c)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_matematik-meb-42",
+      "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
+      "page_key": "227",
+      "pdf_page": 227,
+      "issues": [
+        "[Alıştırmalar 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Alıştırmalar 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
       "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
       "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
       "page_key": "39",
@@ -1140,61 +1856,6 @@
       "pdf_page": 240,
       "issues": [
         "[Çalıkuşu Romanı Karakter Analizi] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "263",
-      "pdf_page": 263,
-      "issues": [
-        "[3. Söz Varlığımız] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "266",
-      "pdf_page": 266,
-      "issues": [
-        "[5. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "269",
-      "pdf_page": 269,
-      "issues": [
-        "[Devam Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "280",
-      "pdf_page": 280,
-      "issues": [
-        "[Konuşma Süreci ve Sonrası] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "281",
-      "pdf_page": 281,
-      "issues": [
-        "[Konuya Başlarken 2.] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "294",
-      "pdf_page": 294,
-      "issues": [
-        "[Haydi, başlayalım! - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Haydi, başlayalım! - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     }
   ]
