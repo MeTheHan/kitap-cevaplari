@@ -2,6 +2,7 @@
 import type { ActivityBlock } from '../lib/data';
 import { normalizePlainText, renderRichText } from '../lib/math';
 import ChartBlock from './ChartBlock.astro';
+import DiagramBlock from './DiagramBlock.astro';
 
 interface Props {
   activity: ActivityBlock;
@@ -16,6 +17,8 @@ const hasChart = Boolean(
     activity.chart.labels.length >= 2 &&
     activity.chart.labels.length === activity.chart.values.length
 );
+const hasSvg = Boolean(!hasChart && activity.svg_diagram && /<svg\b/i.test(activity.svg_diagram));
+const hasVisual = hasChart || hasSvg;
 const hasValidTable =
   (activity.table_headers?.length || 0) > 0 && (activity.table_rows?.length || 0) > 0;
 const hasItems = (activity.items?.length || 0) > 0;
@@ -65,6 +68,8 @@ const compactWithExplanations = isCompactGrid
 
   {hasChart && activity.chart && <ChartBlock chart={activity.chart} />}
 
+  {hasSvg && activity.svg_diagram && <DiagramBlock svg={activity.svg_diagram} title={activity.title} />}
+
   {hasValidTable && (
     <div class="table-wrap">
       <table>
@@ -92,7 +97,7 @@ const compactWithExplanations = isCompactGrid
 
   {hasItems && (
     isCompactGrid ? (
-      <div class={hasValidTable || hasChart ? 'has-top-border' : ''}>
+      <div class={hasValidTable || hasVisual ? 'has-top-border' : ''}>
         <div class="compact-grid">
           {activity.items.map((item) => (
             <div class="compact-cell">
@@ -118,7 +123,7 @@ const compactWithExplanations = isCompactGrid
         )}
       </div>
     ) : (
-      <ol class={`answer-rows ${hasValidTable || hasChart ? 'has-top-border' : ''}`}>
+      <ol class={`answer-rows ${hasValidTable || hasVisual ? 'has-top-border' : ''}`}>
         {activity.items.map((item) => {
           const alts = (item.alt_answers || []).filter((s) => s && s.trim() && s.trim() !== item.answer.trim());
           const allVariants = [item.answer, ...alts];
@@ -256,27 +261,6 @@ const compactWithExplanations = isCompactGrid
     padding: 9px 18px;
     border-bottom: 1px solid var(--border);
     margin: 0;
-  }
-
-  .diagram-wrap {
-    padding: 16px 18px;
-    background: var(--bg);
-  }
-
-  .diagram-canvas {
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 12px;
-    display: flex;
-    justify-content: center;
-    overflow-x: auto;
-  }
-
-  .diagram-canvas :global(svg) {
-    max-width: 100%;
-    height: auto;
-    display: block;
   }
 
   .has-top-border {
@@ -564,8 +548,7 @@ const compactWithExplanations = isCompactGrid
       grid-template-columns: 1fr;
       gap: 4px;
     }
-    .compact-grid,
-    .diagram-wrap {
+    .compact-grid {
       padding: 14px;
     }
     .compact-why-wrap {

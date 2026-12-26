@@ -123,13 +123,15 @@ def validate_page_result(res: PageAnswerResult, allow_arabic: bool = False) -> l
                         issues.append(f"'{act.title}' tablosunda sütun sayısı uyuşmuyor.")
                         break
         elif act.type == "diagram":
+            has_svg = bool(act.svg_diagram and "<svg" in act.svg_diagram.lower())
             if act.chart is not None:
                 if len(act.chart.labels) < 2 or len(act.chart.labels) != len(act.chart.values):
                     issues.append(f"'{act.title}' grafiğinde labels/values uzunlukları uyuşmuyor.")
-            elif not act.items and not act.table_rows:
-                issues.append(f"'{act.title}' grafik/şema etkinliği ama chart ve items boş.")
+            elif not has_svg and not act.items and not act.table_rows:
+                issues.append(f"'{act.title}' grafik/şema etkinliği ama chart, svg_diagram ve items boş.")
         else:
-            if not act.items and act.chart is None and not act.table_rows:
+            has_svg = bool(act.svg_diagram and "<svg" in act.svg_diagram.lower())
+            if not act.items and act.chart is None and not has_svg and not act.table_rows:
                 issues.append(f"'{act.title}' etkinliğinin içeriği tamamen boş.")
     return issues
 
@@ -138,6 +140,11 @@ def normalize_activities(res: PageAnswerResult) -> list[dict]:
     cleaned = []
     for act in res.activities:
         d = act.model_dump()
+        if d.get("chart") is not None:
+            # Sayısal chart varsa gereksiz ham SVG'yi temizle
+            d["svg_diagram"] = ""
+        elif d.get("svg_diagram"):
+            d["svg_diagram"] = sanitize_svg(d["svg_diagram"])
         if d.get("table_headers"):
             d["table_headers"] = [re.sub(r"\s*\n+\s*", " / ", str(h).strip()) for h in d["table_headers"]]
         if d.get("table_headers") and d.get("table_rows"):
@@ -255,7 +262,7 @@ def call_gemini_batch(
         f"Kitap: {book_title}. Aşağıdaki {len(target_pages)} HEDEF SAYFAYI (PDF sayfa numaraları: {page_nums}) "
         "hem GÖRSEL hem HAM METİN üzerinden eksiksiz tara. Metinde veya görselde geçen HİÇBİR soru numarasını "
         "(1., 2., 3. ...) veya a, b, c, ç alt şıkkını atlama; tablo varsa TÜM sütun ve satırları birebir doldur; "
-        "sayısal sütun/çizgi/pasta grafiği isteniyorsa chart alanını kesin verilerle doldur:"
+        "sayısal sütun/çizgi/pasta grafiği isteniyorsa chart alanını, geometrik şekil/vektör/devre/tanecik modeli/x-t grafiği/şema çizimi isteniyorsa şeffaf arka planlı temiz svg_diagram alanını mutlaka doldur:"
     )
     if extra_instruction:
         prompt_line += f"\nDİKKAT (DÜZELTME): {extra_instruction}"
@@ -415,11 +422,19 @@ def process_all_pdfs(
     ANSWERS_DIR.mkdir(parents=True, exist_ok=True)
     manifest: dict = load_json(MANIFEST_PATH, {"books": {}})
     sources_data = load_json(SOURCES_PATH, {"sources": []})
+    sources_list = sources_data.get("sources", [])
     sources_by_file = {
-        s["filename"]: s for s in sources_data.get("sources", []) if "filename" in s
+        s["filename"]: s for s in sources_list if "filename" in s
+    }
+    priority_by_file = {
+        s["filename"]: idx for idx, s in enumerate(sources_list) if "filename" in s
     }
 
-    pdf_files = sorted(PDF_DIR.glob("*.pdf"))
+    # Önceliğe göre sırala (temel lise dersleri: Edebiyat, Matematik, Fizik, Kimya, Biyoloji önce gelsin)
+    pdf_files = sorted(
+        PDF_DIR.glob("*.pdf"),
+        key=lambda p: (priority_by_file.get(p.name, 99999), p.name),
+    )
     if not pdf_files:
         print(f"Bilgi: '{PDF_DIR}' klasöründe işlenecek PDF bulunamadı.")
         rebuild_books_index()

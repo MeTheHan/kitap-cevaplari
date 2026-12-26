@@ -25,6 +25,7 @@ export interface ActivityBlock {
   table_headers?: string[];
   table_rows?: string[][];
   chart?: ChartData | null;
+  svg_diagram?: string;
   note?: string;
 }
 

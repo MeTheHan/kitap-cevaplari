@@ -1,0 +1,137 @@
+---
+import { prepareThemedSvg } from '../lib/svg';
+
+interface Props {
+  svg: string;
+  title?: string;
+}
+
+const { svg, title } = Astro.props;
+const cleanSvg = prepareThemedSvg(svg);
+---
+
+{cleanSvg && (
+  <div class="diagram-card">
+    <div class="diagram-header">
+      <span class="diagram-badge mono">
+        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 19l7-7 3 3-7 7-3-3z" />
+          <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+          <path d="M2 2l7.586 7.586" />
+          <circle cx="11" cy="11" r="2" />
+        </svg>
+        Çizim / Şema
+      </span>
+      {title && <span class="diagram-caption">{title}</span>}
+    </div>
+    <div class="diagram-canvas" set:html={cleanSvg} />
+  </div>
+)}
+
+<style>
+  .diagram-card {
+    --svg-ink: #1e293b;
+    --svg-muted: #64748b;
+    --svg-surface: #f8fafc;
+    --svg-panel: #e2e8f0;
+    --svg-border: #cbd5e1;
+    --svg-border-strong: #94a3b8;
+    --svg-blue: #2563eb;
+    --svg-red: #dc2626;
+    --svg-green: #16a34a;
+    --svg-tint-red: #fee2e2;
+    --svg-tint-green: #dcfce7;
+    --svg-tint-blue: #dbeafe;
+    --svg-tint-amber: #fef3c7;
+    --svg-tint-purple: #ede9fe;
+
+    margin: 14px 18px;
+    border-radius: 12px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+
+  :global([data-theme='dark']) .diagram-card {
+    --svg-ink: #e6edf3;
+    --svg-muted: #94a3b8;
+    --svg-surface: #161f30;
+    --svg-panel: #223047;
+    --svg-border: #334155;
+    --svg-border-strong: #475569;
+    --svg-blue: #60a5fa;
+    --svg-red: #f87171;
+    --svg-green: #4ade80;
+    --svg-tint-red: rgba(248, 113, 113, 0.22);
+    --svg-tint-green: rgba(74, 222, 128, 0.22);
+    --svg-tint-blue: rgba(96, 165, 250, 0.22);
+    --svg-tint-amber: rgba(251, 191, 36, 0.22);
+    --svg-tint-purple: rgba(192, 132, 252, 0.22);
+  }
+
+  .diagram-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 9px 14px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface-subtle);
+  }
+
+  .diagram-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+
+  .diagram-caption {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  .diagram-canvas {
+    padding: 14px 16px;
+    display: flex;
+    justify-content: center;
+    overflow-x: auto;
+    background-image: radial-gradient(var(--border) 1px, transparent 1px);
+    background-size: 18px 18px;
+    background-position: -1px -1px;
+  }
+
+  .diagram-canvas :global(svg) {
+    width: 100%;
+    max-width: 580px;
+    height: auto;
+    display: block;
+    font-family: var(--font-sans);
+  }
+
+  .diagram-canvas :global(svg text) {
+    font-family: var(--font-sans);
+  }
+
+  /* Only apply default ink color when <text> has no explicit fill attribute */
+  .diagram-canvas :global(svg text:not([fill])) {
+    fill: var(--svg-ink);
+  }
+
+  @media (max-width: 600px) {
+    .diagram-card {
+      margin: 12px 14px;
+    }
+    .diagram-canvas {
+      padding: 10px;
+    }
+  }
+</style>

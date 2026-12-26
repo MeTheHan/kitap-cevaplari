@@ -131,7 +131,7 @@ class ChartData(BaseModel):
 class ActivityBlock(BaseModel):
     title: str = Field(description="Etkinlik veya bölüm başlığı (ör: '1. Etkinlik', '3. Soru', 'Sıra Sizde').")
     type: Literal["qa", "fill_blank", "table", "matching", "multiple_choice", "true_false", "diagram"] = Field(
-        description="Etkinlik türü. Sayfada tablo varsa 'table', sayısal grafik çizimi gerekiyorsa 'diagram' seç."
+        description="Etkinlik türü. Sayfada tablo varsa 'table', grafik/şekil/vektör/şema/çizim gerekiyorsa 'diagram' seç."
     )
     items: list[AnswerItem] = Field(
         default_factory=list,
@@ -147,7 +147,11 @@ class ActivityBlock(BaseModel):
     )
     chart: ChartData | None = Field(
         default=None,
-        description="Yalnızca soru gerçekten sayısal bir sütun/çizgi/pasta grafiği çizimi istiyorsa doldur (sitede yüksek kaliteli vektör grafik olarak çizilir). Sayısal grafik gerekmiyorsa null bırak.",
+        description="Soru sayısal bir sütun/çizgi/pasta grafiği çizimi istiyorsa doldur (sitede yüksek kaliteli vektör grafik olarak çizilir). Sayısal grafik değilse null bırak.",
+    )
+    svg_diagram: str = Field(
+        default="",
+        description="Üçgen, geometrik şekil, koordinat düzlemi, sayı doğrusu, fizik x-t/v-t eğrisi, kuvvet vektörü, elektrik devresi, optik ışın, kimya tanecik/Lewis modeli, biyoloji piramidi, zihin/kavram haritası, tanılayıcı dallanmış ağaç, Venn şeması veya kroki çizimi gerekiyorsa şeffaf arka planlı (beyaz arka plan rect KOYMA!) temiz SVG kodu (<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'>...</svg>). Düz metin, test veya standart tablo sorularında boş bırak.",
     )
     note: str = Field(
         default="",
@@ -197,9 +201,12 @@ KESİN KURALLAR:
    - `type="table"` seçtiysen `table_rows` ASLA boş olamaz! Cevapları `items` içine atıp tabloyu yarım bırakma.
    - "Tablo öğrenci tarafından doldurulur" gibi kaçamak cümleler YASAKTIR; açık uçlu tablolarda bile kitaba doğrudan yazılabilecek somut, eksiksiz örnek cevaplarla TÜM hücreleri doldur.
 
-3. GRAFİK VE ŞEMA KURALI (`chart` & Tablo):
-   - Soru gerçekten sayısal bir **sütun grafiği, çizgi grafiği veya pasta grafiği** çizimi istiyorsa `chart` alanını (`kind`, `title`, `labels`, `values`, `unit`) kesin verilerle doldur (site bunu otomatik olarak profesyonel vektör grafiğe dönüştürür). Asla ham SVG kodu yazma!
-   - Tanılayıcı dallanmış ağaç, kavram haritası, balık kılçığı, Venn şeması veya sınıflandırma sorusuysa bunları düzenli **tablo (`type="table"`)** veya net maddeler (`items`) şeklinde ver; asla "şema doldurulur / çizilir" deyip geçme.
+3. GRAFİK, ŞEKİL VE ÇİZİM KURALI (`chart` + `svg_diagram`):
+   - **Sayısal sütun, çizgi veya pasta grafiği** çizimi isteniyorsa `chart` alanını (`kind`, `title`, `labels`, `values`, `unit`) kesin verilerle doldur (`svg_diagram=""` bırak); site bunu profesyonel vektör grafiğe dönüştürür.
+   - **Geometrik şekil / üçgen / açı, koordinat düzlemi, sayı doğrusu, fizik x-t/v-t/a-t eğrisi, kuvvet vektörü, serbest cisim diyagramı, elektrik devresi, optik ışın, kimya tanecik/molekül/Lewis modeli, biyoloji besin piramidi/hücre/zihin haritası, tanılayıcı dallanmış ağaç, Venn şeması veya kroki** çizimi isteniyorsa MUTLAKA `svg_diagram` alanına temiz, anlaşılır, modern vektör SVG çiz!
+   - `svg_diagram` tasarım kuralları: `viewBox="0 0 560 320"` kullan; **ASLA tam boy beyaz arka plan `<rect fill="#ffffff"/>` koyma** (şeffaf bırak ki karanlık/aydınlık temaya uysun); ana çizgiler için `#1e293b`, vurgular için `#2563eb`, `#dc2626`, `#16a34a`, `#7c3aed`, yardımcı çizgiler için `#94a3b8` kullan; `stroke-width="2"`, `font-size="13"`–`"15"` ve yazılar üst üste binmeyecek geniş boşluklar bırak.
+   - Asla "grafik çizilir / şekil çizilir / şema doldurulur" deyip geçme; çizimi mutlaka `chart` veya `svg_diagram` ile göster (ve gerekirse altındaki `items` alanına da kısa yazılı özetini ekle).
+   - Düz metin, boşluk doldurma, test veya normal tablo sorularında gereksiz yere `svg_diagram` üretme (tabloları `type="table"` ile ver).
 
 4. TELİF, TEMİZ MATEMATİK, FARKLI İFADE VE MERAKLISINA KURALI:
    - Kitaptaki uzun okuma parçalarını veya uzun soru metinlerini AYNEN KOPYALAMA; yalnızca etkinlik/soru numarasını (ör: "1.", "2. a)", "3. Etkinlik") yaz ve doğrudan kitaba geçirilecek net, öz, doğru cevabı `answer` alanına ver.

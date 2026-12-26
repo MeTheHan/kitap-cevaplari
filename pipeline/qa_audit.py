@@ -70,7 +70,7 @@ Sana bir ders kitabı sayfasının görüntüsü, ham metni, daha önce üretilm
 1. Sayfadaki TÜM soruları (1., 2., 3. ... ve a, b, c, ç alt şıkları) tek tek kontrol et; atlanmış tek bir soru bile varsa EKLE.
 2. Matematik, Fizik, Kimya, Biyoloji ve Türkçe cevaplarının bilimsel/işlemsel doğruluğunu kontrol et; hata varsa DÜZELT.
 3. Eksik veya boş tablo varsa kitaptaki tablonun TÜM sütun ve satırlarını birebir doldur.
-4. Sayısal grafik (sütun/çizgi/pasta) sorusu varsa "çizilir" yazmak yerine mutlaka `chart` alanını kesin verilerle doldur (ham SVG yazma).
+4. Sayısal grafik (sütun/çizgi/pasta) sorusu varsa `chart` alanını doldur; geometrik şekil, fizik x-t/v-t grafiği, kuvvet vektörü, elektrik devresi, kimya modeli, besin piramidi, kavram haritası veya Venn şeması gerekiyorsa "çizilir" yazmak yerine şeffaf arka planlı temiz `svg_diagram` çiz.
 5. Çıktı olarak bu sayfanın DÜZELTİLMİŞ, EKSİKSİZ tam PageAnswerResult JSON'unu döndür.
 """
 )
@@ -118,6 +118,8 @@ def audit_page_deterministic(page_obj: dict, book_id: str = "") -> list[str]:
         rows = act.get("table_rows") or []
         chart = act.get("chart")
         has_chart = isinstance(chart, dict) and len(chart.get("labels") or []) >= 2 and len(chart.get("labels") or []) == len(chart.get("values") or [])
+        has_svg = bool((act.get("svg_diagram") or "").strip() and "<svg" in (act.get("svg_diagram") or "").lower())
+        has_visual = has_chart or has_svg
 
         # 1) Tablo bütünlüğü
         if atype == "table":
@@ -129,12 +131,12 @@ def audit_page_deterministic(page_obj: dict, book_id: str = "") -> list[str]:
                 if total_cells > 0 and (empty_cells / total_cells) > 0.65:
                     issues.append(f"[{title}] Tablo hücrelerinin çoğu boş bırakılmış.")
 
-        # 2) Grafik bütünlüğü
-        if atype == "diagram" and not has_chart and not items and not rows:
+        # 2) Grafik/çizim bütünlüğü
+        if atype == "diagram" and not has_visual and not items and not rows:
             issues.append(f"[{title}] Grafik/şema etkinliği ama içerik boş.")
 
         # 3) Boş içerik
-        if not items and not rows and not has_chart:
+        if not items and not rows and not has_visual:
             issues.append(f"[{title}] Etkinlik içeriği tamamen boş.")
 
         # 4) Kaçamak / tembel cevap tespiti
@@ -145,7 +147,7 @@ def audit_page_deterministic(page_obj: dict, book_id: str = "") -> list[str]:
                 continue
             low = ans.lower()
             for pat in LAZY_PATTERNS:
-                if re.search(pat, low) and not has_chart and not rows:
+                if re.search(pat, low) and not has_visual and not rows:
                     issues.append(f"[{title}] '{it.get('label')}' için kaçamak cevap ('{ans[:55]}...').")
                     break
 
