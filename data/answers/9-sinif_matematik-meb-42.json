@@ -11,7 +11,7 @@
   "title": "Matematik 9.Sınıf Ders Kitabı (2.Kitap)",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/matematik-9sinif-ders-kitabi-2kitap_20261006_104711_394.pdf",
   "pdf_hash": "653436c665c360ad5040030226e08713f6f53fe6f7a538a2f481a95d50587340",
-  "updated_at": "2026-12-26T21:47:07.988092+00:00",
+  "updated_at": "2026-12-27T05:29:02.899406+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -13086,6 +13086,59 @@
                 "Örneklem sayısı arttıkça gerçek yoğunluk saatleri değiştiğinden 30 kişilik veri güvenilir bir genelleme için yeterli değildir."
               ],
               "explanation": "İstatistiksel çıkarımlarda örneklem sayısı ne kadar büyük olursa ana kütleyi temsil etme gücü o kadar yüksek olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "210": {
+      "page": 210,
+      "pdf_page": 210,
+      "activities": [
+        {
+          "title": "1. Örnek - Çözüm",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Grafik 1 (50 tekrar), Grafik 2 (100 tekrar), Grafik 3 (500 tekrar) ve Grafik 4 (1000 tekrar) sıklık sütun grafikleri verilmiştir.",
+              "alt_answers": [
+                "Tekrar sayılarına göre sıklık dağılım sütun grafikleri oluşturulmuştur.",
+                "Sayı küplerinin toplamlarına ait sıklıklar grafiklerle görselleştirilmiştir."
+              ],
+              "explanation": "Önceki sayfada verilen tablodaki veriler dikkate alınarak her tekrar sayısı için çıktıların sıklık sütun grafikleri çizilmiştir."
+            },
+            {
+              "label": "b)",
+              "answer": "50 tekrarda 9/50, 100 tekrarda 15/100, 500 tekrarda 90/500, 1000 tekrarda 151/1000",
+              "alt_answers": [
+                "50'de 9, 100'de 15, 500'de 90 ve 1000'de 151",
+                "Deneysel olasılık değerleri sırasıyla 0.18, 0.15, 0.18 ve 0.151 bulunur."
+              ],
+              "explanation": "İstenen olayın sıklığı (toplamın 5 gelmesi durumu: tablodan ilgili sütun değerleri alınır) toplam tekrar sayısına bölünerek deneysel olasılık hesaplanır."
+            },
+            {
+              "label": "c)",
+              "answer": "Tekrar sayısı arttıkça dağılım daha simetrik ve çan eğrisine benzer kararlı bir yapı kazanır.",
+              "alt_answers": [
+                "Tekrar sayısı arttıkça deneysel olasılık değerleri teorik olasılık değerine yaklaşır ve kararlı hale gelir.",
+                "Grafiklerdeki dalgalanmalar azalır ve düzenli bir tepe noktası oluşur."
+              ],
+              "explanation": "Büyük sayılar kanunu gereği deney tekrar sayısı arttıkça sonuçlar kararlılaşır ve teorik değere yaklaşır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Olasılık değerinin daha kararlı hâle gelmesi için tekrar sayısının olabildiğince büyük (örneğin 500 veya 1000 gibi) seçilmesi yeterli olacaktır.",
+              "alt_answers": [
+                "Tekrar sayısı yeterince büyük tutulduğunda kararlılık sağlanır.",
+                "Yeterli güvenilirlik için tekrar sayısı binli rakamlara çıkarılmalıdır."
+              ],
+              "explanation": "Tekrar sayısı arttıkça rastgele dalgalanmalar sönümlenir ve kararlı bir olasılık değeri elde edilir."
             }
           ],
           "table_headers": [],

@@ -1,0 +1,1271 @@
+{
+  "grade": 9,
+  "grade_slug": "9-sinif",
+  "grade_label": "9. Sınıf",
+  "subject_slug": "fizik",
+  "subject": "Fizik",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "fizik-meb-38",
+  "book_id": "9-sinif_fizik-meb-38",
+  "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi-9sinif-ders-kitabi_20261006_194425_076.pdf",
+  "pdf_hash": "73fb7c8ff692f260dd5c7a27bbf2ea0b3a01a6af0e7141825d9466903a338ef2",
+  "updated_at": "2026-12-27T05:33:05.940407+00:00",
+  "pages": {
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "1. Etkinlik - Fizik Bilimi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Disiplinin Adı",
+            "Fizik Bilimiyle İlişkisi"
+          ],
+          "table_rows": [
+            [
+              "1. Kimya",
+              "Maddenin yapısı, atom modelleri ve enerji değişimleri ortak incelenir."
+            ],
+            [
+              "2. Biyoloji",
+              "Canlılardaki mekanik hareketler, görme olayları ve ses iletimi fiziksel ilkelerle açıklanır."
+            ],
+            [
+              "3. Astronomi",
+              "Gök cisimlerinin hareketi, kütle çekimi ve optik teleskoplar fizik yasalarıyla çalışır."
+            ],
+            [
+              "4. Matematik",
+              "Fiziksel kanunların formüle edilmesi ve grafik analizlerinde sayısal modeller kullanılır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "3. Soru - Bilgi Kartları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Disiplin: Astronomi | Örnek: Güneş tutulmalarının hesaplanması ve ışık yılı kavramı.",
+              "alt_answers": [
+                "Astronomi disiplinidir; örnek olarak yıldızların tayf çizgilerinin incelenmesi verilebilir.",
+                "Uzay bilimi ile ilgilidir; gezegen yörüngelerinin Kepler kanunlarıyla açıklanması örnektir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "b)",
+              "answer": "Disiplin: Biyoloji | Örnek: Sinir hücrelerinde elektriksel uyartıların iletimi.",
+              "alt_answers": [
+                "Biyoloji disiplinidir; kan basıncının damarlardaki hidrodinamik prensiplerle incelenmesi örnektir.",
+                "Tıp ve biyoloji alanındadır; ultrason cihazlarının ses dalgalarıyla görüntüleme yapması örnektir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "c)",
+              "answer": "Disiplin: Müzik | Örnek: Üflemeli çalgılarda boru içindeki hava sütununun rezonansı.",
+              "alt_answers": [
+                "Müzik ve sanat disiplinidir; hoparlör ve mikrofonların elektromanyetik dalgalarla çalışması örnektir.",
+                "Müzik bilimidir; akustik salonlarda ses yansımalarının ve yankının engellenmesi örnektir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "ç)",
+              "answer": "Disiplin: Matematik veya Trafik Mühendisliği | Örnek: Fren izlerinden hareketle taşıtın ilk hızının hesaplanması.",
+              "alt_answers": [
+                "Trafik ve mühendislik disiplinidir; kavşaklardaki geçiş sürelerinin hız-zaman grafiklerine göre ayarlanması örnektir.",
+                "Matematik ve mühendisliktir; ivme değerlerinin türev alınarak hesaplanması örnektir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "d)",
+              "answer": "Disiplin: Resim / Görsel Sanatlar | Örnek: Perspektif çizimlerinde ışık ve gölge uyumunun sağlanması.",
+              "alt_answers": [
+                "Sanat ve resim disiplinidir; renklerin dalga boylarına göre oluşturduğu kontrast etkileri örnektir.",
+                "Görsel sanatlar alanıdır; fotoğrafçılıkta mercek ve odak uzaklığı ayarlarının yapılması örnektir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "e)",
+              "answer": "Disiplin: Kimya | Örnek: Kimyasal tepkimelerde entalpi ve enerji değişimlerinin hesaplanması.",
+              "alt_answers": [
+                "Kimya disiplinidir; radyoaktif elementlerin yarı ömür ve bozunum süreçleri örnektir.",
+                "Fiziksel kimya alanıdır; gazların basınç-sıcaklık ilişkisini inceleyen ideal gaz yasaları örnektir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Üniteye Başlarken - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yağmurun yağıp gökkuşağının oluşması,şimşek ve yıldırım olayları,küresel iklim değişiklikleri,su döngüsü gibi pek çok doğa olayı fizik,kimya ve biyoloji disiplinlerinin ortak iş birliğiyle açıklanır.",
+              "alt_answers": [
+                "Küresel iklim değişimleri ve su döngüsü gibi olaylar fen bilimleri disiplinlerinin ortak çalışmasıyla incelenir.",
+                "Mevsimlerin oluşumu, rüzgar hareketleri ve su döngüsü fizik, kimya ve biyoloji ile açıklanabilir."
+              ],
+              "explanation": "Bu tür doğal olaylar hem enerji dönüşümleri (fizik) hem madde etkileşimleri ve bileşenleri (kimya) hem de canlı yaşamına etkileri (biyoloji) açısından çok disiplinli bir yaklaşımla incelenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Üniteye Başlarken - 2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "İlaçların yapısı ve etkileşimleri kimya, ameliyat görüntüleme teknikleri ve robotik kolların mekanik yapısı fizik, hastanın biyolojik tepkileri ve sterilizasyon süreçleri ise biyoloji disipliniyle ilişkilidir.",
+              "alt_answers": [
+                "Kullanılan ilaçlar kimya, üç boyutlu görüntüleme ve mekanik sistemler fizik, cerrahi süreçteki canlı doku incelemeleri biyoloji alanına girer.",
+                "Robotik cerrahide kullanılan aletlerin çalışması fizik, ilaçlar kimya ve cerrahinin tıp/biyoloji boyutu ise biyoloji ile ilgilidir."
+              ],
+              "explanation": "Robotik cerrahi gibi modern tıp uygulamaları, teknolojinin ve temel fen bilimlerinin (fizik, kimya, biyoloji) ortak ortak çalışma alanıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Üniteye Başlarken - 3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Hava sürtünmesi, kaldırma kuvveti, aerodinamik yapılar ve enerji dönüşümleri doğrudan fizik disiplininin çalışma alanına girer.",
+              "alt_answers": [
+                "İHA'ların uçuşundaki kuvvetler ve enerji dönüşümleri tamamen fizik bilimiyle açıklanır.",
+                "Hava akımı, sürtünme ve mekanik enerji ilkeleri fizik disiplini kapsamındadır."
+              ],
+              "explanation": "Uçuş mekaniği, hareket kanunları, kuvvet ve enerji dönüşümleri fizik biliminin mekanik ve termodinamik alt dalları tarafından incelenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Üniteye Başlarken - 4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Evrenin yapısı, gök cisimlerinin hareketleri, çekim kuvvetleri ve uzay araştırmaları astronomi (gök bilimi) ile fizik disiplininin ortak çalışma alanıdır.",
+              "alt_answers": [
+                "Gök cisimlerinin hareketi ve evrenin yapısı astronomi ve fizik bilimleriyle ilgilidir.",
+                "Uzay araştırmaları ve çekim kuvvetleri gibi konular astronomi disiplini kapsamındadır."
+              ],
+              "explanation": "Astronomi, evrendeki gök cisimlerini ve fiziksel süreçleri inceleyen köklü bir bilim dalıdır; fizik kuralları evrenin genelinde geçerlidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "1. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Biyoloji, kimya ve fizik disiplinlerinden yararlanılarak açıklanabilir.",
+              "alt_answers": [
+                "Süreç biyolojik hücre yapısı, kimyasal iyon geçişleri ve elektrik akımı nedeniyle fizik ve biyokimya disiplinlerini ilgilendirir.",
+                "Hücre içi iyon hareketleri kimya ve biyoloji, oluşan elektrik akımı ise fizik disiplini kapsamındadır."
+              ],
+              "explanation": "Hücre zarındaki sodyum ve potasyum iyonlarının geçişi kimya ve biyolojiye, oluşan elektrik akımı ise fiziğe dayanır."
+            },
+            {
+              "label": "b)",
+              "answer": "Fizik bilimi; evreni kuvvet, madde, enerji, uzay ve zaman ilişkileri çerçevesinde matematiksel hesaplamalar ve gözlem yoluyla inceleyen yasalar ve teoriler bütünüdür.",
+              "alt_answers": [
+                "Fizik, madde ve enerji arasındaki ilişkileri inceleyen, doğayı deney ve gözlemle açıklayan temel bilim dalıdır.",
+                "Evrendeki olayları madde, enerji ve kuvvet etkileşimleri temelinde inceleyen bilim dalı fiziktir."
+              ],
+              "explanation": "Metinde yer alan fizik bilimi tanımı doğrudan baz alınmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "1. Alıştırma (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "c)",
+              "answer": "1. Yarasaların ses dalgalarından ilham alınarak sonar cihazlarının yapılması. 2. Kuşların kanat yapısından esinlenilerek uçakların tasarlanması. 3. Yılan balıklarının elektrik üretiminden ilham alınarak ekonomik pillerin geliştirilmesi.",
+              "alt_answers": [
+                "Yarasaların ultrasonik sesleri (sonar), kuşların aerodinamik kanat yapısı (uçak tasarımı) ve yılan balıklarının elektrik üretimi (pil teknolojisi) örnek verilebilir.",
+                "Doğadaki canlıların mekanik ve elektriksel özelliklerinden (örneğin yılan balığı, yarasa, kuşlar) teknolojik ürünler geliştirilmiştir."
+              ],
+              "explanation": "Biyomimikri (biyobenzetim) alanına giren bu örnekler doğadaki canlıların fiziksel özelliklerinin teknolojide kullanımına dayanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Alıştırma",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Örnek",
+            "İlgili Olduğu Disiplinler",
+            "Fizik Bilimiyle İlişkisi"
+          ],
+          "table_rows": [
+            [
+              "Heykel yapımı",
+              "Sanat tarihi, fizik, heykel",
+              "Heykelin ağırlık merkezinin taban alanı içinde kalması ve devrilmeden durabilmesi denge ve tork konuları ile ilgilidir."
+            ],
+            [
+              "Biyonik uzuvlar",
+              "Tıp, mühendislik, fizik, biyoloji",
+              "Kas hareketlerinden doğan elektriksel sinyallerin algılanması ve uzvun bu sinyallerle hareket etmesi elektrik ve mekanik konuları ile ilgilidir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "3. Etkinlik (Devamı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "f)",
+              "answer": "Coğrafya / Yer Bilimleri",
+              "alt_answers": [
+                "Jeoloji ve yer bilimi disiplini",
+                "Afet ve yer bilimi"
+              ],
+              "explanation": "Deprem, tsunami ve yer kabuğu hareketleri yer bilimleri ve coğrafya kapsamındadır."
+            },
+            {
+              "label": "g)",
+              "answer": "Beden Eğitimi ve Spor",
+              "alt_answers": [
+                "Spor bilimleri",
+                "Sportif faaliyetler"
+              ],
+              "explanation": "Atış açıları, topun hareketi ve mekanik prensipler spor bilimlerinde fizik ile doğrudan ilişkilidir."
+            },
+            {
+              "label": "4.",
+              "answer": "Fizik bilimi; madde, enerji, kuvvet, hareket, uzay ve zaman arasındaki ilişkileri inceleyen, deney ve gözleme dayalı pozitif bir bilim dalıdır.",
+              "alt_answers": [
+                "Evrende gerçekleşen doğal olayları, madde ve enerji etkileşimlerini inceleyen bilim dalıdır.",
+                "Doğadaki olayları matematiksel bağıntılarla açıklayan, deney ve gözleme dayalı bilim dalıdır."
+              ],
+              "explanation": "Fizik biliminin temel kapsamı madde, enerji ve bunların evrendeki etkileşimleridir."
+            },
+            {
+              "label": "5.",
+              "answer": "Tanım sınıf ortamında arkadaşlarla paylaşılarak eksiklikler giderildi ve ortak bilimsel tanıma ulaşıldı.",
+              "alt_answers": [
+                "Yapılan grup tartışmalarıyla tanımın kapsayıcılığı test edildi.",
+                "Arkadaş görüşleriyle tanım son haline getirildi."
+              ],
+              "explanation": "Bilimsel tanım yapılırken grup içi geri bildirimler önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme - 1",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect x='210' y='120' width='140' height='80' rx='10' fill='#2563eb'/><text x='280' y='165' fill='#ffffff' font-size='15' text-anchor='middle' font-weight='bold'>FİZİK BİLİMİ</text><line x1='210' y1='160' x2='100' y2='80' stroke='#94a3b8' stroke-width='2'/><line x1='280' y1='120' x2='280' y2='40' stroke='#94a3b8' stroke-width='2'/><line x1='350' y1='160' x2='460' y2='80' stroke='#94a3b8' stroke-width='2'/><line x1='210' y1='180' x2='100' y2='250' stroke='#94a3b8' stroke-width='2'/><line x1='350' y1='180' x2='460' y2='250' stroke='#94a3b8' stroke-width='2'/><rect x='30' y='50' width='140' height='40' rx='6' fill='#1e293b'/><text x='100' y='75' fill='#ffffff' font-size='13' text-anchor='middle'>Astronomi</text><rect x='210' y='10' width='140' height='40' rx='6' fill='#1e293b'/><text x='280' y='35' fill='#ffffff' font-size='13' text-anchor='middle'>Matematik</text><rect x='390' y='50' width='140' height='40' rx='6' fill='#1e293b'/><text x='460' y='75' fill='#ffffff' font-size='13' text-anchor='middle'>Biyoloji</text><rect x='30' y='230' width='140' height='40' rx='6' fill='#1e293b'/><text x='100' y='255' fill='#ffffff' font-size='13' text-anchor='middle'>Kimya</text><rect x='390' y='230' width='140' height='40' rx='6' fill='#1e293b'/><text x='460' y='255' fill='#ffffff' font-size='13' text-anchor='middle'>Coğrafya</text></svg>",
+          "note": "Fizik biliminin diğer disiplinlerle ilişkisini gösteren örnek zihin haritası şeması."
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Değerlendirme - Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Günlük hayattaki olayların (spor, ses, deprem vb.) aslında fiziksel temellere dayandığını fark etmemi sağladı ve olayları bilimsel gözle ele almamı kolaylaştırdı.",
+              "alt_answers": [
+                "Çevremizde gördüğümüz doğa olaylarını fizik yasalarıyla ilişkilendirerek daha kalıcı bir öğrenme gerçekleştirdim.",
+                "Fizik biliminin sadece formüllerden ibaret olmayıp hayatın her alanında yer aldığını anlamama yardımcı oldu."
+              ],
+              "explanation": "Bu etkinlik teorik bilginin günlük yaşamla köprü kurmasını sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Etkinlik öncesinde fiziğin sadece mekanik veya elektrikten ibaret olduğunu düşünürken; sanat, spor, coğrafya ve biyoloji gibi pek çok farklı disiplinle doğrudan ilişkili olduğunu öğrendim.",
+              "alt_answers": [
+                "Fizik biliminin diğer bilim dallarıyla ortaklaşa çalışarak evreni anlamaya çalıştığını kavradım.",
+                "Fizigin kapsamının oldukça geniş olduğunu ve kariyer alanlarıyla bağını fark ettim."
+              ],
+              "explanation": "Disiplinler arası yaklaşım fizik biliminin kapsayıcı doğasını gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "Görselleri Sınıflandırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Grup Numarası",
+            "Seçilen Görsel Numaraları",
+            "Belirlenen Ölçüt",
+            "Belirlenen Ölçütlere Uyan Başka Bir Örnek"
+          ],
+          "table_rows": [
+            [
+              "1. Grup",
+              "8-13",
+              "Işık olayları",
+              "Aynada görüntü oluşumu"
+            ],
+            [
+              "2. Grup",
+              "1-3",
+              "Periyodik hareket ve sıcaklık değişimleri",
+              "Salıncak hareketi"
+            ],
+            [
+              "3. Grup",
+              "2-6",
+              "Doğa olayları ve yön bulma",
+              "Pusula ile coğrafi kuzeyin bulunması"
+            ],
+            [
+              "4. Grup",
+              "4-14",
+              "Atom ve molekül modelleri",
+              "Su molekülü modeli"
+            ],
+            [
+              "5. Grup",
+              "5-7",
+              "Termometre ve kristal yapılı maddeler",
+              "Kaya tuzu kristalleri"
+            ],
+            [
+              "6. Grup",
+              "9-15",
+              "Radyasyon ve yüksek enerji olayları",
+              "Güneş patlamaları"
+            ],
+            [
+              "7. Grup",
+              "10-12",
+              "Elektrik ve yarı iletken teknolojisi",
+              "Basit elektrik devresi"
+            ],
+            [
+              "8. Grup",
+              "16",
+              "Kuvvet ve mekanik hareket",
+              "Araba itme hareketi"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Fizik Biliminin Alt Dalları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Fizik Biliminin Alt Dalı",
+            "Grup Numarası"
+          ],
+          "table_rows": [
+            [
+              "Optik",
+              "1, 8"
+            ],
+            [
+              "Atom fiziği",
+              "4, 14"
+            ],
+            [
+              "Nükleer fizik",
+              "9, 15"
+            ],
+            [
+              "Elektromanyetizma",
+              "2, 6, 10"
+            ],
+            [
+              "Mekanik",
+              "1, 3, 16"
+            ],
+            [
+              "Katı hâl fiziği",
+              "5, 7, 12"
+            ],
+            [
+              "Termodinamik",
+              "3, 5, 11"
+            ],
+            [
+              "Yüksek enerji ve plazma fiziği",
+              "9, 15"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "Değerlendirme - Alt Dal Eşleştirme ve Örnek Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Terim",
+            "Fizik Biliminin Alt Dalı",
+            "Örnek"
+          ],
+          "table_rows": [
+            [
+              "a) Radyasyon",
+              "( d ) Nükleer fizik",
+              "Radyoaktif bozunum"
+            ],
+            [
+              "b) Isı iletimi",
+              "( a ) Termodinamik",
+              "Klima"
+            ],
+            [
+              "c) Kutup ışıkları",
+              "( f ) Yüksek enerji ve plazma fiziği",
+              "Güneş rüzgarları"
+            ],
+            [
+              "ç) Hareket",
+              "( g ) Mekanik",
+              "Bisiklet"
+            ],
+            [
+              "d) Atomdaki elektron dizilimi",
+              "( c ) Atom fiziği",
+              "Lazer"
+            ],
+            [
+              "e) Kristal yapı",
+              "( e ) Katı hâl fiziği",
+              "Güneş pilleri"
+            ],
+            [
+              "f) Mıknatıs",
+              "( b ) Elektromanyetizma",
+              "Elektrik motoru"
+            ],
+            [
+              "g) Işık",
+              "( g ) Optik",
+              "Dürbün"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "b) Fizik Biliminin Diğer Disiplinlerle İlişkisi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "Fizik ve tıp disiplini ilişkisine örnek olarak röntgen, MR ve ultrason gibi görüntüleme cihazları verilebilir. Bu cihazlar, elektromanyetik dalgalar, ses dalgaları ve radyoaktif özellikler gibi fizik prensiplerini kullanarak insan vücudundaki iç yapıların incelenmesini ve hastalıkların teşhis edilmesini sağlar.",
+              "alt_answers": [
+                "Biyoloji ve fizik ilişkisine örnek olarak kuşların uçuş mekaniği verilebilir. Kuşların kanat yapısı ve hava akımı ilişkisi aerodinamik ilkeleriyle açıklanır.",
+                "Coğrafya ve fizik ilişkisine örnek olarak rüzgârların oluşumu verilebilir. Basınç farkı ve sıcaklık değişimi gibi fiziksel yasalar iklim olaylarını açıklar."
+              ],
+              "explanation": "Fizik bilimi, doğadaki olayları incelediği için tıp, coğrafya, biyoloji ve sanat gibi pek çok farklı disiplinin temelinde yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Fizik bilimi, evreni ve doğayı inceleyen çok geniş bir çalışma alanına sahip olduğundan, konuların daha anlaşılır ve sistemli incelenebilmesi için alt dallara ayrılmıştır.",
+              "alt_answers": [
+                "Çalışılan konuların kapsamı çok geniş olduğu için uzmanlaşmayı kolaylaştırmak amacıyla alt dallara ayrılmıştır.",
+                "Bilgi birikiminin artması ve karmaşıklığın giderilmesi ihtiyacı fizik biliminin alt dallara ayrılmasına neden olmuştur."
+              ],
+              "explanation": "Bilimin sınırları genişledikçe alt disiplinlere bölmek araştırmaları hızlandırır ve derinleştirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "2. Etkinlik - Fizik Biliminin Alt Dalları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Metronom: Düzenli zaman aralıklarıyla vuruş yaparak tempo tutmayı sağlayan mekanik bir alettir; periyodik hareket ve mekanik enerji prensipleriyle çalışır.",
+              "alt_answers": [
+                "Metronomun çalışması mekanik dalgalar ve salınım hareketleri ile ilgilidir.",
+                "Yay ve sarkaç sistemi sayesinde düzenli salınım hareketi üretir."
+              ],
+              "explanation": "Mekanik alt dalının ilgi alanına girer."
+            },
+            {
+              "label": "2.",
+              "answer": "Kutup Işıkları (Aurora): Güneş'ten gelen yüklü parçacıkların Dünya'nın manyetik alanı ve atmosferdeki gaz atomlarıyla etkileşime girmesi sonucu oluşur.",
+              "alt_answers": [
+                "Güneş rüzgarlarının manyetik alanla etkileşimi sonucu gökyüzünde renkli ışımalar meydana gelir.",
+                "Atmosferdeki gazların uyarılmasıyla yayılan ışıma olayıdır."
+              ],
+              "explanation": "Elektromanyetizma ve optik konularıyla ilgilidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Kaynayan Tencere: Isıtılan sudan yükselen su buharı ve ısı alışverişi olaylarıdır; sıcaklık, ısı ve hâl değişimi kavramlarını içerir.",
+              "alt_answers": [
+                "Isı enerjisinin suya aktarılmasıyla suyun buharlaşması ve kaynaması gözlenmektedir.",
+                "Isı transferi ve termodinamik yasalarıyla açıklanan bir durumdur."
+              ],
+              "explanation": "Termodinamik alt dalına örnektir."
+            },
+            {
+              "label": "4.",
+              "answer": "Karbondioksit Molekülü Modeli: Karbon ve oksijen atomlarının kimyasal bağlarla bir araya gelerek oluşturduğu moleküler yapıdır.",
+              "alt_answers": [
+                "Atomların birleşerek molekül oluşturmasını gösteren tanecik modelidir.",
+                "Kimyasal bağ yapısını gösteren molekül şemasıdır."
+              ],
+              "explanation": "Atom fiziği ve kimya bilimiyle doğrudan ilişkilidir."
+            },
+            {
+              "label": "5.",
+              "answer": "Termometre: Ortamın veya cisimlerin sıcaklık değerini ölçmeye yarayan ölçüm aletidir.",
+              "alt_answers": [
+                "Termal genleşme prensibiyle sıcaklık ölçümü yapan araçtır.",
+                "Sıcaklık değişimini gösteren ölçüm cihazıdır."
+              ],
+              "explanation": "Termodinamik ve madde özellikleri ile ilgilidir."
+            },
+            {
+              "label": "6.",
+              "answer": "Pusula: Dünyanın manyetik alan çizgilerini baz alarak yön bulmayı sağlayan manyetik iğneli alettir.",
+              "alt_answers": [
+                "Manyetik alan etkisiyle yön gösteren seyrüsefer aracıdır.",
+                "Manyetizma ilkeleriyle çalışan yön bulma aletidir."
+              ],
+              "explanation": "Elektromanyetizma alt dalına girer."
+            },
+            {
+              "label": "7.",
+              "answer": "Ametist Kristali: Atomların düzenli ve simetrik bir örgü yapısında birleşmesiyle oluşan kristal yapılı katı maddedir.",
+              "alt_answers": [
+                "Maddenin iç yapısındaki kristal kafes düzenini gösteren mineraldir.",
+                "Katı hâldeki maddelerin düzenli atom dizilimidir."
+              ],
+              "explanation": "Katıhâl fiziği alt dalının konusudur."
+            },
+            {
+              "label": "8.",
+              "answer": "Işığın Prizmada Kırılması: Beyaz ışığın cam prizmadan geçerken renklerine ayrılması olayını gösterir.",
+              "alt_answers": [
+                "Işık ışınlarının farklı ortamlarda kırılma ve renklerine ayrışması olayıdır.",
+                "Optik kanunlarına göre ışığın tayflara ayrılmasıdır."
+              ],
+              "explanation": "Optik alt dalının çalışma alanıdır."
+            },
+            {
+              "label": "9.",
+              "answer": "Röntgen Filmi: X ışınları kullanılarak kemiklerin ve iç organların iç yapısının görüntülenmesini sağlar.",
+              "alt_answers": [
+                "Yüksek enerjili elektromanyetik dalgalarla vücut içi görüntülemedir.",
+                "Radyasyon ve X ışını yardımıyla elde edilen anatomik görüntüdür."
+              ],
+              "explanation": "Nükleer fizik ve yüksek enerji ve plazma fiziği uygulamalarıyla ilgilidir."
+            },
+            {
+              "label": "10.",
+              "answer": "Basit Elektrik Devresi: Pil, iletken tel ve ataçlar yardımıyla elektrik akımının oluşturulduğu deney düzeneğidir.",
+              "alt_answers": [
+                "Elektrik enerjisinin iletkenler üzerinden akarak devre oluşturmasıdır.",
+                "Elektrik akımı ve devre elemanları ilişkisini gösterir."
+              ],
+              "explanation": "Elektromanyetizma alt dalı kapsamındadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "3. Alıştırma",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Olay veya Durumlar",
+            "İlişkili Olduğu Alt Dal"
+          ],
+          "table_rows": [
+            [
+              "1. Yaprağın ağaçtan düşmesi",
+              "Mekanik"
+            ],
+            [
+              "2. Yıldırımın oluşması",
+              "Elektromanyetizma"
+            ],
+            [
+              "3. Yıldırımın özellikleri",
+              "Elektromanyetizma"
+            ],
+            [
+              "4. Yemek pişirilmesi",
+              "Termodinamik"
+            ],
+            [
+              "5. Kutup ışıklarının oluşması",
+              "Yüksek Enerji ve Plazma Fiziği"
+            ],
+            [
+              "6. Dokunmatik ekranların geliştirilmesi",
+              "Katı Hâl Fiziği"
+            ],
+            [
+              "7. Lazer oluşumu",
+              "Atom Fiziği"
+            ],
+            [
+              "8. Serap olayı",
+              "Optik"
+            ],
+            [
+              "9. Mıknatısın demiri çekmesi",
+              "Elektromanyetizma"
+            ],
+            [
+              "10. Fiber optik kablonun geliştirilmesi",
+              "Optik"
+            ],
+            [
+              "11. Fosillerin yaş tayini",
+              "Nükleer Fizik"
+            ],
+            [
+              "12. Kuşların uçması",
+              "Mekanik"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Günlük hayatta karşılaştığımız bilgileri veya haberleri doğrudan kabul etmek yerine sorgulayarak, farklı kaynaklardan doğruluğunu araştırarak ve ön yargılardan arınarak yaklaşabiliriz.",
+              "alt_answers": [
+                "Herhangi bir iddiayı ya da bilgiyi körü körüne benimsemek yerine mantıksal süzgeçten geçirip inceleyerek uygulayabiliriz.",
+                "Karşılaştığımız problemleri çözerken varsayımları test edip eleştirel bir bakış açısı izleyerek bu yaklaşımı hayata geçirebiliriz."
+              ],
+              "explanation": "İbnülheysem'in eserindeki eleştirel düşünce ve şüphe ilkesi, bilimsel bilginin temelini oluşturan sorgulama ve nesnellik prensiplerinin günlük yaşamdaki yansımasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilim İnsanları ve Çalışmaları",
+            "Düşünceleriniz (Çevreye Etkisi)",
+            "Düşünceleriniz (Topluma Etkisi)",
+            "Gerekçeleriniz"
+          ],
+          "table_rows": [
+            [
+              "Michael Faraday / Elektromanyetik İndüksiyon",
+              "Doğrudan doğaya zarar vermeyen temiz enerji üretim yöntemlerinin temelini atmıştır.",
+              "Elektrik enerjisinin sanayide ve günlük yaşamda yaygınlaşmasını sağlayarak yaşam kalitesini artırmıştır.",
+              "Elektrik motorları ve jeneratörler fosil yakıt tüketimini azaltıcı potansiyele sahiptir ve toplumsal hayatı kökten değiştirmiştir."
+            ],
+            [
+              "James Clerk Maxwell / Elektromanyetik Kuram",
+              "Doğal elektromanyetik alanların ekosistem üzerindeki etkilerinin anlaşılmasına zemin hazırlamıştır.",
+              "Haberleşme, radyo, televizyon ve kablosuz iletişim teknolojilerinin gelişmesini sağlayarak bilgiye erişimi hızlandırmıştır.",
+              "Işığın da elektromanyetik bir dalga olduğunu kanıtlayarak evren anlayışımızı ve iletişim çağını başlatmıştır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Çıkarımlarınız",
+            "Açıklama ve Değerlendirme"
+          ],
+          "table_rows": [
+            [
+              "Michael Faraday, yoksulluk nedeniyle eğitimine devam edememesinden dolayı neler hissetmiş olabilir?",
+              "Eksiklik hissi, dezavantajlı olma kaygısı ve duyduğu engellenmişlik hissi ile birlikte daha çok çalışıp öğrenme isteği duymuş olabilir."
+            ],
+            [
+              "Michael Faraday’in bir kitapçıda çalışırken kendini eğitmeye çalışması hangi kişilik özelliklerine sahip olduğunu gösterir?",
+              "Azimli, kararlı, öğrenme tutkusu yüksek, meraklı ve zorluklar karşısında pes etmeyen bir yapıya sahip olduğunu gösterir."
+            ],
+            [
+              "Michael Faraday, laboratuvarda yapılması gereken deneysel çalışmaları kendi olanakları ile ne şekilde gerçekleştirmiş olabilir?",
+              "Basit evsel malzemeler, cam şişeler, tel ve mıknatıslar gibi sınırlı imkânları yaratıcı bir şekilde kullanarak tasarlamış olabilir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Değerlendirme - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Üç bilim insanının (örneğin Faraday, Maxwell ve Einstein) hayatı ve buluşları kronolojik bir akışla, günümüz teknolojilerine olan katkıları vurgulanarak hazırlanan dijital sunum sınıf ortamında paylaşılmıştır.",
+              "alt_answers": [
+                "Bilim insanlarının çalışmalarının geçmişten bugüne gelişimini gösteren bir slayt sunumu yapılmıştır.",
+                "Seçilen üç bilim insanının bilim dünyasına katkıları sunum formatında arkadaşlarla paylaşılmıştır."
+              ],
+              "explanation": "Öğrencinin araştırma becerilerini ve sunum yetkinliğini geliştirmeye yönelik bir performans görevirdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme - 2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Bilim dünyasında kalıcı izler bırakmamı, insanlığın ortak bilgi birikimine katkı sunmamı ve karşılaştığım zorluklar karşısında problem çözme yeteneğimi geliştirirdi.",
+              "alt_answers": [
+                "Toplumun yaşam standartlarını yükselten buluşlara imza atarak mesleki tatmin sağlardı.",
+                "Sorgulama ve araştırma becerilerimi en üst düzeye çıkararak evreni daha iyi anlamamı sağlardı."
+              ],
+              "explanation": "Empati kurarak bilimsel çalışmanın kişisel ve zihinsel gelişim üzerindeki dönüştürücü gücü fark ettirilir."
+            },
+            {
+              "label": "b)",
+              "answer": "Bireyin sadece kendine değil, gelecek nesillere ve topluma karşı da sorumluluk taşıdığını; merak edilen soruların peşinden gitmenin bir toplumsal ödev olduğunu düşündürürdü.",
+              "alt_answers": [
+                "Sahip olduğum potansiyeli en verimli şekilde kullanarak insanlığa faydalı olma sorumluluğumu artırırdı.",
+                "Kendimi sürekli geliştirmem ve öğrendiklerimi paylaşmam gerektiğini hatırlatırdı."
+              ],
+              "explanation": "Bilim insanı gözüyle bireysel sorumluluk ve toplumsal fayda ilişkisi kurulur."
+            },
+            {
+              "label": "c)",
+              "answer": "Yabancı dil öğrenimi, düzenli okuma alışkanlığı kazanma, analitik düşünme becerilerini geliştirme ve zaman yönetimi konularında planlama yapmam gerekirdi.",
+              "alt_answers": [
+                "Eksik olduğum akademik alanları belirleyip disiplinli bir çalışma programı hazırlamalıyım.",
+                "Bilimsel yayınları takip edebilmek için araştırma ve eleştirel düşünce planlaması yapmalıyım."
+              ],
+              "explanation": "Kişisel hedeflere ulaşmak için gerekli olan somut planlama adımları vurgulanır."
+            },
+            {
+              "label": "d)",
+              "answer": "Ülkenin teknolojik ve ekonomik bağımsızlığına katkı sağlayan bu çalışmalar, teknolojik dışa bağımlılığı azaltarak ülkemizi küresel düzeyde güçlü kılardı.",
+              "alt_answers": [
+                "Milli teknoloji hamlesine destek olarak ülkemizin gelecekte refah seviyesini artırırdı.",
+                "Eğitim ve sanayi alanında gelişim hızlanarak uluslararası alanda saygınlığımız artardı."
+              ],
+              "explanation": "Bilimsel çalışmaların makro düzeyde ülke kalkınmasına olan etkileri değerlendirilir."
+            },
+            {
+              "label": "e)",
+              "answer": "Geleceğin bilim insanlarına ilham veren, imkânsızlıklara rağmen azimle çalışarak ülkemizi dünya çapında temsil eden öncü ve gurur verici bireyler olarak görüyorum.",
+              "alt_answers": [
+                "Türk bilim insanlarının başarıları bizler için büyük bir motivasyon kaynağı ve örnek alınacak modelliktir.",
+                "Ülkemizin adını bilim dünyasında duyuran bu değerlerimize sahip çıkmalı ve onları örnek almalıyız."
+              ],
+              "explanation": "Ulusal bilim insanlarına duyulan minnet, saygı ve ilham alma duygusu ifade edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Buna göre",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Meraklı, kararlı, yılmaz, hayal gücü yüksek, iş birliğine açık ve sabırlı olması.",
+              "alt_answers": [
+                "Zorluklar karşısında pes etmeyen, düşünce deneyleri yapabilen ve meslektaşlarıyla yardımlaşan yapısı.",
+                "Karşılaştığı engellere rağmen araştırmalarından vazgeçmeyen ve eleştirilere kulak asarak teorilerini geliştiren azmi."
+              ],
+              "explanation": "Metne göre Einstein iş bulamamasına ve fikirlerine direnç gösterilmesine rağmen çalışmalarını sürdürmüş, düşünce deneyleri yapmış ve meslektaşlarıyla fikir alışverişinde bulunmuştur."
+            },
+            {
+              "label": "b)",
+              "answer": "Yeterli yönler: Merak duygusu ve öğrenme isteği. Geliştirilmesi gereken yönler: Sabır ve planlı çalışma alışkanlığı; bunun için günlük çalışma programları hazırlanabilir.",
+              "alt_answers": [
+                "Araştırma yapma hevesim yeterliyken, uzun süreli projelerde sabırlı olmayı ve zamanı daha verimli planlamayı geliştirmeliyim.",
+                "Bilimsel merakım güçlüdür ancak analitik düşünme ve matematiksel modelleme becerilerimi artırmak için düzenli okumalar yapmalıyım."
+              ],
+              "explanation": "Bu soru öğrencinin kendi öz değerlendirmesine dayandığı için kişisel özelliklere göre planlama adımları içermelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "CERN ve Bilim Çalışmaları Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Fizikçi, bilgisayar mühendisi, elektrik-elektronik mühendisi, makine mühendisi veya yazılımcı gibi meslek gruplarında olsaydım CERN'deki araştırmalarda görev alabilirdim.",
+              "alt_answers": [
+                "Özellikle mühendislik ve temel bilimler alanındaki mesleklerle CERN'de çalışmak mümkündür.",
+                "Yazılım geliştirme, veri analizi veya donanım tasarımı yapan meslek gruplarıyla bu projelerde yer alabilirdim."
+              ],
+              "explanation": "CERN gibi büyük araştırma merkezlerinde sadece fizikçiler değil, devasa verileri işleyen bilgisayar bilimcileri ve donanım üreten mühendisler de çalışır."
+            },
+            {
+              "label": "4.",
+              "answer": "Cezeri mekanik ve otomasyon alanındaki dehasıyla deney düzeneklerinin gelişimine; Nikola Tesla elektrik ve elektromanyetizma çalışmalarıyla parçacık hızlandırıcıların enerji sistemlerine; Marie Curie ise radyaktivite ve elementler üzerine öncü bilgileriyle katkı sağlardı.",
+              "alt_answers": [
+                "Tesla enerji teknolojilerinde, Curie radyoaktif analizlerde, Cezeri ise mekanik sistemlerde çığır açardı.",
+                "Bu bilim insanlarının her biri kendi uzmanlık alanlarıyla (enerji, radyoaktivite, mekanik) CERN'deki deneylerin hızlanmasını sağlardı."
+              ],
+              "explanation": "Tarihsel bilim insanlarının uzmanlık alanları günümüz modern parçacık fiziği teknolojilerinin temelini oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik: Kariyer Keşfi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "TÜBİTAK UZAY (Uzay Teknolojileri Araştırma Enstitüsü)",
+              "alt_answers": [
+                "TAI (Türk Havacılık ve Uzay Sanayii)",
+                "CERN (Avrupa Nükleer Araştırma Merkezi)"
+              ],
+              "explanation": "Öğrencinin araştırma yaptığı kurumun adı yazılır."
+            },
+            {
+              "label": "2.",
+              "answer": "Uydu tasarımı, uzay gözlemleri, yerli haberleşme uydularının geliştirilmesi ve yörünge testleri.",
+              "alt_answers": [
+                "Uyduların uzaya fırlatılması ve uzaydan yüksek çözünürlüklü görüntü alınması.",
+                "Optik ve kızılötesi kameraların geliştirilmesi çalışmaları."
+              ],
+              "explanation": "Seçilen araştırma merkezinin fizik bilimiyle ilgili öne çıkan teknolojik çalışmaları belirtilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Ulaşılan bilgilerin resmi kurum sitelerinden ve hakemli bilimsel makalelerden alındığı doğrulanmıştır; kaynaklar güvenilirdir.",
+              "alt_answers": [
+                "Araştırılan verilerin akademik atıflara sahip olduğu ve güvenilir kaynaklardan teyit edildiği görülmüştür.",
+                "Bilgi kaynaklarının resmi web sayfalarıyla tutarlı olduğu tespit edilmiştir."
+              ],
+              "explanation": "Bilimsel araştırmalarda veri güvenilirliği akademik ve resmi kaynakların karşılaştırılmasıyla sağlanır."
+            },
+            {
+              "label": "4.",
+              "answer": "1. Uzaydaki uyduların Dünya ile haberleşmesinde hangi elektromanyetik dalgalar kullanılmaktadır? 2. Güneş fırtınalarının uydular üzerindeki olumsuz etkileri fiziksel olarak nasıl engellenmektedir? 3. Uzay araçlarının yakıt verimliliğini artırmak için hangi termodinamik ilkelerden yararlanılmaktadır?",
+              "alt_answers": [
+                "Uzay roketlerinin fırlatılışında kinetik ve potansiyel enerji dönüşümleri nasıl hesaplanır?",
+                "Uyduların yörüngede kalmasını sağlayan merkezcil kuvvet dengesi nedir?"
+              ],
+              "explanation": "Merkezin çalışma alanlarına yönelik merak edilen fizik tabanlı sorular oluşturulmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "Kariyer Keşfi Etkinliği Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "CERN'de evrenin oluşumu ve parçacık fiziği araştırmaları yapılır; en çok ilginizi çeken soru antimaddenin evrende neden bu kadar az bulunduğu ve cevabı ise büyük patlama sonrasında madde ve antimadde asimetrisinin oluşmasıdır.",
+              "alt_answers": [
+                "Evrenin gizemleri üzerine kurulan sorular ve bunların deneysel yanıtları en çok ilgi çeken konulardır.",
+                "Parçacıkların kütlesini kazanma mekanizması ile ilgili sorular ve Higgs bozonunun keşfi."
+              ],
+              "explanation": "Öğrencinin grup arkadaşlarıyla tartıştığı en dikkat çekici soru ve cevabı özetlenir."
+            },
+            {
+              "label": "6.",
+              "answer": "Fizikçiler, bilgisayar mühendisleri, elektrik-elektronik mühendisleri, mekanik mühendisleri, veri analistleri ve teknisyenler görev yapmaktadır.",
+              "alt_answers": [
+                "Araştırma merkezlerinde temel bilimciler, farklı mühendislik dalları ve teknik uzmanlar ortak çalışır.",
+                "Fizikçi, mühendis ve tekniker kadroları bu merkezlerin ana omurgasını oluşturur."
+              ],
+              "explanation": "Büyük bilimsel merkezlerde çok disiplinli çalışma esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yenilenebilir enerji kaynakları ve enerji verimliliği üzerine araştırma ve geliştirme yapan ulusal bir araştırma merkezi kurulabilirdi.",
+              "alt_answers": [
+                "Türkiye'de uzay teknolojileri ve uydu sistemleri üzerine bir araştırma enstitüsü kurulması planlanabilirdi.",
+                "Kuantum teknolojileri ve nanomalzeme geliştirme alanında bir merkez kurulması hedeflenebilirdi."
+              ],
+              "explanation": "Ülkenin teknolojik ihtiyaçlarına yönelik bir araştırma alanı belirlenir."
+            },
+            {
+              "label": "2.",
+              "answer": "Kurum, üniversiteler ve sanayi iş birliğiyle özerk bir yapıda olmalıdır; bu alanda fizik mühendisi veya araştırmacı olarak çalışmak istenir ve üniversitelerin Fizik, Elektrik-Elektronik Mühendisliği veya Enerji Sistemleri Mühendisliği bölümleri okunmalıdır.",
+              "alt_answers": [
+                "Ar-Ge odaklı, proje bazlı çalışan bir kurum olmalı; fizik ve mühendislik bölümleri tercih edilmelidir.",
+                "Kamu ve özel sektör ortaklığıyla kurulan enstitülerde görev almak için ilgili fen ve mühendislik fakültelerinden mezun olunmalıdır."
+              ],
+              "explanation": "Kurumun yapısı, çalışma isteği ve gereken akademik eğitim basamakları belirtilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Davranışlar",
+            "Her Zaman (5)",
+            "Sık Sık (4)",
+            "Bazen (3)",
+            "Nadiren (2)",
+            "Hiçbir Zaman (1)"
+          ],
+          "table_rows": [
+            [
+              "1. Etkinlik yönergelerini doğru bir biçimde izledim.",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "2. Etkinlikte sorulan sorulara doğru cevap verdim.",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "3. Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını öğrendim.",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "4. Etkinlik boyunca zamanı verimli kullandım.",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "5. Arkadaşlarımın fikirlerine saygı gösterdim.",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "6. Etkinlikte öğrendiklerimi günlük hayatta kullanabilirim.",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "Aşağıdaki maddeleri etkinlikte gerçekleştirdiğiniz çalışmaları dikkate alarak cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bilimsel araştırma merkezlerinin çalışma alanlarını, CERN gibi büyük tesislerin işlevlerini ve bu merkezlerde çalışan meslek gruplarını öğrendim.",
+              "alt_answers": [
+                "Fizik biliminin kariyer olanaklarını ve araştırma merkezlerinin toplumsal katkılarını kavradım.",
+                "Bilimsel projelerin nasıl planlandığı ve yürütüldüğü konusunda bilgi sahibi oldum."
+              ],
+              "explanation": "Etkinlik kazanımlarının özeti."
+            },
+            {
+              "label": "2.",
+              "answer": "Grup içi görev dağılımını adil yapmak, araştırma sorularını net oluşturmak ve kaynakların güvenilirliğini sorgulamak.",
+              "alt_answers": [
+                "Etkili iletişim kurmak ve bilgileri organize bir şekilde sunmak.",
+                "Farklı kaynaklardan veri toplamak ve bunları sentezlemek."
+              ],
+              "explanation": "Öğrencinin etkinlikteki güçlü yönleri."
+            },
+            {
+              "label": "3.",
+              "answer": "Güvenilir kaynaklara ulaşmakta ilk başta zorlanıldı ancak doğru anahtar kelimelerle arama yapılarak bu sorun aşıldı.",
+              "alt_answers": [
+                "Bilimsel terimleri anlaşılır bir dille ifade ederken kısa bir süre zorluk yaşandı.",
+                "Zamanı planlanan süreye göre ayarlamakta başlangıçta zorluk çekildi."
+              ],
+              "explanation": "Karşılaşılan zorluklar ve çözüm yolları."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Fizik bilimi ile ilişkili kariyer olanaklarını gösteren yol haritası ve bilgi görseli hazırlanarak sınıf panosunda sergilenmiştir.",
+              "alt_answers": [
+                "Kariyer odaklı poster çalışması yapılarak mesleklerin gereklilikleri görselleştirilmiştir.",
+                "Fizik temelli meslekleri tanıtan afiş ve sunum materyalleri oluşturulmuştur."
+              ],
+              "explanation": "Performans görevinde istenecek nihai ürünün tanımı."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

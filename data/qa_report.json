@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T22:05:06.498641+00:00",
-  "total_pages": 2813,
-  "clean_pages": 2607,
-  "flagged_pages_count": 206,
+  "generated_at": "2026-12-27T05:34:29.516411+00:00",
+  "total_pages": 2921,
+  "clean_pages": 2702,
+  "flagged_pages_count": 219,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.7,
+  "quality_score_pct": 92.5,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -687,6 +687,18 @@
     {
       "book_id": "10-sinif_matematik-meb-76",
       "title": "Matematik 10.Sınıf Ders Kitabı",
+      "page_key": "263",
+      "pdf_page": 263,
+      "issues": [
+        "[1. Soru] 'a)' için kaçamak cevap ('p(t) = 300 / t fonksiyonunun grafiği çizilir (I. bölged...').",
+        "[2. Soru] 'a)' için kaçamak cevap ('k(x) = 2000 / x fonksiyonunun grafiği çizilir....').",
+        "[2. Soru] 'b)' için kaçamak cevap ('t(x) = (2000 / x) + 20 fonksiyonunun grafiği çizilir....').",
+        "[2. Soru] 'c)' için kaçamak cevap ('d(x) = 2000 / (x - 3) fonksiyonunun grafiği çizilir....')."
+      ]
+    },
+    {
+      "book_id": "10-sinif_matematik-meb-76",
+      "title": "Matematik 10.Sınıf Ders Kitabı",
       "page_key": "264",
       "pdf_page": 264,
       "issues": [
@@ -1251,6 +1263,92 @@
       ]
     },
     {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "123",
+      "pdf_page": 123,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "125",
+      "pdf_page": 125,
+      "issues": [
+        "[15. Sıra Sizde - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "127",
+      "pdf_page": 127,
+      "issues": [
+        "[16. Sıra Sizde - 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "129",
+      "pdf_page": 129,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "133",
+      "pdf_page": 133,
+      "issues": [
+        "[Alıştırmalar I - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Alıştırmalar I - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "152",
+      "pdf_page": 152,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "156",
+      "pdf_page": 156,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "192",
+      "pdf_page": 192,
+      "issues": [
+        "[4. Uygulama: İstatistiksel Araştırmalarda Verilerin Analizi ve Analiz Sonuçlarının Yorumlanması] 10 ile 12 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_temel-matematik-meb-429",
+      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
+      "page_key": "193",
+      "pdf_page": 193,
+      "issues": [
+        "[4. Örnek Çözüm] 'Çözüm' için kaçamak cevap ('İstatistik yazılım programı kullanılarak serpme grafiği...')."
+      ]
+    },
+    {
       "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
       "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
       "page_key": "55",
@@ -1431,6 +1529,33 @@
       "pdf_page": 286,
       "issues": [
         "[Dinleme / İzleme Etkinliği] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_fizik-meb-38",
+      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
+      "page_key": "19",
+      "pdf_page": 19,
+      "issues": [
+        "[Değerlendirme - Sorular] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_fizik-meb-38",
+      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
+      "page_key": "37",
+      "pdf_page": 37,
+      "issues": [
+        "[CERN ve Bilim Çalışmaları Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "9-sinif_fizik-meb-38",
+      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
+      "page_key": "38",
+      "pdf_page": 38,
+      "issues": [
+        "[Öz Değerlendirme Formu] Tablo hücrelerinin çoğu boş bırakılmış."
       ]
     },
     {
@@ -1738,124 +1863,6 @@
       "pdf_page": 39,
       "issues": [
         "[Okuma Öncesi Devamı] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "49",
-      "pdf_page": 49,
-      "issues": [
-        "[Metin ve Zihniyet Çalışmaları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "57",
-      "pdf_page": 57,
-      "issues": [
-        "[Dinleme/İzleme Sonrası] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "89",
-      "pdf_page": 89,
-      "issues": [
-        "[Ders İçi Çalışma] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "128",
-      "pdf_page": 128,
-      "issues": [
-        "[1. Etkinlik b, c, ç] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "134",
-      "pdf_page": 134,
-      "issues": [
-        "[Metni Anlayalım] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "152",
-      "pdf_page": 152,
-      "issues": [
-        "[Temaya Başlarken - Sorular] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "174",
-      "pdf_page": 174,
-      "issues": [
-        "[Ders İçi Çalışma] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "191",
-      "pdf_page": 191,
-      "issues": [
-        "[Metin Türü Tespiti - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Metin Türü Tespiti - 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "206",
-      "pdf_page": 206,
-      "issues": [
-        "[Yazma Aşamaları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "224",
-      "pdf_page": 224,
-      "issues": [
-        "[Dârülmuallimât Dönemi] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "225",
-      "pdf_page": 225,
-      "issues": [
-        "[Doktor Hayrullah Bey'in Etkisi] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "239",
-      "pdf_page": 239,
-      "issues": [
-        "[Ders İçi Çalışma] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_turk-dili-ve-edebiyati-meb-45",
-      "title": "Türk Dili Ve Edebiyatı 9.Sınıf Ders Kitabı",
-      "page_key": "240",
-      "pdf_page": 240,
-      "issues": [
-        "[Çalıkuşu Romanı Karakter Analizi] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
       ]
     }
   ]

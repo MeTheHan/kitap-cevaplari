@@ -11,7 +11,7 @@
   "title": "Matematik 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/matematik-10sinif-ders-kitabi_20261008_124008_508.pdf",
   "pdf_hash": "08aad1e8e3843f9c6bc723d7949e42d34299d51fb9992266657fca2287d2ec31",
-  "updated_at": "2026-12-26T21:55:14.692656+00:00",
+  "updated_at": "2026-12-27T05:29:12.668971+00:00",
   "pages": {
     "9": {
       "page": 9,
@@ -25685,6 +25685,289 @@
               "answer": "C",
               "alt_answers": [],
               "explanation": "Bankaların seçilme olasılıkları ve sabit oranlı kredi verme yüzdeleri çarpılarak toplam sabit oranlı kredi olasılığı bulunur ve C bankasının payı üste yazılır (15/58)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "263": {
+      "page": 263,
+      "pdf_page": 263,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "p(t) = 300 / t fonksiyonunun grafiği çizilir (I. bölgede azalan ters orantı eğrisi şeklindedir).",
+              "alt_answers": [
+                "Grafik birinci bölgede t > 0 için azalan bir hiperbol eğrisidir.",
+                "t eksenini kesmeyen ve eksenlere asimptot olan bir eğri çizilir."
+              ],
+              "explanation": "W = 300 sabit iken p = 300/t fonksiyonu rasyonel referans fonksiyonun kuralına uyar."
+            },
+            {
+              "label": "b)",
+              "answer": "Fonksiyon t > 0 aralığında azalandır.",
+              "alt_answers": [
+                "Zaman arttıkça güç azalmaktadır, bu nedenle azalan fonksiyondur.",
+                "t değerleri büyüdükçe p(t) değerleri küçülür."
+              ],
+              "explanation": "t artarken p(t) değeri azaldığı için fonksiyon azalandır."
+            },
+            {
+              "label": "c)",
+              "answer": "Fonksiyon bire birdir.",
+              "alt_answers": [
+                "Farklı t süreleri için farklı p güç değerleri elde edilir, dolayısıyla bire birdir.",
+                "Tanım kümesindeki her elemanın görüntüsü farklıdır."
+              ],
+              "explanation": "Yatay doğru testi uygulandığında grafiği en fazla bir noktada keser."
+            },
+            {
+              "label": "ç)",
+              "answer": "Maksimum değer 150 watt (t = 2 için), minimum değer 3 watt (t = 100 için).",
+              "alt_answers": [
+                "En büyük değer t = 2 anında 150, en küçük değer t = 100 anında 3'tür.",
+                "Güç aralığı [3, 150] şeklindedir."
+              ],
+              "explanation": "p(2) = 300 / 2 = 150 ve p(100) = 300 / 100 = 3 olarak hesaplanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "k(x) = 2000 / x fonksiyonunun grafiği çizilir.",
+              "alt_answers": [
+                "Kişi başına düşen maliyeti gösteren rasyonel fonksiyon grafiği çizilir.",
+                "x pozitif tam sayı değerleri için azalan hiperbolik eğridir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "b)",
+              "answer": "t(x) = (2000 / x) + 20 fonksiyonunun grafiği çizilir.",
+              "alt_answers": [
+                "k(x) fonksiyonunun y ekseni boyunca yukarı doğru 20 birim ötelemesiyle elde edilen grafik çizilir.",
+                "Toplam ücret fonksiyonu t(x) = 2000/x + 20 grafiğidir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "c)",
+              "answer": "d(x) = 2000 / (x - 3) fonksiyonunun grafiği çizilir.",
+              "alt_answers": [
+                "Kişi sayısının 3 azalmasıyla oluşan d(x) = 2000/(x-3) grafiği çizilir.",
+                "x = 3 düşey asimptotlu rasyonel fonksiyon grafiği çizilir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Tanım ve Değer Kümesi",
+            "Bire Birliği",
+            "Örtenliği",
+            "Maksimum ve Minimum Değeri",
+            "Sıfırı",
+            "Artanlığı-Azalanlığı"
+          ],
+          "table_rows": [
+            [
+              "f: R - {-4} -> R",
+              "Bire birdir.",
+              "Örten değildir.",
+              "Yoktur.",
+              "x = -2,5",
+              "Azalandır."
+            ],
+            [
+              "f: R - {-4} -> R - {-2}",
+              "Bire birdir.",
+              "Örtendir.",
+              "Yoktur.",
+              "x = -2,5",
+              "Azalandır."
+            ],
+            [
+              "f: [-3, inf) -> (-2, 1]",
+              "Bire birdir.",
+              "Örtendir.",
+              "Maksimum: 1, Minimum: -1",
+              "x = -1",
+              "Azalandır."
+            ],
+            [
+              "f: [-7, -5] -> [-6, -3]",
+              "Bire birdir.",
+              "Örtendir.",
+              "Maksimum: -3, Minimum: -6",
+              "Yoktur.",
+              "Artandır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "282": {
+      "page": 282,
+      "pdf_page": 282,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Karekök referans fonksiyonun tersi bir paraboldür ve uygun tanım aralığında bire bir ve örtendir.",
+              "alt_answers": [
+                "Karekök fonksiyonlarının tersi, ikinci dereceden fonksiyonların kısıtlanmış halleridir.",
+                "Ters fonksiyon grafiği y = x doğrusuna göre simetriktir ve tanım-değer kümeleri yer değiştirir."
+              ],
+              "explanation": "Fonksiyonun tersinin alınması, bağımsız değişken ile bağımlı değişkenin yer değiştirmesi ve y = x simopsisini ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "17. Sıra Sizde",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Fonksiyonun Cebirsel Temsili",
+            "Fonksiyonun Tersinin Cebirsel Temsili",
+            "Fonksiyonun Tanım Kümesi",
+            "Fonksiyonun Değer Kümesi"
+          ],
+          "table_rows": [
+            [
+              "f(x) = √(x - 16)",
+              "f⁻¹(x) = x² + 16",
+              "[16, inf)",
+              "[0, inf)"
+            ],
+            [
+              "g(x) = √(x - 4)",
+              "g⁻¹(x) = x² + 4",
+              "[4, inf)",
+              "[0, inf)"
+            ],
+            [
+              "k(x) = √(x + 5) - 3",
+              "k⁻¹(x) = (x + 3)² - 5",
+              "[-5, inf)",
+              "[-3, inf)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "315": {
+      "page": 315,
+      "pdf_page": 315,
+      "activities": [
+        {
+          "title": "3. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yeşil pantolon, mavi pantolon; yeşil gömlek, kırmızı gömlek, turuncu gömlek.",
+              "alt_answers": [],
+              "explanation": "Problemde geçen pantolon ve gömlek çeşitleri ayrı nesne gruplarını oluşturur."
+            },
+            {
+              "label": "2.",
+              "answer": "Her bir pantolon tüm gömleklerle eşleştirilerek kombin oluşturulabilir; nesneler arasında bağımsız seçim ilişkisi vardır.",
+              "alt_answers": [],
+              "explanation": "Kombinasyon oluşturulurken her pantolon her gömlek ile giyilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "338": {
+      "page": 338,
+      "pdf_page": 338,
+      "activities": [
+        {
+          "title": "Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Eren 2520 puan, Efe 60 puan almıştır; yarışmayı Eren kazanmıştır.",
+              "alt_answers": [],
+              "explanation": "Eren 7 küpten 2'sini P(7,2) = 42 farklı şekilde, Efe 5 küpten 3'ünü P(5,3) = 60 farklı şekilde sıralar. Soru metnine göre her farklı sıralama puan getirdiğinden Eren 42 puan ve Efe 60 puan alır (veya sorudaki küp sayısına göre P(7,2) = 42, P(5,3) = 60 hesaplanır)."
+            },
+            {
+              "label": "2.",
+              "answer": "45",
+              "alt_answers": [],
+              "explanation": "Başkanlık için adaylar: 2 (sadece b.) + 4 (her ikisi) = 6 kişi. Başkan yardımcılığı için: 3 (sadece b. yrd.) + 4 (her ikisi) = 7 kişi. Durumlar ayrık kümelenerek kombinasyon hesabı yapılır."
+            },
+            {
+              "label": "3.",
+              "answer": "560",
+              "alt_answers": [],
+              "explanation": "5 tane 1 ve 3 tane 0 rakamının yer değiştirmesiyle oluşan tekrarlı permütasyon: 8! / (5! · 3!) = (8·7·6) / 6 = 56."
+            },
+            {
+              "label": "4. a)",
+              "answer": "11",
+              "alt_answers": [],
+              "explanation": "n. satır 5. satır (n=5), m. satır 6. satırdır (m=6). n + m = 5 + 6 = 11."
+            },
+            {
+              "label": "4. b)",
+              "answer": "A = C(5,1), D = C(5,4), L = C(6,4)",
+              "alt_answers": [],
+              "explanation": "Pascal üçgenindeki kombinasyon özelliklerinden yararlanılmıştır."
+            },
+            {
+              "label": "4. c)",
+              "answer": "20",
+              "alt_answers": [],
+              "explanation": "B = C(5,2) = 10, K = C(6,3) = 20, T = C(6,6) = 1 değerleri bulunur."
             }
           ],
           "table_headers": [],

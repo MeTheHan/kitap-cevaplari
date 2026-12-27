@@ -11,7 +11,7 @@
   "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-10sinif-ders-kitabi_20261013_143136_171.pdf",
   "pdf_hash": "388af8753f6c1b6212383fba942401ab040262eda88422f484ff1e6f450faf00",
-  "updated_at": "2026-12-26T21:41:34.347908+00:00",
+  "updated_at": "2026-12-27T05:28:57.406875+00:00",
   "pages": {
     "12": {
       "page": 12,
@@ -17200,6 +17200,132 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "190": {
+      "page": 190,
+      "pdf_page": 190,
+      "activities": [
+        {
+          "title": "1. Kelime Eşleştirme Etkinliği",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kelimeler/Kelime grupları",
+            "Eşleştirme sütunları",
+            "Kelimelerin/Kelime gruplarının anlamları"
+          ],
+          "table_rows": [
+            [
+              "a. erzânî",
+              "V",
+              "Layık, uygun."
+            ],
+            [
+              "b. tâc-ı sultânî",
+              "XV",
+              "Sultanlık tacı."
+            ],
+            [
+              "c. kem",
+              "XVI",
+              "Kötü."
+            ],
+            [
+              "ç. mesel",
+              "VIII",
+              "Atasözü."
+            ],
+            [
+              "d. har",
+              "I",
+              "Eşek."
+            ],
+            [
+              "e. bâr-keşlik",
+              "X",
+              "Hamallık."
+            ],
+            [
+              "f. fâyık",
+              "II",
+              "Yüce, ali."
+            ],
+            [
+              "g. pîr",
+              "XVII",
+              "Herhangi bir konuda, bir meslekte deneyim kazanmış, eskimiş kimse."
+            ],
+            [
+              "ğ. kıllet",
+              "VII",
+              "Azlık, yokluk."
+            ],
+            [
+              "h. Hallâk",
+              "XII",
+              "Yaratan, her şeyi halk eden."
+            ],
+            [
+              "ı. sebeb-i rızk",
+              "IV",
+              "Rızık sebebi."
+            ],
+            [
+              "i. Rezzâk",
+              "XIV",
+              "Bütün mahlukatın rızkını veren ve ihtiyaçlarını karşılayan; Allah."
+            ],
+            [
+              "j. Çalap",
+              "XVIII",
+              "Tanrı, Allah."
+            ],
+            [
+              "k. tâc-ı devlet",
+              "XI",
+              "Mutluluk tacı."
+            ],
+            [
+              "l. od",
+              "XXI",
+              "Ateş."
+            ],
+            [
+              "m. dûn",
+              "XIII",
+              "Alçak, aşağılık."
+            ],
+            [
+              "n. zâr u dil-haste vü nahîf",
+              "VI",
+              "İnleyen, gönlü yaralı ve cılız."
+            ],
+            [
+              "o. sehl olmak",
+              "III",
+              "Kolay olmak."
+            ],
+            [
+              "ö. şerh olmak",
+              "XX",
+              "Açıklanmak, yorumlanmak."
+            ],
+            [
+              "p. semiz",
+              "IX",
+              "Eti, yağı çok olan; tavlı."
+            ],
+            [
+              "r. kışlamak",
+              "XXI",
+              "Kışı bir yerde geçirmek."
+            ]
+          ],
           "chart": null,
           "svg_diagram": "",
           "note": ""
