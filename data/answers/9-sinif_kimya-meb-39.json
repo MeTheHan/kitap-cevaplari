@@ -1,0 +1,2047 @@
+{
+  "grade": 9,
+  "grade_slug": "9-sinif",
+  "grade_label": "9. Sınıf",
+  "subject_slug": "kimya",
+  "subject": "Kimya",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "kimya-meb-39",
+  "book_id": "9-sinif_kimya-meb-39",
+  "title": "Kimya 9.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kimya-9sinif-ders-kitabi_20260908_105401_982.pdf",
+  "pdf_hash": "428aafc049fc5985987452410a599a8762060b710d384df3b534a27025b4dc4a",
+  "updated_at": "2026-12-27T13:27:40.367658+00:00",
+  "pages": {
+    "17": {
+      "page": 17,
+      "pdf_page": 10,
+      "activities": [
+        {
+          "title": "Etkinlik-2.21 Kaynayan Sıvıların Sıcaklıkları Neden Farklıdır?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "A grupları elementlerinin hidrojenle oluşturduğu bileşiklerde periyodik tabloda aşağıdan yukarıya doğru gidildikçe kaynama noktası genel olarak azalmıştır; bu durum moleküller arası London kuvvetlerinin zayıflamasından kaynaklanır.",
+              "alt_answers": [
+                "A grubu elementleri yukarıdan aşağıya inildikçe molekül kütlesi arttığı için kaynama noktası yükselir.",
+                "Periyodik cetvelde yukarıdan aşağıya inildikçe elektron sayısı artar ve London kuvvetleri güçlendiği için kaynama noktası artış gösterir."
+              ],
+              "explanation": "Aynı grupta yukarıdan aşağıya doğru atom yarıçapı ve elektron sayısı artar, bu da London etkileşimlerini güçlendirir."
+            },
+            {
+              "label": "2.",
+              "answer": "Oksijen elementinin oluşturduğu su (H₂O) molekülünde güçlü hidrojen bağları bulunurken, kükürt elementinin oluşturduğu hidrojen sülfür (H₂S) molekülünde hidrojen bağları zayıftır veya moleküller arası dipolar etkileşimler etkilidir; bu nedenle H₂O'nun kaynama noktası H₂S'ten çok daha yüksektir.",
+              "alt_answers": [
+                "Su molekülleri kendi aralarında yoğun hidrojen bağı kurduğu için kaynama noktası H₂S'e göre çok daha yüksektir.",
+                "H₂O molekülündeki hidrojen bağları, H₂S moleküllerindeki etkileşimlere göre çok daha güçlüdür."
+              ],
+              "explanation": "O, N, F elementlerinin hidrojenle yaptığı bileşiklerde görülen hidrojen bağı, diğer grup elemanlarının oluşturduğu bileşiklerdeki dipol-dipol veya London kuvvetlerinden çok daha güçlüdür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası-2.2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Nanoteknolojik ürünlerin ve nano parçacıkların kontrolsüz bir şekilde ekosisteme salınması su canlılarının solungaçlarına zarar verebilir, DNA yapılarını bozabilir ve besin zinciri yoluyla insan sağlığını olumsuz etkileyebilir.",
+              "alt_answers": [
+                "Nano malzemeler su ekosisteminde birikerek sudaki canlı çeşitliliğini azaltır ve zehirlenmelere yol açabilir.",
+                "Nanopartiküller su organizmalarının yaşam döngüsünü aksatarak çevre kirliliğine ve ekosistem dengesinin bozulmasına neden olur."
+              ],
+              "explanation": "Nanopartiküllerin küçük boyutları ve yüksek yüzey alanları, biyolojik sistemlerle etkileşimlerini artırarak toksik etki gösterme potansiyellerini yükseltir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları - Soru 1",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metinde ve tabloda verilen bilgilere göre plastik şişelerden süt tüketenlerin kadmiyum oranına ulaşması, plastik kaplardan süt içilmesi gibi davranışlar incelenmiştir. Verilen öncüllerden I, II ve IV doğrudan metin ve tablodaki verilere dayanarak yapılabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları - Soru 2",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Tablodaki kurşun ve kadmiyum değerleri karşılaştırıldığında köpük bardaklarda içilen meyve sularında kadmiyum oranının kurşun oranından az olduğu görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları - Tablo Değerlendirmesi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Nanopartiküllerin Sucul Ekosistem Üzerindeki Etkileriyle İlgili İfade",
+            "İfade Doğru mudur?"
+          ],
+          "table_rows": [
+            [
+              "Metal nanopartiküllerin kullanım alanlarının genişletilmesi sucul ekosistemde birikme olasılıklarını artırır.",
+              "Doğru"
+            ],
+            [
+              "Sucul ekosistemde metal nanopartiküllerin birikmesi canlılar üzerinde toksik etki oluşturmaz.",
+              "Yanlış"
+            ],
+            [
+              "Sucul ekosistemin devamlılığında yeşil alglerin önemli bir rolü vardır.",
+              "Doğru"
+            ],
+            [
+              "Sucul ekosistemdeki metal nanopartikül kirliliği arttıkça yeşil alglerin sayısı azalır.",
+              "Doğru"
+            ],
+            [
+              "Sürdürülebilir kalkınmanın 'buharlı yaşam' amacını gerçekleştirmek için kimyasal asetik asit artırılmalıdır.",
+              "Yanlış"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Tema Ölçme ve Değerlendirme Soruları - Soru 3",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metinde civanın besin zinciri yoluyla farklı canlıların metabolizmasında birikebileceği ve Minamata hastalığına yol açabileceği açıkça belirtilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "Bilmeniz Gerekenler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Güvenlik Önlemleri",
+              "answer": "Laboratuvarda ve günlük yaşamda tehlikeli maddelerle çalışırken alınması gereken önlemler.",
+              "alt_answers": [
+                "Kimyasal madde kullanımında kişisel koruyucu ekipman giyilmesi ve kurallara uyulması.",
+                "Olası kazaları önlemek için bilinçli hareket etme kuralları."
+              ],
+              "explanation": "Bu kısım önceki sınıflarda öğrenilen laboratuvar ve madde güvenliği kurallarını hatırlatır."
+            },
+            {
+              "label": "Temel Güvenlik Uyarı İşaretleri",
+              "answer": "Aşındırıcı, zehirli, yakıcı, tahriş edici ve çevreye zararlı gibi tehlike sembolleri.",
+              "alt_answers": [
+                "Madde ambalajlarında bulunan ve tehlike türünü bildiren standart görsel uyarılar.",
+                "Kimyasalların etiketlerindeki toksik, yanıcı veya korozif simgelerin anlamları."
+              ],
+              "explanation": "Madde güvenlik bilgi formlarında ve etiketlerde yer alan piktogramların bilinmesi hayati önem taşır."
+            },
+            {
+              "label": "Asitler ve Bazlar",
+              "answer": "Tatları, pH aralıkları, turnusol kağıdına etkileri ve metallerle tepkimeleri.",
+              "alt_answers": [
+                "pH ölçeğinde 0-7 arası asit, 7-14 arası baz olan maddelerin genel özellikleri.",
+                "Asitlerin ekşitici ve bazların acı tat ile ele kayganlık verme özellikleri."
+              ],
+              "explanation": "Günlük hayatta temizlik maddelerinden gıdalara kadar pek çok alanda karşılaşılan kimyasal türlerdir."
+            },
+            {
+              "label": "Madde ve Özellikleri",
+              "answer": "Maddenin kütle, hacim, özkütle gibi ayırt edici ve ortak özellikleri.",
+              "alt_answers": [
+                "Maddelerin katı, sıvı, gaz hâlleri ve fiziksel hâl değişimleri.",
+                "Saf maddeler ve karışımlar şeklinde sınıflandırılması."
+              ],
+              "explanation": "Maddelerin tanecikli yapısının ve temel özelliklerinin kavranması kimya biliminin temelidir."
+            },
+            {
+              "label": "İletken ve Yalıtkan Madde",
+              "answer": "Elektrik akımını ileten veya elektriksel direnç göstererek akımın geçişini engelleyen maddeler.",
+              "alt_answers": [
+                "Metaller gibi serbest elektron içeren iletkenler ile cam ve plastik gibi yalıtkanlar.",
+                "Elektrik enerjisini iletme yeteneğine göre maddelerin sınıflandırılması."
+              ],
+              "explanation": "Sulu çözeltilerin elektrolit olup olmadığını anlamak için iletkenlik bilgisi gereklidir."
+            },
+            {
+              "label": "Fiziksel ve Kimyasal Değişimler",
+              "answer": "Fiziksel değişimde maddenin sadece dış görünümü değişirken, kimyasal değişimde iç yapısı da değişir.",
+              "alt_answers": [
+                "Hal değişimi gibi olaylar fiziksel, yanma ve paslanma gibi olaylar kimyasal değişimdir.",
+                "Kimyasal değişimlerde yeni maddeler oluşurken fiziksel değişimlerde madde kimliğini korur."
+              ],
+              "explanation": "Maddelerin etkileşimleri sırasında gerçekleşen dönüşümleri ayırt etmek için temel konudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Suların kaynatılarak dezenfekte edilmesi, maddelerin yanma özellikleri, filtrasyon (süzme) yöntemiyle su arıtımı ve yoğuşma olayı.",
+              "alt_answers": [
+                "Ateş yakma ve yanma reaksiyonları, heterojen karışımların süzülerek ayrılması ve hal değişimleri.",
+                "Basit filtreleme sistemleri kurma, suyun kaynama noktası ve hal değişiminden yararlanarak su elde etme."
+              ],
+              "explanation": "Doğada hayatta kalma süreçleri fiziksel ve kimyasal temel prensiplere (süzme, kaynatma, yoğuşma) dayanır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bitkilerden elde edilen su mikroorganizma ve çözünmüş mineral dengesi açısından riskli olabilir; ambalajlı sularda ise standart mineraller dengelenmiştir ve hijyeniktir.",
+              "alt_answers": [
+                "Doğal sularda zararlı bakteri ve yabancı maddeler bulunabilirken, ambalajlı sular arıtılmış ve minerallendirilmiştir.",
+                "Kontrolsüz tüketilen bitki suları zehirlenmeye yol açabilirken, içme suları insan sağlığına uygun standartlardadır."
+              ],
+              "explanation": "Etiketlerdeki mineral bileşenleri (kalsiyum, magnezyum vb.) ve pH değerleri sağlıklı su tüketiminde kılavuzdur."
+            },
+            {
+              "label": "3.",
+              "answer": "Kimya bilimi; suyun arıtılması, en uygun yakıtın seçilmesi, zehirli maddelerin tespiti ve güvenli barınma koşullarının oluşturulmasında rehberlik eder.",
+              "alt_answers": [
+                "Doğadaki maddelerin özelliklerini bilmek, riskli durumlarla baş etmeyi ve güvenli malzeme seçimi yapmayı sağlar.",
+                "Isınma, temiz su temini ve besin saklama gibi kritik ihtiyaçların kimyasal ilkelerle çözülmesine yardımcı olur."
+              ],
+              "explanation": "Kimya, maddelerin etkileşimlerini ve tehlikelerini açıklayarak doğada doğru kararlar almamızı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "1. Yönerge",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yemeklerin fırında pişerken nemini koruması ve eşit şekilde ısı almasını sağlamak",
+              "alt_answers": [
+                "Fırın yemeklerinin üzerini kapatarak hızlı ve eşit pişmeye yardımcı olmak",
+                "Yiyeceklerin kurumasını önlemek amacıyla fırın kaplarının üzerini kapatmak"
+              ],
+              "explanation": "Alüminyum folyo fırında ısıyı yansıtarak ve buharı hapsederek yemeklerin daha iyi pişmesini sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Gıdaları (örneğin peynir, sandviç) taze tutmak ve havayla temasını keserek saklamak",
+              "alt_answers": [
+                "Bozulabilir gıdaları ambalajlayarak tazeliğini korumak",
+                "Gıdaların hava ile temasını keserek saklama süresini uzatmak"
+              ],
+              "explanation": "Folyonun esnek ve geçirmez yapısı gıdaların saklanmasında hava ve ışık bariyeri oluşturur."
+            },
+            {
+              "label": "3.",
+              "answer": "Otomobil ön camına yerleştirilerek güneş ışınlarını yansıtmak ve iç sıcaklığı düşürmek",
+              "alt_answers": [
+                "Araç içinde güneş ışığını keserek ısı artışını engellemek",
+                "Güneş ışığını yansıtma özelliği sayesinde araba içi ısınmasını azaltmak"
+              ],
+              "explanation": "Parlak metalik yüzey güneş radyasyonunu yüksek oranda yansıtarak ısı yalıtımı sağlar."
+            },
+            {
+              "label": "4.",
+              "answer": "Kalorifer peteklerinin arkasına yerleştirilerek ısıyı odaya yansıtmak ve ısı yalıtımı sağlamak",
+              "alt_answers": [
+                "Isı enerjisinin duvar tarafından emilmesini önleyip odaya geri yansıtmak",
+                "Radyatör arkasından duvara giden ısıyı oda içine yönlendirmek"
+              ],
+              "explanation": "Işıma yoluyla yayılan ısıyı yansıtarak enerji tasarrufu ve verimli ısınma elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Yönerge",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Evet, etkilidir. Alüminyum folyonun parlak yüzeyi ısıyı daha fazla yansıtırken mat yüzeyi ısıyı daha çok soğurur veya tutar; bu durum pişme süresini ve ısı transferini değiştirir.",
+              "alt_answers": [
+                "Folyonun parlak ve mat yüzeylerinin ısıyı yansıtma ve soğurma özellikleri farklı olduğundan etin pişme süresi ve homojenliği değişir.",
+                "Yüzeylerin parlaklık farkı ışıma yoluyla ısı transferini etkilediği için etin pişme miktarında farklılık gözlenebilir."
+              ],
+              "explanation": "Parlak yüzeyler radyasyonla yayılan ısıyı yüksek oranda yansıtır, mat yüzeyler ise bir miktar daha fazla soğurma eğilimindedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "1. Yönerge: Madde Kullanım Alanları",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Madde",
+            "Kireç çözücü",
+            "Dezenfektan",
+            "Yiyecek/içecek",
+            "Genel temizlik",
+            "Öz bakım",
+            "İlaç"
+          ],
+          "table_rows": [
+            [
+              "Limon tuzu",
+              "Evet",
+              "Hayır",
+              "Evet",
+              "Evet",
+              "Hayır",
+              "Hayır"
+            ],
+            [
+              "Sıvı sabun",
+              "Hayır",
+              "Evet",
+              "Hayır",
+              "Evet",
+              "Evet",
+              "Hayır"
+            ],
+            [
+              "Gazlı içecek",
+              "Hayır",
+              "Hayır",
+              "Evet",
+              "Hayır",
+              "Hayır",
+              "Hayır"
+            ],
+            [
+              "Karbonat",
+              "Hayır",
+              "Hayır",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet"
+            ],
+            [
+              "Sirke",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Hayır",
+              "Hayır"
+            ],
+            [
+              "Diş macunu",
+              "Hayır",
+              "Hayır",
+              "Hayır",
+              "Hayır",
+              "Evet",
+              "Hayır"
+            ],
+            [
+              "Antiasit mide tableti",
+              "Hayır",
+              "Hayır",
+              "Hayır",
+              "Hayır",
+              "Hayır",
+              "Evet"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Deney Verileri Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kimyasal Madde",
+            "pH Değeri",
+            "Saf Su İlavesi Sonrasında pH Değeri"
+          ],
+          "table_rows": [
+            [
+              "Limon tuzu",
+              "2",
+              "3"
+            ],
+            [
+              "Sıvı sabun",
+              "9",
+              "8"
+            ],
+            [
+              "Gazlı içecek",
+              "3",
+              "4"
+            ],
+            [
+              "Karbonat",
+              "9",
+              "8"
+            ],
+            [
+              "Sirke",
+              "3",
+              "4"
+            ],
+            [
+              "Diş macunu",
+              "8",
+              "7"
+            ],
+            [
+              "Antiasit mide tableti",
+              "9",
+              "8"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Asidik maddelere saf su eklendiğinde pH değeri artar (7'ye yaklaşır), bazik maddelere saf su eklendiğinde pH değeri azalır (7'ye yaklaşır).",
+              "alt_answers": [
+                "Maddelere saf su ilave edildiğinde pH değerleri 7 değerine doğru yaklaşacak şekilde değişim gösterir.",
+                "Seyreltme işlemi asitlerin pH'ını yükseltirken bazların pH'ını düşürür."
+              ],
+              "explanation": "Saf su nötr (pH=7) olduğu için asitleri seyreltip pH'ı artırır, bazları seyreltip pH'ı düşürür."
+            },
+            {
+              "label": "2.",
+              "answer": "Saf su eklendiğinde diş macununun pH değeri düşmüş ve bazik özelliği azalmıştır. Diş fırçası ıslatıldığında macun seyreltilir ve temizleme etkisi zayıflar.",
+              "alt_answers": [
+                "Su katılması diş macununun bazlığını seyreltir; bu yüzden fırçayı ıslatmamak etkililiği artırır.",
+                "Diş macununun pH değeri suya bağlı olarak düşer ve bazlık azalır."
+              ],
+              "explanation": "Diş macunu zayıf bir bazdır; su ile seyreltilirse etkinliği azalır."
+            },
+            {
+              "label": "3.",
+              "answer": "Antiasit tabletler baziktir. Su eklendiğinde pH değeri düşer. Çiğneme tableti olmasının nedeni hızlı etki göstermesi ve suyla yutulduğunda seyreltilerek etkisinin azalmasının önlenmesidir.",
+              "alt_answers": [
+                "Tabletler bazik özellik gösterir ve su ile seyreltilirse etkileri zayıflar, bu yüzden çiğnenerek tüketilir.",
+                "Mide asidini nötrlemek için bazik yapıda olan antiasitler su eklenmeden doğrudan alınmalıdır."
+              ],
+              "explanation": "Mide asidini (HCl) en hızlı ve etkili şekilde nötrleyebilmesi için direkt temas etmesi gerekir."
+            },
+            {
+              "label": "4.",
+              "answer": "Limon tuzu zayıf asit içerdiği için kirecin (bazik karakterli kalsiyum karbonat) çözünmesini sağlar. Alternatif olarak sirke veya tuz ruhu kullanılabilir.",
+              "alt_answers": [
+                "Kireç bazik olduğundan limon tuzu gibi asidik maddelerle kolayca çözülür; sirke de kullanılabilir.",
+                "Asit-baz tepkimesi sayesinde kireci çözmek için limon tuzu tercih edilir, sirke de aynı amaçla kullanılabilir."
+              ],
+              "explanation": "Kalsiyum karbonat bazik bir tuzdur, yapısındaki kireç asitlerle tepkime vererek uzaklaştırılır."
+            },
+            {
+              "label": "5.",
+              "answer": "Limon tuzu asidiktir ve mermer ile tebeşirdeki karbonatla tepkime vererek aşındırır/gaz çıkışı yapar. Karbonat ise bazik olduğu için bu maddelerle tepkime vermez.",
+              "alt_answers": [
+                "Asit olan limon tuzu mermeri aşındırırken, baz olan karbonat mermere etki etmez.",
+                "Limon tuzunun asidik yapısı mermer ve tebeşiri etkilerken karbonat bazik olduğu için etkileşmez."
+              ],
+              "explanation": "Mermer ve tebeşir kalsiyum karbonat içerir; asitler karbonatlı yapılarla tepkime verir, bazlar vermez."
+            },
+            {
+              "label": "6.",
+              "answer": "Gazlı içecekler yapısındaki zayıf asitler (fosforik asit, karbonik asit vb.) sayesinde pası (metal oksitleri) çözer. Pas temizliğinde sirke veya limon suyu da kullanılabilir.",
+              "alt_answers": [
+                "İçerdikleri asitler pasın çözülmesini sağlar; alternatif olarak sirke kullanılabilir.",
+                "Gazlı içeceklerin asidik yapısı metal oksitleri çözer, pas temizliğinde sirke de etkilidir."
+              ],
+              "explanation": "Pas bazik karakterli metal oksittir, asidik çözeltilerle tepkimeye girerek temizlenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "3. Yönerge Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sosun asitliği arttıkça (pH değeri düştükçe) yiyeceğe geçen alüminyum miktarı artar.",
+              "alt_answers": [
+                "pH değeri azalan yani daha asidik olan marinasyon soslarında yiyeceklere geçen alüminyum miktarı fazladır.",
+                "Asitlik derecesinin yüksek olması (düşük pH), alüminyumun yiyeceğe geçişini hızlandırır."
+              ],
+              "explanation": "Tabloda pH değeri 5.23 olan Marinasyon B'de alüminyum miktarının en yüksek (0.125 mg) olduğu görülmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Sıcaklık arttıkça yiyecekte biriken alüminyum miktarı artar. Tasarruf ve sağlık için pişirme süresi kısaltılmalı ve asidik gıdalarla alüminyum temas ettirilmemelidir.",
+              "alt_answers": [
+                "Pişirme sıcaklığı yükseldikçe metalin gıdaya geçişi artmaktadır; bu nedenle daha düşük sıcaklıkta ve yağlı kâğıt gibi koruyucularla pişirme yapılmalıdır.",
+                "Sıcaklık arttıkça alüminyum miktarı artar, bunu önlemek için yiyecek ile folyo arasına pişirme kâğıdı konulabilir."
+              ],
+              "explanation": "Sıcaklık 150 °C'den 250 °C'ye çıktığında tüm marinasyon türlerinde alüminyum miktarının arttığı tablodan anlaşılmaktadır."
+            },
+            {
+              "label": "3.",
+              "answer": "Sağlık riskleri nedeniyle alüminyum folyo ve kapların gıda pişirmede kullanılmasından kaçınılmalıdır.",
+              "alt_answers": [
+                "Alüminyumun Alzheimer gibi hastalıklara zemin hazırlayabileceği bilindiğinden pişirme işleminde kullanılmamalıdır.",
+                "Veriler asit ve sıcaklığın alüminyum bulaşmasını artırdığını gösterdiği için bu kaplar tercih edilmemelidir."
+              ],
+              "explanation": "FAO ve WHO raporları uzun süreli alüminyum maruziyetinin nörolojik riskler taşıdığını belirtmektedir."
+            },
+            {
+              "label": "4.",
+              "answer": "Alüminyum kapların özellikle asidik veya sütlü gıdalarla uzun süre temas ettiğinde metali gıdaya geçirdiğini ve bunun sağlığı olumsuz etkileyebileceğini belirtirim.",
+              "alt_answers": [
+                "Alüminyumun vücutta birikerek Alzheimer ve Parkinson gibi hastalıklara risk oluşturabileceğini açıklarım.",
+                "Gıdaya metal bulaşmasını önlemek amacıyla bu tür ambalajlardaki ürünleri tercih etmediğimi söylerim."
+              ],
+              "explanation": "Bilimsel raporlar alüminyumun gıdalardan vücuda geçerek zamanla sağlık sorunlarına yol açabileceğini ortaya koymaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Alüminyum folyonun kullanım koşullarının ve asit/sıcaklık faktörlerinin gıdalara etkisini öğrendim.",
+              "alt_answers": [
+                "Kimyasal maddelerin günlük yaşamımızdaki etkilerini ve analiz verilerini yorumlamayı öğrendim.",
+                "Farklı sıcaklık ve pH değerlerinin maddeler üzerindeki etkilerini kavradım."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Tabloları yorumlama ve veriler arasındaki ilişkiyi kurma aşamalarında başarılı oldum.",
+              "alt_answers": [
+                "Soruları analiz etme ve neden-sonuç ilişkisi kurma konusunda başarılıydım.",
+                "Verilen bilgileri sentezleyerek mantıklı çıkarımlar yapabildim."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Bilimsel verilerden yola çıkarak kendi karar gerekçelerimi oluşturmakta biraz zorlandım.",
+              "alt_answers": [
+                "Tablolardaki sayısal değerleri detaylı karşılaştırırken zorluk yaşadım."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Grafik ve tabloları analiz edip bunlardan bilimsel sonuç çıkarabilme alanında kendimi geliştirmeliyim.",
+              "alt_answers": [
+                "Günlük hayat ile kimya ilişkisini kuran verileri yorumlama becerimi artırmalıyım."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Benzer araştırmalarda daha fazla alternatif kaynak inceleyecek ve verileri daha detaylı değerlendireceğim.",
+              "alt_answers": [
+                "Sonraki çalışmalarda verileri daha sistematik not alarak yorumlayacağım."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Alüminyum folyonun parlak ve mat yüzeyleri kullanılarak yapılan sıcaklık değişim gözlemlerinde, her iki yüzeyin de suyu benzer sürelerde ısıttığı ve sıcaklık artış hızlarının birbirine çok yakın olduğu tespit edilmiştir.",
+              "alt_answers": [
+                "Deney verilerine göre folyonun parlak veya mat tarafının kullanılmasının suyun ısınma süresinde belirgin bir fark yaratmadığı görülmüştür.",
+                "Elde edilen sıcaklık ve zaman ölçümleri, iki yüzey arasında ısıyı yansıtma ve iletme bakımından pratik anlamda bir fark olmadığını göstermiştir."
+              ],
+              "explanation": "Deneyde suyun sıcaklığındaki değişim kronometre ile takip edilmiş ve iki yüzey arasında anlamlı bir sıcaklık farkı oluşmadığı gözlenmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Aşçı yemek pişirirken alüminyum folyonun parlak ya da mat tarafını seçmesi pişirme süresini etkilemez; çünkü her iki taraf da ısıyı benzer şekilde iletir.",
+              "alt_answers": [
+                "Deney sonuçları hangi tarafın dışa geleceğinin zamandan tasarruf sağlamadığını gösterdiğinden aşçı istediği tarafı kullanabilir.",
+                "Folyonun parlak ya da mat yüzeyi arasında ısı tasarrufu açısından fark bulunmadığından seçim pişirme süresini değiştirmez."
+              ],
+              "explanation": "Isı iletkenliği ve yansıtıcılık özellikleri açısından iki yüzey arasında pratik kullanımda büyük bir fark olmaması, pişirme süresini değiştirmediğini gösterir."
+            },
+            {
+              "label": "3.",
+              "answer": "Hayır, fark oluşturmadı. Bunu, termometrede okunan sıcaklık değerlerinin ve suyun ısınma sürelerinin her iki durumda da aynı olmasından anladık.",
+              "alt_answers": [
+                "Enerji tasarrufu açısından bir fark oluşmamıştır, çünkü ölçülen sıcaklık artışları birbirine eşittir.",
+                "Deney boyunca tutulan zaman ve sıcaklık verilerinin aynı çıkması iki tarafın da enerji tasarrufu yönünden fark yaratmadığını kanıtlamıştır."
+              ],
+              "explanation": "Sıcaklık ve zaman verileri sabit tutulduğunda elde edilen değerlerin çakışması bu sonucu verir."
+            },
+            {
+              "label": "4.",
+              "answer": "Alüminyum folyonun üretim aşamasındaki kalıp işlemlerinden dolayı iki yüzeyi farklı görünse de ısı iletkenliği açısından aralarında belirgin bir fark yoktur.",
+              "alt_answers": [
+                "Parlak yüzey ışığı biraz daha fazla yansıtmasına rağmen ısı iletkenliği bakımından mat yüzeyle benzer özellikler gösterir.",
+                "İki yüzey arasında ısı iletkenliğini değiştirecek nitelikte yapısal bir fark bulunmamaktadır."
+              ],
+              "explanation": "Görsel parlaklık farkı üretim teknolojisinden kaynaklanır ancak bu durum malzemenin iletkenlik katsayısını esasta değiştirmez."
+            },
+            {
+              "label": "5.",
+              "answer": "Yağlı kağıt, pişirme kağıdı, borcam kapaklar veya paslanmaz çelik kapaklar kullanılabilir.",
+              "alt_answers": [
+                "Folyoya alternatif olarak silikon pişirme matları veya ısıya dayanıklı cam kapaklar tercih edilebilir.",
+                "Fırın kaplamasında alüminyum kaplar veya seramik örtüler de kullanılabilir."
+              ],
+              "explanation": "Gıda ile temasa uygun, ısıya dayanıklı yalıtkan veya iletken alternatif malzemeler bu amaçla değerlendirilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Etkinlik-1.3 Kariyer Planım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Yönerge",
+              "answer": "Aziz Sancar ve Oktay Sinanoğlu'nun başarılarında azim, çalışkanlık, merak, kararlılık, bilime tutku ve vatan sevgisi gibi özellikler etkili olmuştur.",
+              "alt_answers": [
+                "Her iki bilim insanı da yüksek çalışma disiplini, hedef odaklılık ve güçlü bir öğrenme tutkusuna sahiptir.",
+                "Zorluklar karşısında yılmamaları, araştırmacı ruhları ve ülkelerine faydalı olma idealleri başarılarını getirmiştir."
+              ],
+              "explanation": "Bilim insanlarının hayat öyküleri incelendiğinde başarılarının temelinde düzenli çalışma, pes etmeme ve güçlü motivasyon yattığı görülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "2. Yönerge (Kariyer Planlama Döngüsü)",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><circle cx='280' cy='160' r='100' fill='none' stroke='#2563eb' stroke-width='4'/><text x='280' y='155' text-anchor='middle' font-size='15' font-weight='bold' fill='#1e293b'>Kariyer Planlama</text><text x='280' y='175' text-anchor='middle' font-size='15' font-weight='bold' fill='#1e293b'>Döngüsü</text><rect x='20' y='30' width='140' height='70' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/><text x='30' y='50' font-size='13' font-weight='bold' fill='#1e293b'>Özelliklerim:</text><text x='30' y='70' font-size='12' fill='#334155'>İlgi ve yeteneklerimi</text><text x='30' y='88' font-size='12' fill='#334155'>keşfetmek.</text><rect x='400' y='30' width='140' height='70' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/><text x='410' y='50' font-size='13' font-weight='bold' fill='#1e293b'>Fırsatlar:</text><text x='410' y='70' font-size='12' fill='#334155'>Staj, burs ve eğitim</text><text x='410' y='88' font-size='12' fill='#334155'>olanaklarını araştırmak.</text><rect x='400' y='210' width='140' height='80' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/><text x='410' y='230' font-size='13' font-weight='bold' fill='#1e293b'>Kararım ve Planlarım:</text><text x='410' y='250' font-size='12' fill='#334155'>Hedeflerimi belirleyip</text><text x='410' y='268' font-size='12' fill='#334155'>adım adım plan</text><text x='410' y='286' font-size='12' fill='#334155'>yapmak.</text><rect x='20' y='210' width='140' height='80' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/><text x='30' y='230' font-size='13' font-weight='bold' fill='#1e293b'>Nasıl Uygularım?:</text><text x='30' y='250' font-size='12' fill='#334155'>Zaman yönetimi ve</text><text x='30' y='268' font-size='12' fill='#334155'>düzenli çalışma ile</text><text x='30' y='286' font-size='12' fill='#334155'>hayata geçirmek.</text></svg>",
+          "note": "Kariyer planlama döngüsü şeması yanıtı."
+        },
+        {
+          "title": "Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Ortak Özellikler",
+              "answer": "Bilim insanları ile ortak özelliklerimiz merak etme, öğrenme isteği ve hedeflerimize ulaşma konusunda kararlı olmaktır.",
+              "alt_answers": [
+                "Her insan gibi araştırma yapmayı sevme ve yeni şeyler öğrenme merakına sahibiz.",
+                "Başarıya giden yolda çalışma azmi ve sorumluluk bilinci gibi ortak yönlerimiz bulunmaktadır."
+              ],
+              "explanation": "Öğrencinin kendi kişisel özellikleriyle bilim insanlarının ortak yönlerini bağdaştırması beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Etkinlik-1.4 5 Dakika Ara",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değişen fikirlerim",
+              "answer": "Kimya dersinin sadece formüllerden ibaret olmayıp günlük hayatın her alanında çok önemli bir yere sahip olduğunu öğrendim.",
+              "alt_answers": [
+                "Kimyanın hayatımızı doğrudan şekillendiren endüstriyel ve teknolojik uygulamalarını fark ettim."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Fark ettiğim şeyler",
+              "answer": "Bilim insanlarının azimle çalışarak topluma büyük katkılar sunduğunu ve kimyanın kariyer fırsatlarının çok geniş olduğunu fark ettim.",
+              "alt_answers": [
+                "Küçük gibi görünen kimyasal çalışmaların insanlık için ne kadar büyük yenilikler doğurabileceğini gördüm."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Beni şaşırtan durumlar",
+              "answer": "Türk bilim insanlarının uluslararası alanda bu kadar büyük başarılara ve ilklere imza atmış olması beni gururlandırdı ve şaşırttı.",
+              "alt_answers": [
+                "Kimyanın tıp, çevre ve teknoloji gibi pek çok farklı disiplinle bu kadar iç içe olması şaşırtıcıydı."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Bundan sonraki süreçte yapacaklarım",
+              "answer": "Derslere daha aktif katılacak, günlük yaşamdaki kimyasal olayları sorgulayacak ve kendime net bir kariyer hedefi belirleyeceğim.",
+              "alt_answers": [
+                "Bilimsel araştırmalara olan ilgimi artıracak ve planlı bir şekilde çalışmaya özen göstereceğim."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Temel güvenlik uyarı işaretleri ile hastanelerde, sanayi kuruluşlarında, kimya laboratuvarlarında, temizlik ürünlerinin ambalajlarında ve atık toplama alanlarında karşılaşabiliriz.",
+              "alt_answers": [
+                "Bu uyarı işaretleri en sık kimya laboratuvarlarında, endüstriyel tesislerde ve tehlikeli madde paketlerinde bulunur.",
+                "Hastaneler, kimya sanayisi ve tehlikeli kimyasal içeren ürün ambalajları bu işaretlerin görülebileceği yerlerdir."
+              ],
+              "explanation": "Zehirli, radyoaktif veya tahriş edici maddelerin bulunduğu her alanda bu uyarı levhaları ve ambalaj sembolleri yer alır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bu işaretlerin benzerlerini daha önce Kimya, Fizik veya Fen Bilimleri derslerinde laboratuvar güvenliğini öğrenirken ve deney yaparken kullandık.",
+              "alt_answers": [
+                "Fen Bilimleri veya Kimya derslerinde laboratuvardaki tehlikeli maddeleri tanımak ve tedbir almak amacıyla kullanmıştık.",
+                "Daha önceki fen derslerimizde güvenlik kurallarını ve uyarı işaretlerinin anlamlarını öğrenmek için incelemiştik."
+              ],
+              "explanation": "Güvenlik piktogramları öğrencilerin laboratuvar ortamında olası kazalardan korunması için fen derslerinde öğretilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Öğrencilerin afet bilinci, acil durum yönetimi, KBRN maddelerinin etkileri ve çocuk hakları konularında bilinçlendirilmesi gerekir; bu çalışmalar toplumda can ve mal kaybını azaltır.",
+              "alt_answers": [
+                "Bireylerin afet öncesi ve sonrası doğru sağlık yönetimi, kirlilikten korunma ve ilk yardım konularında eğitilmesi toplum direncini artırır.",
+                "Çocuk hakları gözetilerek yapılacak KBRN farkındalık eğitimleri, olası afetlerde toplumun güvenliğini ve sağlığını doğrudan korur."
+              ],
+              "explanation": "Toplumun bilinçlendirilmesi kriz anında panik ve riskleri en aza indirerek can kayıplarının önüne geçilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Etkinlik-1.5 Laboratuvarda Nasıl Davranmalıyım?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Görseldeki ayakta duran öğrencinin çalışma tekniği doğrudur; çünkü kimyasal maddeleri koklarken veya aktarırken yüzünden uzakta ve uygun ekipmanla tutmaktadır.",
+              "alt_answers": [
+                "Ayaktaki öğrenci test tüpünü göz hizasından uzakta ve eğimli tutarak doğru bir teknik uygulamaktadır.",
+                "Kimyasal sıvıları taşırken veya ısıtırken mesafe bırakan öğrencinin yöntemi güvenlidir."
+              ],
+              "explanation": "Laboratuvarda kimyasalların buharını doğrudan solumamak ve sıçramalardan korunmak için maddeler uzakta tutulmalıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Öğrencilerden biri kimyasal maddeyi doğrudan burnuna yaklaştırarak koklamakta, diğeri ise koruyucu gözlük veya önlük kurallarına tam uymamakta ve dikkatsiz çalışmaktadır.",
+              "alt_answers": [
+                "Öğrencilerin kimyasalı doğrudan koklaması, uygunsuz duruş sergilemesi ve bazı koruyucu ekipmanları ihmal etmesi hatalıdır.",
+                "Kimyasal koklama sırasında doğrudan soluma yapılması ve laboratuvar disiplinine aykırı hareket edilmesi gözlenmiştir."
+              ],
+              "explanation": "Kimyasalların doğrudan koklanması solunum yolu zehirlenmelerine yol açabileceği için büyük bir hatadır."
+            },
+            {
+              "label": "3.",
+              "answer": "Öğrenciler koklama ve koruyucu ekipman kullanım kurallarına uymamaktadır; deneyler çeker ocak altında veya maske/gözlük kullanılarak güvenli hâle getirilmelidir.",
+              "alt_answers": [
+                "Kişisel koruyucu donanım eksikliği ve hatalı madde tutuşu giderilmeli, işlemler çeker ocakta yapılmalıdır.",
+                "Gözlük takılarak ve maddeler doğrudan koklanmayarak ortam güvenli duruma getirilebilir."
+              ],
+              "explanation": "Laboratuvar kuralları hem bireysel sağlığı hem de olası reaksiyon kazalarını önlemek için eksiksiz uygulanmalıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "Öğrencilerin laboratuvar önlüğü giymiş olması ve genel laboratuvar düzenine uyma çabaları doğru uygulanan kurallardandır.",
+              "alt_answers": [
+                "Önlük giyilmesi ve deney masasının toplu tutulması kurallara uygun davranışlardır.",
+                "Laboratuvarda önlük kullanımı ve temel araç gereçlerin masada hazır bulundurulması doğrudur."
+              ],
+              "explanation": "Önlük giymek cildi ve kıyafetleri kimyasal dökülmelerine karşı koruyan temel bir güvenlik kuralıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Kontrol Noktası 1.1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. a)",
+              "answer": "Analitik kimya, organik kimya ve biyokimya",
+              "alt_answers": [
+                "Bileşim ve miktar tayini için analitik kimya, sentez için organik kimya, idrar ve kan analizi için biyokimya disiplinlerinden yararlanmıştır.",
+                "Çalışmalarında analitik kimya, organik kimya ve biyokimya alanlarının yöntemlerini kullanmıştır."
+              ],
+              "explanation": "Madde bileşimini ve miktarını incelemek analitik kimyaya, ilaç sentezlemek organik kimyaya, vücut sıvılarını incelemek ise biyokimyaya girer."
+            },
+            {
+              "label": "1. b)",
+              "answer": "Fizikokimya",
+              "alt_answers": [
+                "Çözünme hızı gibi süreçleri incelediği için fizikokimya disiplininden yararlanırdı.",
+                "Hız ve enerji değişimlerini inceleyen fizikokimya alanına girer."
+              ],
+              "explanation": "Kimyasal tepkimelerin veya çözünme olaylarının hızını, sıcaklık ve basınç gibi faktörlerin etkisini fizikokimya inceler."
+            },
+            {
+              "label": "2. a)",
+              "answer": "Asidik çözeltinin metallerle tepkimeye girip girmediğini ve gaz çıkışı olup olmadığını gözlemlemek amacıyla kullanmıştır.",
+              "alt_answers": [
+                "Asitlerin metaller üzerindeki aşındırıcı etkisini ve tepkime sonucu gaz açığa çıkıp çıkmadığını test etmek için kullanmıştır.",
+                "Metal ile asidin tepkime verip vermediğini anlamak için bir model oluşturmuştur."
+              ],
+              "explanation": "Turşunun yapısındaki asidin metal kapları neden aşındırdığını ve gaz açığa çıkarıp çıkarmadığını modellemek için magnezyum metali ve asit seçilmiştir."
+            },
+            {
+              "label": "2. b)",
+              "answer": "Asitler metallerle tepkimeye girerek aşındırır ve bu süreçte gaz açığa çıkar.",
+              "alt_answers": [
+                "Asidik gıdalar metal kaplarla temas ettiğinde kimyasal tepkime gerçekleşir ve metal zarar görür.",
+                "Turşu içerisindeki asit metal kapla reaksiyona girer hipotezi test edilmiştir."
+              ],
+              "explanation": "Deney düzeni, asit-metal etkileşiminin sonucunu ve gaz oluşumunu test etmek üzere kurulmuştur."
+            },
+            {
+              "label": "2. c)",
+              "answer": "Balonun şişmesi kimyasal tepkime sonucunda gaz çıkışı olduğunu gösterir. Bu durum, turşunun metal kapla tepkimeye girerek gaz oluşturduğunu ve kabı aşındırdığını ifade eder.",
+              "alt_answers": [
+                "Gaz çıkışının kanıtı olan balonun şişmesi, turşu asidinin metalle reaksiyona girdiğini gösterir.",
+                "Tepkime gerçekleştiğini ve gaz açığa çıktığını, dolayısıyla turşunun metal kapta saklanamayacağını gösterir."
+              ],
+              "explanation": "Balonun hacminin artması gaz üretiminin doğrudan göstergesidir."
+            },
+            {
+              "label": "2. ç)",
+              "answer": "Turşunun yapısındaki asitler metal kaplarla kimyasal tepkimeye girerek metali aşındırır ve gaz çıkışına neden olur; bu nedenle metal kaplarda saklanmamalıdır.",
+              "alt_answers": [
+                "Asitlerin metallerle reaksiyona girmesi nedeniyle turşu gibi asidik gıdalar metal kaplarda saklanmaya uygun değildir.",
+                "Metal kaplar asitli gıdalarla tepkimeye girip delinebileceği veya zararlı maddeler oluşturabileceği için turşu saklanmamalıdır."
+              ],
+              "explanation": "Deney sonuçları, asitlerin metallerle tepkime verdiğini kanıtladığı için turşu gibi asidik gıdaların metal kaplarda saklanmasının sakıncalı olduğunu ortaya koyar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "I, II ve III. gruplar doğrudur. IV. grupta Fizikokimya altına yazılan buzdolabının çalışması termodinamikle ilgili görünse de mühendislik/fizik konusudur; organik kimya ise karbon bileşikleri tanımıdır ancak diğer grupların örnekleri tam eşleşmektedir.",
+              "alt_answers": [
+                "I, II ve III numaralı grupların kimya disiplinlerine verdiği örnekler tamamen doğrudur.",
+                "Verilen tablodaki eşleştirmelere göre I, II ve III. gruplar doğru uygulama alanları seçmiştir."
+              ],
+              "explanation": "Polimer, anorganik, fizikokimya ve organik kimya alt disiplinlerinin çalışma alanları ve verilen maddeler (Teflon, yemek tuzu, asit-baz tepkimeleri, fosil yakıtlar vb.) kontrol edildiğinde I, II ve III. grupların örnekleri kimya disiplinleriyle tam uyumludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Genel Açıklama",
+              "answer": "Günlük hayatta sıkça kullanılan bir kimyasal madde (örneğin çamaşır suyu veya aspirin) seçilerek özellikleri, çevre ve toplum sağlığına etkileri araştırılır ve haber yazısı haline getirilir.",
+              "alt_answers": [
+                "Seçilen bir kimyasalın kullanım alanları ve etkileri araştırılarak rapor ve sunum hazırlanır.",
+                "Günlük yaşamdaki bir kimyasal maddenin özellikleri ve etkileri bilimsel kaynaklardan taranarak haber metnine dönüştürülür."
+              ],
+              "explanation": "Öğrencinin araştırma basamaklarını takip ederek veri toplama, raporlama ve dijital sunum hazırlama becerilerini geliştirmesi amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "Etkinlik-1.6 Kimyasal Maddelerin Kullanımına Dikkat!",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tuz ruhu (asit) ve çamaşır suyu (baz) karıştırıldığında klor gazı açığa çıkar; bu gaz solunduğunda nefes darlığı, öksürük ve göğüste ağrı gibi ciddi solunum yolu rahatsızlıklarına neden olabilir.",
+              "alt_answers": [
+                "Çamaşır suyu ve tuz ruhunun bir arada kullanımı zehirli klor gazı çıkışına yol açarak solunum sistemine zarar verir.",
+                "Asidik tuz ruhu ile bazik çamaşır suyunun karıştırılması sonucu ortaya çıkan klor gazı zehirlenmelere ve nefes darlığına sebebiyet verir."
+              ],
+              "explanation": "Tuz ruhu (HCl) ile çamaşır suyu (NaClO) karıştırıldığında kimyasal tepkime gerçekleşir ve zehirli klor (Cl₂) gazı açığa çıkar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Etkinlik-1.6 Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Cilt yanıkları, solunum yolu rahatsızlıkları, zehirlenmeler ve deniz ekosisteminin bozularak sucul canlıların ölmesi gibi çevre ve sağlık sorunları ortaya çıkabilir.",
+              "alt_answers": [
+                "Yanlış kimyasal kullanımı insan sağlığında tahriş ve zehirlenmeye, doğaya bırakılan atıklar ise ekolojik dengenin bozulmasına yol açar.",
+                "Kimyasalların yanlış kullanımı hem bireysel sağlık sorunlarına hem de su kaynakları ve canlı yaşamı tehdit eden çevre felaketlerine neden olur."
+              ],
+              "explanation": "Kimyasal maddelerin kullanım kılavuzlarına ve güvenlik talimatlarına uyulmamasının hem insan sağlığı hem de çevre üzerindeki olumsuz etkileri incelenmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Ortak problem, kimyasal maddelerin özelliklerinin yeterince bilinmemesi, güvenlik kurallarına uyulmaması ve bilinçsiz kullanım sonucu kazaların yaşanmasıdır.",
+              "alt_answers": [
+                "Yaşanan tüm olayların temelinde kimyasallarla çalışırken gerekli tedbirlerin alınmaması ve ihmal yatmaktadır.",
+                "Bütün örnek olaylarda kimyasal maddelerin tehlikelerinin göz ardı edilmesi ortak bir güvenlik sorunu yaratmıştır."
+              ],
+              "explanation": "Verilen senaryolarda ortak noktanın ihmal, bilgi eksikliği ve tedbirsizlik olduğu görülmektedir."
+            },
+            {
+              "label": "4.",
+              "answer": "1. olayda asit-mermer tepkimesi (kireç çözücü ve mermer); 4. olayda ise sodyum metalinin su ile şiddetli ve patlayıcı tepkimesi (Na + H₂O → NaOH + 1/2 H₂ + Isı) gerçekleşmiştir. Kazaya neden olan maddeler kireç çözücü (asit) ve sodyum (Na) metalidir.",
+              "alt_answers": [],
+              "explanation": "Aktif metallerin su ile tepkimesi hidrokarbon veya yağ altında saklanmalarını gerektirir; asitler ise karbonatlı yapıları aşındırır."
+            },
+            {
+              "label": "5.",
+              "answer": "Kişisel koruyucu ekipman (gözlük, eldiven, önlük) kullanılmaması, kimyasalların özelliklerine uygun saklanmaması ve deney talimatlarına uyulmaması kuralların ihmal edildiğini gösterir. Önlem olarak eğitim verilmeli, piktogramlara dikkat edilmeli ve uygun depolama yapılmalıdır.",
+              "alt_answers": [
+                "Laboratuvar güvenlik kurallarının hiçe sayılması ve tecrübesizlik kazalara yol açmıştır; önlemek için sıkı denetim ve bilinçlendirme şarttır.",
+                "Uygun koruyucu giysi kullanımı ve güvenlik föylerinin okunması bu tür kazaların önüne geçecektir."
+              ],
+              "explanation": "Güvenlik kuralları kazaları önlemek için vardır; çok yönlü bakış açısıyla hem bireysel hem kurumsal önlemler alınmalıdır."
+            },
+            {
+              "label": "6.",
+              "answer": "Etiket üzerinde maddenin adı, formülü, zararlılık piktogramları (aşındırıcı, yanıcı vb.), risk ve güvenlik ifadeleri (H ve P cümleleri) yer almalıdır.",
+              "alt_answers": [],
+              "explanation": "Kimyasal etiketlemesinde uluslararası GHS (Küresel Uyumlaştırılmış Sistem) standartlarına uyulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "Etkinlik-1.6 Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Tasarlanan etiketler sınıf ortamında karşılaştırılarak en anlaşılır, piktogramları eksiksiz içeren ve riskleri net bir şekilde belirten etiket ortak akılla seçilir.",
+              "alt_answers": [
+                "Arkadaşlarla yapılan değerlendirme sonucunda güvenlik uyarılarını en net yansıtan etiket en ideal olarak belirlenmiştir.",
+                "Etiket karşılaştırması, eksik piktogramların tamamlanmasını ve tehlike bilincinin artmasını sağlamıştır."
+              ],
+              "explanation": "Grup çalışmaları farklı bakış açılarının sentezlenmesine ve en doğru sonucun bulunmasına yardımcı olur."
+            },
+            {
+              "label": "8.",
+              "answer": "Günlük hayatta temizlik maddelerini (örneğin çamaşır suyu ile tuz ruhunu) karıştırarak zehirli gaz çıkışına neden olma hatası yaşanabilmektedir. Çözüm olarak ortamın hemen havalandırılması ve maddelerin karıştırılmaması gerektiği öğrenilmiştir.",
+              "alt_answers": [
+                "Ev temizliğinde bilinçsiz kimyasal karışımı yapılmış, oluşan solunum sıkıntısı üzerine ortam havalandırılıp uzman yardımı alınmıştır.",
+                "Etiketler okunmadan kullanılan temizlik ürünleri tehlike yaratmış, sonrasında güvenlik talimatlarına dikkat edilmeye başlanmıştır."
+              ],
+              "explanation": "Günlük yaşamda kimyasal güvenliğin önemi bizzat yaşanan deneyimlerle daha iyi kavranır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "Kontrol Noktası 1.2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. a)",
+              "answer": "C öğrencisinin düşüncesi doğrudur. Laboratuvarda maddelerin tanımlanması için tadına bakılmaz veya doğrudan koklanmaz; güvenli tanımlama için üzerindeki etiket okunmalıdır.",
+              "alt_answers": [
+                "Etikete bakılması gerektiğini savunan C öğrencisi haklıdır çünkü kimyasalların tadına bakmak veya onları koklamak zehirlenmelere yol açabilir.",
+                "C öğrencisinin yaklaşımı güvenlidir; çünkü laboratuvarda kimyasalların ne olduğu asla tadılarak veya doğrudan solunarak değil, etiketleri incelenerek belirlenir."
+              ],
+              "explanation": "Kimya laboratuvarında bilinmeyen maddelerin tadına bakmak ve doğrudan koklamak (yelpazeleme yöntemi kullanılmadan) ölümcül tehlike oluşturur."
+            },
+            {
+              "label": "1. b)",
+              "answer": "A öğrencisi maddelerin tadına bakarak, B öğrencisi ise maddeleri doğrudan koklayarak laboratuvar güvenlik kurallarını ihlal etmiştir.",
+              "alt_answers": [
+                "Öğrenciler kimyasal maddelerin tadına bakma ve koklama yasaklarına uymamıştır.",
+                "Kimyasalların tadına bakmak ve doğrudan koklamak gibi temel laboratuvar güvenlik kuralları dikkate alınmamıştır."
+              ],
+              "explanation": "Laboratuvarda hiçbir kimyasal maddenin tadına bakılmaz ve koklanmaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "matching",
+          "items": [
+            {
+              "label": "I",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Canlı dokuyu tahrip eden (aşındırıcı/korozif) madde işareti 'e' görselidir."
+            },
+            {
+              "label": "II",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Oksitleyici (havasız ortamda bile yanabilen) madde işareti 'c' görselidir."
+            },
+            {
+              "label": "III",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Tahriş edici maddeleri belirten işaret 'a' görselidir."
+            },
+            {
+              "label": "IV",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "İnsan sağlığına uzun vadede zarar veren (kronik sağlık tehdidi) işaret 'd' görselidir."
+            },
+            {
+              "label": "V",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Yanıcı ve parlayıcı maddeleri belirten işaret 'b' görselidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Bilmeniz Gerekenler",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Modern Atom Teorisi Dışındaki Atom Teorileri",
+              "answer": "Dalton, Thomson, Rutherford ve Bohr atom modellerinin varsayımları, eksiklikleri ve tarihsel gelişimi.",
+              "alt_answers": [
+                "Geçmişten günümüze öne sürülmüş atom modellerinin temel özellikleri ve varsayımları.",
+                "Atomun yapısıyla ilgili eski bilimsel kuramların temel kabulleri."
+              ],
+              "explanation": "Atom modellerinin tarihsel süreçteki gelişimini ve Thomson, Rutherford gibi bilim insanlarının katkılarını hatırlayınız."
+            },
+            {
+              "label": "Atom Numarası, Kütle Numarası, Proton, Elektron, Nötron ve Çekirdek Kavramları",
+              "answer": "Proton sayısı atom numarasını, proton ve nötron toplamı kütle numarasını verir; çekirdek atomun merkezinde yer alır.",
+              "alt_answers": [
+                "Atomun temel taneciklerinin sembolleri, yükleri ve çekirdek yapıları.",
+                "Subatomik taneciklerin tanımları ve temel özellikleri."
+              ],
+              "explanation": "Atomun temel taneciklerinin sayılarının nasıl hesaplandığını ve birbirleriyle ilişkilerini gözden geçiriniz."
+            },
+            {
+              "label": "Atomların Katman Elektron Dağılımıyla Periyodik Tabloda Yer Bulma",
+              "answer": "Elektronların katmanlara yerleşimi (2, 8, 8...) yapılarak katman sayısı periyot numarasını, son katmandaki elektron sayısı grup numarasını verir.",
+              "alt_answers": [
+                "Katman dizilimine bakarak elementin periyodik cetveldeki konumunu belirleme.",
+                "Elektron dağılımından yararlanarak grup ve periyot tespiti yapma."
+              ],
+              "explanation": "Nötr atomların elektron dizilimlerini yazarak periyodik sistemdeki yerlerinin nasıl bulunduğunu hatırlayınız."
+            },
+            {
+              "label": "Metal, Ametal, Yarı Metal ve Soy Gazların Periyodik Tablodaki Konumları ve Özellikleri",
+              "answer": "Metaller sol ve orta bölümde elektrik akımını iletir; ametaller sağda mat ve kırılgandır; soy gazlar ise kararlı yapıda 8A grubundadır.",
+              "alt_answers": [
+                "Periyodik tablodaki element sınıflarının fiziksel ve kimyasal özellikleri.",
+                "Elementlerin metaller, ametaller, yarı metaller ve soy gazlar olarak sınıflandırılması."
+              ],
+              "explanation": "Periyodik tablonun farklı bölgelerinde yer alan elementlerin genel karakteristike özelliklerini inceleyiniz."
+            },
+            {
+              "label": "İyon, Parçacık, Tanecik, Atom, Molekül, Element, Bileşik Kavramları",
+              "answer": "Atom tekil tanecik; molekül bağlı atom grupları; iyon ise elektron almış veya vermiş yüklü taneciktir.",
+              "alt_answers": [
+                "Kimyadaki temel madde birimlerinin tanımları ve birbirlerinden farkları.",
+                "Maddenin tanecikli yapısını oluşturan temel kavramlar."
+              ],
+              "explanation": "Saf maddelerin ve taneciklerin kimyasal sınıflandırılmasında kullanılan temel terimleri hatırlayınız."
+            },
+            {
+              "label": "Elektrik Yükleri Arasındaki İtme ve Çekme Kuvvetleri",
+              "answer": "Aynı cins yükler birbirini iterken, zıt cins yükler birbirini çeker.",
+              "alt_answers": [
+                "Elektriksel yüklerin birbirine uyguladığı itme ve çekme etkileri.",
+                "Aynı işaretli yüklerin itme, zıt işaretli yüklerin çekme kuvveti uygulaması."
+              ],
+              "explanation": "Zıt yüklerin birbirini çektiği, aynı yüklerin birbirini ittiği temel elektrostatik kuralını hatırlayınız."
+            },
+            {
+              "label": "Kinetik ve Potansiyel Enerji Kavramları",
+              "answer": "Kinetik enerji hareket enerjisi, potansiyel enerji ise konum veya durumdan kaynaklanan depolanmış enerji türüdür.",
+              "alt_answers": [
+                "Cisimlerin hareketinden ve konumundan dolayı sahip olduğu enerji biçimleri.",
+                "Mekanik enerjinin temel bileşenleri olan hareket ve durum enerjileri."
+              ],
+              "explanation": "Fiziksel olaylarda sıkça karşımıza çıkan enerji çeşitlerinin temel tanımlarını gözden geçiriniz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect x=\"20\" y=\"120\" width=\"130\" height=\"80\" rx=\"10\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"85\" y=\"165\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Bilmeniz</text><text x=\"85\" y=\"185\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Gerekenler</text><line x1=\"150\" y1=\"160\" x2=\"220\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"160\" r=\"6\" fill=\"#2563eb\"/></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evet, değişebilir. CERN'deki deneylerde yeni alt parçacıkların ve Higgs bozonu gibi keşiflerin yapılması, maddenin yapısına dair mevcut modellerin geliştirilmesini veya güncellenmesini zorunlu kılmaktadır.",
+              "alt_answers": [
+                "Parçacık çarpıştırıcılarında elde edilen yeni deneysel veriler, atom modellerinin kapsamını genişleterek değişime uğramasına yol açabilir.",
+                "Bilimsel araştırmalar ilerledikçe atomun yapısı hakkındaki teorik modeller yeni bulgular doğrultusunda revize edilir."
+              ],
+              "explanation": "Metinde CERN'in temel amacının maddenin temel yapısını ve parçacıkları araştırmak olduğu belirtilmiştir. Yeni keşifler her zaman mevcut modellerin güncellenmesini sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Evet, isterdim. Kendimi evrenin gizemini çözen ve yeni taneciklerin keşfinde veri analizi yapan bir fizikçi veya mühendis olarak hayal ediyorum.",
+              "alt_answers": [
+                "Kesinlikle isterdim; uluslararası bir araştırma merkezinde yeni teknolojiler geliştiren bir bilim insanı olmayı arzuluyorum.",
+                "Bilimin sınırlarını zorlayan bu büyük laboratuvarda veri toplayan ve deneyleri yöneten bir araştırmacı olmak isterdim."
+              ],
+              "explanation": "Bu soru öğrencinin kişisel görüşüne ve hayal gücüne dayanmaktadır; örnek cevap mesleki motivasyonu ifade eder."
+            },
+            {
+              "label": "3.",
+              "answer": "Ülkelerin kendi teknolojisini üretmesi, dışa bağımlılığı azaltır; TENMAK gibi kurumların bilimsel araştırmaları desteklemesi ulusal güvenliği ve bağımsızlığı güçlendirir.",
+              "alt_answers": [
+                "Bilimde ve ileri teknolojide rekabet gücü yüksek olan ülkeler, dış politikada ve savunmada da bağımsız ve güçlü olurlar.",
+                "Yerli ve milli araştırmaların teşvik edilmesi, ülkenin stratejik alanlarda kendi kendine yetmesini sağlayarak bağımsızlığını korur."
+              ],
+              "explanation": "Rekabet gücü ve teknolojik üstünlük, ülkelerin ekonomik ve askeri bağımsızlıklarını korumalarında kilit rol oynar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "Etkinlik-1.7 Atomun Serüveni: Teorilerden Modellere",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Atom Teorisinin Adı",
+            "Atom Modelinin Görseli",
+            "Atom Teorisinin Varsayımları"
+          ],
+          "table_rows": [
+            [
+              "Dalton Atom Teorisi (1803)",
+              "Model II",
+              "Atom içi dolu, bölünemez küredir. Elementin bütün atomları özdeştir."
+            ],
+            [
+              "Thomson Atom Teorisi (1897)",
+              "Model IV",
+              "Atom, pozitif yüklü küre olup negatif elektronlar bu küre içinde gömülüdür (Üzümlü kek modeli)."
+            ],
+            [
+              "Rutherford Atom Teorisi (1911)",
+              "Model I",
+              "Atomda pozitif yükün tümü çekirdek denilen küçük hacimde toplanmıştır. Elektronlar çekirdek etrafında boşlukta bulunur."
+            ],
+            [
+              "Bohr Atom Teorisi (1913)",
+              "Model III",
+              "Elektronlar çekirdekten belirli uzaklıklarda dairesel yörüngelerde (enerji düzeylerinde) hareket eder."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "Soru ve Tartışma Alanı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Dalton'un 'atom bölünemez ve içi doludur' varsayımı Thomson ve Rutherford modelleriyle geçerliliğini yitirmiştir.",
+              "alt_answers": [
+                "Thomson'dan önceki Dalton teorisinde yer alan atomun içi dolu ve parçalanamaz yapıya sahip olduğu görüşü çürütülmüştür.",
+                "Atomun bölünmez olduğu ve alt parçacıklar içermediği şeklindeki eski görüş geçersiz kalmıştır."
+              ],
+              "explanation": "Thomson elektronu keşfetmiş, Rutherford ise çekirdekli yapıyı bularak atomun içi dolu bölünemez küre olmadığını kanıtlamıştır."
+            },
+            {
+              "label": "b)",
+              "answer": "Rutherford, alfa ışınlarının çoğunun boşluktan geçmesi, az bir kısmının sapması ve çok küçük bir kısmının geri yansıması verilerine dayanmıştır. Çekirdek ve proton kavramları günümüzde hâlâ geçerlidir.",
+              "alt_answers": [
+                "Alfa taneciklerinin saçılma açılarına bakarak atomun büyük kısmının boşluk olduğunu ve pozitif merkez bulunduğunu kanıtlamıştır.",
+                "Deney sonucundaki sapma oranlarından yararlanarak çekirdekli atom modelini kurmuştur."
+              ],
+              "explanation": "Alfa saçılma deneyi atomun merkezinde yoğun bir kütle (çekirdek) olduğunu göstermiştir."
+            },
+            {
+              "label": "c)",
+              "answer": "Rutherford elektronların neden çekirdeğe düşmediğini açıklayamamıştır. Bu durum Bohr tarafından elektronların belirli enerji düzeylerinde (yörüngelerde) hareket ettiği varsayımıyla açıklanmıştır.",
+              "alt_answers": [
+                "Klasik fizik kurallarına göre ivmeli hareket eden elektronların ışıma yapıp çekirdeğe düşmesi gerekirdi; bunu Bohr yörünge kavramıyla çözmüştür.",
+                "Rutherford modelinin yetersiz kaldığı elektron yörüngeleri ve atom spektrumları Bohr teorisiyle aydınlatılmıştır."
+              ],
+              "explanation": "Bohr, kuantumlu enerji seviyeleri kavramını getirerek elektron kararsızlığı sorununa çözüm getirmiştir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Bohr teorisi elektronların yerini ve hızını aynı anda kesin olarak belirleyen dairesel yörüngeler öngörür ancak Heisenberg belirsizlik ilkesi bunun imkansız olduğunu söyler.",
+              "alt_answers": [
+                "Bohr'un kesin yörünge tanımı, elektronun konum ve momentumunun aynı anda tam bilinemeyeceğini savunan Heisenberg ilkesiyle çelişir.",
+                "Bohr atom modelindeki net yörünge çizgileri, modern kuantum mekaniğindeki olasılıksal yaklaşım ve belirsizlik kuralıyla uyuşmaz."
+              ],
+              "explanation": "Bohr modeli katı dairesel yörüngeler kabul ederken, modern teori ve belirsizlik ilkesi orbital adı verilen bulutları (olasılık bölgelerini) savunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Modern Atom Teorisi ve Bohr Atom Teorisi Karşılaştırması",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "Her ikisi de çok katmanlı (enerji seviyeli) elektron dağılımını savunur; elektronların enerjili yapıda olduğunu kabul eder.",
+              "Bohr teorisi dairesel yörüngeler kullanırken modern teori 3 boyutlu orbitalleri (elektron bulutlarını) esas alır."
+            ],
+            [
+              "Her iki model de atomun merkezinde bir çekirdek bulunduğunu ve elektronların çekirdek etrafında bulunduğunu belirtir.",
+              "Bohr tek elektronlu sistemleri açıklarken çok elektronlularda yetersiz kalmıştır; modern teori çok elektronlu sistemleri ve Heisenberg ilkesini kapsar."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Teori, gözlemlenen olayları açıklamak için oluşturulan genel bir çerçevedir; model ise bu teoriyi somutlaştırmak için kullanılan basitleştirilmiş tasarımlardır.",
+              "alt_answers": [
+                "Atomun yapısını doğrudan göremediğimiz için onu açıklayan teoriler ve bu teorileri görselleştiren modeller kullanılır.",
+                "Bilimde soyut kavramları somutlaştırıp anlamayı kolaylaştırmak amacıyla model ve teorilerden yararlanılır."
+              ],
+              "explanation": "Atom gibi çıplak gözle görülemeyen yapıları incelemek için teoriler ve modeller zorunludur."
+            },
+            {
+              "label": "b)",
+              "answer": "Fenomen doğadaki gerçek durumdur, model ise onu anlamak için yapılan yaklaşımsal bir temsildir; bu nedenle tam birebir örtüşme yoktur.",
+              "alt_answers": [
+                "Modeller gerçeğin basitleştirilmiş kopyaları olduğundan fenomenle aralarında bire bir tam örtüşme beklenemez.",
+                "Fenomenin kendisi gerçekliğin tamamıyken, model onu açıklayabildiği kadar bir varsayımdır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "c)",
+              "answer": "Avantajı soyut kavramları somutlaştırmasıdır; dezavantajı ise gerçeğin tam ve kusursuz bir kopyası olamamasıdır.",
+              "alt_answers": [
+                "Modeller anlamayı kolaylaştırır fakat doğanın karmaşıklığını tam olarak yansıtamayabilir.",
+                "Görselleştirme ve öngörü sağlarken bazen eksik veya yanıltıcı kabuller içerebilir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tablo ve Zaman Çizelgesi",
+              "answer": "Tablodaki veriler ışığında elektron, proton ve nötronun keşif tarihleri sırasıyla Thomson, Rutherford ve Chadwick dönemindeki atom modellerine doğrudan yeni alt tanecikler olarak eklenmiştir.",
+              "alt_answers": [
+                "Keşfedilen her yeni alt tanecik, atom modellerinin güncellenmesine ve yapısal olarak gelişmesine öncülük etmiştir.",
+                "Taneciklerin keşif kronolojisi, atomun içi boş veya bölünmez olduğu yönündeki eski fikirlerin değişmesini sağlamıştır."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Keşifler sırasıyla atom modellerine yeni alt parçacıklar olarak eklenmiş, atomun bölünemez olduğu fikrini çürütmüştür.",
+              "alt_answers": [
+                "Her tanecik keşfi modelin içine çekirdek, katman veya nötron gibi yeni yapılar eklenmesini zorunlu kılmıştır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "b)",
+              "answer": "1850'de yaşayan biri atomun içi dolu ve bölünemez olduğunu düşünürken, 2000'deki biri proton, nötron, elektron ve kuarklardan oluşan karmaşık bir yapı olduğunu bilir.",
+              "alt_answers": [
+                "1850'deki insan atomu en küçük birim sanırken, 2000'deki insan atom altı parçacıklar ve kuark modelini bilir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "c)",
+              "answer": "Nötron > Proton > Elektron",
+              "alt_answers": [
+                "Nötronun kütlesi en büyük, proton ona çok yakın, elektronunki ise çok küçüktür."
+              ],
+              "explanation": "Kütle değerleri karşılaştırıldığında nötron (1,6749x10⁻²⁴ g) > proton (1,6726x10⁻²⁴ g) > elektron (9,1096x10⁻²⁸ g) şeklindedir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Nötron yüksüz olduğu için elektrik alandan etkilenmemiş ve deneysel olarak tespit edilmesi proton ve elektrona göre daha zor olmuştur.",
+              "alt_answers": [
+                "Yüksüz bir tanecik olmasından dolayı cihazlar tarafından doğrudan saptanamamış, keşfi daha gelişmiş deneyler gerektirmiştir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "Etkinlik-1.8 Atom Orbitallerinin Bağıl Enerjileri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Aynı tür s orbitalleri incelendiğinde, temel enerji seviyesi arttıkça (1s < 2s < 3s < 4s) orbitalin boyutu (hacmi) ve çekirdeğe olan ortalama uzaklığı artar.",
+              "alt_answers": [
+                "Enerji seviyesi yükseldikçe s orbitallerinin hacimleri büyümektedir.",
+                "Çekirdekten uzaklaştıkça s orbitallerinin yarıçapı ve hacmi artış gösterir."
+              ],
+              "explanation": "n sayısı büyüdükçe elektronun çekirdeğe uzaklığı ve orbitalin kapladığı alan artar."
+            },
+            {
+              "label": "2.",
+              "answer": "Aynı temel enerji seviyesinde bulunan p orbitalleri (örneğin 2px, 2py, 2pz) özdeş enerjilidir ve sadece uzaydaki yönelimleri (x, y, z eksenleri) farklıdır.",
+              "alt_answers": [
+                "Aynı katmandaki p orbitallerinin enerjileri eşit olup sadece eksen üzerindeki yönelimleri farklıdır.",
+                "px, py ve pz orbitalleri eş enerjili olup yönelim bakımından birbirlerinden ayrılır."
+              ],
+              "explanation": "p orbitalleri üç tanedir ve uzayda x, y, z eksenleri doğrultusunda yönelmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "d orbitalleri üçüncü enerji seviyesinden (3d) başlar ve beş farklı yönelime sahip özdeş orbitallerden oluşur.",
+              "alt_answers": [
+                "Üçüncü enerji seviyesinden itibaren karşımıza çıkan d orbitalleri 5 tanedir.",
+                "d alt enerji seviyesinde beş farklı yönelime sahip eş enerjili orbital bulunur."
+              ],
+              "explanation": "l = 2 açısal momentum kuantum sayısı d orbitallerini tanımlar ve m_l değerleri -2 ile +2 arasındadır (5 tane)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "Tablo 1.1: Proton, Nötron ve Elektronun Özellikleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Tanecik",
+            "Kütle (g)",
+            "Bağıl Kütle",
+            "Elektrik Yükü (C)",
+            "Bağıl Yük"
+          ],
+          "table_rows": [
+            [
+              "Elektron (e⁻)",
+              "9,1096× 10⁻²⁸",
+              "0,0005486",
+              "−1,6022× 10⁻¹⁹",
+              "−1"
+            ],
+            [
+              "Proton (p⁺)",
+              "1,6726× 10⁻²⁴",
+              "1,0072764",
+              "+1,6022× 10⁻¹⁹",
+              "+1"
+            ],
+            [
+              "Nötron (n⁰)",
+              "1,6749× 10⁻²⁴",
+              "1,0086650",
+              "0",
+              "0"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "Kontrol Noktası 1.3 - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sırasıyla: Dalton atom teorisi, Thomson atom teorisi, Rutherford atom teorisi, Bohr atom teorisi, Modern atom teorisi (Kuantum modeli).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.3 - 1. Soru a Şıkkı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Proton",
+            "Nötron",
+            "Elektron"
+          ],
+          "table_rows": [
+            [
+              "Rutherford modeli ile çekirdekte keşfedilmiştir ve pozitif yük olarak tanımlanmıştır.",
+              "Chadwick tarafından çekirdekte keşfedilmiş ve kütlenin büyük kısmını oluşturduğu belirtilmiştir.",
+              "Thomson ile üzümlü kek modelinde negatif yük olarak yer almış, Bohr'da yörüngelerde, modern modelde ise orbitallerde olasılıksal bulunmuştur."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.3 - 1. Soru b Şıkkı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "Thomson atom teorisinden sonra ortaya konmuştur.",
+              "alt_answers": [
+                "Negatif yüklerin varlığı ilk defa Thomson atom modeli ile ifade edilmiştir.",
+                "Thomson'ın üzümlü kek teorisi ile elektronlar atomda yerini almıştır."
+              ],
+              "explanation": "Thomson atom modelinde atomun içinde homojen dağılmış pozitif yükler ve gömülü negatif yüklü elektronlar olduğu öne sürülmüştür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.3 - 1. Soru c Şıkkı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "c)",
+              "answer": "Thomson atom teorisinden itibaren (elektronun keşfiyle) kabul edilmiştir.",
+              "alt_answers": [
+                "Dalton'ın bölünemez dediği atomun alt parçacıkları ilk kez Thomson modeliyle gündeme gelmiştir.",
+                "Elektronun keşfiyle atomun en küçük birim olmadığı anlaşılmıştır."
+              ],
+              "explanation": "Dalton atom teorisinde atom içi dolu ve bölünemez küreler olarak kabul edilirken, Thomson elektronu bularak atomdan küçük taneciklerin varlığını göstermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "Kontrol Noktası 1.3 - 1. Soru ç Şıkkı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ç)",
+              "answer": "Rutherford, alfa saçılması deneyiyle Thomson'ın pozitif yüklerin homojen dağıldığı ve elektronların gömülü olduğu varsayımını çürütmüş; pozitif yüklerin ve kütlenin çekirdek adı verilen çok küçük bir hacimde toplandığını, elektronların ise çekirdeğin çevresinde boşlukta bulunduğunu kanıtlamıştır.",
+              "alt_answers": [
+                "Rutherford deney sonucunda artı yüklerin merkezde toplandığını ve elektronların etrafta boşlukta olduğunu göstererek Thomson'ın kek modelini değiştirmiştir.",
+                "Thomson modelindeki homojen dağılım görüşü yerini küçük ve yoğun çekirdek modeline bırakmıştır."
+              ],
+              "explanation": "Rutherford'un altın levha deneyi, atomun büyük kısmının boşluk olduğunu ve pozitif yükün merkezde toplandığını göstermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.3 - 1. Soru d Şıkkı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "d)",
+              "answer": "Nötronun varlığı ilk atom teorilerinde (Dalton, Thomson ve Rutherford'un ilk aşamalarında) tam olarak açıklanamamıştır.",
+              "alt_answers": [
+                "Nötron taneciği erken dönem teorilerde yer almamış, daha sonra Chadwick tarafından keşfedilmiştir.",
+                "İlk atom modellerinde yüksüz tanecik olan nötrondan bahsedilmemiştir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.3 - 2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Bilimsel bilginin değişebilir ve gelişebilir (dinamik) olduğunu ifade eder. Örneğin tıp alanında hastalıkların tedavisinde geçmişte uygulanan yöntemlerin zamanla yeni teknolojilerle değişmesi benzer bir durumdur.",
+              "alt_answers": [
+                "Bu durum bilimin mutlak ve durağan olmadığını, yeni kanıtlarla güncellenebileceğini gösterir. Örnek olarak güneş sistemindeki gezegen tanımının değişmesi verilebilir.",
+                "Bilimsel bilginin zamanla geliştiğinin kanıtıdır. Tıpkı Dünya merkezli evren modelinden Güneş merkezli modele geçilmesi gibi."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.3 - 3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Tüm atom teorilerinde maddelerin en küçük yapı biriminin atom olduğu (farklı modellerle de olsa) veya atomun çekirdek ve elektronlardan oluştuğu temel düşüncesi günümüzde de geçerliliğini korumaktadır.",
+              "alt_answers": [
+                "Atomun çekirdek ve elektron barındırdığı fikri tüm modellerde ortak bir temel kabul olarak sürmektedir.",
+                "Maddenin tanecikli yapıdan oluştuğu görüşü tüm teorilerde ortaktır."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.3 - 4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Bilimsel bilginin değişmesi onun yanlış olduğu anlamına gelmez; aksine bilimin geliştiğini, yeni gözlem araçları ve deneylerle daha ayrıntılı ve doğru modellere ulaşıldığını gösterir. Atom teorileri de bu sürecin en somut örneğidir.",
+              "alt_answers": [
+                "Bilginin değişmesi doğruluğunu sorgulatmaz, eksiklerin tamamlandığını gösterir. Dalton'dan modern modele geçiş bilimin ilerlemesini kanıtlar.",
+                "Eski teoriler tamamen yanlış değil, o günkü şartlarda sınırlı gözlemlere dayanan modellerdir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "Etkinlik-1.8 Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Enerji seviyesi arttıkça orbitallerin bağıl enerjisi genellikle artar. Baş kuantum sayısı (n) büyüdükçe orbitalin çekirdeğe olan uzaklığı ve enerjisi yükselir.",
+              "alt_answers": [
+                "Baş kuantum sayısı büyüdükçe orbitallerin enerji seviyeleri de artış gösterir.",
+                "Enerji düzeyi arttıkça elektronların sahip olduğu enerji ve dolayısıyla orbitallerin bağıl enerjisi yükselir."
+              ],
+              "explanation": "n değeri arttıkça elektronlar çekirdekten uzaklaşır ve potansiyel enerjileri artar."
+            },
+            {
+              "label": "2.",
+              "answer": "Aynı enerji seviyesindeki (n) farklı tür orbitallerin enerjileri her zaman aynı değildir. Örneğin 2s orbitalinin enerjisi 2p orbitalininkinden düşüktür (2s < 2p).",
+              "alt_answers": [
+                "Aynı katmandaki farklı orbital türlerinin enerjileri farklılık gösterebilir; s orbitali p orbitalinden daha düşük enerjilidir.",
+                "Aynı temel enerji düzeyinde bulunan orbitallerin açısal momentum kuantum sayılarına (l) bağlı olarak enerjileri birbirinden farklıdır."
+              ],
+              "explanation": "Çekirdeğe yakınlık ve elektron bulutunun geometrik şekli enerji farklılıklarına neden olur."
+            },
+            {
+              "label": "3.",
+              "answer": "3. enerji seviyesindeki orbitallerin bağıl enerjileri düşükten yükseğe doğru 3s < 3p < 3d şeklindedir.",
+              "alt_answers": [
+                "Üçüncü enerji düzeyinde enerji sıralaması 3s, ardından 3p ve en yüksek 3d olacak şekildedir.",
+                "Düşükten yükseğe sıralama 3s < 3p < 3d şeklindedir."
+              ],
+              "explanation": "n+l kuralına göre 3s (3+0=3), 3p (3+1=4), 3d (3+2=5) olarak enerji artar."
+            },
+            {
+              "label": "4.",
+              "answer": "Önermeler bilimsel model ve Madelung-Kchlechkowsky kuralı (n+l kuralı) ile karşılaştırıldı. Güçlü yönler orbital görsellerinin doğru yorumlanması, zayıf yönler ise çok elektronlu atomlardaki etkileşimlerin göz ardı edilmesiydi.",
+              "alt_answers": [
+                "Bilimsel veriler ışığında yapılan değerlendirmelerde orbital enerjilerinin n+l kuralına uyduğu görüldü.",
+                "Önermelerdeki eksiklikler enerji sıralaması kuralları eklenerek giderildi."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Geçerli önermeler: 'n+l değeri büyük olan orbitalin enerjisi büyüktür.' Geçersiz önermeler: 'Aynı temel enerji düzeyindeki tüm orbitallerin enerjisi eşittir.'",
+              "alt_answers": [
+                "Diyagram verilerine göre n+l kuralı uyuşmaktadır, aynı katmandaki enerji eşitliği önermesi geçersizdir.",
+                "Enerji diyagramı önermelerimizden n+l ilişkisini doğrularken, orbital türü eşitliği varsayımımızı çürütmüştür."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "Etkinlik-1.8 Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Atom orbitallerinin bağıl enerjileri (n+l) değerine bağlıdır; n+l toplamı eşit olan orbitallerden n değeri büyük olanın enerjisi daha yüksektir.",
+              "alt_answers": [
+                "Orbitallerin enerji sıralaması n+l kuralı ile belirlenir ve bu kural çok elektronlu sistemlerde geçerlidir.",
+                "Enerji düzeyleri ve alt kabuklar baş kuantum sayısı ile açısal momentum sayısının toplamına göre sıralanır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s...",
+              "alt_answers": [
+                "Orbitallerin dolum ve enerji sırası düşükten yükseğe 1s, 2s, 2p, 3s, 3p, 4s, 3d şeklindedir.",
+                "Enerji sıralaması Aufbau kuralına göre yapıldığında 1s'den başlayarak n+l artışına göre ilerler."
+              ],
+              "explanation": "Madelung kuralı (n+l değerleri) takip edilerek sıralama yapılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası 1.4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. 1. enerji seviyesi",
+              "answer": "1s (1 orbital)",
+              "alt_answers": [],
+              "explanation": "n=1 için l=0 (s orbitali) vardır, 1 tür orbital bulunur."
+            },
+            {
+              "label": "1. 2. enerji seviyesi",
+              "answer": "2s, 2p (4 orbital)",
+              "alt_answers": [],
+              "explanation": "n=2 için s(1) ve p(3) olmak üzere toplam 4 orbital vardır."
+            },
+            {
+              "label": "1. 3. enerji seviyesi",
+              "answer": "3s, 3p, 3d (9 orbital)",
+              "alt_answers": [],
+              "explanation": "n=3 için s(1), p(3) ve d(5) olmak üzere toplam 9 orbital vardır."
+            },
+            {
+              "label": "1. 4. enerji seviyesi",
+              "answer": "4s, 4p, 4d, 4f (16 orbital)",
+              "alt_answers": [],
+              "explanation": "n=4 için s(1), p(3), d(5) ve f(7) olmak üzere toplam 16 orbital vardır."
+            },
+            {
+              "label": "2. 1. enerji seviyesi",
+              "answer": "En fazla 2 elektron",
+              "alt_answers": [],
+              "explanation": "1 orbital x 2 = 2 elektron."
+            },
+            {
+              "label": "2. 2. enerji seviyesi",
+              "answer": "En fazla 8 elektron",
+              "alt_answers": [],
+              "explanation": "4 orbital x 2 = 8 elektron."
+            },
+            {
+              "label": "2. 3. enerji seviyesi",
+              "answer": "En fazla 18 elektron",
+              "alt_answers": [],
+              "explanation": "9 orbital x 2 = 18 elektron."
+            },
+            {
+              "label": "2. 4. enerji seviyesi",
+              "answer": "En fazla 32 elektron",
+              "alt_answers": [],
+              "explanation": "16 orbital x 2 = 32 elektron."
+            },
+            {
+              "label": "3.",
+              "answer": "Bir enerji seviyesindeki toplam orbital sayısı n² kadardır. Bulunabilecek en fazla elektron sayısı ise 2n² formülüyle ifade edilir.",
+              "alt_answers": [
+                "Enerji seviyesindeki orbital sayısı n kare iken, maksimum elektron sayısı bunun iki katı yani 2n karedir.",
+                "n. enerji düzeyinde n² tane orbital ve 2n² tane elektron yer alır."
+              ],
+              "explanation": "Kuantum sayıları matematiksel olarak n² kuralını verir."
+            },
+            {
+              "label": "4.",
+              "answer": "Karekodu okutarak dijital içerik ve simülasyonlara ulaşabilirsiniz.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

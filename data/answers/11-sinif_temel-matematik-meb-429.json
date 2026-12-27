@@ -11,7 +11,7 @@
   "title": "Temel Matematik 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/temel-matematik-11sinif-ders-kitabi_20260930_093904_083.pdf",
   "pdf_hash": "0721b1f368d925599d37d6838b64d9efcbdcc5105c2afadf7149034df5382e5c",
-  "updated_at": "2026-12-27T05:31:22.414142+00:00",
+  "updated_at": "2026-12-27T13:04:54.197818+00:00",
   "pages": {
     "12": {
       "page": 12,
@@ -11493,6 +11493,59 @@
                 "Yamuk biçimindeki bölgenin alanı 15 br²'dir."
               ],
               "explanation": "A, B, C ve G noktaları seçildiğinde alt ve üst tabanları sırasıyla 5 ve 3 birim, yüksekliği 3 birim olan bir yamuk elde edilir. Alan = ((5+3)·3)/2 = 12 veya farklı nokta seçimlerine göre hesaplanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "185": {
+      "page": 185,
+      "pdf_page": 185,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme Devamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Örgün ve yaygın eğitim kütüphaneleri için verilen 2019-2023 yılları arasındaki kitap sayıları (32, 34.5, 34.3, 44, 69) kullanılarak histogram, çizgi grafiği ve kutu grafiği çizilir.",
+              "alt_answers": [],
+              "explanation": "Önceki sayfadaki grafikten ilgili veri seti alınarak istenen grafik türleri oluşturulur."
+            },
+            {
+              "label": "b) Aritmetik ortalama",
+              "answer": "22.58",
+              "alt_answers": [],
+              "explanation": "(20.7 + 21.1 + 22.4 + 23.1 + 24.2) / 5 = 111.5 / 5 = 22.3 (Önceki sayfadaki verilere göre)"
+            },
+            {
+              "label": "b) Ortanca",
+              "answer": "22.4",
+              "alt_answers": [],
+              "explanation": "Veriler küçükten büyüğe sıralandığında (20.7, 21.1, 22.4, 23.1, 24.2) ortadaki değer 22.4'tür."
+            },
+            {
+              "label": "b) Tepe Değer",
+              "answer": "Yoktur",
+              "alt_answers": [],
+              "explanation": "Veri setindeki tüm değerler birbirinden farklıdır ve her biri bir kez tekrar etmiştir."
+            },
+            {
+              "label": "b) Açıklık",
+              "answer": "3.5",
+              "alt_answers": [],
+              "explanation": "En büyük değer ile en küçük değerin farkıdır: 24.2 - 20.7 = 3.5"
+            },
+            {
+              "label": "b) Standart sapma",
+              "answer": "1.31",
+              "alt_answers": [],
+              "explanation": "Aritmetik ortalamaya göre veri dağılımının yayılım ölçüsü hesaplanır."
             }
           ],
           "table_headers": [],
