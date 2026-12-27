@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T13:28:51.916685+00:00",
-  "total_pages": 3462,
-  "clean_pages": 3194,
-  "flagged_pages_count": 268,
+  "generated_at": "2026-12-27T22:32:06.236037+00:00",
+  "total_pages": 4103,
+  "clean_pages": 3792,
+  "flagged_pages_count": 311,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.3,
+  "quality_score_pct": 92.4,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -102,17 +102,8 @@
       "page_key": "68",
       "pdf_page": 68,
       "issues": [
-        "[9. Etkinlik - Fermantasyon Deneyi ve Uygulama Basamakları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
-        "[9. Etkinlik - Fermantasyon Deneyi ve Uygulama Basamakları] 7 ile 9 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "10-sinif_biyoloji-meb-71",
-      "title": "Biyoloji Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "77",
-      "pdf_page": 77,
-      "issues": [
-        "[1. Tema Ölçme ve Değerlendirme Soruları] '4.' için kaçamak cevap ('Öğrencinin kendi görüşüne bağlıdır. (Örnek: Güneş panel...')."
+        "[9. Etkinlik - Uygulama Basamakları ve Sorular] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[9. Etkinlik - Uygulama Basamakları ve Sorular] 7 ile 9 arasındaki soru(lar) atlanmış olabilir."
       ]
     },
     {
@@ -121,8 +112,8 @@
       "page_key": "99",
       "pdf_page": 99,
       "issues": [
-        "[1. Etkinlik Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir).",
-        "[1. Etkinlik Soruları] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
+        "[1. Etkinlik] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir).",
+        "[1. Etkinlik] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
       ]
     },
     {
@@ -149,7 +140,7 @@
       "page_key": "155",
       "pdf_page": 155,
       "issues": [
-        "[7. Etkinlik - Devamı] 5 ile 9 arasındaki soru(lar) atlanmış olabilir."
+        "[7. Etkinlik - Devamı (Araştırma Soruları ve Uygulama Basamakları)] 5 ile 9 arasındaki soru(lar) atlanmış olabilir."
       ]
     },
     {
@@ -159,7 +150,7 @@
       "pdf_page": 168,
       "issues": [
         "[9. Etkinlik - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[9. Etkinlik - Soru 3 ve 4] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+        "[9. Etkinlik - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -222,7 +213,7 @@
       "page_key": "105",
       "pdf_page": 105,
       "issues": [
-        "[2.6. Soru] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "[2.6. Soru - b ve c Şıkları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
       ]
     },
     {
@@ -428,8 +419,8 @@
       "page_key": "50",
       "pdf_page": 50,
       "issues": [
-        "[Değerlendirme - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Değerlendirme - 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Değerlendirme 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -463,10 +454,19 @@
     {
       "book_id": "10-sinif_kimya-meb-75",
       "title": "Kimya 10.Sınıf Ders Kitabı",
-      "page_key": "79",
-      "pdf_page": 79,
+      "page_key": "67",
+      "pdf_page": 67,
       "issues": [
-        "[Çok Farklıyız - Etkinlik Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "70",
+      "pdf_page": 70,
+      "issues": [
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -475,7 +475,7 @@
       "page_key": "82",
       "pdf_page": 82,
       "issues": [
-        "[Kontrol Noktası - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Kontrol Noktası 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -490,10 +490,10 @@
     {
       "book_id": "10-sinif_kimya-meb-75",
       "title": "Kimya 10.Sınıf Ders Kitabı",
-      "page_key": "107",
-      "pdf_page": 107,
+      "page_key": "100",
+      "pdf_page": 100,
       "issues": [
-        "[Kontrol Noktası 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Çalışma Yaprağı] '1.' için kaçamak cevap ('Piston 4 litreden 1 konuma (1 L) getirildiğinde basınç ...')."
       ]
     },
     {
@@ -508,10 +508,39 @@
     {
       "book_id": "10-sinif_kimya-meb-75",
       "title": "Kimya 10.Sınıf Ders Kitabı",
-      "page_key": "148",
-      "pdf_page": 148,
+      "page_key": "155",
+      "pdf_page": 155,
       "issues": [
-        "[1. Etkinlik - Çözünme (Soru 2)] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Değerlendirme 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "158",
+      "pdf_page": 158,
+      "issues": [
+        "[Kontrol Noktası 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "166",
+      "pdf_page": 166,
+      "issues": [
+        "[3. Tanılayıcı Dallanmış Ağaç] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "169",
+      "pdf_page": 169,
+      "issues": [
+        "[Deney Planı] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Bulgular ve Sonuç Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -520,7 +549,8 @@
       "page_key": "171",
       "pdf_page": 171,
       "issues": [
-        "[Kontrol Noktası - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Kontrol Noktası - Soru 2 Devamı] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Kontrol Noktası - Soru 3] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -529,7 +559,44 @@
       "page_key": "175",
       "pdf_page": 175,
       "issues": [
-        "[2. Etkinlik - b) ve c) ve ç) Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "[Etkinlik Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "179",
+      "pdf_page": 179,
+      "issues": [
+        "[Kontrol Noktası - 2. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "183",
+      "pdf_page": 183,
+      "issues": [
+        "[3. Çözelti Türlerini Karşılaştırma] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "193",
+      "pdf_page": 193,
+      "issues": [
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[Değerlendirme 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "197",
+      "pdf_page": 197,
+      "issues": [
+        "[3. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
       ]
     },
     {
@@ -547,21 +614,12 @@
       "page_key": "232",
       "pdf_page": 232,
       "issues": [
-        "[Hazır mısınız?] '1. Sürdürülebilirlik' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
-        "[Hazır mısınız?] '2. Su Tasarrufu' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
-        "[Hazır mısınız?] '3. Su Ayak İzi' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
-        "[Hazır mısınız?] '4. Karbon Ayak İzi' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
-        "[Hazır mısınız?] '5. Sera Etkisi' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...').",
-        "[Hazır mısınız?] '6. Asit Yağmuru' için kaçamak cevap ('Öğrencinin kendi bilgi düzeyine göre işaretleyeceği ala...')."
-      ]
-    },
-    {
-      "book_id": "10-sinif_kimya-meb-75",
-      "title": "Kimya 10.Sınıf Ders Kitabı",
-      "page_key": "235",
-      "pdf_page": 235,
-      "issues": [
-        "[Bulgular ve Sonuç] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
+        "[Hazır mısınız?] '1.' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre sürdürülebilir...').",
+        "[Hazır mısınız?] '2.' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre su tasarrufu k...').",
+        "[Hazır mısınız?] '3.' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre su ayak izi ka...').",
+        "[Hazır mısınız?] '4.' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre karbon ayak iz...').",
+        "[Hazır mısınız?] '5.' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre sera etkisi ka...').",
+        "[Hazır mısınız?] '6.' için kaçamak cevap ('Öğrencinin kendi hatırlama düzeyine göre asit yağmuru k...')."
       ]
     },
     {
@@ -571,6 +629,15 @@
       "pdf_page": 236,
       "issues": [
         "[Değerlendirme Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kimya-meb-75",
+      "title": "Kimya 10.Sınıf Ders Kitabı",
+      "page_key": "253",
+      "pdf_page": 253,
+      "issues": [
+        "[Ölçme ve Değerlendirme Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -1064,6 +1131,24 @@
       ]
     },
     {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "43",
+      "pdf_page": 43,
+      "issues": [
+        "[Tanılayıcı Dallanmış Ağaç] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "75",
+      "pdf_page": 75,
+      "issues": [
+        "[Sinir Sistemi Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
       "book_id": "11-sinif_fizik-meb-404",
       "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
       "page_key": "32",
@@ -1236,6 +1321,245 @@
       "pdf_page": 394,
       "issues": [
         "[7. Soru - b ve c Şıkları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "18",
+      "pdf_page": 18,
+      "issues": [
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "24",
+      "pdf_page": 24,
+      "issues": [
+        "[1. Etkinlik (Devam)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "41",
+      "pdf_page": 41,
+      "issues": [
+        "[ETKİLEŞİM b) ve c)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "44",
+      "pdf_page": 44,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "45",
+      "pdf_page": 45,
+      "issues": [
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "73",
+      "pdf_page": 73,
+      "issues": [
+        "[Değerlendirme] 3 ile 7 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "74",
+      "pdf_page": 74,
+      "issues": [
+        "[1.13. Etkinlik - Hipotez Oluşturma] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "75",
+      "pdf_page": 75,
+      "issues": [
+        "[1.13. Etkinlik - Değişkenlerin Belirlenmesi ve Deney Planı] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "76",
+      "pdf_page": 76,
+      "issues": [
+        "[1.14. Etkinlik - Tepkime Hızına Derişimin Etkisi] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "79",
+      "pdf_page": 79,
+      "issues": [
+        "[1.15. Etkinlik - Tepkime Hızına Sıcaklığın Etkisi] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[1.15. Etkinlik - Tepkime Hızına Sıcaklığın Etkisi] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "82",
+      "pdf_page": 82,
+      "issues": [
+        "[1.16. Etkinlik - Hipotez ve Planlama] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "85",
+      "pdf_page": 85,
+      "issues": [
+        "[1.17. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[1.17. Etkinlik] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "101",
+      "pdf_page": 101,
+      "issues": [
+        "[Boşluk Doldurma Soruları (2-16)] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "122",
+      "pdf_page": 122,
+      "issues": [
+        "[Alıştırmalar] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "125",
+      "pdf_page": 125,
+      "issues": [
+        "[8. Deney ve Etkinlik Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "159",
+      "pdf_page": 159,
+      "issues": [
+        "[3. Soru Devamı - Dengeye Etki Eden Faktörler] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "176",
+      "pdf_page": 176,
+      "issues": [
+        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "185",
+      "pdf_page": 185,
+      "issues": [
+        "[2.15. Etkinlik - 2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "215",
+      "pdf_page": 215,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "248",
+      "pdf_page": 248,
+      "issues": [
+        "[Değerlendirme - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[2.5. Çalışma Yaprağı - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "263",
+      "pdf_page": 263,
+      "issues": [
+        "[2-17. Boşluk Doldurma] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "265",
+      "pdf_page": 265,
+      "issues": [
+        "[19. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "284",
+      "pdf_page": 284,
+      "issues": [
+        "[Neler Hatırlıyorum?] '1.' için kaçamak cevap ('Öğrencinin kendi ön bilgilerine göre işaretleyeceği ala...')."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "286",
+      "pdf_page": 286,
+      "issues": [
+        "[Değerlendirme] 2 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "287",
+      "pdf_page": 287,
+      "issues": [
+        "[Fermantasyon Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[Fermantasyon Soruları] 2 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_kimya-meb-416",
+      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "page_key": "313",
+      "pdf_page": 313,
+      "issues": [
+        "[Boşluk Doldurma Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -1537,326 +1861,6 @@
       "issues": [
         "[Alıştırmalar I - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
         "[Alıştırmalar I - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "152",
-      "pdf_page": 152,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "156",
-      "pdf_page": 156,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "185",
-      "pdf_page": 185,
-      "issues": [
-        "[Ön Değerlendirme Devamı] 'a)' için kaçamak cevap ('Örgün ve yaygın eğitim kütüphaneleri için verilen 2019-...')."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "192",
-      "pdf_page": 192,
-      "issues": [
-        "[4. Uygulama: İstatistiksel Araştırmalarda Verilerin Analizi ve Analiz Sonuçlarının Yorumlanması] 10 ile 12 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "193",
-      "pdf_page": 193,
-      "issues": [
-        "[4. Örnek Çözüm] 'Çözüm' için kaçamak cevap ('İstatistik yazılım programı kullanılarak serpme grafiği...')."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "55",
-      "pdf_page": 55,
-      "issues": [
-        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "105",
-      "pdf_page": 105,
-      "issues": [
-        "[2. Hikâye haritasında belirlediğiniz unsurları aşağıdaki başlıklara göre örnekteki gibi açıklayınız.] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "111",
-      "pdf_page": 111,
-      "issues": [
-        "[Ders Dışı Etkinlik] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "124",
-      "pdf_page": 124,
-      "issues": [
-        "[Sıra Sizde] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "125",
-      "pdf_page": 125,
-      "issues": [
-        "[Sıra Sizde] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "132",
-      "pdf_page": 132,
-      "issues": [
-        "[Düşünelim Paylaşalım - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Düşünelim Paylaşalım - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "133",
-      "pdf_page": 133,
-      "issues": [
-        "[Konuşma Planı ve Uygulama Çalışmaları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "146",
-      "pdf_page": 146,
-      "issues": [
-        "[Çalışma Kâğıdı Değerlendirmesi] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "176",
-      "pdf_page": 176,
-      "issues": [
-        "[Metni Anlayalım] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "188",
-      "pdf_page": 188,
-      "issues": [
-        "[3. Soru] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "189",
-      "pdf_page": 189,
-      "issues": [
-        "[Düşünelim Paylaşalım - Eşleş] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Düşünelim Paylaşalım - Paylaş] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "202",
-      "pdf_page": 202,
-      "issues": [
-        "[Sıra Sizde 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "211",
-      "pdf_page": 211,
-      "issues": [
-        "[3. Roman Kişisi Seçimi] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "219",
-      "pdf_page": 219,
-      "issues": [
-        "[Metni Anlayalım] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
-        "[Metni Anlayalım] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "239",
-      "pdf_page": 239,
-      "issues": [
-        "[Metin İnceleme ve Değerlendirme Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "242",
-      "pdf_page": 242,
-      "issues": [
-        "[Metin İnceleme ve Rol Paylaşımı] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "268",
-      "pdf_page": 268,
-      "issues": [
-        "[Düşünelim Paylaşalım - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "279",
-      "pdf_page": 279,
-      "issues": [
-        "[Birlikte Çalışalım - Beyin Fırtınası] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "281",
-      "pdf_page": 281,
-      "issues": [
-        "[Sorular] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_turk-dili-ve-edebiyati-meb-430",
-      "title": "Türk Dili Ve Edebiyatı 11.Sınıf Ders Kitabı",
-      "page_key": "286",
-      "pdf_page": 286,
-      "issues": [
-        "[Dinleme / İzleme Etkinliği] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "19",
-      "pdf_page": 19,
-      "issues": [
-        "[Değerlendirme - Sorular] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "36",
-      "pdf_page": 36,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "37",
-      "pdf_page": 37,
-      "issues": [
-        "[CERN ve Bilim Çalışmaları Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "38",
-      "pdf_page": 38,
-      "issues": [
-        "[Öz Değerlendirme Formu] Tablo hücrelerinin çoğu boş bırakılmış."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "48",
-      "pdf_page": 48,
-      "issues": [
-        "[3. Soru] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "55",
-      "pdf_page": 55,
-      "issues": [
-        "[1. Etkinlik Soruları] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "56",
-      "pdf_page": 56,
-      "issues": [
-        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "61",
-      "pdf_page": 61,
-      "issues": [
-        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "75",
-      "pdf_page": 75,
-      "issues": [
-        "[Vektörel Toplama Alıştırmaları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "9-sinif_fizik-meb-38",
-      "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
-      "page_key": "96",
-      "pdf_page": 96,
-      "issues": [
-        "[VI. Aşama Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     }
   ]

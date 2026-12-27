@@ -11,7 +11,7 @@
   "title": "Fizik Dersi 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi-10sinif-ders-kitabi_20261012_224944_785.pdf",
   "pdf_hash": "f091f855b18b9d6cd8b2f03430099afb5850d812c21748de53112d75a113a190",
-  "updated_at": "2026-12-27T13:17:46.196474+00:00",
+  "updated_at": "2026-12-27T22:08:58.258879+00:00",
   "pages": {
     "15": {
       "page": 15,
@@ -4907,7 +4907,7 @@
       "pdf_page": 105,
       "activities": [
         {
-          "title": "2.6. Soru a) Tablosu",
+          "title": "2.6. Soru",
           "type": "table",
           "items": [],
           "table_headers": [
@@ -4934,37 +4934,49 @@
             ],
             [
               "Buzdolabı",
-              "0,16",
+              "0,23",
               "24",
-              "115,2",
-              "172,8"
+              "165,6",
+              "248,4"
             ],
             [
               "TOPLAM",
-              "-",
-              "-",
-              "345",
-              "517,5"
+              "",
+              "",
+              "395,4",
+              "593,1"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
-          "note": "Etiketteki değerlere göre Bilgisayar=65 W (0,065 kW), Ütü=2380 W (2,38 kW), Buzdolabı=160 W (0,16 kW) alınmıştır."
+          "note": "Etkinlik a şıkkındaki tablonun tamamlanmış halidir."
         },
         {
-          "title": "2.6. Soru",
+          "title": "2.6. Soru - b ve c Şıkları",
           "type": "qa",
           "items": [
             {
               "label": "b)",
-              "answer": "Örneğin ütünün günlük kullanım süresi 1 saat azaltılırsa, bir ayda sağlanan tasarruf: 2,38 kW * 1 saat * 30 gün = 71,4 kWh olur. Maddi karşılığı ise 71,4 * 1,5 = 107,1 TL tasarruf sağlanır."
+              "answer": "Bilgisayarın günlük kullanım süresi 1 saat azaltılırsa bir ayda sağlanan tasarruf: 0,065 kW × 1 h × 30 gün = 1,95 kWh enerji ve 1,95 × 1,5 = 2,925 TL'dir.",
+              "alt_answers": [
+                "Günlük kullanım süresi 1 saat azaltılan bilgisayar için aylık 1,95 kWh tasarruf sağlanır.",
+                "Bilgisayarda yapılacak 1 saatlik günlük azaltım ile ayda 2,925 TL tasarruf elde edilir."
+              ],
+              "explanation": "Tasarruf miktarı = Cihazın Gücü (kW) × Azaltılan Süre (h) × 30 gün formülüyle hesaplanır."
             },
             {
               "label": "c)",
-              "answer": "Farklı cihaz güçlerinin seçilmesi veya kullanım sürelerinin farklı tahmin edilmesi sonuçları değiştirir. Enerji tüketimini azaltmak için A sınıfı cihazlar tercih edilmeli, kullanılmayan cihazlar fişte bırakılmamalıdır. Bu tasarruf aile bütçesine doğrudan katkı sağlarken ülke genelinde enerji ithalatını ve dışa bağımlılığı azaltır."
+              "answer": "Enerji tüketimini azaltmak için A sınıfı cihazlar tercih edilmeli, kullanılmayan cihazlar fişte bırakılmamalıdır. Bu tasarruf aile bütçesine katkı sağlarken ülke dışa bağımlılığını azaltır.",
+              "alt_answers": [
+                "Cihazların çalışma sürelerinin kısılması aile bütçesini rahatlatırken enerji tasarrufu sağlar.",
+                "Enerji israfının önlenmesi hem ekonomik kazanç sunar hem de ülke ekonomisine destek olur."
+              ],
+              "explanation": "Etkinlik yorum sorusu olup bilinçli tüketim alışkanlıklarını pekiştirmeyi amaçlar."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -7459,19 +7471,26 @@
           "items": [
             {
               "label": "1.",
-              "answer": "Vana açıldığında su borusu boyunca su akışı başlar; anahtar kapatıldığında ise devre tamamlanır ve elektrik akımı oluşarak lamba ışık verir."
+              "answer": "Vana açıldığında su tesisatında su borulardan akmaya başlar; anahtar kapatıldığında ise basit elektrik devresinde yüklerin (elektronların) hareketiyle elektrik akımı oluşur ve lamba ışık verir.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "Borunun daralan kısmı suyun geçişini zorlaştırır, debiyi azaltır ve orada akışa karşı bir direnç oluşturur."
+              "answer": "Kireçlenme sebebiyle daralan boru, suyun akışına karşı bir direnç oluşturarak suyun akış hızını yavaşlatır ve debisini azaltır.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "Devre tamamlanır, üretecin sağladığı potansiyel fark etkisiyle iletken tel üzerinden elektronlar hareket eder ve elektrik akımı geçerek devre çalışır."
+              "answer": "Anahtar kapatıldığında devre tamamlanır, üreteç devrede potansiyel fark oluşturur ve iletken tel üzerinden elektrik akımı geçerek lambanın yanması sağlanır.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -7480,7 +7499,7 @@
           "type": "table",
           "items": [],
           "table_headers": [
-            "Su Tesisatındaki Eleman",
+            "Su Tesisatındaki Elemanlar",
             "Elektrik Devresinde Eşleştirdiğiniz Eleman",
             "Elektrik Devresindeki Tahminî Görevi",
             "Benzer Yönleri",
@@ -7489,40 +7508,41 @@
           "table_rows": [
             [
               "Pompa",
-              "Üreteç (Pil / Güç Kaynağı)",
-              "Devredeki yüklerin (elektronların) hareketi için gerekli potansiyel farkı sağlar.",
-              "Her ikisi de akış veya hareket için gerekli itici gücü/enerjiyi sağlar.",
-              "Pompa fiziksel olarak su pompalar, üreteç ise elektriksel potansiyel fark oluşturur."
+              "Üreteç (Pil)",
+              "Devredeki yüklerin hareketi için gerekli potansiyel farkı (enerjiyi) sağlar.",
+              "Akış veya hareket için itici güç sağlaması",
+              "Biri su pompalar, diğeri elektrik enerjisi ve potansiyel fark sağlar"
             ],
             [
               "Boru",
-              "İletken Tel",
-              "Elektrik akımını oluşturan yüklerin iletilmesini sağlar.",
-              "Her ikisi de akışkanın veya yüklerin ilerleyebileceği bir yol sunar.",
-              "Boru içi boş bir kanaldır, iletken tel ise ser elektronların bulunduğu katı maddedir."
+              "İletken tel",
+              "Elektrik akımının (yüklerin) iletilmesini sağlar.",
+              "İçinden madde/akış geçişine yol oluşturması",
+              "Biri su taşır, diğeri serbest elektronların geçişine yol olur"
             ],
             [
               "Vana",
               "Anahtar",
-              "Devreyi açıp kapatarak akımın geçişini kontrol eder.",
-              "Her ikisi de akışı istenildiğinde durdurup başlatmaya yarar.",
-              "Vana mekanik olarak suyu keser, anahtar ise devre bağlantısını keserek elektriksel akışı engeller."
+              "Devreden akım geçişini kontrol eder (açar veya kapatır).",
+              "Akışı durdurup başlatabilme kontrolü",
+              "Biri mekanik su akışını, diğeri elektriksel akımı kontrol eder"
             ],
             [
               "Kireçlenme sebebiyle daralmış boru",
               "Direnç",
-              "Akımın geçişini zorlaştırarak akım şiddetini sınırlar.",
-              "Her ikisi de akışa karşı zorluk gösterir.",
-              "Boru daralması fiziksel tıkanıklıktır, direnç ise maddenin elektriksel özelliğinden kaynaklanır."
+              "Elektrik akımına karşı zorluk göstererek akımı sınırlandırır.",
+              "Akışa karşı direnç/zorluk göstermesi",
+              "Biri mineral birikimidir, diğeri devre elemanıdır"
             ],
             [
               "Borudan akan su",
-              "Elektrik Akımı (Elektron Hareketi)",
-              "Devre boyunca taşınan enerji akışını temsil eder.",
-              "Her ikisi de bir yerden başka bir yere madde veya yük taşıyarak enerji aktarır.",
-              "Su maddedir, elektrik akımı ise yüklerin hareketidir."
+              "Elektrik akımı (Serbest elektronlar)",
+              "Devre boyunca hareket ederek enerjiyi taşır.",
+              "Bir yerden başka bir yere madde veya yük akışı sağlaması",
+              "Biri sıvı akışıdır, diğeri elektriksel yük hareketidir"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -7818,28 +7838,49 @@
       "pdf_page": 172,
       "activities": [
         {
-          "title": "1. Çalışma Yaprağı Soruları",
+          "title": "Çalışma Yaprağı - 1. Soru",
           "type": "qa",
           "items": [
             {
               "label": "a)",
-              "answer": "Su deposu, basit bir elektrik devresindeki üreteç (pil) ile ilişkilendirilebilir. Üreteç nasıl devreye enerji sağlıyorsa, su deposu da suya potansiyel enerji sağlayarak akışını sağlar."
+              "answer": "Su deposu, basit bir elektrik devresindeki üreteç (pil veya akü) ile ilişkilendirilebilir. Üreteç devredeki yüklerin hareket etmesi için gerekli enerjiyi sağlarken, su deposu da suyun akması için gerekli potansiyel enerjiyi sağlar.",
+              "alt_answers": [
+                "Pil veya güç kaynağı ile benzerlik gösterir çünkü sisteme enerji sağlar.",
+                "Elektrik devrelerindeki potansiyel farkı oluşturan üretece karşılık gelir."
+              ],
+              "explanation": "Üreteç elektrik devresinde yükleri hareket ettiren potansiyel fark yaratır; su deposu da benzer şekilde suyun yüksekten akmasını sağlayarak basınç (potansiyel fark) oluşturur."
             },
             {
               "label": "b)",
-              "answer": "Su deposunun yüksekte olmasının sebebi suya potansiyel enerji kazandırmaktır. Bu durum, elektrik devresindeki gerilim (potansiyel fark) kavramı ile ilişkilendirilir."
+              "answer": "Su deposunun yüksekliğe konulması suyun potansiyel enerji kazanmasını ve borularda basınç oluşmasını sağlar. Bu durum elektrik devresindeki potansiyel fark (gerilim) kavramı ile ilişkilendirilebilir.",
+              "alt_answers": [
+                "Yüksek konum suyun akışını sağlayan basıncı oluşturur; bu da devredeki gerilime denktir.",
+                "Potansiyel fark oluşturmak amacıyla yapılır, elektrikte gerilim bu görevi üstlenir."
+              ],
+              "explanation": "Yükseklik suyun akış hızını ve basıncını belirler. Elektrikte de iletkenin uçları arasındaki potansiyel fark (gerilim) elektronların hareketini sağlar."
             },
             {
               "label": "c)",
-              "answer": "Vana, elektrik devresindeki anahtar ile ilişkilendirilebilir; çünkü vana su akışını kesip açarken anahtar da akım geçişini kontrol eder."
+              "answer": "Vana ve musluk, elektrik devresindeki anahtar ile ilişkilendirilebilir. Vana veya musluk açıldığında su akışı başlar, kapatıldığında ise akış kesilir.",
+              "alt_answers": [
+                "Su akışını açıp kapamaya yarayan vana veya musluk anahtar görevi görür.",
+                "Devreyi açıp kapatan anahtar elemanı tesisattaki vana ile aynı işlevi yapar."
+              ],
+              "explanation": "Anahtar devreyi açıp kapatarak akımın geçişini kontrol eder. Tesisattaki vana ve musluklar da suyun geçişini aynı mantıkla kontrol eder."
             },
             {
               "label": "ç)",
-              "answer": "Su sayacı, elektrik devresinde harcanan enerjiyi veya akım miktarını ölçen ampermetre veya sayaçlar ile ilişkilendirilebilir."
+              "answer": "Su sayacı, elektrik devresindeki ampermetre ile ilişkilendirilebilir. Su sayacı geçen su miktarını (debi) ölçerken, ampermetre devreden geçen akım şiddetini ölçer.",
+              "alt_answers": [
+                "Devreden geçen akım şiddetini ölçen ampermetreye benzer.",
+                "Akım miktarını ölçen ölçü aletleri (ampermetre) ile eş değerdir."
+              ],
+              "explanation": "Su sayacı birim zamanda geçen su miktarını kaydeder. Ampermetre de birim zamanda kesitten geçen yük miktarını (akım şiddeti) ölçer."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -8140,12 +8181,18 @@
           "type": "qa",
           "items": [
             {
-              "label": "Cevap",
-              "answer": "Anahtar kapatıldığı anda iletken telin içerisindeki serbest elektronlar zaten tel boyunca baştan sona kadar mevcuttur. Elektrik alan iletken boyunca neredeyse ışık hızıyla yayıldığı için, anahtar kapatıldığı an telin her yerindeki serbest elektronlar aynı anda hareket etmeye başlar. Bu nedenle elektronların sürati düşük olsa da lamba anında ışık verir."
+              "label": "3.3.",
+              "answer": "Devreyi oluşturan iletken tellerde serbest elektronlar zaten baştan sona kadar doludur. Anahtar kapatıldığında elektrik alan kablo boyunca ışık hızına yakın bir süratle yayılır ve tüm serbest elektronlar aynı anda harekete geçerek lambanın anında ışık vermesini sağlar.",
+              "alt_answers": [
+                "Kablodaki elektrik alanının ışık hızına yakın bir hızla yayılması, tüm serbest elektronların aynı anda harekete başlamasını sağlar.",
+                "Elektronların kendi drift hızı çok yavaş olsa da elektrik alanın iletken içerisindeki yayılma hızı çok yüksektir."
+              ],
+              "explanation": "Elektrik devresinde akım oluşturmak için elektronların baştan sona gitmesi gerekmez; mevcut elektronlar elektrik alanın etkisiyle anında harekete geçer."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -10032,11 +10079,17 @@
           "items": [
             {
               "label": "4.",
-              "answer": "Topraklaması yapılmamış buzdolabına dokunan insan üzerinden geçecek akım: I = V / R = 220 V / 2000 Ω = 0,11 A = 110 mA'dir. Topraklama yapılmış durumda ise akımın büyük kısmı direnci çok düşük olan topraklama hattından geçeceği için insan üzerinden geçen akım güvenli sınırların çok altında (neredeyse sıfır) olur."
+              "answer": "Topraklaması yapılmış buzdolabında kaçak akım direnci çok düşük olan toprak hattı üzerinden toprağa aktarılır, bu yüzden insan üzerinden geçen akım sıfıra yakın olur (0 A). Topraklaması yapılmamış buzdolabına dokunan 2000 Ω direncindeki insan üzerinden geçen akım I = V / R = 220 / 2000 = 0,11 A = 110 mA olur.",
+              "alt_answers": [
+                "Topraklanmış cihazda akım insan yerine toprak hattından geçer (0 mA); topraklanmamış cihazda ise insan üzerinden 110 mA akım geçer.",
+                "Topraklı cihazda insan akıma maruz kalmazken, topraksız cihazda 110 mA'lik tehlikeli bir akım insan vücudundan geçer."
+              ],
+              "explanation": "Ohm yasası (I = V / R) kullanılarak hesaplanır. Topraklama, kaçak akımın insan yerine direnci çok düşük olan toprak kablosundan akmasını sağlar."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -10252,35 +10305,68 @@
       "pdf_page": 226,
       "activities": [
         {
-          "title": "2. Soru",
+          "title": "2.",
           "type": "qa",
           "items": [
             {
               "label": "a)",
-              "answer": "Musluklardan akan suyun akış hızı ve muslukların açık kalma süresi artırıldığında kaplara akan su miktarı artacağından kaplarda biriken su miktarı da artar."
+              "answer": "Musluklardan akan suyun akış hızı ve açık kalma süresi artırıldığında kaplara akan toplam su miktarı artar, dolayısıyla kaplarda biriken su miktarı da artar.",
+              "alt_answers": [
+                "Muslukların debisi ve açık kalma süresinin artması kaplardaki su seviyesini yükseltir.",
+                "Daha hızlı akan ve daha uzun süre açık kalan musluklar kaplarda biriken su miktarını çoğaltır."
+              ],
+              "explanation": ""
             },
             {
               "label": "b)",
-              "answer": "Musluktan akan suyun hızı elektrik akımını, musluğun açık kalma süresi zamanı, kapta biriken su miktarı ise devreden geçen toplam yük miktarını (q = I · t) temsil eder."
+              "answer": "Musluktan akan su miktarı (akış hızı x süre) iletken kesitinden geçen toplam yükü (q = I x t), suyun akış hızı elektrik akımını (I), musluğun açık kalma süresi ise zamanı (t) temsil eder.",
+              "alt_answers": [
+                "Su akışı elektrik akımını, toplam su miktarı yük miktarını ve akış süresi de zamanı ifade eder."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "3. Soru",
+          "title": "3.",
           "type": "diagram",
           "items": [
             {
               "label": "a)",
-              "answer": "Tablo 1 verilerine göre çizilen V-I (Potansiyel Fark - Elektrik Akımı) grafiği, orantılı ve doğrusal bir doğru grafiğidir."
+              "answer": "Tablo 1 verilerine göre çizilen V-I grafiği (doğrusal artış grafiği).",
+              "alt_answers": [],
+              "explanation": "Potansiyel fark değerleri dikey eksene (V), akım değerleri yatay eksene (I) yazılır ve noktalar birleştirilerek doğru grafiği elde edilir."
             }
           ],
           "table_headers": [],
           "table_rows": [],
-          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect width=\"100%\" height=\"100%\" fill=\"#ffffff\"/><line x1=\"80\" y1=\"260\" x2=\"500\" y2=\"260\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"80\" y1=\"260\" x2=\"80\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><text x=\"480\" y=\"290\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1e293b\">I (A)</text><text x=\"40\" y=\"50\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1e293b\">V (V)</text><polyline points=\"80,260 160,210 240,160 320,110 400,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"210\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"240\" cy=\"160\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"320\" cy=\"110\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"400\" cy=\"60\" r=\"4\" fill=\"#dc2626\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#1e293b\"/></marker></defs></svg>",
+          "chart": {
+            "kind": "line",
+            "title": "Tablo 1 V-I Grafiği",
+            "x_label": "Elektrik Akımı (A)",
+            "y_label": "Potansiyel Fark (V)",
+            "labels": [
+              "0,02",
+              "0,04",
+              "0,06",
+              "0,08",
+              "0,1"
+            ],
+            "values": [
+              2.0,
+              4.0,
+              6.0,
+              8.0,
+              10.0
+            ],
+            "unit": "V"
+          },
+          "svg_diagram": "",
           "note": ""
         }
       ]
@@ -10290,39 +10376,71 @@
       "pdf_page": 227,
       "activities": [
         {
-          "title": "3. Soru (Devamı)",
+          "title": "3.",
           "type": "diagram",
           "items": [
             {
               "label": "b)",
-              "answer": "Tablo 2 verilerine göre çizilen V-I grafiği de doğrudur ancak eğimi Tablo 1'e göre farklıdır."
+              "answer": "Tablo 2 verilerine göre çizilen V-I grafiği.",
+              "alt_answers": [],
+              "explanation": "Tablo 2'deki değerler kullanılarak benzer şekilde dikeyde V, yatayda I olacak biçimde V-I grafiği çizilir."
             }
           ],
           "table_headers": [],
           "table_rows": [],
-          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect width=\"100%\" height=\"100%\" fill=\"#ffffff\"/><line x1=\"80\" y1=\"260\" x2=\"500\" y2=\"260\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"80\" y1=\"260\" x2=\"80\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><text x=\"480\" y=\"290\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1e293b\">I (A)</text><text x=\"40\" y=\"50\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1e293b\">V (V)</text><polyline points=\"80,260 120,220 160,180 200,140 240,100\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#1e293b\"/></marker></defs></svg>",
-          "note": ""
-        },
-        {
-          "title": "3. Soru Karşılaştırma ve Analiz",
-          "type": "qa",
-          "items": [
-            {
-              "label": "c)",
-              "answer": "Her iki grafik de doğrusaldır ancak grafiklerin eğimleri (direnç değerleri) birbirinden farklıdır. İkinci grafiğin eğimi daha diktir, bu da direncin daha büyük olduğunu gösterir."
-            },
-            {
-              "label": "ç)",
-              "answer": "Potansiyel fark arttıkça elektrik akımı da doğru orantılı olarak artar. Ohm Yasası'nın matematiksel modeli V = I · R şeklindedir."
-            }
-          ],
-          "table_headers": [],
-          "table_rows": [],
+          "chart": {
+            "kind": "line",
+            "title": "Tablo 2 V-I Grafiği",
+            "x_label": "Elektrik Akımı (A)",
+            "y_label": "Potansiyel Fark (V)",
+            "labels": [
+              "0,01",
+              "0,02",
+              "0,03",
+              "0,04",
+              "0,5"
+            ],
+            "values": [
+              2.0,
+              4.0,
+              6.0,
+              8.0,
+              10.0
+            ],
+            "unit": "V"
+          },
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "3. Soru Tablo Etkinliği",
+          "title": "3.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "c)",
+              "answer": "Birinci grafiğin eğimi ikinci grafiğin eğiminden farklıdır. Grafiklerin eğimlerinin farklı olması devrelerde kullanılan direnç değerlerinin farklı olduğunu gösterir.",
+              "alt_answers": [
+                "İki grafiğin doğrusal eğimleri birbirinden farklıdır, bu da dirençlerin farklı büyüklükte olduğunu belirtir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "ç)",
+              "answer": "Potansiyel fark artırıldığında elektrik akımı da doğru orantılı olarak artar. Ohm Yasası'nın matematiksel modeli V = I x R şeklindedir.",
+              "alt_answers": [
+                "Potansiyel fark ile akım doğru orantılıdır; V = I . R bağıntısı ile ifade edilir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. d)",
           "type": "table",
           "items": [],
           "table_headers": [
@@ -10334,19 +10452,20 @@
           "table_rows": [
             [
               "1",
-              "10",
-              "0,1",
+              "2",
+              "0,02",
               "100"
             ],
             [
               "2",
-              "10",
-              "0,5",
-              "20"
+              "2",
+              "0,01",
+              "200"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
-          "note": "Örnek hesaplama: 1. deney için R = 10 / 0,1 = 100 Ω; 2. deney için R = 10 / 0,5 = 20 Ω."
+          "note": "Değerler Tablo 1 ve Tablo 2'deki ilk satırlardan hesaplanmıştır (R = V / I)."
         }
       ]
     },

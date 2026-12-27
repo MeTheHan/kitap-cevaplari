@@ -11,7 +11,7 @@
   "title": "Fizik Dersi 9.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi-9sinif-ders-kitabi_20261006_194425_076.pdf",
   "pdf_hash": "73fb7c8ff692f260dd5c7a27bbf2ea0b3a01a6af0e7141825d9466903a338ef2",
-  "updated_at": "2026-12-27T13:10:42.407905+00:00",
+  "updated_at": "2026-12-27T22:08:42.779857+00:00",
   "pages": {
     "16": {
       "page": 16,
@@ -13655,6 +13655,629 @@
                 "NASA ve TUA"
               ],
               "explanation": "Astronomi ve uzay bilimlerine meraklı olduğu için uzay ajanslarında çalışabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "76": {
+      "page": 76,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "8. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "R = A + B + C vektörüdür. A vektörünün ucuna B vektörü, B vektörünün ucuna C vektörü eklenir ve A'nın başlangıcından C'nin bitişine bileşke vektör çizilir.",
+              "alt_answers": [
+                "Vektörler uç uca eklenerek A, B ve C sırasıyla birleştirilir ve başlangıçtan bitişe R bileşkesi elde edilir.",
+                "Uç uca ekleme yöntemi ile A, B ve C vektörlerinin toplamı R = A + B + C şeklinde bulunur."
+              ],
+              "explanation": "Uç uca ekleme yönteminde birinci vektörün bitiş noktasına ikinci vektörün başlangıç noktası eklenir. İlk vektörün başlangıcından son vektörün bitişine çizilen vektör bileşkeyi verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "10. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "M vektörüdür.",
+              "alt_answers": [
+                "Bileşke vektör M'ye eşittir.",
+                "Uç uca eklenen K, L, N ve O vektörlerinin toplamı M vektörünü verir."
+              ],
+              "explanation": "Şekilde K, L, N ve O vektörleri uç uca eklenmiş olup, başlangıç noktasından bitiş noktasına çizilen vektör M vektörüdür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "M vektörüdür.",
+              "alt_answers": [
+                "Paralelkenar yöntemiyle bulunan bileşke M vektörüdür.",
+                "Verilen vektörlerin paralelkenar yöntemi ile bileşkesi M'dir."
+              ],
+              "explanation": "Paralelkenar ve bileşke bağıntıları uygulandığında aynı sistemdeki bileşke vektör M olarak bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "Örnek Tablo",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Dersler",
+            "İlişkili Olduğu Alt Dal"
+          ],
+          "table_rows": [
+            [
+              "Mukavemet",
+              "Mekanik"
+            ],
+            [
+              "Dinamik",
+              "Mekanik"
+            ],
+            [
+              "Isı transferi",
+              "Termodinamik"
+            ],
+            [
+              "Nanoteknolojilere giriş",
+              "Katı hâl fiziği"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Vektör Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "b)",
+              "answer": "Yönleri zıt olan kuvvetler birbirine zıttır.",
+              "alt_answers": [
+                "Doğrultuları aynı fakat yönleri ters olan kuvvetler zıt kuvvetlerdir.",
+                "Büyüklükleri ve doğrultuları ne olursa olsun yönleri birbirine zıt olan kuvvet çiftleridir."
+              ],
+              "explanation": "Fizikte zıt vektörlerin doğrultuları aynı veya paralel, yönleri ise zıt olmalıdır."
+            },
+            {
+              "label": "c)",
+              "answer": "Kuvvetlerin konum ve yönlerine bağlı olarak F2 = -F1, F3 = 2F1, F4 = -2F1, F5 = 3F1, F6 = -3F1 şeklindedir.",
+              "alt_answers": [
+                "Her bir kuvvetin birim vektör cinsinden F1'e göre büyüklük ve yön oranları yazılır.",
+                "F1 referans alındığında diğer kuvvetler F1'in katları ve tersleri olarak ifade edilir."
+              ],
+              "explanation": "Kuvvetlerin grafik üzerindeki kare birimlerine karşılık gelen uzunluk ve yönleri F1 ile kıyaslanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Çalışma Yaprağı",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sudem, Hülya, Birol ve Şule'nin vektörleri pist üzerine çizilmiştir.",
+              "alt_answers": [],
+              "explanation": "Her sporcunun başlangıç ve bitiş noktaları arasındaki yer değiştirme vektörleri çizgi grafiğinde gösterilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Cihan ve Sudem'in yer değiştirme vektörleri eşittir (her ikisi de 50 m sağa doğru).",
+              "alt_answers": [
+                "Yönleri ve büyüklükleri aynı olan Cihan ile Sudem'in vektörleri eşittir.",
+                "Cihan ve Sudem'in hareket vektörleri birbirine eşittir."
+              ],
+              "explanation": "Eşit vektörlerin hem büyüklükleri hem de yönleri aynı olmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><line x1='50' y1='40' x2='500' y2='40' stroke='#94a3b8' stroke-dasharray='4'/><line x1='50' y1='90' x2='500' y2='90' stroke='#94a3b8' stroke-dasharray='4'/><line x1='50' y1='140' x2='500' y2='140' stroke='#94a3b8' stroke-dasharray='4'/><line x1='50' y1='190' x2='500' y2='190' stroke='#94a3b8' stroke-dasharray='4'/><line x1='50' y1='240' x2='500' y2='240' stroke='#94a3b8' stroke-dasharray='4'/><line x1='120' y1='40' x2='170' y2='40' stroke='#2563eb' stroke-width='3'/><polygon points='170,36 180,40 170,44' fill='#2563eb'/><line x1='120' y1='90' x2='420' y2='90' stroke='#2563eb' stroke-width='3'/><polygon points='420,86 430,90 420,94' fill='#2563eb'/><line x1='280' y1='140' x2='420' y2='140' stroke='#dc2626' stroke-width='3'/><polygon points='420,136 430,140 420,144' fill='#dc2626'/><line x1='200' y1='190' x2='450' y2='190' stroke='#16a34a' stroke-width='3'/><polygon points='450,186 460,190 450,194' fill='#16a34a'/><line x1='120' y1='240' x2='380' y2='240' stroke='#7c3aed' stroke-width='3'/><polygon points='380,236 390,240 380,244' fill='#7c3aed'/><text x='30' y='45' font-size='14' fill='#1e293b'>I</text><text x='30' y='95' font-size='14' fill='#1e293b'>II</text><text x='30' y='145' font-size='14' fill='#1e293b'>III</text><text x='30' y='195' font-size='14' fill='#1e293b'>IV</text><text x='30' y='245' font-size='14' fill='#1e293b'>V</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "(b) Paralelkenar yöntemi",
+              "alt_answers": [],
+              "explanation": "İki vektörün başlangıç noktalarının birleştirilmesiyle yapılan işlem paralelkenar yöntemidir."
+            },
+            {
+              "label": "b)",
+              "answer": "(ç) Uç uca ekleme yöntemi",
+              "alt_answers": [],
+              "explanation": "Bir vektörün bitiş noktasına diğer vektörün başlangıç noktasının eklenmesi uç uca ekleme yöntemidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Zihin Haritası",
+              "answer": "Vektörlerin özellikleri, eşit vektörler, zıt vektörler, uç uca ekleme yöntemi, paralelkenar yöntemi ve bileşenlerine ayırma yöntemi başlıklarını içeren şema.",
+              "alt_answers": [
+                "Vektörel büyüklüklerin tanımı, gösterimi, toplama yöntemleri ve bileşenlerine ayrılması kavramlarını gösteren şema."
+              ],
+              "explanation": "Öğrencinin vektörler ünitesindeki ana kavramları ve aralarındaki ilişkileri özetleyen görsel bir zihin haritası oluşturması beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect x=\"210\" y=\"130\" width=\"140\" height=\"50\" rx=\"8\" fill=\"#2563eb\" opacity=\"0.1\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"280\" y=\"160\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"bold\">Vektörler</text><line x1=\"210\" y1=\"155\" x2=\"110\" y2=\"80\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"40\" y=\"55\" width=\"140\" height=\"50\" rx=\"8\" fill=\"#16a34a\" opacity=\"0.1\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"110\" y=\"85\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\">Uç Uca Ekleme</text><line x1=\"280\" y1=\"130\" x2=\"280\" y2=\"55\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"210\" y=\"30\" width=\"140\" height=\"50\" rx=\"8\" fill=\"#dc2626\" opacity=\"0.1\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"280\" y=\"60\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\">Paralelkenar</text><line x1=\"350\" y1=\"155\" x2=\"450\" y2=\"80\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"380\" y=\"55\" width=\"140\" height=\"50\" rx=\"8\" fill=\"#7c3aed\" opacity=\"0.1\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"450\" y=\"85\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\">Bileşenlerine Ayırma</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "İki vektörün başlangıç noktaları aynı noktaya getirilir. Vektörlerin bitiş noktalarından diğer vektöre paralel çizilerek paralelkenar tamamlanır. Başlangıç noktasından paralellerin kesişim noktasına çizilen vektör bileşkedir.",
+              "alt_answers": [
+                "Paralelkenar yönteminde vektörlerin başlangıçları çakıştırılır, karşılıklı kenarlara paralel çizgiler çizilerek köşeegen bileşke vektör olarak belirlenir."
+              ],
+              "explanation": "Paralelkenar yöntemi, özellikle aynı noktaya etki eden iki vektörün bileşkesini bulmak için yaygın olarak kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Vektörün başlangıç noktası koordinat sisteminin orijinine yerleştirilir. Bitiş noktasından eksenlere dikmeler inilerek x ve y bileşenleri bulunur.",
+              "alt_answers": [
+                "Vektör kartezyen koordinat sistemine taşınır ve eksenler üzerindeki izdüşümleri alınarak yatay ve dikey bileşenleri elde edilir."
+              ],
+              "explanation": "Bileşenlerine ayırma yöntemi, vektörlerin toplanmasını ve iki boyutlu hareket problemlerinin çözümünü kolaylaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Karşılaştırma",
+              "answer": "Uç uca ekleme yöntemi ikiden fazla vektörün toplanmasında daha pratiktir. Paralelkenar yöntemi ise aynı noktadan çıkan iki vektörün toplanmasında ve açılı durumlarda daha kolaylık sağlar.",
+              "alt_answers": [
+                "İkiden fazla vektör için uç uca ekleme tercih edilirken, iki vektörün toplamı için paralelkenar yöntemi de rahatlıkla kullanılabilir."
+              ],
+              "explanation": "Her iki yöntem de aynı sonucu verir ancak işlem kolaylığı açısından vektör sayısına ve konumuna göre tercih değiştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "231": {
+      "page": 231,
+      "pdf_page": 231,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Evet, kullanılır. Saf maddeler için hâl değiştirme ısısının kütleye oranı (örneğin erime ısısı veya buharlaşma ısısı) madde miktarına bağlı olmayan ayırt edici bir özelliktir.",
+              "alt_answers": [
+                "Hâl değişimi için maddeye verilen ısının kütleye bölünmesiyle bulunan öz ısı veya erime/buharlaşma ısısı değerleri her madde için kendine hastır ve ayırt edici özellik olarak kullanılır.",
+                "Madde miktarı artsa bile gerekli ısı aynı oranda artacağı için ısı/kütle oranı sabit kalır ve bu oran maddeler için ayırt edici bir karakteristiktir."
+              ],
+              "explanation": "Q = m · L bağıntısında L = Q / m şeklindeki oran, maddenin cinsine bağlı olan erime veya buharlaşma ısısını verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Saf maddelerin hâl değişimi süresince (erirken, kaynarken vb.) dışarıdan ısı almalarına veya vermelerine rağmen sıcaklıkları sabit kalır. Hâl değiştirme sıcaklıkları saf maddeler için ayırt edici bir özelliktir.",
+              "alt_answers": [
+                "Hâl değişimi boyunca sıcaklık sabit kalır ve bu sıcaklık değeri maddenin türüne bağlı olduğundan ayırt edici özellik olarak değerlendirilir.",
+                "Saf maddeler hâl değiştirirken sıcaklıkları değişmez; erime, donma veya kaynama sıcaklıkları her madde için farklıdır."
+              ],
+              "explanation": "Saf maddelerde alınan veya verilen ısı potansiyel enerjiyi değiştirdiği için hâl değiştirme anında sıcaklıkta artış veya azalış görülmez."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "185": {
+      "page": 185,
+      "pdf_page": 185,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Bernoulli İlkesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bahçe hortumunun ucu sıkıldığında kesit alanı küçülür; süreklilik ilkesi gereği suyun akış sürati artar.",
+              "alt_answers": [
+                "Hortumun ucu daraltıldığında suyun çıkış hızı artış gösterir.",
+                "Daralan kesitten geçen suyun akış hızı hızlanarak dışarı fışkırır."
+              ],
+              "explanation": "Akışkanlarda kesit alanı ile akış sürati ters orantılıdır (A₁v₁ = A₂v₂)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "230": {
+      "page": 230,
+      "pdf_page": 230,
+      "activities": [
+        {
+          "title": "9.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Büyüklükler Arası İlişkiler",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Maddenin tamamen hâl değiştirmesi için gereken ısının maddenin kütlesiyle ilişkisi",
+              "Madde miktarı (kütlesi) arttıkça hal değiştirmesi için gereken ısı miktarı doğru orantılı olarak artar."
+            ],
+            [
+              "Maddenin tamamen hâl değiştirmesi için gereken ısının maddenin cinsiyle ilişkisi",
+              "Hâl değiştirme ısısı maddeden maddeye değişir; farklı cins maddelerin aynı miktarlarını hal değiştirmek için farklı ısılar gerekir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Matematiksel Model: Q = m · L"
+        },
+        {
+          "title": "10.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi",
+            "Deneyden Beklenen Sonuç",
+            "Matematiksel Modelinizi Kullanarak Ulaştığınız Sonuç"
+          ],
+          "table_rows": [
+            [
+              "Buzun 1 g’ını eritmek için yaklaşık 334 J ısı gerekir.",
+              "200 g buzun tamamını eritmek için gereken ısı, 100 g buzu eritmek için gereken ısının iki katıdır.",
+              "Q = 200 · 334 = 66800 J, 100 g için 33400 J'dur; kütle iki katına çıkınca ısı da iki katına çıkar."
+            ],
+            [
+              "Bal mumunun 1 g’ını eritmek için yaklaşık 168 J ısı gerekir.",
+              "200 g bal mumunun tamamını eritmek için gereken ısı, 100 g bal mumunu eritmek için gereken ısının iki katıdır.",
+              "Q = 200 · 168 = 33600 J, 100 g için 16800 J'dur; orantı doğrulandı."
+            ],
+            [
+              "Buzun 1 g’ını eritmek için gereken ısıyla bal mumunun yaklaşık 2 g’ı eritilebilir.",
+              "100 g buzu tamamen eritmek için gereken ısıyla 200 g bal mumunun tamamı eritilebilir.",
+              "Q_buz = 100 · 334 = 33400 J, Q_balmumu = 200 · 168 = 33600 J; hesaplamalar beklentiyi destekler."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Deneyde kullanılan maddelerin saf olmaması, ısı kayıpları veya ölçüm hassasiyetsizlikleri teorik sonuçla pratik sonuç arasında küçük farklar yaratabilir.",
+              "alt_answers": [
+                "Ortama ısı yayılması ve deney araçlarının kusursuz yalıtılmamış olması verilerde sapmaya neden olabilir.",
+                "Safsızlıklar ve çevreye yapılan ısı transferi beklenen değer ile ölçülen değerin farklı çıkmasına yol açabilir."
+              ],
+              "explanation": "Termodinamik deneylerinde yalıtım eksikliği ve safsızlık en yaygın hata kaynaklarıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme 1.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Paten bıçağının temas ettiği yüzeydeki yüksek basınç, buzun erime noktasını düşürür ve erimeye neden olur.",
+              "alt_answers": [
+                "Bıçak altındaki basıncın artması suyun donma/erime sıcaklığını etkileyerek buzun sıvılaşmasını sağlar.",
+                "Basınç etkisiyle eriyen buz, patenin kaymasını kolaylaştıran ince bir su tabakası oluşturur."
+              ],
+              "explanation": "Suyun faz diyagramına göre basınç artışı erime noktasını aşağı çeker (regelasyon olayı)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "134": {
+      "page": 134,
+      "pdf_page": 134,
+      "activities": [
+        {
+          "title": "1. Etkinlik - Tablo",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Günlük Hayattan Örnekler",
+            "Konfor, Kolaylık ve İşe Yararlık Açısından Değerlendirme",
+            "Kullanışlılık"
+          ],
+          "table_rows": [
+            [
+              "a) Karda yürürken kara uygulanan basınç sonucu ayak kara batar ve yürümek güçleşir. Bu sebeple kar yağışının yoğun olduğu bölgelerde kar ayakkabısı kullanılır.",
+              "Kar ayakkabısının yüzey alanı büyük olduğundan kar üzerine uygulanan basınç azalır. Bu sayede ayakların kara batması önlenir.",
+              "Kar ayakkabıları, kaymayı ve dengesizliği önleyen tasarımlara sahiptir. Kar üzerinde güvenli bir yürüyüş sağlar."
+            ],
+            [
+              "b) Bıçakların keskinleştirilmesi için ağız kısımlarının bilenmesi.",
+              "Bıçağın yüzey alanı küçültülerek uygulanan kuvvetin oluşturduğu basınç artırılır, böylece kesme işlemi kolaylaşır.",
+              "Daha az kuvvetle daha rahat kesme ve doğrama yapılmasını sağlayarak pratiklik kazandırır."
+            ],
+            [
+              "c) Toprak zemin üzerinde hareket eden iş makinelerinde palet kullanılması.",
+              "Paletler sayesinde ağırlığın temas ettiği yüzey alanı artar, zemine uygulanan basınç azalarak makinenin batması engellenir.",
+              "Yumuşak ve engebeli arazilerde iş makinelerinin güvenli ve rahat hareket etmesini sağlar."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Katı meyve sıkacağında kol yardımıyla uygulanan kuvvet, dar bir alana (süzgecin yüzeyine) aktarılarak büyük bir basınç oluşturur ve meyvenin suyu kolayca dışarı çıkar.",
+              "alt_answers": [
+                "Uygulanan mekanik kuvvetin dar bir yüzeye iletilmesiyle oluşan yüksek basınç, meyvenin ezilmesini ve öz suyunu akıtmasını sağlar.",
+                "Kollu sistemler sayesinde kuvvet artırılarak meyve sıkacağında yüksek basınç elde edilir ve meyve suyu preslenmiş olur."
+              ],
+              "explanation": "Katılarda basınç kuvvetle doğru, yüzey alanıyla ters orantılıdır. Küçük yüzey alanına uygulanan kuvvet basıncı artırarak sıvı çıkışını hızlandırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Gruplar oluşturulmuş ve grup çalışmaları planlanmıştır.",
+              "alt_answers": [
+                "Öğretmen rehberliğinde ortak çalışma grupları kurulmuştur."
+              ],
+              "explanation": "Sınıf içi iş birliği ve ortak çalışma becerilerini geliştirmeye yönelik yönergedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Simülasyon incelenmiş; derinlik arttıkça sıvı basıncının arttığı, yüzey alanı değiştikçe katı basıncının değiştiği gözlemlenmiştir.",
+              "alt_answers": [
+                "Basınca etki eden temel değişkenlerin kuvvet, yüzey alanı, derinlik ve yoğunluk olduğu simülasyon üzerinden tahmin edilmiştir."
+              ],
+              "explanation": "Deney öncesi değişkenlerin tespiti için dijital simülasyon araçlarından yararlanılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "184": {
+      "page": 184,
+      "pdf_page": 184,
+      "activities": [
+        {
+          "title": "1. Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Balon 1, 2 ve 3 numaralı konumlara indirildikçe su derinliği (h) artar. Derinlik arttıkça sıvı basıncı artacağı için balonun hacmi küçülür ve her yönden etki eden basınç nedeniyle balon büzüşür.",
+              "alt_answers": [
+                "Su derinliğinin artmasına bağlı olarak balon üzerindeki sıvı basıncı artar ve bu durum balonun hacminin küçülmesine neden olur.",
+                "Derinlere indikçe basınç artacağından balon daha çok sıkışır ve hacmi azalır."
+              ],
+              "explanation": "Sıvı basıncı P = h.d.g bağıntısına göre derinlikle doğru orantılıdır."
+            },
+            {
+              "label": "b)",
+              "answer": "Denizaltılar yüksek basınca dayanabilecek sağlam ve kalın çelik gövdelere sahiptir. İçerisindeki hava basıncı dengelendiği için esnek balondaki gibi şekil değişikliği gözlenmez.",
+              "alt_answers": [
+                "Denizaltıların dayanıklı ve sağlam gövde yapıları, dışarıdaki yüksek sıvı basıncının şekil değiştirmesine engel olur.",
+                "Denizaltıların dış yüzeyleri basınca karşı dayanıklı malzemelerle üretildiği için hacimleri küçülmez."
+              ],
+              "explanation": "Maddelerin dayanıklılık sınırları ve yapısal malzemeleri dış basınca karşı koymalarını sağlar."
+            },
+            {
+              "label": "c)",
+              "answer": "Sıvılarda basınç, sıvının derinliğine (h) ve sıvının yoğunluğuna (d) bağlıdır.",
+              "alt_answers": [
+                "Sıvı basıncını etkileyen faktörler sıvının derinliği ve yoğunluğudur.",
+                "Derinlik ve öz kütle (yoğunluk) sıvı basıncını belirleyen iki temel etkendir."
+              ],
+              "explanation": "P = h.d.g formülüne göre yer çekimi ivmesi sabit alındığında derinlik ve yoğunluk basıncı doğrudan etkiler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Dalgıç kıyafeti vücuda etki eden yüksek basıncı dengelemeye yardımcı olur, dalış tüpü solunum için gerekli havayı sağlar, ağırlık takımı ise suyun kaldırma kuvvetini yenerek dalgıcın rahatça batmasını ve dengede kalmasını sağlar.",
+              "alt_answers": [
+                "Özel elbiseler basınca karşı koruma sağlarken, tüp oksijen ihtiyacını karşılar ve ağırlıklar kaldırma kuvvetini dengeleyerek dalışı kolaylaştırır."
+              ],
+              "explanation": "Su altında hem sıvı basıncı hem de kaldırma kuvveti dalgıcın hareketini ve fizyolojik durumunu etkiler."
+            },
+            {
+              "label": "b)",
+              "answer": "Su yüzeyine yaklaşırken dış basınç (su basıncı) azaldığı için, tüpten çıkan hava kabarcıklarının içindeki basınç dış basınçtan büyük olur ve kabarcıklar genleşerek büyür.",
+              "alt_answers": [
+                "Derinlerden yukarı çıkıldıkça dış basıncın azalması, hava kabarcıklarının hacminin genişlemesine neden olur."
+              ],
+              "explanation": "Boyle Yasası'na göre gazların hacmi, üzerlerine etki eden basınçla ters orantılıdır."
+            },
+            {
+              "label": "c)",
+              "answer": "Kulak zarının her iki tarafındaki basıncın dengelenmemesinden kaynaklanır. Dalgıçlar bu acıyı önlemek için yutkunma veya burun tıkama gibi eşitleme manevraları yapmalıdır.",
+              "alt_answers": [
+                "Orta kulak ile dış ortam arasındaki basınç farkı kulakta ağrı yapar; bunu önlemek için kulak eşitleme teknikleri uygulanır."
+              ],
+              "explanation": "Östaki borusu yardımıyla iç ve dış basıncın dengelenmesi kulak sağlığı için kritik önem taşır."
             }
           ],
           "table_headers": [],

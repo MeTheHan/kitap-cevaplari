@@ -11,60 +11,60 @@
   "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi-11sinif-ders-kitabi_20261003_001345_238.pdf",
   "pdf_hash": "b578f03dfae92c883c891f27447284dadde4eb9597dbd3cc38ef24664c3184be",
-  "updated_at": "2026-12-27T13:26:29.499743+00:00",
+  "updated_at": "2026-12-27T22:09:17.163036+00:00",
   "pages": {
     "14": {
       "page": 14,
-      "pdf_page": 9,
+      "pdf_page": 14,
       "activities": [
         {
-          "title": "Başlarken - 1. Soru",
+          "title": "1. Soru",
           "type": "qa",
           "items": [
             {
               "label": "Hız",
-              "answer": "Birim zamandaki yer değiştirmedir. Vektörel bir büyüklüktür, matematiksel olarak v = Δx / Δt şeklinde modellenir.",
+              "answer": "Birim zamandaki yer değiştirmedir. Süratten farkı vektörel bir büyüklük olmasıdır. v = Δx / Δt şeklinde modellenir.",
               "alt_answers": [
-                "Cismin konumundaki değişimin bu değişimin gerçekleştiği süreye oranıdır.",
-                "Birim zamanda kat edilen yönlü uzunluktur."
+                "Konumun zamana göre değişim oranıdır ve yönlüdür.",
+                "Cisimlerin belirli bir yöndeki birim zaman yer değiştirmesidir."
               ],
-              "explanation": "Hız, yer değiştirmenin zamana bölünmesiyle bulunur ve m/s cinsinden ifade edilir."
+              "explanation": "Hız yer değiştirmeye bağlıdır, sürat ise alınan yola bağlıdır."
             },
             {
               "label": "İvme",
-              "answer": "Birim zamandaki hız değişimdir. Vektörel bir büyüklüktür, a = Δv / Δt olarak modellenir.",
+              "answer": "Birim zamandaki hız değişimidir. Sabit süratle dönemeçte hareket eden cismin yönü değiştiği için ivmesi sıfırdan farklıdır. a = Δv / Δt ile modellenir.",
               "alt_answers": [
-                "Hızın zamanla değişim oranını gösteren fiziksel niceliktir.",
-                "Hız vektörünün zamana göre türevidir."
+                "Hızın zamana göre değişim hızıdır.",
+                "Birim zamanda hız vektöründe meydana gelen değişimdir."
               ],
-              "explanation": "Cismin hızının büyüklüğü veya yönü değişiyorsa ivmeli hareket yapıyor demektir."
+              "explanation": "Hız vektörel olduğundan büyüklüğü sabit olsa bile yönü değişirse ivme oluşur."
             },
             {
               "label": "Ağırlık",
-              "answer": "Cisme etki eden yer çekimi kuvvetidir. W = m . g şeklinde modellenir, kütleden farklı olarak konuma göre değişir.",
+              "answer": "Bir kütleye etki eden yerçekimi kuvvetidir. Kütleden farkı skaler değil vektörel olması ve bulunulan konuma (yerçekimi ivmesine) göre değişmesidir. G = m · g ile modellenir.",
               "alt_answers": [
-                "Kütle çekim ivmesinin cisme uyguladığı kuvvettir.",
-                "Yer çekiminin kütleli cisimler üzerine uyguladığı çekim kuvvetidir."
+                "Cisme yerçekimi tarafından uygulanan kuvvetin büyüklüğüdür.",
+                "Madde miktarı olan kütle ile yerçekimi ivmesinin çarpımıdır."
               ],
-              "explanation": "Kütle skaler ve değişmez iken, ağırlık vektörel olup yer çekimi ivmesine bağlıdır."
+              "explanation": "Kütle değişmeyen madde miktarıdır, ağırlık ise kuvvettir."
             },
             {
               "label": "Periyot",
-              "answer": "Tekrarlanan bir olayın bir tam tur veya salınım için geçen süresidir. T ile gösterilir, birimi saniyedir.",
+              "answer": "Tekrarlanan bir olayın bir tam tur veya devir için geçen süresidir. Frekans ile ters orantılıdır, T = 1 / f şeklinde modellenir.",
               "alt_answers": [
-                "Bir devir veya tam dalga boyunun oluşması için gereken süredir.",
-                "Eşit aralıklı hareketlerde bir döngünün süresidir."
+                "Bir tam salınım veya devir yapılması için gereken süredir.",
+                "Olayın bir turunu tamamlamasının süresidir."
               ],
-              "explanation": "Periyot frekans ile ters orantılıdır, T = 1 / f bağıntısı vardır."
+              "explanation": "Birim zamandaki devir sayısının çarpmaya göre tersidir."
             },
             {
               "label": "Frekans",
-              "answer": "Birim zamandaki devir veya salınım sayısıdır. f ile gösterilir, birimi Hertz (sül⁻¹) olup f = 1 / T ile modellenir.",
+              "answer": "Birim zamandaki tekrar veya devir sayısıdır. Vantilatör pervanesinin hızı arttıkça serinlik hissi ve frekans artar. f = 1 / T şeklinde modellenir.",
               "alt_answers": [
-                "Saniyedeki tekrar veya titreşim sayısıdır.",
-                "Birim zaman başına düşen döngü sayısıdır."
+                "Saniyedeki devir veya salınım sayısıdır.",
+                "Birim zamanda gerçekleşen olay sayısıdır."
               ],
-              "explanation": "Frekans ve periyot birbirinin çarpmaya göre tersidir."
+              "explanation": "Periyot ile frekansın çarpımı 1'dir."
             }
           ],
           "table_headers": [],
@@ -74,62 +74,62 @@
           "note": ""
         },
         {
-          "title": "Başlarken - 2. Soru",
+          "title": "2. Soru",
           "type": "qa",
           "items": [
             {
               "label": "Kısa mesafe koşusunda çıkış yapan atlet",
-              "answer": "Sıfır hızdan yüksek hıza geçtiği için pozitif ivmeli hareket yapar.",
+              "answer": "Hızı sıfırdan artmakta olup pozitif yönde ivmeli hareket yapar.",
               "alt_answers": [
-                "Durgun halden hızlanarak hareketine başlar, ivmelidir.",
-                "Hızı sürekli artan yani ivmeli bir hareket halindedir."
+                "Duruştan hızlanarak ivmelenir.",
+                "Hızı sürekli artan hızlanma hareketi gerçekleştirir."
               ],
-              "explanation": "Kalkış anında sürat artar ve ivme vektörü hareket yönüyle aynıdır."
+              "explanation": ""
             },
             {
               "label": "Bir havalimanında hareket hâlindeki yürüyen bant üzerinde duran kişi",
-              "answer": "Banta göre durmakta, yerdeki gözlemciye göre ise sabit hızla hareket etmektedir.",
+              "answer": "Sabit hızla hareket eder, ivmesi sıfırdır.",
               "alt_answers": [
-                "Seçilen referans sistemine göre hızı sıfır veya sabit değerdedir.",
-                "Bant üzerinde ivmesiz ve sabit hızla ilerler."
+                "Hızı sabit olup ivmesiz doğrusal hareket yapar.",
+                "Yürüyen bantla aynı hızda sabit ilerlemektedir."
               ],
-              "explanation": "İvmesi sıfırdır çünkü hızında değişme yoktur."
+              "explanation": ""
             },
             {
               "label": "Kırmızı ışığı yanmakta olan bir trafik lambasına yaklaşan araç",
-              "answer": "Hızını azaltarak yavaşlar, hareket yönüne zıt yönlü ivmeye (negatif ivme) sahiptir.",
+              "answer": "Hızı azalmaktadır, hareket yönüne zıt yönde yavaşlama ivmesine sahiptir.",
               "alt_answers": [
-                "Fren yaparak süratini düşürür ve yavaşlayan hareket yapar.",
-                "Ters yönde ivmelenerek durma noktasına yaklaşır."
+                "Fren yaparak yavaşlayan ivmeli hareket yapar.",
+                "Sürati azalarak durma noktasına yaklaşır."
               ],
-              "explanation": "Hız ve ivme vektörleri zıt yönlü olduğu için araç yavaşlar."
-            },
-            {
-              "label": "Su kaydırağından kaymakta olan çocuklar",
-              "answer": "Yer çekiminin etkisiyle eğik düzlem boyunca hızlanarak hareket ederler.",
-              "alt_answers": [
-                "Eğim doğrultusunda artan bir hıza ve ivmeye sahip olurlar.",
-                "Sürtünme azaldıkça ivmelenerek aşağı kayarlar."
-              ],
-              "explanation": "Eğimli yüzeyde bileşke kuvvet nedeniyle ivmeli hareket görülür."
-            },
-            {
-              "label": "Cruise control kullanarak doğrusal yolda sabit süratle ilerleyen araç",
-              "answer": "İvmesi sıfırdır çünkü hızının büyüklüğü ve yönü değişmemektedir.",
-              "alt_answers": [
-                "Sabit hızla hareket ettiği için net kuvvet ve ivme sıfırdır.",
-                "Hızda bir değişim olmadığı için ivmesiz düzgün doğrusal hareket yapar."
-              ],
-              "explanation": "Sabit sürat ve sabit yön ivmenin sıfır olduğunu gösterir."
+              "explanation": ""
             },
             {
               "label": "Dikey rüzgâr simülatöründe serbest düşme hareketi yapan paraşütçüler",
-              "answer": "Hava direnci ile yer çekimi dengelendiğinde limit hıza ulaşarak sabit hızla düşerler.",
+              "answer": "Rüzgâr direnci dengelediğinde sabit hızla hareket ederler.",
               "alt_answers": [
-                "Kuvvetler dengelendiğinde ivmeleri sıfır olur ve sabit hızla hareket ederler.",
-                "Rüzgâr kuvveti ağırlığı karşıladığı an ivmesiz süzülme başlar."
+                "Net kuvvet sıfır olduğunda sabit hızla süzülürler.",
+                "Yerçekimi etkisinde düşey doğrultuda hızlanabilir veya sabit hızla kalabilirler."
               ],
-              "explanation": "Net kuvvet sıfır olduğunda cisimler limit hıza ulaşır."
+              "explanation": ""
+            },
+            {
+              "label": "Cruise control kullanarak doğrusal yolda sabit süratle ilerleyen araç",
+              "answer": "Sürati sabittir, net kuvvet ve ivmesi sıfırdır.",
+              "alt_answers": [
+                "Hızı değişmediği için ivmesiz hareket yapar.",
+                "Sabit hız büyüklüğüyle yol almaktadır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Su kaydırağından kaymakta olan çocuklar",
+              "answer": "Eğik düzlemde yerçekimi etkisiyle hızlanarak ivmeli hareket yaparlar.",
+              "alt_answers": [
+                "Aşağı kayarken hızları sürekli artar.",
+                "Pozitif yönde hızlanan hareket gerçekleştirir."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
@@ -20980,6 +20980,543 @@
               "Yere paralel"
             ]
           ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "1. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Kozalak ve yeme etki eden net kuvvetler sırasıyla F_kozalak = m_kozalak * g ve F_yem = m_yem * g şeklindedir. Kozalağın kütlesi yeminkinden büyük olduğundan kozalağa etki eden net kuvvet yeme etki eden net kuvvetten büyüktür.",
+              "alt_answers": [
+                "Kütleleri farklı olduğu için her iki cisme etki eden net kuvvetler farklıdır; kozalağa etki eden net kuvvet daha fazladır.",
+                "Hava sürtünmesi ihmal edildiği için cisimlere etki eden net kuvvetler ağırlıklarına eşittir ve kozalağın ağırlığı daha büyüktür."
+              ],
+              "explanation": "Net kuvvet F_net = m * g formülüyle bulunur. İvme (g) her iki cisim için aynıdır ancak kütleler farklı olduğu için kuvvetler kütle ile doğru orantılıdır."
+            },
+            {
+              "label": "b)",
+              "answer": "Kozalak ve yem farklı hızlarla harekete başladığı için (kozalak daha önce bırakıldığı için daha büyük hıza sahiptir) aralarındaki düşey uzaklık zamanla artar.",
+              "alt_answers": [
+                "İlk hızları farklı olduğundan düşüş süresince aralarındaki mesafe sürekli büyür.",
+                "Öncü olan kozalak daha hızlı hareket edeceğinden aralarındaki düşey uzaklık artacaktır."
+              ],
+              "explanation": "Hreket süresince her iki cismin de ivmesi g kadardır ancak başlangıçtaki hız farkından dolayı aradaki mesafe açılır."
+            },
+            {
+              "label": "c)",
+              "answer": "Yer çekimi ivmesinin (g) daha büyük olduğu ortamda cisimlerin ivmesi artacağı için kozalak yere daha kısa sürede ve daha büyük bir hızla çarpar.",
+              "alt_answers": [
+                "İvmenin artması hareketin daha hızlı gerçekleşmesini sağlar, bu da çarpma hızını ve süresini etkiler.",
+                "Yer çekimi ivmesi büyürse hem yere çarpma süresi azalır hem de yere çarpma hızı artar."
+              ],
+              "explanation": "v = g * t ve h = 1/2 * g * t² bağıntılarına göre g'nin artması hızı artırır, süreyi ise kısaltır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bardak ve içerisindeki su serbest düşme hareketi yaptığından aynı ivmeyle düşerler. Bu nedenle su ile bardak arasında bir basınç farkı oluşmaz ve delikten su akmaz.",
+              "alt_answers": [
+                "Serbest düşen sistemlerde cisimsizlik (etkisiz yer çekimi) durumu oluştuğu için sudan dolayı tabandaki delikten dışarıya su akışı gerçekleşmez.",
+                "Bardak ve su aynı ivmeyle düştüğü için suyun bardağın tabanına yaptığı basınç sıfırlanır ve su akmaz."
+              ],
+              "explanation": "Serbest düşen asansör veya kaplar içindeki cisimler ağırlıksız gibi davranır; bardak ve su aynı ivmeyle düştüğü için suyun suya ve bardağa uyguladığı göreceli basınç kalmaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "3. Soru - Otomobil Sürücüsü",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Gaz pedalına basıldığında",
+              "answer": "Araç hızlanır, eylemsizlik nedeniyle sürücü koltuğa doğru bastırılır.",
+              "alt_answers": [
+                "Sürücü arkaya doğru bir itme hisseder.",
+                "İvmelenen araçta sürücü koltuğa yaslanır."
+              ],
+              "explanation": "Newton'un eylemsizlik kanununa göre duruma direnç gösterilir."
+            },
+            {
+              "label": "Fren pedalına basıldığında",
+              "answer": "Araç yavaşlar, eylemsizlik nedeniyle sürücü öne doğru savrulur.",
+              "alt_answers": [
+                "Sürücü emniyet kemerine doğru öne doğru hareket eder.",
+                "Yavaşlayan araçta vücut öne doğru gitmek ister."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru - Virajı Dönen Araç",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İvmeli hareket midir?",
+              "answer": "Evet, sürat sabit olsa bile yön değiştirdiği için merkezcil ivmeye sahiptir.",
+              "alt_answers": [
+                "Hız vektörünün yönü değiştiği için ivmeli harekettir.",
+                "Çembersel hareket yörüngesinde ivme sıfır olamaz."
+              ],
+              "explanation": "Hız vektörünün yön değiştirmesi ivme doğurur."
+            },
+            {
+              "label": "Sürücüye etki eden kuvvet",
+              "answer": "Merkeze doğru bir net kuvvet (merkezcil kuvvet) etki eder; sürücü viraj dışına doğru savrulma hissi yaşar.",
+              "alt_answers": [
+                "Sürücüye merkezcil kuvvet etki eder ve kapıya doğru yaslanır.",
+                "Dönüş yönüne doğru net bir kuvvetle yön değiştirir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru - Koli Taşıyan İşçiler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İlk görsel (Kütle artışı)",
+              "answer": "Kuvvet sabitken kütle arttığı için arabanın ivmesi (hızlanma miktarı) azalır.",
+              "alt_answers": [
+                "Kütle ile ivme ters orantılı olduğundan daha yavaş hızlanır.",
+                "Aynı kuvvet daha fazla kütleyi daha az ivmeyle hareket ettirir."
+              ],
+              "explanation": "Newton'un ikinci kanununa göre a = F / m bağıntısı vardır."
+            },
+            {
+              "label": "İkinci görsel (Kuvvet artışı)",
+              "answer": "Kütle sabitken uygulanan kuvvet arttığı için arabanın ivmesi ve hızlanma oranı artar.",
+              "alt_answers": [
+                "Kuvvet ile ivme doğru orantılı olduğundan daha hızlı hızlanır.",
+                "Bileşke kuvvetin artması ivmeyi de artırır."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru - Futbol Topuna Vuran Futbolcu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kuvvetin gösterimi",
+              "answer": "Ayaktan topa ileri yönde etki eden kuvvet ile topun ayaktan tepki olarak hissettiği zıt yönlü eşit büyüklükte kuvvet vardır.",
+              "alt_answers": [
+                "Etki-tepki prensibine göre ayak topa kuvvet uygular, top da ayağa aynı büyüklükte zıt kuvvet uygular.",
+                "Temas noktasında zıt yönlü karşılıklı kuvvet vektörleri oluşur."
+              ],
+              "explanation": "Newton'un üçüncü kanunu (etki-tepki yasası) geçerlidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "115": {
+      "page": 115,
+      "pdf_page": 115,
+      "activities": [
+        {
+          "title": "44. Alıştırma - Tablo",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Araç Tipi",
+            "Kütle (kg)",
+            "Yol Tipi",
+            "Sürtünme Katsayısı",
+            "Güvenli Sürat (m/s)"
+          ],
+          "table_rows": [
+            [
+              "Araba",
+              "1500",
+              "Asfalt",
+              "0,8",
+              "20"
+            ],
+            [
+              "Araba",
+              "1500",
+              "Çakıl",
+              "0,4",
+              "14,14"
+            ],
+            [
+              "Araba",
+              "1500",
+              "Buz",
+              "0,1",
+              "7,07"
+            ],
+            [
+              "Kamyon",
+              "2500",
+              "Asfalt",
+              "0,8",
+              "20"
+            ],
+            [
+              "Kamyon",
+              "2500",
+              "Çakıl",
+              "0,4",
+              "14,14"
+            ],
+            [
+              "Kamyon",
+              "2500",
+              "Buz",
+              "0,1",
+              "7,07"
+            ],
+            [
+              "Tır",
+              "5000",
+              "Asfalt",
+              "0,8",
+              "20"
+            ],
+            [
+              "Tır",
+              "5000",
+              "Çakıl",
+              "0,4",
+              "14,14"
+            ],
+            [
+              "Tır",
+              "5000",
+              "Buz",
+              "0,1",
+              "7,07"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Asfalt sürtünme katsayısı metin ve örnek bağlamına göre 0.8 alınmıştır."
+        },
+        {
+          "title": "44. Alıştırma - Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Formül v = √(k ⋅ g ⋅ r) kullanılarak hesaplanmıştır. Asfalt için v = √(0,8 ⋅ 10 ⋅ 50) = 20 m/s, çakıl için v = √(0,4 ⋅ 10 ⋅ 50) ≈ 14,14 m/s, buz için v = √(0,1 ⋅ 10 ⋅ 50) ≈ 7,07 m/s bulunur.",
+              "alt_answers": [
+                "Güvenli sürat formülü v = kök içinde (k.g.r) ile hesaplanıp tablodaki boşluklara Asfalt: 20, Çakıl: 14,14 ve Buz: 7,07 m/s yazılır.",
+                "Sürtünme katsayısı ile yer çekimi ivmesi ve yarıçap çarpılıp karekökü alınarak tüm araçlar için güvenli hızlar sırasıyla 20, 14,14 ve 7,07 m/s bulunur."
+              ],
+              "explanation": "Güvenli hız kütleye bağlı değildir, sadece yolun sürtünme katsayısına, yer çekimi ivmesine ve viraj yarıçapına bağlıdır."
+            },
+            {
+              "label": "b)",
+              "answer": "Hız sınırları yolun zemin türüne ve hava koşullarına (buzlanma, ıslaklık vb.) bağlı olarak değişen minimum sürtünme katsayısına göre ve tüm araçların güvenle dönebilmesini sağlayacak en düşük güvenli değere göre belirlenir.",
+              "alt_answers": [
+                "Tabelalarda tek değer yazmasının nedeni, en kötü yol koşulları ve tüm araç sınıfları dikkate alınarak en güvenli ortak hız sınırının seçilmesidir.",
+                "Sürücülerin araç türü veya kütlesi fark etmeksizin her koşulda virajı güvenle dönebilmesi için zeminin elverişsiz durumu baz alınarak tek bir hız sınırı konulur."
+              ],
+              "explanation": "Kütle güvenli hızı etkilemediğinden tabelada araç türüne göre ayrı hızlar yazılmaz; ancak zemin türü ve sürtünme katsayısı ortak güvenli sınırı belirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "152": {
+      "page": 152,
+      "pdf_page": 152,
+      "activities": [
+        {
+          "title": "1. Başlarken - Kavram Haritası",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Satır",
+              "answer": "Pozitif Yük, Negatif Yük",
+              "alt_answers": [],
+              "explanation": "Elektrik yükleri pozitif ve negatif olmak üzere iki çeşit olabilir."
+            },
+            {
+              "label": "2. Satır",
+              "answer": "Zıt cins yükler, Aynı cins yükler",
+              "alt_answers": [],
+              "explanation": "Zıt yükler birbirini çeker, aynı cins yükler birbirini iter."
+            },
+            {
+              "label": "3. Satır",
+              "answer": "Etki ile elektriklenme, Dokunma ile elektriklenme, Sürtünme ile elektriklenme",
+              "alt_answers": [],
+              "explanation": "Temel elektriklenme çeşitleridir."
+            },
+            {
+              "label": "4. Satır",
+              "answer": "Pozitif yüklü cisim, Negatif yüklü cisim, Nötr cisim",
+              "alt_answers": [],
+              "explanation": "Elektroskopa yaklaştırılan veya dokundurulan cisimler bu yük durumlarında olabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><text x='280' y='30' font-size='15' font-weight='bold' text-anchor='middle' fill='#1e293b'>Elektrik Yükü Kavram Haritası Özeti</text><rect x='40' y='60' width='140' height='40' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='110' y='85' font-size='13' text-anchor='middle' fill='#1e293b'>Pozitif Yük</text><rect x='380' y='60' width='140' height='40' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='450' y='85' font-size='13' text-anchor='middle' fill='#1e293b'>Negatif Yük</text><rect x='180' y='140' width='200' height='40' rx='6' fill='#bfdbfe' stroke='#2563eb' stroke-width='2'/><text x='280' y='165' font-size='13' text-anchor='middle' fill='#1e293b'>Elektriklenme Çeşitleri</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "2. Başlarken - Mıknatıs Etkileşimi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Şekil I'de zıt kutuplar birbirine baktığı için mıknatıslar birbirini çeken kuvvetler uygular. Şekil II ve Şekil III'te aynı kutuplar (N-N ve S-S) birbirine baktığı için mıknatıslar birbirini iten kuvvetler uygular.",
+              "alt_answers": [
+                "Şekil I'deki mıknatıslar birbirine doğru çekme kuvveti uygularken Şekil II ve III'teki mıknatıslar birbirini zıt yönlerde itme kuvveti uygular.",
+                "Kutup etkileşimlerine göre Şekil I'de çekme kuvveti vektörleri birbirine bakan S ve N uçlarını gösterir, Şekil II ve III'te ise dışa doğru itme kuvvetleri oluşur."
+              ],
+              "explanation": "Zıt kutuplar (N-S) birbirini çeker, aynı kutuplar (N-N veya S-S) birbirini iter."
+            },
+            {
+              "label": "b)",
+              "answer": "Aynı cins (aynı işaretli) manyetik kutuplar birbirine itme kuvveti uygularken, zıt cins (farklı işaretli) manyetik kutuplar birbirine çekme kuvveti uygular.",
+              "alt_answers": [
+                "Mıknatısların aynı kutupları arasında itme, zıt kutupları arasında ise çekme davranışı gözlenir.",
+                "Manyetik kutuplar arasındaki temel kural gereği aynı kutuplar iter, zıt kutuplar çeker."
+              ],
+              "explanation": "Mıknatısların kutupları arasındaki bu temel elektromanyetik kuvvet kuralı tüm doğal ve yapay mıknatıslar için geçerlidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 220'><rect x='40' y='40' width='80' height='40' fill='#dc2626'/><text x='80' y='65' font-size='14' fill='#fff' font-weight='bold' text-anchor='middle'>S</text><rect x='120' y='40' width='80' height='40' fill='#2563eb'/><text x='160' y='65' font-size='14' fill='#fff' font-weight='bold' text-anchor='middle'>N</text><rect x='240' y='40' width='80' height='40' fill='#2563eb'/><text x='280' y='65' font-size='14' fill='#fff' font-weight='bold' text-anchor='middle'>N</text><rect x='320' y='40' width='80' height='40' fill='#dc2626'/><text x='360' y='65' font-size='14' fill='#fff' font-weight='bold' text-anchor='middle'>S</text><line x1='180' y1='60' x2='240' y2='60' stroke='#16a34a' stroke-width='3'/><polygon points='235,55 245,60 235,65' fill='#16a34a'/><line x1='220' y1='60' x2='160' y2='60' stroke='#16a34a' stroke-width='3'/><polygon points='165,55 155,60 165,65' fill='#16a34a'/><text x='200' y='30' font-size='13' font-weight='bold' text-anchor='middle' fill='#1e293b'>Şekil I (Çekme Kuvveti)</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "112": {
+      "page": 112,
+      "pdf_page": 112,
+      "activities": [
+        {
+          "title": "Tablo 1.4: Motorcunun Üzerine Etki Eden Kuvvetlerin ve Merkezcil Kuvvetin Matematiksel Modelleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Nokta",
+            "Matematiksel Modeller"
+          ],
+          "table_rows": [
+            [
+              "A",
+              "N_A - m . g = m . (θ_A² / r)"
+            ],
+            [
+              "B",
+              "N_B = m . (θ_B² / r)"
+            ],
+            [
+              "C",
+              "N_C + m . g = m . (θ_C² / r)"
+            ],
+            [
+              "D",
+              "N_D = m . (θ_D² / r)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Örnek",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "100 m/s",
+              "alt_answers": [
+                "Uçağın en üst noktadaki hız büyüklüğü 100 m/s olarak bulunur.",
+                "v = √(10 . 1000) = 100 m/s'dir."
+              ],
+              "explanation": "Ağırlıksız hissetme durumunda merkezcil kuvvet cisme etki eden yer çekimi kuvvetine eşitlenir (m . v² / r = m . g). Buradan v = √(g . r) bağıntısı ile hesaplanır."
+            },
+            {
+              "label": "b)",
+              "answer": "100√5 m/s",
+              "alt_answers": [
+                "Uçağın en alt noktadan geçiş hızı 100√5 m/s'dir.",
+                "Enerjinin korunumu yasası uygulanarak v_A = 100√5 m/s elde edilir."
+              ],
+              "explanation": "Mekanik enerjinin korunumu yasası kullanılarak en üst ve en alt noktalardaki enerjiler birbirine eşitlenir: (1/2)m . v_ü² + m . g . (2r) = (1/2)m . v_A²."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "174": {
+      "page": 174,
+      "pdf_page": 174,
+      "activities": [
+        {
+          "title": "7. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "K noktasında elektriksel alan sıfırdır. L ve M noktalarındaki elektriksel alanların yönleri aynı olup büyüklükleri L'de M'ye göre daha büyüktür.",
+              "alt_answers": [
+                "A ve B aletlerinin oluşturduğu bileşke elektrik alanı K'de sıfır, L'de en büyük, M'de ise daha küçüktür.",
+                "Eşit büyüklükteki aynı cins yükler için orta nokta olan K'de alanlar birbirini sıfırlar, L ve M'de ise vektörel toplam alınır ve mesafe arttıkça alan azalır."
+              ],
+              "explanation": "A ve B aynı cins ve eşit yüklü oldukları için orta dikme üzerindeki K noktasında eşit ve zıt yönlü iki alan birbirini sıfırlar (E_K = 0). L ve M noktalarında ise vektörel bileşke aşağı yönlüdür ve aletlere daha yakın olan L'deki alan M'ye göre daha büyüktür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Alıştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "X böceğinin bulunduğu K noktasındaki elektriksel alan sıfırdır, Y böceğinin bulunduğu merkezdeki elektriksel alan ise +2q yüklerinin oluşturduğu bileşke alan kadardır.",
+              "alt_answers": [
+                "K noktasında zıt yönlü eşit büyüklükteki alanlar birbirini dengeler; merkezde ise simetriden dolayı +2q yüklerinin düşey bileşenleri birbirini götürür, yatayda -q yüküne doğru bileşke alan kalır."
+              ],
+              "explanation": "Ağın üst ve altındaki +2q yükleri K noktasında zıt yönlü ve eşit büyüklükte alan oluşturarak K'yi sıfırlar. Merkezde ise üstteki ve alttaki +2q yüklerinin dikey bileşenleri birbirini yok eder, yatayda sağdaki -q yüküne doğru net bir elektriksel alan oluşur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "294": {
+      "page": 294,
+      "pdf_page": 294,
+      "activities": [
+        {
+          "title": "24. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "RES'lerde rüzgâr kinetik enerjisi mekanik enerjiye, ardından jeneratör vasıtasıyla elektrik enerjisine dönüştürülür. Pillerde ise kimyasal enerji doğrudan elektrik enerjisine dönüştürülür.",
+              "alt_answers": [
+                "Rüzgâr enerjisi elektromanyetik indüksiyon yoluyla alternatörlerle üretilirken, piller redoks (kimyasal) tepkimeleriyle elektrik üretir."
+              ],
+              "explanation": "Jeneratörler Faraday'ın elektromanyetik indüksiyon kanununa (hareketli iletken ve manyetik alan) dayalı çalışırken, piller kimyasal bağ enerjisini elektrik enerjisine çeviren elektrokimyasal pillerdir."
+            },
+            {
+              "label": "b)",
+              "answer": "Rüzgâr türbinlerinin yeterli, kesintisiz ve yüksek hızlı rüzgâr alabilmesi, ayrıca çıkardıkları yüksek ses ve görüntü kirliliğinin yerleşim yerlerini olumsuz etkilememesi için şehir dışına kurulur.",
+              "alt_answers": [
+                "Türbinlerin verimli çalışması için açık ve rüzgârlı alanlara ihtiyaç duyulur ve çevreye verecekleri gürültü rahatsızlığını önlemek amacıyla şehir dışı tercih edilir."
+              ],
+              "explanation": "Şehir içindeki binalar rüzgâr akışını engeller (türbülans yaratır) ve türbin kanatlarının dönmesi sırasında oluşan akustik gürültü halk sağlığını etkiler."
+            },
+            {
+              "label": "c)",
+              "answer": "Transformatörler ile gerilim çok yüksek değerlere çıkarılır; böylece akım düşürülür ve hat üzerindeki Joule kayıpları (I²·R) minimum seviyeye indirilir.",
+              "alt_answers": [
+                "Gerilimi yükseltip akımı azaltarak tellerdeki ısı enerjisi şeklinde kaybolan enerji kayıpları büyük ölçüde engellenmiş olur."
+              ],
+              "explanation": "Enerji iletiminde iletim hatlarının direnci nedeniyle ısı kaybı P_kayıp = I²·R kadardır. Güç sabit (P = V·I) tutularak gerilim (V) artırıldığında akım (I) azalır ve kayıplar karesi oranında düşer."
+            },
+            {
+              "label": "ç)",
+              "answer": "Lamba saniyede 100 kez söner.",
+              "alt_answers": [
+                "Alternatif akımın frekansı 50 Hz olduğundan saniyede 100 kez akım sıfır olur ve lamba bu anlarda söner."
+              ],
+              "explanation": "Alternatif akım bir periyotta akımın sıfır olduğu iki nokta içerir (akım yön değiştirirken). 50 Hz frekanslı bir akım saniyede 50 tam tur atar, dolayısıyla akım saniyede 100 kez sıfır değerini alır ve lamba 100 kez söner."
+            },
+            {
+              "label": "d)",
+              "answer": "Akım saniyede 100 kez en büyük (maksimum) değerine ulaşır.",
+              "alt_answers": [
+                "Sinüsoidal alternatif akımda bir periyotta akım iki kez maksimum değerine (pozitif ve negatif tepe) ulaşır; 50 Hz için bu sayı saniyede 100'dür."
+              ],
+              "explanation": "Frekans f = 50 Hz ise periyot T = 1/50 s'dir. Her bir periyotta akım hem pozitif hem negatif yönde olmak üzere iki kez maksimum değere ulaşır. 50 × 2 = 100 kez."
+            },
+            {
+              "label": "e)",
+              "answer": "Yaklaşık 311 V'tur.",
+              "alt_answers": [
+                "Etkin gerilimin √2 katı alınarak maksimum gerilim 220·√2 ≅ 311 V olarak bulunur."
+              ],
+              "explanation": "Maksimum gerilim (V_max), etkin gerilimin (V_etkin) √2 katına eşittir. V_max = V_etkin · √2 = 220 · 1,414 = 311 V."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
           "chart": null,
           "svg_diagram": "",
           "note": ""

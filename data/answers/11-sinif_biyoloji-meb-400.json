@@ -1,0 +1,3607 @@
+{
+  "grade": 11,
+  "grade_slug": "11-sinif",
+  "grade_label": "11. Sınıf",
+  "subject_slug": "biyoloji",
+  "subject": "Biyoloji",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "biyoloji-meb-400",
+  "book_id": "11-sinif_biyoloji-meb-400",
+  "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi-11sinif-ders-kitabi_20261004_221656_902.pdf",
+  "pdf_hash": "3c5a328edb58de286ec059c1e4371c2e2411b94b89e3a59b5be2eaed6433b65f",
+  "updated_at": "2026-12-27T22:30:49.440256+00:00",
+  "pages": {
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "A) Canlılık ve Tepki - Ön Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Venüs sinekkapan bitkisinin tüylerine dokunan bir sinek (böcek) uyaran görevi görmektedir.",
+              "alt_answers": [
+                "Böceğin bitkinin hassas tüylerine temas etmesi uyarıcıdır.",
+                "Sineğin hareketleri bitki için dokunma uyarısı oluşturur."
+              ],
+              "explanation": "Görsel 1 ve 2 incelendiğinde sineğin bitkinin yaprak içindeki tüylere konması uyaranı başlatır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bitki, yapraklarını hızla kapatarak sineği kapan içerisine hapseder ve sindirim faaliyeti için hazılık yapar.",
+              "alt_answers": [
+                "Yapraklar hızla kapanarak avını yakalama tepkisi gösterir.",
+                "Uyarıya karşılık yaprak ayaları birbirine yaklaşarak kapanır."
+              ],
+              "explanation": "Görsel 3 ve 4'te yaprakların kapanıp böceği yakaladığı açıkça görülmektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "Kediler önümüze yiyecek konulduğunda miyavlaya yaklaşır, bitkiler ışığa yönelir, insanlar yüksek sese karşı irkilir.",
+              "alt_answers": [
+                "Köpekler ses duyduğunda kulaklarını dikleştirir, bitkiler güneşe döner.",
+                "Sıcak bir yere dokunduğumuzda el çekeriz, bitkiler suya doğru kök uzatır."
+              ],
+              "explanation": "Canlılar çevresel uyaranlara (ışık, ses, sıcaklık, kimyasal) hayatta kalmalarını sağlayacak çeşitli tepkiler verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sokaktaki kediler tehlike anında kaçar, bitkiler suya doğru kök uzatır, kuşlar ses duyduğunda uçarak uzaklaşır.",
+              "alt_answers": [
+                "Köpekler yabancı birini gördüğünde havlar, ev bitkileri pencereden gelen ışığa doğru eğilir.",
+                "İnsanlar soğuk havalarda titrer ve kalın giysiler giyme ihtiyacı duyar."
+              ],
+              "explanation": "Çevredeki canlılar duyuları veya reseptörleri aracılığıyla aldıkları uyarıcılara davranışsal veya fizyolojik tepkiler oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Etkinlik - Etki ve Tepki",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Video izlenerek farklı canlıların (tek hücrelilerden gelişmiş omurgalılara) uyaranlara verdiği tepkiler deftere not edilmiştir.",
+              "alt_answers": [
+                "Canlıların uyarıcılara karşı gösterdiği davranış çeşitliliği video üzerinden gözlemlenmiştir.",
+                "Farklı organizmaların uyaran alma ve tepki oluşturma biçimleri kaydedilmiştir."
+              ],
+              "explanation": "Bu basamak öğrencilerin video aracılığıyla canlı çeşitliliğini ve tepki mekanizmalarını görselleştirmesini sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Öğrenilen örnek olaylardan yola çıkarak etki (uyaran) ve tepki eşleştirmeleri tabloya işlenmiştir.",
+              "alt_answers": [
+                "Metindeki örnekler temel alınarak uyaran-tepki tabloları doldurulmuştur.",
+                "Canlıların çevresel faktörlere gösterdiği tepkiler sınıflandırılmıştır."
+              ],
+              "explanation": "Tümevarımsal akıl yürütme ile farklı canlılardaki ortak tepki prensipleri kavranır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Etki ve Tepki Gözlem Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Örnek Olay",
+            "Uyaran",
+            "Uyaranı Alma (Uyaranın Alındığı Bölüm/Kısım)",
+            "Uyaranı Yorumlama (Uyaranın Canlıda Değerlendirildiği Yer)",
+            "Ortaya Çıkan Tepki"
+          ],
+          "table_rows": [
+            [
+              "İnsan elinin sıcak bir yüzeye teması",
+              "Sıcaklık",
+              "Deri",
+              "Merkezî sinir sistemi",
+              "Elin hızla geri çekilmesi"
+            ],
+            [
+              "Bitki köklerinin kireçli bölgeye teması",
+              "Kimyasal madde",
+              "Bitki hücresi",
+              "Kök",
+              "Köklerin kireçten uzaklaşması"
+            ],
+            [
+              "Güneşgülü bitkisine böcek dokunması",
+              "Dokunma / Kimyasal",
+              "Yapraktaki tüyler",
+              "Yaprak hücreleri",
+              "Yaprakların böceğin etrafına sarılması"
+            ],
+            [
+              "Denizşakayığına dokunulması",
+              "Dokunma",
+              "Dokunmaya duyarlı hücreler",
+              "Sinir ağı ve kas hücreleri",
+              "Kasların kasılması ve tentaküllerin içeri çekilmesi"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Canlılar, çevrelerinden gelen ışık ve sıcaklık gibi uyaranlara karşı yapısal özelliklerine uygun olarak farklı mekanizmalarla (turgor basıncı değişimi, kasılma, büyüme veya yönelme hareketleri) tepki gösterirler. Bu durum canlıların hayatta kalmasını ve uyum sağlamasını kolaylaştırır.",
+              "alt_answers": [
+                "Farklı canlı alemlerindeki organizmalar, aynı uyaran türüne bile kendi gelişmişlik düzeylerine ve organellerine/dokularına bağlı olarak özel mekanizmalarla tepki verir.",
+                "Uyaranlara verilen tepkiler canlıların türüne ve yaşam koşullarına göre çeşitlilik gösterir; ancak ortak amaç çevreye uyum sağlamaktır."
+              ],
+              "explanation": "Canlıların ortak özelliklerinden biri uyaranlara tepki vermesidir, ancak bu tepkinin yöntemi canlının yapısına göre değişiklik gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "1. Bilgi Kartları Gözlem Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlılar",
+            "Uyaran",
+            "Canlı Âlemi",
+            "Tepki Hızı",
+            "Ortaya Çıkan Tepki",
+            "Tepkinin Oluşma Nedeni"
+          ],
+          "table_rows": [
+            [
+              "Güneşgülü",
+              "Dokunma / Kimyasal",
+              "Bitkiler Alemi",
+              "Yavaş",
+              "Yaprakların böcek etrafına sarılması",
+              "Besin (mineral) ihtiyacını karşılamak"
+            ],
+            [
+              "Denizşakayığı",
+              "Dokunma",
+              "Hayvanlar Alemi",
+              "Hızlı",
+              "Gövdenin küçülmesi ve tentaküllerin içe çekilmesi",
+              "Avlanmak ve kendini korumak"
+            ],
+            [
+              "Amip",
+              "Işık",
+              "Protista Alemi",
+              "Orta / Yavaş",
+              "Işık kaynağından uzaklaşmak",
+              "Zararlı etkilerden korunmak ve besin bulmak"
+            ],
+            [
+              "Uyku çiçeği",
+              "Işık şiddeti",
+              "Bitkiler Alemi",
+              "Yavaş",
+              "Yaprakların gece kapanması, gündüz açılması",
+              "Su kaybını azaltmak ve soğuktan korunmak"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Benzer ve Farklı Yönler Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlılar",
+            "Benzer Yönler",
+            "Farklı Yönler"
+          ],
+          "table_rows": [
+            [
+              "Güneşgülü / Denizşakayığı",
+              "Her ikisi de dokunma uyaranına karşı hareket ederek tepki gösterir ve bu tepki yaşamlarını sürdürmelerini sağlar.",
+              "Güneşgülü bitki olup yavaş tepki verirken, denizşakayığı hayvan olup kas hücreleriyle daha hızlı tepki verir."
+            ],
+            [
+              "Amip / Uyku çiçeği",
+              "Her iki canlı da ışık uyaranına karşı durum değiştirme veya hareket etme tepkisi gösterir.",
+              "Amip tek hücreli bir protisttir ve yer değiştirme hareketi yapar; uyku çiçeği ise çok hücreli bir bitkidir ve turgor basıncıyla yaprak kapatma hareketi yapar."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hormonlar yaprak dökümünü tetikler, yaşamsal faaliyetleri yavaşlatarak kışa hazırlar, meyvelerin olgunlaşmasını, renginin değişmesini, yumuşamasını ve tatlanmasını sağlar; ayrıca tohumların çimlenmesinde kök büyümesi ve gövdenin uzamasını düzenler.",
+              "alt_answers": [
+                "Verilen örneklerde bitkisel hormonlar yaprak dökümü, meyve olgunlaşması, renk değişimi ve tohum çimlenmesi gibi büyüme ve gelişme olaylarını kontrol eder.",
+                "Hormonlar bitkilerde kışa hazırlık, meyve olgunlaşması ve büyüme süreçlerinin düzenlenmesinde temel işlevlere sahiptir."
+              ],
+              "explanation": "Bitkisel hormonlar (oksin, gibberellin, sitokinin, etilen, absisik asit) bitkilerin farklı gelişim evrelerinde sinyal moleküller olarak görev yapar."
+            },
+            {
+              "label": "2.",
+              "answer": "Hormonlar hedef hücrelere kimyasal sinyaller taşıyarak hücreler arası haberleşmeyi sağlar ve bitkinin çevresel ya da içsel uyaranlara ortak bir yanıt oluşturmasında rol oynar.",
+              "alt_answers": [
+                "Hormonlar kimyasal haberci olarak görev yaparak hücreler arasında bilgi iletimini ve koordine yanıt oluşumunu sağlar.",
+                "Hücreler salgıladıkları hormonları ilgili dokulara ileterek metabolik faaliyetlerin uyumlu yürütülmesinde haberleşme ağı kurar."
+              ],
+              "explanation": "Hormonlar üretildikleri dokudan hedef dokuya taşınarak oradaki hücrelerin reseptörleri tarafından algılanır ve fizyolojik değişim başlatılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çiftçiler don olaylarına karşı sera ısıtma ve örtü altı tarım yöntemlerini, kuraklığa karşı damla sulama sistemlerini ve aşırı sıcaklara karşı ise gölgeleme fileleri veya uygun sulama zamanlamasını kullanabilir.",
+              "alt_answers": [
+                "Olumsuz çevre koşullarına karşı modern sulama teknolojileri, seracılık, dayanıklı tohum kullanımı ve tarlada örtüleme yöntemleri tercih edilebilir.",
+                "Don, kuraklık ve aşırı sıcaklık gibi stres faktörlerini azaltmak için sulama optimizasyonu, sera üretimi ve iklime dirençli tarım teknikleri uygulanır."
+              ],
+              "explanation": "Çevresel stres faktörleri bitki verimini düşürdüğü için modern tarım teknikleriyle bu olumsuz etkiler minimuma indirilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Meyvelerin hızlı olgunlaşması veya çürümesi pazarlama süresini kısaltır ve depolama maliyetlerini artırır; bu nedenle kontrollü atmosferli soğuk hava depoları ve etilen tutucu sistemler kullanılır.",
+              "alt_answers": [
+                "Olgunlaşma hızının kontrol edilememesi ürünlerin tarlada veya rafta bozulmasına yol açarak ekonomik kayba neden olur, bu yüzden soğuk zincir depoları hayati önem taşır.",
+                "Hızlı olgunlaşma ürünlerin raf ömrünü azaltır ve pazarlamada zayiata sebep olur, bu da tarımsal lojistikte soğuk hava depolarının kullanımını zorunlu kılar."
+              ],
+              "explanation": "Etilen hormonu meyve olgunlaşmasını hızlandırdığı için depolama sürecinde sıcaklık ve gaz kompozisyonu dikkatle ayarlanmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Hayvanlarda sinir sistemi ve hormonlar birlikte hızlı ve etkin bir iletim sağlarken bitkilerde sinir sistemi olmadığından elektriksel sinyaller, hormonlar ve turgor basıncı değişimi rol oynar. Canlının gelişmişlik düzeyi ve yaşam alanı tepkinin hızını ve mekanizmasını belirler.",
+              "alt_answers": [
+                "Farklı canlıların sinir sistemi gibi yapısal farklılıkları ve yaşamsal ihtiyaçları, uyarana karşı geliştirilen yanıtın hızını ve türünü doğrudan etkiler.",
+                "Canlıların sahip olduğu organizasyon seviyesi ve fizyolojik sistemler, aynı uyarana farklı mekanizmalarla cevap vermelerine neden olur."
+              ],
+              "explanation": "Sinir sistemi gelişmiş canlılarda uyartı iletimi çok hızlı gerçekleşirken, bitkilerde hormonal ve turgor temelli mekanizmalar daha yavaş bir yayılım gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanda uyaran reseptörle alınıp sinirsel yolla merkezî sinir sistemine iletilir ve kaslar aracılığıyla hızlı bir refleks yanıtı oluşur. Bitkide ise pigmentler uyarım alarak hormonal dağılım ve hücre uzaması yoluyla daha yavaş bir büyüme ve yönelme tepkisi gösterir.",
+              "alt_answers": [
+                "İnsan örneğinde sinirsel iletim ve kas faaliyeti görülürken, bitki örneğinde hormonal dağılım ve hücre uzamasıyla yönelme gerçekleşir.",
+                "Her iki örnekte de uyaran alınmış ve işlenmiştir ancak insanda hızla sinir sistemi kullanılırken bitkide hormonlar ve hücresel uzama etkili olmuştur."
+              ],
+              "explanation": "Her iki süreç de uyaranın alınması, işlenmesi ve yanıtın oluşması basamaklarını içerir ancak kullanılan yapılar (sinir hücresi vs. bitkisel hormonlar) farklıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Tüm canlılar çevresel uyaranları algılayabilir, bu uyarıları kendi iç yapılarına göre işleyebilir ve hayatta kalmalarını sağlayacak uygun bir yanıt (tepki) üretebilir.",
+              "alt_answers": [
+                "Canlıların tamamı dış çevrelerindeki değişimleri algılama ve bunlara uygun fizyolojik veya davranışsal tepkiler verme ortak özelliğine sahiptir.",
+                "Uyaranlara karşı reseptörlerle algılama yapılması, bilginin işlenmesi ve bir yanıt oluşturulması tüm canlılarda ortak bir süreçtir."
+              ],
+              "explanation": "Canlıların ortak özellikleri arasında yer alan uyarılara tepki verme, organizmanın bütünlüğünü koruması için temel bir kuraldır."
+            },
+            {
+              "label": "3.",
+              "answer": "Farklı âlemlerde yer alan insan ve bitkinin, yapısal ve sistemsel olarak farklı yollar kullansalar bile dışarıdan gelen uyarılara karşı ortak basamaklarla (uyaranın alınması, işlenmesi ve tepki) yanıt vermesi canlıların ortak özelliklerini doğrular.",
+              "alt_answers": [
+                "Farklı canlı gruplarının benzer temel basamaklarla uyarılara tepki vermesi, yaşamın ortak temel kurallara dayandığını kanıtlar.",
+                "İnsan ve bitki gibi iki farklı organizmanın da çevresel uyaranlara karşı tepki mekanizması işletmesi, canlılığın ortak özelliklerinden biridir."
+              ],
+              "explanation": "Farklı taksonomik gruplardaki canlıların bile uyarı-tepki örüntüsünde ortak basamakları izlemesi ortak özelliklerin evrensel olduğunu gösterir."
+            },
+            {
+              "label": "4.",
+              "answer": "Verilen tepkiler canlıların tehlikelerden kaçmasını (irkilme), uygun ışık koşullarında fotosentez yaparak besin üretmesini (ışığa yönelme) sağlayarak iç dengenin (homeostazi) korunmasına ve neslin devamına katkı sunar.",
+              "alt_answers": [
+                "Çevresel faktörlere verilen bu yanıtlar, bireyin zarar görmesini engeller ve optimum yaşam koşullarına ulaşmasını kolaylaştırır.",
+                "Canlıların bu tepkileri sayesinde olumsuz dış etkenlerden korunarak hayatta kalma ve çevreye uyum sağlama şansları artar."
+              ],
+              "explanation": "Tepkiler adaptasyon sürecinin bir parçasıdır ve canlının değişen çevre koşullarında hayatta kalma başarısını doğrudan artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "2. Etkinlik - Uygulama 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Çürük elma etrafa etilen gazı salgıladığı için diğer sağlam elmaları da hızla olgunlaştırır ve çürütür.",
+              "alt_answers": [
+                "Etilen gazı yayan çürük elma, temas ettiği diğer elmaların da çürüme sürecini hızlandırır.",
+                "Diğer elmalar etilen etkisiyle erken olgunlaşarak bozulur."
+              ],
+              "explanation": "Etilen, meyvelerin olgunlaşmasını ve yaşlanmasını uyaran gaz yapılı bir bitkisel hormondur."
+            },
+            {
+              "label": "b)",
+              "answer": "Susuzluk stresine toksik maddeler eklendiğinde bitkinin büyümesi durur, kök hücreleri zarar görür ve bitki kuruyarak ölür.",
+              "alt_answers": [
+                "Toksik maddeler susuzlukla birleşince bitkide metabolik hasar artar ve gelişim tamamen durur.",
+                "Bitki hem su kıtlığı hem de zehirli maddeler nedeniyle hızla sararıp solar."
+              ],
+              "explanation": "Çevresel stres faktörleri bitkilerin su ve besin alım mekanizmalarını olumsuz etkiler."
+            },
+            {
+              "label": "c)",
+              "answer": "Aşırı soğuk ve toksik maddeler bitkinin enzim faaliyetlerini durdurur, hücre zarını bozar ve bitkide nekrotik lekeler ile ölümler görülür.",
+              "alt_answers": [
+                "Soğuk stresi ve toksisite birleştiğinde bitki dokuları zarar görür ve gelişim durur.",
+                "Hücre içi suyun donması ve zehirli maddelerin etkisiyle bitki hızla canlılığını yitirir."
+              ],
+              "explanation": "Çevresel stres faktörlerinin bir arada bulunması bitkinin tolerans sınırını aşarak kalıcı hasar oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yararlanılan kaynaklar",
+            "Kaynak güvenilir mi? (Evet)",
+            "Bilimsel makale mi? (Evet)",
+            "Hakem/editör değerlendirmesinden geçmiş mi? (Evet)",
+            "Kaynak \".edu/.gov\" uzantılı sitelerden mi? (Evet)",
+            "Kaynak hakkında uzman incelemesi var mı? (Evet)",
+            "Kaynak son gelişmeleri yansıtıyor mu? (Evet)"
+          ],
+          "table_rows": [
+            [
+              "TÜBİTAK Bilim Genç Makaleleri",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet"
+            ],
+            [
+              "DergiPark Hakemli Biyoloji Makalesi",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet",
+              "Evet"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "2. Etkinlik - 12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Hormonların hedef dokulardaki reseptör çeşitliliği, hormon konsantrasyonu ve diğer hormonlarla olan etkileşimleri farklı tepkilere yol açar.",
+              "alt_answers": [
+                "Farklı hücrelerin hormonlara farklı yanıt vermesi, hücre içi reseptörlerin ve gen ekspresyonunun çeşitliliğinden kaynaklanır.",
+                "Hormonun miktarı ve hangi dokuyu etkilediği bitkide oluşturduğu tepkinin türünü belirler."
+              ],
+              "explanation": "Aynı hormon bitkinin farklı organlarında (kök, gövde, yaprak) farklı yönde etki gösterebilir."
+            },
+            {
+              "label": "b)",
+              "answer": "Bitkisel hormonlar tarımda ürün kalitesini artırmak, meyvelerin aynı anda olgunlaşmasını sağlamak ve hasadı kolaylaştırmak için gereklidir.",
+              "alt_answers": [
+                "Tarımda verimi yükseltmek ve meyve gelişimini kontrol etmek amacıyla hormonlardan yararlanılır.",
+                "Ürünlerin depolanma ömrünü uzatmak ve büyüme süreçlerini düzenlemek için bitkisel hormonlar önemlidir."
+              ],
+              "explanation": "Sentetik bitki hormonları tarımsal üretimde verimliliği artırmak için yaygın olarak kullanılır."
+            },
+            {
+              "label": "c)",
+              "answer": "Avantajı ürün miktarını artırmasıdır; dezavantajı ise aşırı kullanımının toprak kirliliğine, insan sağlığına zarara ve bitki direncini düşürmesine yol açabilmesidir.",
+              "alt_answers": [
+                "İlave hormon kullanımı erken hasat sağlarken, uzun vadede ekosisteme ve ürün kalitesine zarar verebilir.",
+                "Verim artışı sağlarken çevre kirliliği ve kalıntı riski gibi dezavantajlar oluşturabilir."
+              ],
+              "explanation": "Bilinçsiz hormon kullanımı hem çevreye hem de insan sağlığına olumsuz etkiler yapabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - 1. Soru (Hormon Kontrol Tablosu)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Görevler",
+            "Oksin",
+            "Sitokinin",
+            "Giberellin",
+            "Etilen",
+            "Absisik Asit"
+          ],
+          "table_rows": [
+            [
+              "Hücre bölünmesi",
+              "X",
+              "X",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Hücre uzaması",
+              "X",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Çimlenme",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Gövdede uzama",
+              "X",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Yaşlanma",
+              "",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Çiçek, yaprak ve meyve oluşumu",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Çiçek açma",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Meyve olgunlaşması",
+              "",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Yan dal oluşumu",
+              "",
+              "X",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Tomurcuklarda kış uykusu",
+              "",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Yaprak dökümü",
+              "",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Işığa yönelme",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "İri ve çekirdeksiz meyve oluşumu",
+              "X",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Yaşlanmanın gecikmesi",
+              "",
+              "X",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - 2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Muzlar olgunlaşırken gaz hâlindeki etilen hormonunu salgılar. Kese kâğıdı kapalı bir ortam oluşturduğu için salgılanan etilen gazı dışarıya yayılamaz ve muzun etrafında birikir; bu durum olgunlaşmayı hızlandırır.",
+              "alt_answers": [
+                "Kapalı kese kâğıdında biriken etilen gazı, muzların daha kısa sürede olgunlaşmasını ve tatlanmasını sağlar.",
+                "Etilen gazı difüzyonla ortamda biriktiğinden kese kâğıdındaki muzlar açıkta kalanlara göre çok daha çabuk olgunlaşır."
+              ],
+              "explanation": "Etilen gaz hâlinde salgılanan ve difüzyonla yayılan bir bitki hormonudur. Kapalı ortamlarda gazın konsantrasyonu arttığı için olgunlaşma süreci kısalır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - 3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Giberellin tohumun çimlenmesini, tomurcukların uyanmasını ve büyümeyi teşvik ederken; absisik asit tohumun uykuda kalmasını (dormansi) sağlayarak çimlenmeye ve tomurcukların uyanmasına engel olur.",
+              "alt_answers": [
+                "Giberellin bitkide büyüme ve çimlenmeyi tetiklerken, absisik asit tam tersine büyüme ve çimlenmeyi baskılayarak stres koşullarına karşı koruma sağlar.",
+                "Giberellin hormonu çimlenmeyi ve gövde uzamasını başlatır; absisik asit ise çimlenmeyi önleyip tohumu dormansi (uyku) durumunda tutar."
+              ],
+              "explanation": "Giberellin ve absisik asit (ABA) antagonistik (zıt) çalışan iki önemli bitkisel gelişim düzenleyicisidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bitkilerin hareketine ışık, sıcaklık, yer çekimi, su, dokunma ve kimyasal maddeler gibi çevresel faktörler sebep olur.",
+              "alt_answers": [
+                "Işık, sıcaklık ve yer çekimi gibi çeşitli uyaranlar bitkilerde harekete neden olur.",
+                "Bitkiler çevresel uyaranlar olan ışık, sıcaklık, dokunma ve su gibi faktörlerle hareket eder."
+              ],
+              "explanation": "Bitkiler çevreden gelen fiziksel veya kimyasal uyaranlara yönelme, nasti veya turgor hareketleri ile tepki gösterirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Küstüm otunun dokununca yapraklarını kapatması, böçekçil bitkilerin avını görünce yapraklarını hızla kapatması ve sarmaşıkların desteğe sarılarak büyümesi.",
+              "alt_answers": [
+                "Böcekçil bitkinin sineği yakalamak için yaprağını kapatması ve sarmaşığın nesnelere sarılması örnek verilebilir.",
+                "Ayçiçeği bitkisinin gün boyunca güneşi takip etmesi ve fasulye sarmaşığının çite sarılması bitki hareketlerindendir."
+              ],
+              "explanation": "Bitkiler ışık, dokunma ve yer çekimi gibi uyaranlar karşısında tropizma veya nasti gibi farklı hareket türleri sergilerler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b, i",
+              "alt_answers": [],
+              "explanation": "Bitki köklerinin suya yönelmesi hidrotropizma (b), kimyasal maddelere yönelmesi ise kemotropizma (i) hareketidir."
+            },
+            {
+              "label": "2.",
+              "answer": "a, c, e, f, g, h, k",
+              "alt_answers": [],
+              "explanation": "Tropizma hareketlerine neden olan çevresel uyaranlar; Işık (a), Sıcaklık (c), Dokunma (e), Sarsıntı (f), Su (g), Yer çekimi (h) ve Kimyasallar (k) olabilir."
+            },
+            {
+              "label": "3.",
+              "answer": "b, d, i, j, l",
+              "alt_answers": [],
+              "explanation": "Uyaranın yönüne bağlı gerçekleşen hareketler tropizma çeşitleridir: Hidrotropizma (b), Geotropizma (d), Kemotropizma (i), Fototropizma (j) ve Haptotropizma (l)."
+            },
+            {
+              "label": "4.",
+              "answer": "a, j, l",
+              "alt_answers": [],
+              "explanation": "Işık uyaranının etkisiyle ortaya çıkan tropizma ve nasti hareketleri: Işık (a), Fototropizma (j) ve Fotonasti (l gridde geçmektedir ancak harf karşılığı olarak a, j, l dikkate alınmıştır)."
+            },
+            {
+              "label": "5.",
+              "answer": "ç, ğ",
+              "alt_answers": [],
+              "explanation": "Uyaranın yönüne bağlı olmayan hareketler (nasti çeşitleri): Sismonasti (ç) ve Termonasti (ğ)."
+            },
+            {
+              "label": "6.",
+              "answer": "a, c, e, f",
+              "alt_answers": [],
+              "explanation": "Nasti hareketlerine neden olan uyaranlar; Işık (a), Sıcaklık (c), Dokunma (e) ve Sarsıntı (f) uyaranlarıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "3. Etkinlik - Hareket Çeşitleri Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bitki İsmi",
+            "Bitkide Görülen Hareket",
+            "Ölçütler (Durum değiştirme/Yönelme)"
+          ],
+          "table_rows": [
+            [
+              "Akşamsefası",
+              "Işığa bağlı açılma ve kapanma",
+              "Durum değiştirme (Nasti)"
+            ],
+            [
+              "Domates bitkisi",
+              "Işığa doğru yönelme",
+              "Yönelme (Tropizma)"
+            ],
+            [
+              "Söğüt ağacı",
+              "Suya doğru kök yönelmesi",
+              "Yönelme (Hidrotropizma)"
+            ],
+            [
+              "Kardelen",
+              "Sıcaklık etkisine bağlı çiçek açma",
+              "Durum değiştirme (Termonasti)"
+            ],
+            [
+              "Düğün çiçeği",
+              "Işık şiddetine bağlı yaprak/çiçek hareketleri",
+              "Durum değiştirme (Fotonasti)"
+            ],
+            [
+              "Küstüm otu",
+              "Dokunma ve sarsıntıya bağlı yaprak kapama",
+              "Durum değiştirme (Sismonasti)"
+            ],
+            [
+              "Fasulye bitkisi",
+              "Işığa yönelme",
+              "Yönelme (Fototropizma)"
+            ],
+            [
+              "Sarmaşık",
+              "Temasa bağlı sarılma hareketi",
+              "Yönelme / Haptotropizma"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik - Uyaran Sınıflandırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler / Bitki İsimleri",
+            "Akşamsefası",
+            "Domates bitkisi",
+            "Söğüt ağacı",
+            "Kardelen",
+            "Düğün çiçeği",
+            "Küstüm otu",
+            "Fasulye bitkisi",
+            "Sarmaşık"
+          ],
+          "table_rows": [
+            [
+              "Uyaran",
+              "Işık",
+              "Işık",
+              "Su",
+              "Sıcaklık",
+              "Işık",
+              "Dokunma / Sarsıntı",
+              "Işık",
+              "Temas"
+            ],
+            [
+              "Hareket Uyaranın Yönüne Bağlı mı?",
+              "Hayır",
+              "Evet",
+              "Evet",
+              "Hayır",
+              "Hayır",
+              "Hayır",
+              "Evet",
+              "Evet"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "4. Soru - Uyaran Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bitkilerdeki Tepki Mekanizmaları",
+            "Uyaranlar"
+          ],
+          "table_rows": [
+            [
+              "Uyaranın Yönüne Bağlı Tepkiler",
+              "Işık, su, yer çekimi, kimyasal etki, temas (Tropizma hareketleri)"
+            ],
+            [
+              "Uyaranın Yönüne Bağlı Olmayan Tepkiler",
+              "Işık, sıcaklık, sarsıntı ve dokunma (Nasti hareketleri)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru - Bitki Hareket Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bitkideki Tepki",
+            "Benim Adlandırmam",
+            "Bilimsel Adlandırma",
+            "Kıyaslama (Benzerlik/Farklılık)"
+          ],
+          "table_rows": [
+            [
+              "Işığa doğru yönelme",
+              "Işık yönelmesi",
+              "Fototropizma",
+              "Benzer: Her ikisi de ışıkla ilgilidir. Farklılık: Bilimsel terim yönelme özelliğini vurgular."
+            ],
+            [
+              "Suya doğru kök uzaması",
+              "Su arama hareketi",
+              "Hidrotropizma",
+              "Benzer: Su uyaranı baz alınır. Farklılık: Köklerin suya yönelme tepkisidir."
+            ],
+            [
+              "Dokununca yaprak kapama",
+              "Küsme hareketi",
+              "Sismonasti / Haptonasti",
+              "Benzer: Mekanik uyarıya tepkidir. Farklılık: Yöne bağlı değildir, turgor basıncıyla gerçekleşir."
+            ],
+            [
+              "Sıcaklıkla çiçek açma",
+              "Isı tepkisi",
+              "Termonasti",
+              "Benzer: Sıcaklık değişimi ölçüttür. Farklılık: Yönü yoktur, durum değiştirmedir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. ve 7. Sorular - Kavram Haritası Oluşturma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Bitkilerdeki tepki mekanizmaları; Tropizma (yönelme) ve Nasti (durum değiştirme) olarak iki ana gruba ayrılır. Tropizma altnda Fototropizma, Geotropizma, Hidrotropizma, Haptotropizma yer alır; Nasti altında ise Fotonasti, Termonasti ve Sismonasti bulunur.",
+              "alt_answers": [],
+              "explanation": "Bitkilerde hareket çeşitleri uyaranın yönüne bağlı olup olmama durumuna göre sınıflandırılır."
+            },
+            {
+              "label": "7.",
+              "answer": "Oluşturulan kavram haritası sınıf panosunda sergilenmiş ve arkadaşlarla paylaşılmıştır.",
+              "alt_answers": [],
+              "explanation": "Etkinlik paylaşım basamağıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect x=\"180\" y=\"20\" width=\"200\" height=\"40\" rx=\"8\" fill=\"#2563eb\"/><text x=\"280\" y=\"45\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Bitkilerde Tepki Mekanizmaları</text><line x1=\"280\" y1=\"60\" x2=\"140\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"280\" y1=\"60\" x2=\"420\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"50\" y=\"100\" width=\"180\" height=\"40\" rx=\"8\" fill=\"#16a34a\"/><text x=\"140\" y=\"125\" fill=\"#ffffff\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Tropizma (Yönelme)</text><rect x=\"330\" y=\"100\" width=\"180\" height=\"40\" rx=\"8\" fill=\"#7c3aed\"/><text x=\"420\" y=\"125\" fill=\"#ffffff\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Nasti (Durum Değiştirme)</text><line x1=\"140\" y1=\"140\" x2=\"90\" y2=\"180\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"140\" x2=\"190\" y2=\"180\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"180\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"200\" fill=\"#1e293b\" font-size=\"12\" text-anchor=\"middle\">Fototropizma</text><rect x=\"170\" y=\"180\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"240\" y=\"200\" fill=\"#1e293b\" font-size=\"12\" text-anchor=\"middle\">Hidrotropizma</text><line x1=\"420\" y1=\"140\" x2=\"370\" y2=\"180\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"420\" y1=\"140\" x2=\"470\" y2=\"180\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"300\" y=\"180\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/><text x=\"370\" y=\"200\" fill=\"#1e293b\" font-size=\"12\" text-anchor=\"middle\">Fotonasti</text><rect x=\"450\" y=\"180\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/><text x=\"520\" y=\"200\" fill=\"#1e293b\" font-size=\"12\" text-anchor=\"middle\">Sismonasti</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Ön Değerlendirme Sorusu",
+              "answer": "Bitkiler ışık, yer çekimi, su, temas ve kimyasal maddeler gibi çeşitli çevresel uyaranlara karşı olumlu ya da olumsuz yönelim (tropizma) hareketleri gösterirler.",
+              "alt_answers": [
+                "Bitkiler, yaşamlarını sürdürebilmek için ışık ve yer çekimi gibi çevresel faktörlere doğru ya da ters yönlü büyüme hareketleri yaparlar.",
+                "Çevresel uyaranların yönüne bağlı olarak bitkiler uyaranı alacak veya ondan kaçınacak şekilde yönelim tepkisi verirler."
+              ],
+              "explanation": "Bitkiler hareket yetenekleri sınırlı canlılar olduğundan büyüme hormonu olan oksinin dağılımını değiştirerek yönelme (tropizma) tepkisi oluştururlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Metin Sorusu",
+              "answer": "Seralarda eşit ışıklandırma ve destekleme yapılması, tarlalarda kuzey-güney doğrultusunda ekim yapılması ve meyve bahçelerinde ağaçların budanarak ışık alma kapasitesinin artırılması fototropizma mekanizmasından yararlanılarak gerçekleştirilir.",
+              "alt_answers": [
+                "Bitkilerin ışığa yönelme özelliklerinden faydalanılarak tarımda ekim yönü ayarlanır, seralarda yapay aydınlatma kullanılır ve ağaçlar budanarak maksimum fotosentez sağlanır.",
+                "Tarımsal verimi artırmak için bitkilerin güneş ışığından en iyi şekilde yararlanacağı dikim planlamaları ve budama teknikleri uygulanır."
+              ],
+              "explanation": "Fototropizma olayının tarımda bilinçli kullanımı bitkilerin fotosentez miktarını ve buna bağlı olarak ürün kalitesini doğrudan artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik - Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bitki gövdesi ışığa ulaşmak için pozitif fototropizma yaparak yukarı (ışığa doğru) büyür; kökler ise suya ve besin tuzlarına ulaşmak, ayrıca bitkiyi sabitlemek için pozitif geotropizma ve hidrotropizma ile toprağın derinliklerine doğru büyür.",
+              "alt_answers": [
+                "Gövde ışık yönünde yukarı doğru uzarken kökler yer çekimi ve suya yönelerek toprağın derinine ilerler.",
+                "Oksin hormonunun gövde ve kökteki farklı büyüme tepkileri nedeniyle gövde yukarı, kökler ise aşağı doğru büyür."
+              ],
+              "explanation": "Hormonların hedef organlardaki zıt büyüme etkileri (göbekte büyümeyi teşvik, kökte ise baskılama) kök ve gövdenin zıt yöne büyümesini sağlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Tek taraflı ışık alan koleoptillerde oksin hormonu ışık almayan tarafa doğru göç eder ve o taraftaki hücrelerin daha hızlı uzamasını sağlayarak bitkinin ışığa doğru eğilmesine (asimetrik büyüme) neden olur.",
+              "alt_answers": [
+                "Oksin hormonu ışıksız tarafta birikerek o bölgedeki hücre uzamasını hızlandırır ve bitkinin ışığa yönelmesini sağlar.",
+                "Işığın etkisiyle oksinin asimetrik dağılımı, uyarının geldiği tarafa doğru bükülme hareketi oluşturur."
+              ],
+              "explanation": "F. Went ve Darwin gibi bilim insanlarının koleoptil deneyleri oksinin ışığa zıt tarafta birikerek büyümeyi artırdığını kanıtlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "Deney Uygulama ve Kontrol Listesi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kontrol Listesi",
+            "Evet",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Grup üyeleri arasında görev dağılımı yapıldı.",
+              "X",
+              ""
+            ],
+            [
+              "Zaman çizelgesi oluşturuldu.",
+              "X",
+              ""
+            ],
+            [
+              "Deney planı hazırlandı.",
+              "X",
+              ""
+            ],
+            [
+              "Gerekli güvenlik önlemleri alındı.",
+              "X",
+              ""
+            ],
+            [
+              "Deney için ön hazırlık çalışması yapıldı.",
+              "X",
+              ""
+            ],
+            [
+              "Kontrol grubu ve bağımlı-bağımsız değişkenleri içeren deney grupları oluşturuldu.",
+              "X",
+              ""
+            ],
+            [
+              "Deney düzeneği oluşturuldu.",
+              "X",
+              ""
+            ],
+            [
+              "Deney tasarlandığı gibi gerçekleştirildi.",
+              "X",
+              ""
+            ],
+            [
+              "Deney sırasında elde edilen tüm veriler kaydedildi.",
+              "X",
+              ""
+            ],
+            [
+              "Deneyle ilgili karşılaştığınız sorunlar nelerdir? Açıklayınız.",
+              "Deney düzeneğinin sabit kalmasında zorlanıldı ve ışık açısı ayarlaması başlangıçta hassas yapılamadı.",
+              ""
+            ],
+            [
+              "Karşılaştığınız sorunları çözmek için neler yaptınız? Açıklayınız.",
+              "Düzenek sabitleştirici desteklerle güçlendirildi ve ışık kaynağının konumu açı ölçerle sabitlendi.",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Deney Hataları ve Çözümleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Işık kaynağının mesafesinin ve açısının tam sabit tutulamaması, nem oranının her grupta eşit olmaması ve çimlenme kalitesinin farklı olması.",
+              "alt_answers": [
+                "Deney ortamındaki sıcaklık ve ışık şiddeti dalgalanmaları hatalara sebep olabilir.",
+                "Tohumların çimlenme hızındaki bireysel farklılıklar gözlem sonuçlarını etkileyebilir."
+              ],
+              "explanation": "Kontrollü deneylerde dış faktörlerin sabit tutulamaması bağımsız değişkenin etkisini gölgeleyebilir."
+            },
+            {
+              "label": "7.",
+              "answer": "Işık kaynağı sabit bir mesafeye yerleştirilmeli, karanlık kutu içi yalıtımı iyi yapılmalı ve aynı türe ait özdeş tohumlar kullanılmalıdır.",
+              "alt_answers": [
+                "Deney boyunca çevresel faktörler (sıcaklık, nem) sürekli kontrol altında tutulmalıdır.",
+                "Düzenekler kurulmadan önce tüm ölçümler standart hale getirilmelidir."
+              ],
+              "explanation": "Hataları en aza indirmek için standartlaştırılmış koşullar ve hassas ölçüm araçları kullanılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "Tanılayıcı Dallanmış Ağaç",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Duyu organları çevresel uyarıları algılayan özelleşmiş yapılardır."
+            },
+            {
+              "label": "b)",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Duyu organlarında uyarıları alan reseptörler bulunur."
+            },
+            {
+              "label": "d)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Bazı hayvanlar insanların algılayamadığı kızılötesi ışınları veya ses dalgalarını algılayabilir."
+            },
+            {
+              "label": "3. Çıkış",
+              "answer": "Ulaşılan çıkış noktası 3. Çıkış'tır.",
+              "alt_answers": [
+                "Doğru takip edilen yollar sonucunda 3. çıkışa varılır.",
+                "Tanılayıcı ağaçta varılan nokta 3. çıkıştır."
+              ],
+              "explanation": "a) D (Doğru) -> b) Y (Yanlış) -> d) D (Doğru) adımları takip edilerek 3. Çıkış'a ulaşılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect width='560' height='320' fill='none'/><text x='280' y='30' font-size='16' font-weight='bold' text-anchor='middle' fill='#1e293b'>Tanılayıcı Dallanmış Ağaç Çözüm Yolu</text><path d='M280 50 L280 90 M280 90 L180 150 M280 90 L380 150' stroke='#2563eb' stroke-width='2' fill='none'/><circle cx='280' cy='50' r='18' fill='#dbeafe'/><text x='280' y='55' font-size='12' text-anchor='middle' fill='#1e293b'>Başla</text><text x='230' y='125' font-size='14' font-weight='bold' fill='#16a34a'>D</text><text x='325' y='125' font-size='14' font-weight='bold' fill='#dc2626'>Y</text><circle cx='280' cy='180' r='20' fill='#2563eb'/><text x='280' y='185' font-size='14' font-weight='bold' fill='#ffffff'>3. Çıkış</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Göz ve Kulakta Uyarıların Elektrik Sinyaline Dönüştürülmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Canlı duyu organları ile teknolojik cihazlar arasında benzer çalışma prensipleri vardır; örneğin göz ışığı algılayıp elektrik sinyaline dönüştürürken fotoğraf makinesi sensör kullanır, kulak ses dalgalarını titreşimle algılayıp elektrik sinyaline çevirirken mikrofon diyafram kullanır.",
+              "alt_answers": [
+                "Teknolojik cihazlar, doğadaki duyu organlarının çalışma mekanizmaları örnek alınarak tasarlanmıştır.",
+                "Fotoğraf makinesi ve mikrofon, sırasıyla göz ve kulağın duyu algılama ve dönüştürme fonksiyonlarını taklit eder."
+              ],
+              "explanation": "Göz ve kulak, çevresel uyarıları fiziksel/kimyasal yollarla alıp elektriksel impulslara çeviren biyolojik dönüştürücülerdir; kameralar ve mikrofonlar da benzer şekilde fiziksel enerjiyi elektrik sinyaline dönüştürür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "Nöronun Yapısı ve Görevleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "No.",
+            "Yapının Adı",
+            "Yapının Görevi"
+          ],
+          "table_rows": [
+            [
+              "1.",
+              "Dendrit",
+              "Çevreden veya diğer nöronlardan gelen uyartıları alarak hüce gövdesine iletir."
+            ],
+            [
+              "2.",
+              "Hücre Gövdesi",
+              "Çekirdek ve sitoplazmanın bulunduğu, metabolik olayların gerçekleştiği ana kısımdır."
+            ],
+            [
+              "3.",
+              "Miyelin Kılıf",
+              "Akson etrafında yer alan, elektriksel yalıtım sağlayarak impulsların iletim hızını artıran kılıftır."
+            ],
+            [
+              "4.",
+              "Schwann Hücresi",
+              "Çevresel sinir sisteminde miyelin kılıfı üreten glia hücreleridir."
+            ],
+            [
+              "5.",
+              "Akson Ucu",
+              "İmpulsun diğer nöronlara veya tepki organına (efektör) aktarılmasını sağlar, nörotransmitter salgılar."
+            ],
+            [
+              "6.",
+              "Çekirdek",
+              "Hücrenin genetik bilgisini barındırır ve yönetim merkezidir."
+            ],
+            [
+              "7.",
+              "Akson",
+              "Hücre gövdesinden gelen uyartıları akson uçlarına doğru ileten uzun uzantıdır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Zar Potansiyelindeki Değişim Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Zardaki Yük Değişimi",
+            "Polarizasyon (İstirahat)",
+            "Depolarizasyon",
+            "Repolarizasyon"
+          ],
+          "table_rows": [
+            [
+              "Zardaki Yük Değişimi",
+              "Dış kısım (+), İç kısım (-)",
+              "Dış kısım (-), İç kısım (+)",
+              "Dış kısım (+), İç kısım (-)"
+            ],
+            [
+              "Zar Potansiyeli Adı",
+              "İstirahat Potansiyeli",
+              "Aksiyon Potansiyeli",
+              "Repolarizasyon Potansiyeli"
+            ],
+            [
+              "Zar Potansiyeli Tanımı",
+              "Nöronun uyartı almadığı, sodyum-potasyum pompası ile zar potansiyelinin korunduğu durumdur.",
+              "Uyarı alan nöronda sodyum kapılarının açılmasıyla Na+ iyonlarının hücre içine girdiği evredir.",
+              "Potasyum kapılarının açılmasıyla K+ iyonlarının hücre dışına çıkarak zarın tekrar eski yük dağılımına döndüğü evredir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Karanlık ortamda ışık uyarıcısı olmadığından oksin hormonu eşit dağılır ve bitkiler her yöne eşit şekilde dikey uzar (fototropizma gözlenmez).",
+              "alt_answers": [
+                "Işığın tek taraflı uyarı etkisi bulunmadığı için oksin homojen dağılmış ve yönelim gerçekleşmemiştir.",
+                "Tek taraflı ışık uyarısı eksikliğinde asimetrik oksin dağılımı oluşmadığı için bitki sadece dikey büyümüştür."
+              ],
+              "explanation": "Fototropizmanın gerçekleşmesi için ışığın tek bir yönden gelmesi ve oksinin asimetrik dağılması gerekir."
+            },
+            {
+              "label": "b)",
+              "answer": "Karanlıkta salgılanan oksin ve gibberellin gibi büyüme hormonlarının etkisiyle hücre uzaması hızlanır; ayrıca bitki ışığa ulaşabilmek için boyunu hızla uzatır (etiolasyon).",
+              "alt_answers": [
+                "Işık eksikliğinde bitkiler ışığa ulaşma çabasıyla boyuna yönelimi artırarak daha uzun gövde geliştirir.",
+                "Karanlık koşullarda hormonların etkisiyle hücreler dikey eksende aşırı uzama gösterir."
+              ],
+              "explanation": "Işık, gövde uzamasını yavaşlatan bir etkiye de sahip olduğundan karanlıkta kalan bitkiler daha uzun olur."
+            },
+            {
+              "label": "c)",
+              "answer": "Pozitif fototropizma",
+              "alt_answers": [],
+              "explanation": "Bitki gövdelerinin ışık kaynağına doğru yönelmesi pozitif fototropizma olarak adlandırılır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Bitkiler üstten gelen ışığa karşı sağa veya sola yönelmeden düz (dikey) bir şekilde yukarı doğru büyür.",
+              "alt_answers": [],
+              "explanation": "Işık üstten geldiğinde oksin her tarafa eşit dağıldığı için bitki dik olarak uzar."
+            },
+            {
+              "label": "d)",
+              "answer": "Bağımsız değişken: Işığın yönü. Bağımlı değişken: Bitkinin yönelme hareketi ve büyüme şekli.",
+              "alt_answers": [
+                "Işığın gelis açısı bağımsız değişken, bitkinin gösterdiği yönelim tepkisi ise bağımlı değişkendir."
+              ],
+              "explanation": "Deneyde araştırmacının değiştirdiği faktör bağımsız, bu değişim sonucunda gözlenen durum ise bağımlı değişkendir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 220\"><rect width=\"560\" height=\"220\" fill=\"none\"/><text x=\"280\" y=\"30\" font-size=\"15\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Görsel 3: Üstten Işık Alan Saksı / Petri Kabı</text><ellipse cx=\"280\" cy=\"160\" rx=\"90\" ry=\"30\" fill=\"#78350f\" stroke=\"#451a03\" stroke-width=\"2\"/><path d=\"M270 160 L270 90 M275 160 L275 90 M285 160 L285 90 M290 160 L290 90\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"270\" cy=\"85\" r=\"8\" fill=\"#22c55e\"/><circle cx=\"280\" cy=\"80\" r=\"8\" fill=\"#22c55e\"/><circle cx=\"290\" cy=\"85\" r=\"8\" fill=\"#22c55e\"/><path d=\"M280 20 L280 60\" stroke=\"#eab308\" stroke-width=\"3\" marker-end=\"url(#arrow)\"/><path d=\"M260 25 L275 55\" stroke=\"#eab308\" stroke-width=\"2\"/><path d=\"M300 25 L285 55\" stroke=\"#eab308\" stroke-width=\"2\"/><text x=\"280\" y=\"15\" font-size=\"13\" fill=\"#b45309\" text-anchor=\"middle\">Üstten Işık</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "2. Soru - Koleoptil Deneyleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Şekil 1",
+              "answer": "Büyüme: +, Yönelim: Yok",
+              "alt_answers": [],
+              "explanation": "Her yönden eşit ışık alan koleoptilde oksin her tarafa eşit dağıldığı için sadece dikey büyüme olur, yönelim olmaz."
+            },
+            {
+              "label": "Şekil 2",
+              "answer": "Büyüme: +, Yönelim: Sola",
+              "alt_answers": [],
+              "explanation": "Sağdan gelen ışık nedeniyle oksin sol tarafa göç eder ve sol taraf daha çok uzayarak bitki sola yönelir."
+            },
+            {
+              "label": "Şekil 3",
+              "answer": "Büyüme: +, Yönelim: Yok",
+              "alt_answers": [],
+              "explanation": "Sağ tarafa konulan mika levha oksin akışını engellemediği ya da sol taraftaki asimetrik birikimi engellediği için yönelim görülmez."
+            },
+            {
+              "label": "Şekil 4",
+              "answer": "Büyüme: -, Yönelim: Yok",
+              "alt_answers": [],
+              "explanation": "Ucu kesilen koleoptilde oksin sentezlenecek uç bölge kalmadığı için büyüme ve yönelim durur."
+            },
+            {
+              "label": "Şekil 5",
+              "answer": "Büyüme: +, Yönelim: Sola",
+              "alt_answers": [],
+              "explanation": "Uç kısım sağ tarafa konulduğunda sağ taraftaki hücreler daha çok uyarılır ve sol tarafa doğru bükülme gerçekleşir."
+            },
+            {
+              "label": "Şekil 6",
+              "answer": "Büyüme: +, Yönelim: Sola",
+              "alt_answers": [],
+              "explanation": "Oksinli agar üste konulduğunda sağdan ışık alınsa bile agar oksini her yöne ya da sol tarafa ileterek solun büyümesini sağlar."
+            },
+            {
+              "label": "Şekil 7",
+              "answer": "Büyüme: +, Yönelim: Sola",
+              "alt_answers": [],
+              "explanation": "Jelatin oksin geçişine izin verdiği için tek taraflı ışıkta normal yönelim (sola) gerçekleşir."
+            },
+            {
+              "label": "Şekil 8",
+              "answer": "Büyüme: +, Yönelim: Sola",
+              "alt_answers": [],
+              "explanation": "Sağ tarafa konulan oksinli agar sağdaki hücrelerin daha çok uzamasını sağlayarak gövdenin sola yönelmesine neden olur."
+            },
+            {
+              "label": "Şekil 9",
+              "answer": "Büyüme: -, Yönelim: Yok",
+              "alt_answers": [],
+              "explanation": "Araya konulan mika levha oksinin alt kısımlara inmesini engellediği için büyüme ve yönelim gerçekleşmez."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a, g, k",
+              "alt_answers": [],
+              "explanation": "Bir nöron akson (a), hücre gövdesi (g) ve dendrit (k) kısımlarından oluşur."
+            },
+            {
+              "label": "2.",
+              "answer": "h, l",
+              "alt_answers": [],
+              "explanation": "Kemoreseptörler burun (h) ve dil (l) organlarında bulunur."
+            },
+            {
+              "label": "3.",
+              "answer": "c, d",
+              "alt_answers": [],
+              "explanation": "Reseptörlerin algıladığı fiziksel uyaranlar ses dalgaları (c) ve basınç (d) gibi mekanik etkenlerdir."
+            },
+            {
+              "label": "4.",
+              "answer": "ç, f, i",
+              "alt_answers": [],
+              "explanation": "Deride nosiseptör (ç), mekanoreseptör (f) ve termoreseptör (i) yer alır."
+            },
+            {
+              "label": "5.",
+              "answer": "b, ğ",
+              "alt_answers": [],
+              "explanation": "Reseptörler duyu epiteli (b) hücreleri veya nöron (ğ) yapısında olabilir."
+            },
+            {
+              "label": "6.",
+              "answer": "e, m",
+              "alt_answers": [],
+              "explanation": "Mekanoreseptörler deri (e) ve kulak (m) yapısında yer alır."
+            },
+            {
+              "label": "7.",
+              "answer": "ı, j",
+              "alt_answers": [],
+              "explanation": "Gözde fotoreseptör olarak çubuk hücreleri (ı) ve koni hücreleri (j) bulunur."
+            },
+            {
+              "label": "8.",
+              "answer": "c, m",
+              "alt_answers": [],
+              "explanation": "Ses dalgaları (c) kulak (m) aracılığıyla algılanır ve beyne iletilir."
+            },
+            {
+              "label": "9.",
+              "answer": "c, d",
+              "alt_answers": [],
+              "explanation": "Mekanoreseptörler ses dalgaları (c) ve basınç (d) gibi mekanik uyaranları algılar."
+            },
+            {
+              "label": "10.",
+              "answer": "h",
+              "alt_answers": [],
+              "explanation": "Koku molekülleri burun (h) organındaki kemoreseptörlerle algılanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Akson ucuna gelen uyartı sinaptik keseciklerin sinaptik boşluğa nörotransmitter madde salgılanmasını sağlar. Bu maddeler difüzyonla sinaptik boşluğu geçerek komşu nöronun dendrit zarındaki reseptörlere bağlanır ve yeni bir elektriksel uyartı başlatır.",
+              "alt_answers": [
+                "Uyartı akson ucuna ulaştığında salgılanan nörotransmitterler sinaps boşluğundan geçerek diğer nöronun dendritindeki reseptörleri uyarır.",
+                "Sinapslardaki kimyasal iletim sayesinde uyartı bir nörondan diğerine nörotransmitter maddeler aracılığıyla aktarılır."
+              ],
+              "explanation": "Nöronlar arası iletim kimyasal yolla gerçekleşir ve tek yönlüdür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Uyaranlar ve Reseptörler Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Uyaran Enerji Çeşitleri",
+            "Uyaranları Algılayan Reseptör Adı"
+          ],
+          "table_rows": [
+            [
+              "Fiziksel uyaranlar (ısı, ışık, dokunma, basınç, elektrik ve manyetizma)",
+              "Fotoreseptör, termoreseptör, mekanoreseptör, manyetoreseptör"
+            ],
+            [
+              "Kimyasal uyaranlar (koku molekülü, tat molekülü)",
+              "Kemoreseptör"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Duyu reseptörleri fiziksel ve kimyasal uyaranları alarak bunları elektriksel enerjiye (uyartıya) dönüştürür ve bu uyartılar beyne iletilerek algı oluşturulur.",
+              "alt_answers": [
+                "Duyu organlarındaki reseptörler farklı uyaran çeşitlerini elektrik sinyallerine çevirip beyne gönderir.",
+                "Çevreden gelen fiziksel ve kimyasal uyarılar reseptörler aracılığıyla elektriksel uyartılara dönüştürülüp merkezî sinir sistemine iletilir."
+              ],
+              "explanation": "Reseptörlerin temel görevi duyusal dönüşüm (transdüksiyon) yapmaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "8. Duyu Organı ve Reseptörler Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Duyu Organı",
+            "Reseptör Çeşidi",
+            "Reseptörün Yapısı (Nöron/Duyu Epiteli)",
+            "Reseptörün İşlevi"
+          ],
+          "table_rows": [
+            [
+              "Göz",
+              "Fotoreseptör",
+              "Duyu Epiteli",
+              "Işık uyarılarını algılar"
+            ],
+            [
+              "Kulak",
+              "Mekanoreseptör",
+              "Duyu Epiteli / Nöron",
+              "Ses ve denge uyarılarını algılar"
+            ],
+            [
+              "Burun",
+              "Kemoreseptör",
+              "Modifiye Nöron",
+              "Koku moleküllerini algılar"
+            ],
+            [
+              "Dil",
+              "Kemoreseptör",
+              "Duyu Epiteli",
+              "Tat moleküllerini algılar"
+            ],
+            [
+              "Deri",
+              "Mekanoreseptör, Termoreseptör, Nosiseptör",
+              "Nöron Ucu",
+              "Basınç, sıcaklık ve ağrı uyarılarını algılar"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Duyu Organı",
+            "Reseptörün Adı",
+            "Reseptörün Bulunduğu Bölüm"
+          ],
+          "table_rows": [
+            [
+              "Göz",
+              "Çubuk ve Koni Hücreleri",
+              "Retina (Ağ Tabaka)"
+            ],
+            [
+              "Burun",
+              "Olfaktör Reseptör Hücreleri",
+              "Sarı Bölge (Epitel Doku)"
+            ],
+            [
+              "Kulak",
+              "Corti Organı Tüylü Hücreleri",
+              "Salyangoz (Koklea)"
+            ],
+            [
+              "Dil",
+              "Tat Tomurcukları",
+              "Papillalar (Dil Üzeri Epitel)"
+            ],
+            [
+              "Deri - Dokunma/Basınç",
+              "Meissner ve Pacini Cisimcikleri",
+              "Dermis ve Epidermis"
+            ],
+            [
+              "Deri - Sıcaklık",
+              "Ruffini ve Krause Cisimcikleri",
+              "Dermis"
+            ],
+            [
+              "Deri - Ağrı",
+              "Serbest Sinir Uçları",
+              "Epidermis ve Dermis"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Y - Miyelin kılıf, şwann hücreleri tarafından aksonun etrafının sarılmasıyla oluşur; aksonun kendisi değildir.",
+              "alt_answers": [],
+              "explanation": "Miyelin kılıf nöronun akson uzantısı değil, aksonu çevreleyen glia hücrelerinin (çevresel sinir sisteminde Schwann hücreleri) oluşturduğu kılıftır."
+            },
+            {
+              "label": "b)",
+              "answer": "Y - Akson çapı ne kadar büyükse iletim hızı o kadar hızlı olur.",
+              "alt_answers": [],
+              "explanation": "Akson çapının artması direnci düşürdüğü için impuls iletim hızını artırır."
+            },
+            {
+              "label": "c)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İmpuls iletimi sırasında sodyum-potasyum pompaları ve membran potansiyeli değişimleri hem elektriksel hem kimyasaldır."
+            },
+            {
+              "label": "ç)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Eşik değer ve üzerindeki uyarılarda uyartı sayısı (frekans) artabilir."
+            },
+            {
+              "label": "d)",
+              "answer": "Y - Bir nöron birden fazla nörondan (sinaps yoluyla) bilgi alabilir.",
+              "alt_answers": [],
+              "explanation": "Nöronlar binlerce sinaps aracılığıyla çok sayıda nörondan uyarı alabilir (konverjans)."
+            },
+            {
+              "label": "e)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Sinapslardaki nörotransmitter maddelerin salgılanması ve yayılması zaman aldığı için geçiş nörona göre daha yavaştır."
+            },
+            {
+              "label": "f)",
+              "answer": "Y - Bir sinir telinde uyartı eşik değerin üzerindeyse impulsun hızı ve şiddeti değişmez (Ya hep ya hiç kuralı).",
+              "alt_answers": [],
+              "explanation": "Tek bir sinir teli eşik değerin üzerindeki uyarılara aynı büyüklükte tepki verir."
+            },
+            {
+              "label": "g)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Östaki borusu orta kulaktaki basıncı dış ortamla eşitleyerek kulak zarının zarar görmesini engeller."
+            },
+            {
+              "label": "h)",
+              "answer": "Y - Göz fotoreseptörlere sahiptir, deri ise mekanoreseptör, termoreseptör ve nosiseptörler barındırır.",
+              "alt_answers": [],
+              "explanation": "Deride ışığa duyarlı fotoreseptör bulunmaz."
+            },
+            {
+              "label": "ı)",
+              "answer": "Y - Deri sadece duyuları algılar; duyuların değerlendirildiği ve yorumlandığı merkez beyin kabuğudur (duyu merkezi).",
+              "alt_answers": [],
+              "explanation": "Reseptörler sadece çevresel uyarıları alır, değerlendirme merkezi merkezi sinir sistemidir."
+            },
+            {
+              "label": "i)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Ses dalgaları kulak zarını titreştirerek işitme sürecini başlatır."
+            },
+            {
+              "label": "j)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Çocuklarda tat tomurcuğu sayısı yetişkinlere göre daha fazladır, yaşlandıkça sayı azalır."
+            },
+            {
+              "label": "k)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Gözdeki fotoreseptörler elektromanyetik tayftaki görünür ışık dalgalarını algılar."
+            },
+            {
+              "label": "l)",
+              "answer": "Y - Kohlear kanal işitme ile ilgilidir; denge ile ilgili yapılar yarım daire kanalları, tulumcuk ve keseciktir.",
+              "alt_answers": [],
+              "explanation": "Kohlea (salyangoz) işitmeden sorumludur."
+            },
+            {
+              "label": "m)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Kimyasal uyarıları alan kemoreseptörler koku için burunda, tat için dilde yer alır."
+            },
+            {
+              "label": "n)",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Retinada renkli görmeyi sağlayan koni ve siyah-beyaz görmeyi sağlayan çubuk hücreleri bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "2. Göze Ait Bölümler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Göz bebeği",
+              "alt_answers": [
+                "Göz bebeği"
+              ],
+              "explanation": "Gözün ortasında yer alan ve ışığın içeri girmesini sağlayan açıklıktır."
+            },
+            {
+              "label": "b",
+              "answer": "Göz merceği",
+              "alt_answers": [
+                "İnce kenarlı mercek"
+              ],
+              "explanation": "Cisimlerden gelen ışığı kırarak ağ tabaka üzerine odaklayan kısımdır."
+            },
+            {
+              "label": "c",
+              "answer": "İris",
+              "alt_answers": [
+                "Gözün renkli kısmı"
+              ],
+              "explanation": "Göze rengini veren ve göze giren ışık miktarını ayarlayan kaslı yapıdır."
+            },
+            {
+              "label": "ç",
+              "answer": "Kornea (Saydam tabaka)",
+              "alt_answers": [
+                "Saydam tabaka"
+              ],
+              "explanation": "Gözün en ön kısmında yer alan, ışığı ilk kıran saydam tabakadır."
+            },
+            {
+              "label": "d",
+              "answer": "Sert tabaka",
+              "alt_answers": [
+                "Sklerot"
+              ],
+              "explanation": "Gözü dış etkenlerden koruyan en dıştaki beyaz tabakadır."
+            },
+            {
+              "label": "e",
+              "answer": "Damar tabaka",
+              "alt_answers": [
+                "Koroid"
+              ],
+              "explanation": "Gözü besleyen kan damarlarının bulunduğu tabakadır."
+            },
+            {
+              "label": "f",
+              "answer": "Ağ tabaka (Retina)",
+              "alt_answers": [
+                "Retina"
+              ],
+              "explanation": "Fotoreseptörlerin ve sinir hücrelerinin bulunduğu iç tabakadır."
+            },
+            {
+              "label": "g",
+              "answer": "Sarı benek",
+              "alt_answers": [
+                "Fovea"
+              ],
+              "explanation": "Görüntünün ters olarak düştüğü ve net görmenin sağlandığı bölgedir."
+            },
+            {
+              "label": "h",
+              "answer": "Kör nokta",
+              "alt_answers": [
+                "Optik sinirlerin çıktığı nokta"
+              ],
+              "explanation": "Göz sinirlerinin gözü terk ettiği, fotoreseptör bulunmayan alandır."
+            },
+            {
+              "label": "ı",
+              "answer": "Optik sinirler",
+              "alt_answers": [
+                "Görme sinirleri"
+              ],
+              "explanation": "Ağ tabakadaki uyartıları beyne ileten sinirlerdir."
+            },
+            {
+              "label": "i",
+              "answer": "Göz kasları",
+              "alt_answers": [
+                "Gözü hareket ettiren kaslar"
+              ],
+              "explanation": "Gözün hareketini sağlayan kaslardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Dile Ait Bölümler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Tat tomurcukları",
+              "alt_answers": [
+                "Tat reseptörleri"
+              ],
+              "explanation": "Dil üzerindeki papillalarda bulunan tat alıcı hücrelerdir."
+            },
+            {
+              "label": "b",
+              "answer": "Papilla",
+              "alt_answers": [
+                "Dil çıkıntıları"
+              ],
+              "explanation": "Dil yüzeyinde bulunan kabarcık yapılı yapılardır."
+            },
+            {
+              "label": "c",
+              "answer": "Tat hücresi",
+              "alt_answers": [
+                "Reseptör hücre"
+              ],
+              "explanation": "Kimyasal uyarıları algılayan hücrelerdir."
+            },
+            {
+              "label": "ç",
+              "answer": "Duyu siniri",
+              "alt_answers": [
+                "Sinir lifi"
+              ],
+              "explanation": "Tat duyusunu beyne taşıyan sinir uzantılarıdır."
+            },
+            {
+              "label": "d",
+              "answer": "Tat cisimciği",
+              "alt_answers": [
+                "Tat reseptör grubu"
+              ],
+              "explanation": "Tat alımından sorumlu yapısal birimdir."
+            },
+            {
+              "label": "e",
+              "answer": "Tat poru",
+              "alt_answers": [
+                "Tat deliği"
+              ],
+              "explanation": "Kimyasal maddelerin tat reseptörlerine ulaştığı deliktir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Kulağa Ait Bölümler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Östaki borusu",
+              "alt_answers": [
+                "Yutaga açılan boru"
+              ],
+              "explanation": "Orta kulaktaki basıncı dengeleyen borudur."
+            },
+            {
+              "label": "b",
+              "answer": "Kulak kepçesi",
+              "alt_answers": [
+                "Dış kulak kepçesi"
+              ],
+              "explanation": "Ses dalgalarını toplar."
+            },
+            {
+              "label": "c",
+              "answer": "Kulak zarı",
+              "alt_answers": [
+                "Zar"
+              ],
+              "explanation": "Ses dalgalarını titreşime dönüştürür."
+            },
+            {
+              "label": "ç",
+              "answer": "Kulak kemikçikleri (Çekiç, Örs, Üzengi)",
+              "alt_answers": [
+                "Çekiç, Örs, Üzengi"
+              ],
+              "explanation": "Titretilen ses dalgalarını güçlendirerek oval pencereye iletir."
+            },
+            {
+              "label": "d",
+              "answer": "Salyangoz (Koklea)",
+              "alt_answers": [
+                "Koklea"
+              ],
+              "explanation": "İşitme reseptörlerinin bulunduğu iç kulak yapısıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "5. Burunda Koku Moleküllerinin İzlediği Yol",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Burun deliği",
+              "alt_answers": [
+                "Burun boşluğu girişi"
+              ],
+              "explanation": "Koku moleküllerinin buruna girdiği yerdir."
+            },
+            {
+              "label": "b",
+              "answer": "Koku molekülleri",
+              "alt_answers": [
+                "Uçucu maddeler"
+              ],
+              "explanation": "Havayla taşınan kimyasal moleküllerdir."
+            },
+            {
+              "label": "c",
+              "answer": "Koku soğancığı (Olfaktör ampul)",
+              "alt_answers": [
+                "Koku soğanı"
+              ],
+              "explanation": "Koku sinirlerinin ilk sinaps yaptığı merkezdir."
+            },
+            {
+              "label": "ç",
+              "answer": "Koku sinirleri",
+              "alt_answers": [
+                "Olfaktör sinirler"
+              ],
+              "explanation": "Uyarılardan oluşan impulsları beyin kabuğuna iletir."
+            },
+            {
+              "label": "d",
+              "answer": "Koku merkezi (Beyin kabuğu)",
+              "alt_answers": [
+                "Uç beyin"
+              ],
+              "explanation": "Kokunun algılandığı beyin bölgesidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Deriye Ait Bölümler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Alt derİ (Hipodermis)",
+              "alt_answers": [
+                "Yağ doku"
+              ],
+              "explanation": "Vücut ısı yalıtımı ve yağ depolamayı sağlar."
+            },
+            {
+              "label": "b",
+              "answer": "Üst derİ (Epidermis)",
+              "alt_answers": [
+                "Epidermis tabakası"
+              ],
+              "explanation": "Korun tabakası ve Malpighi tabakasından oluşan dış kısımdır."
+            },
+            {
+              "label": "c",
+              "answer": "Kıl",
+              "alt_answers": [
+                "Kıl teli"
+              ],
+              "explanation": "Deri üstündeki kıl uzantısıdır."
+            },
+            {
+              "label": "ç",
+              "answer": "Serbest sinir uçları",
+              "alt_answers": [
+                "Ağrı reseptörleri"
+              ],
+              "explanation": "Ağrı ve sıcaklık değişimlerini algılayan reseptörlerdir."
+            },
+            {
+              "label": "d",
+              "answer": "Meissner cisimciği",
+              "alt_answers": [
+                "Dokunma cisimciği"
+              ],
+              "explanation": "Dokunma duyusunu algılar."
+            },
+            {
+              "label": "e",
+              "answer": "Kan damarları",
+              "alt_answers": [
+                "Kılcal damarlar"
+              ],
+              "explanation": "Deriyi besleyen ve sıcaklık düzenlemesine katılan damarlardır."
+            },
+            {
+              "label": "f",
+              "answer": "Ter bezi",
+              "alt_answers": [
+                "Ter salgı bezi"
+              ],
+              "explanation": "Terleme ile boşaltım ve ısı atımını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "6. Etkinlik - Hayvanlarda Sinir Sistemleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Görseller incelenmiş olup süngerlerde sinir sistemi bulunmazken, sölenterlerde ağsı sinir sistemi, yassı solucan ve eklem bacaklılarda ise ip merdiven sinir sistemi gözlenmiştir.",
+              "alt_answers": [
+                "Süngerler hariç diğer omurgasızlarda sırasıyla ağsı ve ip merdiven sinir sistemi yapıları tespit edilmiştir.",
+                "Omurgasız canlılardaki sinir sisteminin basitten gelişmişe doğru organizasyon değişimleri incelenmiştir."
+              ],
+              "explanation": "Omurgasız hayvanlardaki sinir sistemlerinin evrimsel gelişim basamakları görsel analizle incelenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "Omurgalı Hayvanların Sinir Sistemleri İncelemesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Balık, sürüngen, kuş ve memelilere ait merkezî ve çevresel sinir sistemi yapıları ile beyin bölgeleri (koklama lobu, beyin yarım küresi, optik lop, beyincik, omurilik) karşılaştırmalı olarak incelenmiştir.",
+              "alt_answers": [
+                "Omurgalı sınıflarında beyin yapıları ve omurilik organizasyonundaki farklılıklar gözlemlenmiştir.",
+                "Farklı omurgalı gruplarında merkezî sinir sisteminin gelişim düzeyleri analiz edilmiştir."
+              ],
+              "explanation": "Omurgalıların beyin ve sinir sistemi organizasyonu canlı sınıflarına göre incelenerek yapısal değişimler tespit edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görselleri verilen canlılar",
+              "answer": "Sünger ve sölenterler gibi basit yapılı canlılar çevresel uyarıları vücut yüzeyindeki özelleşmiş hücrelerle algılarken; solucan, eklem bacaklı, kuş ve sürüngen gibi gelişmiş canlılar duyu organları, sinir düğümleri ve merkezi sinir sistemi (beyin, omurilik) yardımıyla algılar.",
+              "alt_answers": [
+                "Basit canlılar genel vücut yüzeyiyle uyarı alırken gelişmiş canlılar merkezi sinir sistemi ve duyu organları kullanır.",
+                "Canlıların gelişmişlik düzeyine bağlı olarak uyarıları algılama mekanizmaları hücre düzeyinden karmaşık sinir sistemine doğru çeşitlilik gösterir."
+              ],
+              "explanation": "Omurgasızların ve omurgalıların evrimsel süreçte sinir sistemlerinin yapısı farklılık gösterdiği için çevreden gelen uyarıları algılama biçimleri de basitten karmaşığa doğru değişir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Meyve sineğinin beyninde yaklaşık 139 000 nöron bulunduğu, en çok sinaps oluşturan nöronların öğrenme merkeziyle bağlantılı olduğu ve bu sineklerin nesneleri tanıyıp karar verebildiği sonuçlarına ulaşılmıştır.",
+              "alt_answers": [
+                "Meyve sineği beyninde 139.000 nöron olduğu, öğrenme merkezinin güçlü sinapslara sahip olduğu ve karmaşık işleri yapabildiği saptanmıştır.",
+                "Araştırma sonucunda basit yapılı canlıların bile nesneleri tanıma ve karar verme gibi karmaşık becerilere sahip beyin haritası olduğu görülmüştür."
+              ],
+              "explanation": "Metinde elektron mikroskobu ile meyve sineğinin beyin haritasının çıkarıldığı ve bu harita üzerinden nöron sayısı ile sinaps bağlantılarının tespit edildiği belirtilmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Az sayıda nörona sahip olmasına rağmen nöronlar arasında oluşan yoğun sinaps bağlantıları sayesinde beyinleri pek çok karmaşık davranışı ve hesaplamayı yerine getirebilmektedir.",
+              "alt_answers": [
+                "Nöronlar arasındaki güçlü sinaps bağlantıları küçük beyinlerin bile karmaşık işlevleri kontrol etmesini sağlar.",
+                "Nöron sayısının azlığına karşın sinaps ağlarının işlevsel ve organize yapısı bu yeteneği kazandırır."
+              ],
+              "explanation": "Öğrenme ve bilgi işleme süreçleri sadece nöron sayısı ile değil, nöronlar arasındaki sinaptik bağlantıların gücü ve sayısı ile doğrudan ilişkilidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Sinir sistemi geliştikçe ve sinaps sayısı arttıkça canlının öğrenme kapasitesi, bilgi depolama ve problem çözme yeteneği de artar; örneğin omurgasızlardaki sınırlı öğrenmeye karşılık memelilerde deneyimle yeni davranışlar geliştirme kapasitesi çok daha yüksektir.",
+              "alt_answers": [
+                "Sinir sisteminin karmaşıklığı ile öğrenme kapasitesi doğru orantılıdır; gelişmiş canlılar yeni davranışlar geliştirirken basit canlılarda öğrenme sınırlıdır.",
+                "Nöronsal ağlar ne kadar gelişmişse bilgi yorumlama ve problem çözme de o kadar güçlü olur."
+              ],
+              "explanation": "Gelişmiş canlılarda nöronlar arası bağlantıların çokluğu bilginin yorumlanmasını ve depolanmasını kolaylaştırarak öğrenme kapasitesini artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - Bulmaca",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yukarıdan Aşağıya 1.",
+              "answer": "Eklembacaklılar",
+              "alt_answers": [],
+              "explanation": "Toprak solucanı ve eklem bacaklılar gibi omurgasızlarda vücudun her segmentinde bir gangliyon bulunur."
+            },
+            {
+              "label": "Yukarıdan Aşağıya 2.",
+              "answer": "Gangliyon",
+              "alt_answers": [],
+              "explanation": "Sinir hücrelerinin gövdelerinin baş bölgesinde birleşerek oluşturduğu düğümlere gangliyon denir."
+            },
+            {
+              "label": "Yukarıdan Aşağıya 3.",
+              "answer": "Sölenterler",
+              "alt_answers": [],
+              "explanation": "Sölenterlerde (örneğin deniz anası) bütün vücuda yayılmış ağsı sinir sistemi ve ilk kez sinir hücreleri görülür."
+            },
+            {
+              "label": "Yukarıdan Aşağıya 4.",
+              "answer": "Omurgalılar",
+              "alt_answers": [],
+              "explanation": "Omurgalı hayvanlarda sinir şeridi (omurilik) sindirim kanalının arkasında, sırt bölgesinde yer alır."
+            },
+            {
+              "label": "Yukarıdan Aşağıya 5.",
+              "answer": "Planarya",
+              "alt_answers": [],
+              "explanation": "Yassı solucanlardan planaryada sinir hücreleri baş bölgesinde birleşerek beyin görevi gören gangliyonları oluşturur."
+            },
+            {
+              "label": "Soldan Sağa 6.",
+              "answer": "Memeliler",
+              "alt_answers": [],
+              "explanation": "Memeliler kıvrımlı beyinleri ve gelişmiş üst düzey zihinsel işlevleriyle en gelişmiş sinir sistemi organizasyonuna sahiptir."
+            },
+            {
+              "label": "Soldan Sağa 7.",
+              "answer": "Ağsı",
+              "alt_answers": [],
+              "explanation": "Sölenterlerde görülen, sinir hücrelerinin tüm vücuda yayılmasıyla oluşan en basit sinir sistemi yapısıdır."
+            },
+            {
+              "label": "Soldan Sağa 8.",
+              "answer": "Beyin",
+              "alt_answers": [],
+              "explanation": "Omurgalılarda öğrenme, hafıza ve yönetim işlevlerini yürüten merkezî sinir sistemi organıdır."
+            },
+            {
+              "label": "Soldan Sağa 9.",
+              "answer": "Kuşlar",
+              "alt_answers": [],
+              "explanation": "Kuşlar uçma ve denge yeteneği nedeniyle oldukça gelişmiş bir beyinciğe sahiptir."
+            },
+            {
+              "label": "Soldan Sağa 10.",
+              "answer": "Omurgasızlar",
+              "alt_answers": [],
+              "explanation": "Omurgasız canlılarda sinir şeridi genellikle sindirim kanalının önünden ve karın bölgesinden geçer."
+            },
+            {
+              "label": "Soldan Sağa 11.",
+              "answer": "Sürüngenler",
+              "alt_answers": [],
+              "explanation": "Omurgalı grupları arasında beyinciği en küçük olan grup sürüngenlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Reseptörler, nöronlar (merkezî ve çevresel sinir sistemi) ve tepki organı (efektör) aktiftir.",
+              "alt_answers": [
+                "Uyarıyı alan reseptör, bilgiyi taşıyan duyu ve motor nöronlar, merkezi sinir sistemi ile tepki oluşturan organlar görev alır.",
+                "Süreçte reseptörler, sinir hücreleri ve hedef organlar birlikte çalışmaktadır."
+              ],
+              "explanation": "Uyarana tepki sürecinde dışarıdan alınan uyarı önce reseptörlerce algılanır, nöronlarla merkeze taşınır ve değerlendirilerek efektör organa iletilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Vücut yüzeyinde bulunan reseptörlere benzetilmiştir.",
+              "alt_answers": [
+                "İnsanların vücut yüzeyindeki reseptörler aracılığıyla sinir sistemine bağlanması gibi düşünülmüştür.",
+                "Çevreden gelen uyarıları alan reseptör yapılarına karşılık gelmektedir."
+              ],
+              "explanation": "Bilgisayar ve telefonlar dış dünyadan bilgi alıp ağa aktardığı için vücuttaki reseptörlerle benzerlik gösterir."
+            },
+            {
+              "label": "2.",
+              "answer": "Sosyal medyada elektrik akımıyla veri aktarımı sağlanırken, insan sinir sisteminde daha düşük seviyedeki elektrik akımlarıyla sinyal aktarımı gerçekleşir.",
+              "alt_answers": [
+                "Her iki sistemde de benzer şekilde elektriksel sinyaller veya akımlar kullanılarak bilgi iletimi sağlanır.",
+                "Sosyal ağlardaki veri akışı, sinir sistemindeki nöronsal sinyallerle benzer mekanizmaya sahiptir."
+              ],
+              "explanation": "Metinde sosyal medyadaki akım ile sinir sistemindeki elektriksel sinyal iletimi paralellik kurularak açıklanmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Merkezî sinir sisteminde bulunan tüm bilgilerin yeni bilgiler öğrenildikçe tekrar düzenlenmesi ve ilgili bölgelerde depolanmasıyla gerçekleşir.",
+              "alt_answers": [
+                "Edinilen yeni bilgiler merkezî sinir sisteminde yeniden organize edilerek uygun beyin bölgelerinde saklanır.",
+                "Zihnimiz yeni bilgileri öğrendikçe mevcut bilgileri günceller ve depolar."
+              ],
+              "explanation": "Öğrenme süreci, beyindeki bilgilerin organize edilmesi ve kalıcı bellek alanlarında depolanmasıyla yürütülür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "Sinir Sistemi Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Canlı Grubu",
+            "Sinir Sisteminin Organizasyon Düzeyi",
+            "Özelleşmiş Yapılar (beyin, duyu organları vb.)",
+            "Uyaranlara Verilen Örnek Tepkiler",
+            "Benzerlik/Farklılık Çıkarımı"
+          ],
+          "table_rows": [
+            [
+              "Süngerler",
+              "Sinir sistemi yoktur",
+              "Yoktur",
+              "Dokunma gibi uyarılara yavaş hücresel kasılma ile tepki verir",
+              "Diğer canlılardan farklı olarak sinir hücresi taşımazlar"
+            ],
+            [
+              "Sölenterler",
+              "Sinir ağı (difüz sinir sistemi)",
+              "Özelleşmiş beyin veya duyu organı yoktur",
+              "Vücudun herhangi bir yerine dokunulduğunda tüm vücutla tepki verme",
+              "Sinir hücreleri ağ oluşturur ancak merkezileşme yoktur"
+            ],
+            [
+              "Yassı solucanlar",
+              "Gangliyon ve basit sinir kordonu",
+              "İki adet baş gangliyonu ve göz lekeleri",
+              "Işıktan kaçma ve besine yönelme",
+              "Merkezî sinir sisteminin ilk ilkel basamağı görülür"
+            ],
+            [
+              "Yuvarlak solucanlar",
+              "Halkasal gangliyon ve sinir kordonu",
+              "Yutak çevresi gangliyonu ve duyusal kıllar",
+              "Kimyasal ve mekanik uyarılara karşı kaçma tepkisi",
+              "Yassı solucanlara benzer şekilde gangliyon yapısı bulunur"
+            ],
+            [
+              "Eklem bacaklılar",
+              "Gelişmiş gangliyon ve karın sinir kordonu",
+              "Bileşik göz, anten ve beyin benzeri gangliyonlar",
+              "Hızlı kaçma, av yakalama ve sesli uyarıverme",
+              "Omurgasızlar içinde en gelişmiş duydu organlarına ve sinir sistemine sahiptir"
+            ],
+            [
+              "Balıklar",
+              "Merkezî sinir sistemi (omurilik ve beyin)",
+              "Beyin, iç kulak ve yanal çizgi organı",
+              "Akıntıya karşı yüzme, ses ve koku duyusuna tepki",
+              "Omurgalı planına uygun olarak beyin bölgeleri belirginleşmiştir"
+            ],
+            [
+              "Sürüngenler",
+              "Merkezî sinir sistemi",
+              "Gelişmiş beyin, burun ve gözler",
+              "Sıcaklık değişimlerine uyum sağlama, avını takip etme",
+              "Balıklara göre beyin yarım küreleri ve optik loplar daha gelişmiştir"
+            ],
+            [
+              "Kuşlar",
+              "Gelişmiş merkezî sinir sistemi",
+              "Çok iyi gelişmiş gözler, beyincik ve beyin",
+              "Uçma dengesini sağlama, göç etme ve karmaşık sesler çıkarma",
+              "Uçma yeteneğine bağlı olarak beyincik ve görme merkezleri oldukça gelişmiştir"
+            ],
+            [
+              "Memeliler",
+              "En gelişmiş merkezî sinir sistemi",
+              "Gelişmiş beyin kabuğu (neokorteks), duyu organları",
+              "Öğrenme, hafıza, problem çözme ve sosyal davranışlar",
+              "Beyin yarım küreleri ve kabuğu kıvrımlı olup en üst düzey organizasyona sahiptir"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Tablo omurgasızlardan omurgalılara sinir sisteminin evrimsel gelişimini özetler."
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "Tablodan Yararlanarak Soruları Cevaplama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Tüm canlılarda sinir hücrelerinin uyartı iletmesi ortak bir özelliktir. Ancak süngerlerde sinir sistemi yokken, sölenterlerde ağ yapısı, omurgasızlarda gangliyon ve kordon, omurgalılarda ise beyin ve omurilikten oluşan merkezî sinir sistemi bulunur.",
+              "alt_answers": [
+                "Basit canlılarda sinir hücreleri dağınık bir ağ kurarken, gelişmiş canlılarda yapı merkezîleşmiştir.",
+                "Canlıların sinir sistemleri basitten karmaşığa doğru organizasyon ve özelleşmiş yapı farkı gösterir."
+              ],
+              "explanation": "Evrimsel süreçte sinir sisteminin yapısal olarak nasıl merkezîleştiği karşılaştırılmıştır."
+            },
+            {
+              "label": "6.",
+              "answer": "Süngerlerde sinir sistemi bulunmaz; sölenterlerde ise dağınık sinir ağı (difüz sinir sistemi) şeklinde daha basit yapılıdır.",
+              "alt_answers": [
+                "Süngerler ve sölenterler en basit sinir sistemi yapısına veya yokluğuna sahiptir.",
+                "Özelleşmiş merkezi olmayan sünger ve sölenterlerde sinir sistemi en ilkel düzeydedir."
+              ],
+              "explanation": "Sinir sisteminin hiç olmadığı veya en basit ağ şeklinde görüldüğü gruplardır."
+            },
+            {
+              "label": "7.",
+              "answer": "Yassı solucanlar, yuvarlak solucanlar ve eklem bacaklılarda gangliyon ve sinir kordonu; omurgalı gruplarında (balık, sürüngen, kuş, memeli) ise merkezî sinir sistemi görülür.",
+              "alt_answers": [
+                "Gangliyonlar solucan ve eklem bacaklılarda, merkezî sinir sistemi ise omurgalılarda görülür.",
+                "Omurgasızlarda gangliyon ve sinir kordonu yapısı ön plandayken, omurgalılarda tam bir merkezî sinir sistemi vardır."
+              ],
+              "explanation": "Sinir hücrelerinin düğümleşmesiyle oluşan gangliyonlar omurgasızlarda yaygındır."
+            },
+            {
+              "label": "8.",
+              "answer": "Beyin ve duyu organları kuşlar ve memeliler başta olmak üzere omurgalı canlı gruplarında daha gelişmiştir.",
+              "alt_answers": [
+                "Omurgalıların gelişmiş sınıfları olan kuşlar ve memelilerde beyin yapısı ve duyu organları en üst düzeydedir.",
+                "Kuş ve memelilerdeki beyin ve duyu organı çeşitliliği diğer gruplara göre çok daha ileridir."
+              ],
+              "explanation": "Gelişmiş canlılarda çevreyi algılama ve işleme kapasitesi artmıştır."
+            },
+            {
+              "label": "9.",
+              "answer": "Sinir sistemi basitten gelişmişe doğru değiştikçe uyaranlara verilen tepkiler yavaş ve genel kasılmadan, hızlı, amaca yönelik ve karmaşık davranışlara dönüşür.",
+              "alt_answers": [
+                "Gelişmiş sinir sistemine sahip canlılar uyaranlara daha hızlı, seçici ve organize tepkiler verir.",
+                "Basit sistemler genel tepki verirken, gelişmiş sistemler öğrenme ve hafıza içeren tepkiler gösterir."
+              ],
+              "explanation": "Yapı geliştikçe organizmanın çevreye verdiği tepkinin kalitesi ve hızı artar."
+            },
+            {
+              "label": "10.",
+              "answer": "Yapısal farklılıklar canlıların yaşadıkları ortama hızla uyum sağlamasını, av bulmasını, tehlikelerden korunmasını ve hayatta kalma şansını artırmasını sağlar.",
+              "alt_answers": [
+                "Gelişmiş sinir ve duyu yapıları, canlıların çevrelerindeki değişimleri önceden fark edip adapte olmasını kolaylaştırır.",
+                "Çevresel uyumlarda yapısal çeşitlilik, canlıya daha hassas ve avantajlı tepki verme yeteneği kazandırır."
+              ],
+              "explanation": "Yapı ile işlev arasındaki uyum doğal seçilim ve adaptasyonu destekler."
+            },
+            {
+              "label": "11.",
+              "answer": "Sinir sistemi ne kadar gelişmiş ve organize ise, canlıların çevresel uyaranlara karşı gösterdiği tepkiler de o kadar hızlı, çeşitli ve amaca yönelik olmaktadır.",
+              "alt_answers": [
+                "Gelişmiş sinir yapıları, çevresel değişikliklere karşı daha hassas ve doğru tepkiler verilmesini sağlar.",
+                "Sinir sisteminin karmaşıklığı arttıkça, çevreyle kurulan iletişim ve uyum da o oranda güçlenir."
+              ],
+              "explanation": "Sinir sistemi karmaşıklığı ile davranışsal adaptasyon doğru orantılıdır."
+            },
+            {
+              "label": "12.",
+              "answer": "Bu süreçte omurgasızlardaki ağ ve gangliyon yapısından, omurgalılardaki gelişmiş beyin ve omuriliğe geçişin canlıların hayattaki başarılarını nasıl artırdığını öğrendim.",
+              "alt_answers": [
+                "Canlılar aleminde sinir sisteminin evrimleşmesinin, uyaranlara verilen tepki kalitesini doğrudan etkilediğini fark ettim.",
+                "Basitten gelişmişe doğru sinir sisteminin organizasyonunun canlı çeşitliliğindeki önemini kavradım."
+              ],
+              "explanation": "Öğrencinin kendi öğrenme günlüğü ve öz değerlendirme yansımasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "Sinir Sistemi Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Sinir sistemidir.",
+              "alt_answers": [
+                "Görsellerde bir bütün olarak ele alınan yapı insan sinir sistemidir.",
+                "İncelenen yapı sinir sisteminin kendisidir."
+              ],
+              "explanation": "Bilgi kartlarındaki yapılar genel olarak merkezî ve çevresel sinir sistemi bileşenlerini göstermektedir."
+            },
+            {
+              "label": "4.",
+              "answer": "Merkezî sinir sistemi (beyin ve omurilik) ve çevresel sinir sisteminden oluşur.",
+              "alt_answers": [
+                "Merkezî sinir sistemi ile çevresel sinir sistemini kapsayan parçalardan oluşur.",
+                "Beyin, omurilik ve çevresel sinir ağlarından meydana gelir."
+              ],
+              "explanation": "Sinir sistemi temel olarak yapısal ve işlevsel olarak merkezî ve çevresel olmak üzere iki ana kısma ayrılır."
+            },
+            {
+              "label": "5.",
+              "answer": "Ortak özellikleri uyartı iletmek ve bilgi işlemektir; farklılıkları ise beyin ve omuriliğin bütünleştirme yapması, çevresel sinirlerin ise iletimi sağlamasıdır.",
+              "alt_answers": [
+                "Tüm parçalar elektriksel ve kimyasal sinyal iletiminde görev alır ancak görev aldıkları vücut bölgeleri ve işlev düzeyleri farklıdır.",
+                "Benzerlikleri sinyal taşımaları, farklılıkları ise merkezî ve çevresel yapıda farklı rollere sahip olmalarıdır."
+              ],
+              "explanation": "Nöron çeşitleri ve merkezî/çevresel yapılar birlikte çalışarak uyarıları alır, değerlendirir ve yanıt oluşturur."
+            },
+            {
+              "label": "6.",
+              "answer": "Parçalar birbiriyle uyum ve eş güdüm (koordinasyon) içinde çalışarak sistemi bir bütün hâlinde tutar.",
+              "alt_answers": [
+                "Farklı kısımlar sinapslar ve nöron ağları aracılığıyla sürekli iletişim kurarak ortak çalışır.",
+                "Eş güdümlü ve organize bir iletişim ağı sayesinde ayrı işlevler tek bir bütün oluşturur."
+              ],
+              "explanation": "Sinir sistemi, farklı organ ve hücrelerin birbirine bağlanmasıyla entegre bir ağ gibi çalışır."
+            },
+            {
+              "label": "7.",
+              "answer": "Duyu nöronları uyarısını ara nöronlara iletir, ara nöronlar değerlendirir ve motor nöronlar aracılığıyla tepki organına iletilir.",
+              "alt_answers": [
+                "Duyu nöronu -> Ara nöron -> Motor nöron sıralamasıyla bilgi akışı sağlanır.",
+                "Çevreden alınan bilgi duyu ile merkezî sisteme (ara nörona) taşınır ve motor nöronla yanıt verilir."
+              ],
+              "explanation": "Nöronlar arasındaki bu ardışık ilişki refleks ve istemli hareketlerin temelini oluşturur."
+            },
+            {
+              "label": "8. a)",
+              "answer": "Duyu nöronudur.",
+              "alt_answers": [],
+              "explanation": "Uyarıyı vücuttaki reseptörler aracılığıyla alıp merkezî sinir sistemine taşıyan ilk hücre duyu nöronudur."
+            },
+            {
+              "label": "8. b)",
+              "answer": "Ara nörandır.",
+              "alt_answers": [],
+              "explanation": "Gelen bilgileri analiz edip değerlendiren ve yanıt oluşturan nöronlar merkezî sinir sistemindeki ara nöronlardır."
+            },
+            {
+              "label": "8. c)",
+              "answer": "Merkezî sinir sisteminde (beyin ve omurilik) bulunur.",
+              "alt_answers": [],
+              "explanation": "Ara nöronlar yalnızca beyin ve omurilik gibi merkezî sinir sistemi yapılarında yer alır."
+            },
+            {
+              "label": "8. ç)",
+              "answer": "Motor nörandır.",
+              "alt_answers": [],
+              "explanation": "Merkezî sinir sisteminden aldığı emirleri hedef organlara veya kaslara ulaştıran motor nöronlardır."
+            },
+            {
+              "label": "8. d)",
+              "answer": "Kaslar veya bezlerdir (efektör organ).",
+              "alt_answers": [],
+              "explanation": "Motor nöronların getirdiği uyarıya karşı hareket ya da salgı üreten yapılar kaslar ve salgı bezleridir."
+            },
+            {
+              "label": "9.",
+              "answer": "Sinir sistemi; duyu, ara ve motor nöronların oluşturduğu iş birliği ağıyla duyu organlarından gelen bilgileri işleyip kas ve bezlerde yanıt oluşturan bütüncül bir yapıdır.",
+              "alt_answers": [
+                "Sinir sistemi, reseptörlerden efektörlere kadar kesintisiz ve eş güdümlü çalışan bir bilgi iletim ve işleme sistemidir.",
+                "Yapısal bileşenleri olan nöronlar ve merkezî-çevresel bölümler arasında kurulan hiyerarşik bağ sayesinde vücutta uyum sağlanır."
+              ],
+              "explanation": "Bu soru öğrencilerin tüm etkinlik boyunca öğrendikleri bilgileri birleştirerek özet bir kavram şeması veya tanım yapmasını bekler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "h (Hipotalamus)",
+              "alt_answers": [],
+              "explanation": "Hipotalamus vücudun iç dengesini (homeostazi), açlık, tokluk, su dengesi ve vücut sıcaklığını kontrol eder."
+            },
+            {
+              "label": "2.",
+              "answer": "d (Talamus)",
+              "alt_answers": [],
+              "explanation": "Koku hariç tüm duyusal uyartıların beyin kabuğuna iletilmeden önce toplandığı ve sınıflandırıldığı ara beyin merkezidir."
+            },
+            {
+              "label": "3.",
+              "answer": "g (Meninges)",
+              "alt_answers": [],
+              "explanation": "Beyin ve omuriliği dıştan saran sert zar, örümceksi zar ve ince zarın genel adına meninges denir."
+            },
+            {
+              "label": "4.",
+              "answer": "ı (Duyu nöronu)",
+              "alt_answers": [],
+              "explanation": "Reseptörler tarafından algılanan dış veya iç uyarıları merkezî sinir sistemine taşıyan nöronlardır."
+            },
+            {
+              "label": "5.",
+              "answer": "b (Arka beyin)",
+              "alt_answers": [],
+              "explanation": "Omurilik soğanı, pons ve beyincik yapıları arka beyini oluşturur."
+            },
+            {
+              "label": "6.",
+              "answer": "ç (Ara nöron)",
+              "alt_answers": [],
+              "explanation": "Merkezî sinir sisteminde yer alan, duyu nöronu ile motor nöron arasında bağlantı kurarak değerlendirme ve yanıt oluşturma işlevini yapan nöronlardır."
+            },
+            {
+              "label": "7.",
+              "answer": "ğ (Somatik sinir sistemi)",
+              "alt_answers": [],
+              "explanation": "İskelet kasları gibi istemli hareket ettirilen kasları kontrol eden çevresel sinir sisteminin motor bölümüdür."
+            },
+            {
+              "label": "8.",
+              "answer": "i (Hipofiz)",
+              "alt_answers": [],
+              "explanation": "Ön beyin altındaki hipotalamusa bağlı olarak çalışan ve vücuttaki diğer endokrin bezlerinin çalışmasını denetleyen salgı bezidir."
+            },
+            {
+              "label": "9.",
+              "answer": "c (Motor nöron)",
+              "alt_answers": [],
+              "explanation": "Merkezî sinir sisteminde hazırlanan cevap uyartısını tepki organlarına (kas veya salgı bezi) taşıyan nöronlardır."
+            },
+            {
+              "label": "10.",
+              "answer": "f (Rolando yarığı)",
+              "alt_answers": [],
+              "explanation": "Ön ve yan beyin loplarını ayıran, beyin yarım kürelerini enine kesen belirgin çizgidir."
+            },
+            {
+              "label": "11.",
+              "answer": "e (Ön beyin)",
+              "alt_answers": [],
+              "explanation": "Uç beyin ve ara beyin bölgelerini kapsayan büyük beyin kısmıdır."
+            },
+            {
+              "label": "12.",
+              "answer": "a (BOS)",
+              "alt_answers": [],
+              "explanation": "Bozuklukları ve darbe etkilerini önlemek, iyon dengesini korumak için beyin ve omurilik zarları arasında bulunan beyin omurilik sıvısıdır."
+            },
+            {
+              "label": "Eşleştirilmeyen Kavramlar (Omurilik soğanı)",
+              "answer": "Solunum, yutma, kusma, öksürük gibi hayatsal refleksleri yöneten arka beyin kısmıdır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Eşleştirilmeyen Kavramlar (Beyincik)",
+              "answer": "Vücudun dengesini ve hareketlerin uyumlu olmasını sağlayan beyin kısmıdır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Eşleştirilmeyen Kavramlar (Beyin kabuğu)",
+              "answer": "Uç beynin dış kısmında yer alan, bilinç, öğrenme ve duyu merkezlerini içeren gri maddeden oluşan tabakadır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Eşleştirilmeyen Kavramlar (Ak madde)",
+              "answer": "Miyelinli aksonların oluşturduğu, sinir impulslarının iletildiği merkezî sinir sistemi bölgesidir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Eşleştirilmeyen Kavramlar (Gri madde)",
+              "answer": "Nöron gövdeleri ve miyelinsiz uzantılardan oluşan, değerlendirme merkezlerinin bulunduğu dokudur.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Eşleştirilmeyen Kavramlar (Otonom sinir sistemi)",
+              "answer": "İstemsiz çalışan, iç organların ve temel yaşamsal süreçlerin faaliyetlerini denetleyen çevresel sinir sistemidir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme - Refleks Mekanizması Yapıları",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Işık kaynağı",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Göz (Çevresel uyarı alıcısı)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Duyu nöronu",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Duyu nöronunun hücre gövdesi (Dorsal kök ganglionu)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Omurilik (Ara nöron / Merkez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Motor nöron",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "İris kasları (Tepki organı / Efektör)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><text x=\"20\" y=\"30\" font-size=\"16\" font-weight=\"bold\" fill=\"#1e293b\">Göz Bebeği Refleksi Yayı Şeması</text><rect x=\"40\" y=\"60\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"100\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0369a1\">1. Işık Kaynağı</text><rect x=\"220\" y=\"60\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"280\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0369a1\">2. Reseptör (Göz)</text><rect x=\"400\" y=\"60\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"2\"/><text x=\"460\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#334155\">3. Duyu Nöronu</text><path d=\"M 160 80 L 220 80\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><path d=\"M 340 80 L 400 80\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><rect x=\"400\" y=\"150\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"460\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b45309\">5. Omurilik (Merkez)</text><path d=\"M 460 100 L 460 150\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><rect x=\"220\" y=\"150\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"2\"/><text x=\"280\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"#334155\">6. Motor Nöron</text><path d=\"M 400 170 L 340 170\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><rect x=\"40\" y=\"150\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"100\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"#15803d\">7. Efektör (Kas)</text><path d=\"M 220 170 L 160 170\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#0f172a\"/></marker></defs></svg>",
+          "note": ""
+        },
+        {
+          "title": "Refleks Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "►",
+              "answer": "Refleks, vücudun iç ve dış çevreden gelen uyarıcılara karşı istemsiz, ani ve hızla verdiği otomatik tepkilerdir.",
+              "alt_answers": [
+                "Uyarıcılara karşı omurilik ve omurilik soğanı denetiminde gerçekleşen ani ve istemsiz savunma hareketleridir.",
+                "Bireyi tehlikelerden korumak ve homeostaziyi sağlamak amacıyla istemsiz olarak oluşan hızlı yanıt sistemidir."
+              ],
+              "explanation": "Refleksler beyin kabuğunun kontrolü dışında omurilik veya beyin sapı tarafından yönetilerek hızlı yanıt üretilmesini sağlar."
+            },
+            {
+              "label": "►",
+              "answer": "Refleks olayında sırasıyla reseptör, duyu nöronu, ara nöron (merkezi sinir sistemi), motor nöron ve efektör organ (kas veya bez) görev alır.",
+              "alt_answers": [
+                "Reseptörler uyarıyı alır, duyu ve ara nöronlar iletilmesini sağlar, motor nöronlar ise yanıtı efektör organa ulaştırır.",
+                "Refleks yayını oluşturan duyu, ara ve motor nöronlar ile birlikte ilgili kas veya bezler görev yapar."
+              ],
+              "explanation": "Refleks yayı üzerindeki bu yapılar uyarının algılanıp en kısa yoldan tepkiye dönüştürülmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "Konuya Başlarken Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "●",
+              "answer": "Vücut refleksleri, organizmayı tehlikeli durumlardan korur ve vücudun kararlı iç dengesini (homeostazi) sürdürmesine yardımcı olur.",
+              "alt_answers": [
+                "Zehirli maddelerin atılmasını sağlayarak zehirlenmeleri önler ve ani tehlikelerden kaçma imkânı tanır.",
+                "Ani durumlara hızlı tepki vererek bireyin hayatta kalmasını ve iç dengenin korunmasını sağlar."
+              ],
+              "explanation": "Öksürme, hapşırma ve göz bebeği refleksi gibi mekanizmalar vücut bütünlüğünü ve sağlığını korur."
+            },
+            {
+              "label": "●",
+              "answer": "Vücutta doğuştan gelen kalıtsal refleksler (ör. göz bebeği, emme, öksürme) ve sonradan kazanılan şartlı refleksler görülür.",
+              "alt_answers": [
+                "Temel homeostaziyi sağlayan basit refleksler ile öğrenme ve tekrar sonucu oluşan karmaşık refleksler bulunur.",
+                "Genetik olarak aktarılan reflekslerin yanı sıra deneyimle pekiştirilen refleks hareketleri de mevcuttur."
+              ],
+              "explanation": "Refleksler kazanım biçimlerine göre kalıtsal (şartsız) ve sonradan kazanılan (şartlı) refleksler olarak incelenir."
+            },
+            {
+              "label": "●",
+              "answer": "Dans etmek, enstrüman çalamak, örgü örmek ve bisiklete binmek karmaşık refleks benzeri davranışlara örnektir.",
+              "alt_answers": [
+                "Sporcuların yaptığı refleks geliştirme egzersizleri ve yazı yazmak karmaşık refleksler kapsamındadır.",
+                "Sürekli tekrar edilerek kas hafızasına kazınan araba kullanma ve daktilo yazma gibi beceriler verilebilir."
+              ],
+              "explanation": "Bu davranışlar ilk başta bilinçli öğrenilirken zamanla omurilik ve beyincik kontrolünde otomatikleşir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "8. Etkinlik Vücuttaki Refleksler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Karekodda yer alan refleks videosu izlenmiştir.",
+              "alt_answers": [],
+              "explanation": "Refleks mekanizmasının görsel olarak kavranması sağlanır."
+            },
+            {
+              "label": "2.",
+              "answer": "Diz kapağı refleksinde iki nöron (duyu ve motor nöron) görev alır; uyarı reseptörden alınarak duyu nöronu ile omuriliğe, oradan da motor nöronla dize (efektör organa) iletilir.",
+              "alt_answers": [],
+              "explanation": "İki nöronlu refleks yaylarında ara nöron bulunmaz."
+            },
+            {
+              "label": "3.",
+              "answer": "Oluşturulan şemalar sınıf ortamında arkadaşlarla paylaşılıp sunulmuştur.",
+              "alt_answers": [],
+              "explanation": "Sunum basamağıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "Reflekslerin vücudu koruma ve homeostaziyi sağlama noktasında istemsiz ve hızlı çalışarak hayati önem taşıdığı, günlük yaşamda ise antrenmanlarla geliştirilebildiği tartışılmıştır.",
+              "alt_answers": [],
+              "explanation": "Grup tartışması basamağıdır."
+            },
+            {
+              "label": "5.",
+              "answer": "Uyarı → Reseptör → Duyu Nöronu → Omurilik (Ara Nöron) → Motor Nöron → Efektör Organ (Kas) basamaklarını içeren refleks zihin haritası oluşturulmuştur.",
+              "alt_answers": [],
+              "explanation": "Refleks yayının temel elemanları özetlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Uyaran (Sıcaklık/Batma)",
+              "alt_answers": [],
+              "explanation": "Refleks yayını başlatan dış etkendir."
+            },
+            {
+              "label": "2",
+              "answer": "Reseptör",
+              "alt_answers": [],
+              "explanation": "Uyarılarda duyuyu alan özelleşmiş hücrelerdir."
+            },
+            {
+              "label": "3",
+              "answer": "Duyu nöronu",
+              "alt_answers": [],
+              "explanation": "Uyartıyı merkezi sinir sistemine taşıyan nörondur."
+            },
+            {
+              "label": "4",
+              "answer": "Ara nöron (Omurilik)",
+              "alt_answers": [],
+              "explanation": "Değerlendirme ve cevap oluşturma merkezidir."
+            },
+            {
+              "label": "5",
+              "answer": "Motor nöron",
+              "alt_answers": [],
+              "explanation": "Cevap uyartısını tepki organına ileten nörondur."
+            },
+            {
+              "label": "6",
+              "answer": "Efektör organ (Kas)",
+              "alt_answers": [],
+              "explanation": "Tepkinin oluşturulduğu kas veya bezdir."
+            },
+            {
+              "label": "7",
+              "answer": "Hareket (Tepki)",
+              "alt_answers": [],
+              "explanation": "Refleks sonucunda gerçekleşen fiziksel yanıttır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görsellerdeki yapıların birbiri ile ilişkisini açıklayınız.",
+              "answer": "İskelet sistemi, kaslar ve eklemler bir arada ve uyumlu bir şekilde çalışarak vücudun hareket etmesini sağlar. Kemikler vücuda destek olurken kaslar kasılıp gevşeme yoluyla kemiklere kuvvet uygular, eklemler ise bu kemikler arasında bağlantı kurarak hareketi kolaylaştırır.",
+              "alt_answers": [
+                "Kemik, kas ve eklemler birbirini tamamlayan yapılardır; kaslar kemikleri hareket ettirir, eklemler ise kemikler arasında esneklik ve bağlantı sağlar.",
+                "Harekette iskelet yapı temel oluştururken kaslar bu yapıyı hareket ettirir, eklemler de kemikler arası uyumu sağlayarak hareket kabiliyetini artırır."
+              ],
+              "explanation": "Destek ve hareket sistemini oluşturan kemik, kıkırdak, eklem ve kas dokularının yapısal bütünlüğü ve bir arada çalışma prensibi açıklanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Günlük hayattaki hareket içeren aktiviteler nelerdir? Açıklayınız.",
+              "answer": "Yürümek, koşmak, konuşmak ve yazı yazmak günlük hayatta en sık yapılan hareket içeren aktivitelerdir.",
+              "alt_answers": [
+                "İnsanların gün içerisinde gerçekleştirdiği koşma, yürüme, yazı yazma ve konuşma gibi eylemler bu kapsamdadır.",
+                "Günlük yaşamda aktif olarak yapılan yürüyüş, koşu ve el becerisi gerektiren yazma gibi işler hareket içerir."
+              ],
+              "explanation": "Metinde günlük hayatta sıklıkla gerçekleştirilen fiziksel aktiviteler örneklenmiştir."
+            },
+            {
+              "label": "Hareketin gerçekleşmesini sağlayan yapıların birlikte çalışmasının önemi nedir? Açıklayınız.",
+              "answer": "Kemik, kas ve eklemlerin eş güdümlü çalışması, vücudun uyumlu ve dengeli bir şekilde hareket edebilmesini sağlar; tıpkı bir takımın başarı için birlikte oynaması gibidir.",
+              "alt_answers": [
+                "Vücudun hareket edebilmesi için destek ve hareket elemanlarının birbirini destekleyerek ortak bir uyumla çalışması şarttır.",
+                "Bu yapıların iş birliği, insan vücudunun günlük aktivitelerini kusursuz ve dengeli yapmasına olanak tanır."
+              ],
+              "explanation": "Metinde iskelet kası çalışma mekanizması takım sporlarındaki oyuncuların uyumlu çalışmasına benzetilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 90,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kıkırdak doku: Burun ucu ve kulak kepçesi. Oynar eklem: Diz ve dirsek eklemleri. Düz kas: Mide ve bağırsak duvarı. Oynamaz eklem: Kafatası kemikleri eklemleri. Yarı oynar eklem: Omurga omurları arasındaki eklemler. Çizgili kas: Kol ve bacak kasları (iskelet kasları).",
+              "alt_answers": [
+                "Burun ve kulak kıkırdağa, diz oynar ekleme, mide düz kasa, kafatası oynamaz ekleme, omur arası yarı oynar ekleme ve iskelet kasları çizgili kasa örnektir.",
+                "Örnek olarak kulak kepçesi kıkırdak, diz eklemi oynar eklem, bağırsak düz kas, kafatası eklemleri oynamaz eklem, boyun omurları arası yarı oynar eklem ve pazu kası çizgili kas verilebilir."
+              ],
+              "explanation": "İnsan vücudundaki doku ve eklem tiplerinin bulundukları yerlere uygun biyolojik örnekleridir."
+            },
+            {
+              "label": "2.",
+              "answer": "Vücudun hareket hızı ve gücü çok azalırdı çünkü düz kaslar yavaş, istemsiz ve uzun süreli kasılır; hızlı ve iradi hareketler yapılamazdı.",
+              "alt_answers": [
+                "Hızlı hareket edemezdik çünkü düz kaslar istemsiz ve yavaş çalışır.",
+                "Kol ve bacaklarımızdaki kaslar düz kas olsaydı hızlı ve istemli hareket gerçekleştiremezdik."
+              ],
+              "explanation": "Düz kaslar otonom sinir sistemiyle çalışır ve yavaştır; çizgili kaslar ise somatik sinir sistemiyle hızlı çalışır."
+            },
+            {
+              "label": "3.",
+              "answer": "Kalp çizgili kas yapısında olsaydı ancak istemli olarak çalışabilirdi; bu durum uyku sırasında veya bilinç kaybolduğunda kalbin durmasına ve ölümcül sonuçlara yol açardı.",
+              "alt_answers": [
+                "Kalp istemsiz çalışamayacağı için uyurken bile sürekli bizim komut vermemiz gerekirdi.",
+                "Bilinçli kontrol gerektireceği için hayati tehlike oluştururdu."
+              ],
+              "explanation": "Kalp yapısı itibarıyla mikroskobik olarak çizgili kas gibi bantlıdır ancak çalışma mekanizması ve otonom sinir kontrolü bakımından düz kasa benzer (miyokard)."
+            },
+            {
+              "label": "4.",
+              "answer": "Kasların kasılıp gevşemesiyle uygulanan kuvvet, kemikleri birer kaldıraç kolu gibi hareket ettirir; eklemler ise bu kaldıraçların dayanak (destek) noktası görevini üstlenir.",
+              "alt_answers": [
+                "Eklemler destek noktası, kemikler kaldıraç çubuğu ve kaslar da kuvvet kaynağı olarak birlikte çalışır.",
+                "Kaldıraç sistemindeki kuvvet kaslardan, çubuk kemikten ve destek noktası eklemden oluşur."
+              ],
+              "explanation": "Destek ve hareket sistemi fiziksel kaldıraç prensiplerine (destek, yük, kuvvet) uygun olarak çalışır."
+            },
+            {
+              "label": "5.",
+              "answer": "Sinir sisteminin kontrolünde kol kasları kasılıp gevşerken, eklemler uygun açıyı sağlar ve kemikler yükü kaldırarak tam bir uyum ve eş güdüm içinde çalışır.",
+              "alt_answers": [
+                "Beynin koordine ettiği kas kasılmaları, eklemlerin bükülmesiyle kemikler üzerine binen yükü dengeli bir şekilde kaldırır.",
+                "Kas, kemik ve eklemler sinirsel denetim altında eş zamanlı kuvvet uygulayarak cismi kaldırır."
+              ],
+              "explanation": "Cisim kaldırma eylemi sinir-kas uyumu ve iskelet elemanlarının mekanik bütünlüğü ile gerçekleşir."
+            },
+            {
+              "label": "6.",
+              "answer": "Sinir sistemi ile kaslar arasındaki bilgi akışı kesilirse felç durumu ortaya çıkar, kaslar uyarılamaz ve istemli hiçbir hareket gerçekleştirilemez.",
+              "alt_answers": [
+                "Hareket yeteneği tamamen kaybolur ve kaslar komut alamadığı için çalışamaz.",
+                "İletim kesintisi nedeniyle kaslar kasılamaz ve organlar koordine hareket edemez."
+              ],
+              "explanation": "İskelet kaslarının çalışabilmesi için motor nöronlar aracılığıyla merkezî sinir sisteminden uyarı alması şarttır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "98": {
+      "page": 98,
+      "pdf_page": 98,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kaslar kasılıp gevşeyerek hareket oluşturur, kemikler vücuda destek sağlar ve kaldıraç görevi görür, eklemler ve kıkırdak doku ise sürtünmeyi azaltarak kemiklerin hareketini kolaylaştırır.",
+              "alt_answers": [
+                "İskelet sistemi destek ve kaldıraç görevi üstlenirken, kaslar kasılma kuvveti sağlar; eklemler ise bu yapıların birbirine uyumlu şekilde hareket etmesine olanak tanır.",
+                "Hareket, kasların kemikleri çekmesi ve eklemlerin bu kemikler arasında hareket ekseni oluşturmasıyla eş güdümlü olarak gerçekleşir."
+              ],
+              "explanation": "Destek ve hareket sistemi; kemik, kas ve eklemlerin mekanik uyumuyla çalışır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - 2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Eş güdümlü çalışma, enerjinin verimli kullanılmasını ve hareketin dengeli, kontrollü ve zarar görmeden gerçekleşmesini sağlar.",
+              "alt_answers": [
+                "Kas, kemik ve eklemlerin uyumlu çalışması ani sakatlanmaları önler ve günlük aktivitelerin akıcı yapılmasını sağlar.",
+                "Bu yapıların eş güdümü, vücut duruşunun korunmasını ve hareketlerin kusursuz bir mekanikle yapılmasını garanti eder."
+              ],
+              "explanation": "Sistemlerin birbiriyle uyumu homeostazi ve motor becerilerin sağlıklı yürütülmesi için şarttır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - 3. Soru (Doku Karşılaştırma Tablosu)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Özellikler",
+            "1. Doku",
+            "2. Doku"
+          ],
+          "table_rows": [
+            [
+              "Doku tipi",
+              "Kıkırdak doku",
+              "Kemik doku"
+            ],
+            [
+              "Hücre tipi",
+              "Kondrosit",
+              "Osteosit"
+            ],
+            [
+              "Ara madde",
+              "Matriks (Kondrin)",
+              "Osein (Kalsiyum ve kollajen lifler)"
+            ],
+            [
+              "Kapsül bulunma durumu",
+              "Bulunur",
+              "Bulunmaz"
+            ],
+            [
+              "Lakün bulunma durumu",
+              "Bulunur",
+              "Bulunur"
+            ],
+            [
+              "Kan damarı ve sinir bulunma durumu",
+              "Bulunmaz",
+              "Bulunur"
+            ],
+            [
+              "Havers kanalı bulunma durumu",
+              "Bulunmaz",
+              "Sıkı kemik dokuda bulunur"
+            ],
+            [
+              "Volkmann kanalı bulunma durumu",
+              "Bulunmaz",
+              "Sıkı kemik dokuda bulunur"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "99": {
+      "page": 99,
+      "pdf_page": 99,
+      "activities": [
+        {
+          "title": "4. Soru (Kas Çeşitleri Tablosu)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Özellikler",
+            "1. Doku",
+            "2. Doku",
+            "3. Doku"
+          ],
+          "table_rows": [
+            [
+              "Doku tipi",
+              "Düz kas",
+              "İskelet kası",
+              "Kalp kası"
+            ],
+            [
+              "Hücre çekirdeği sayısı",
+              "Tek çekirdekli (ortada)",
+              "Çok çekirdekli (kenarda)",
+              "Tek veya iki çekirdekli (ortada)"
+            ],
+            [
+              "Ara madde",
+              "Yok denecek kadar az",
+              "Yok denecek kadar az",
+              "Yok denecek kadar az"
+            ],
+            [
+              "Hücre şekli",
+              "Mekik şeklinde",
+              "Silindirik ve uzun",
+              "Silindirik ve dallanmış"
+            ],
+            [
+              "Bantlaşma durumu",
+              "Yoktur",
+              "Vardır",
+              "Vardır (hafif bantlı)"
+            ],
+            [
+              "İstemli çalışma",
+              "Yoktur",
+              "Vardır",
+              "Yoktur"
+            ],
+            [
+              "İstemsiz çalışma",
+              "Vardır",
+              "Yoktur (refleksler hariç)",
+              "Vardır"
+            ],
+            [
+              "Bulunduğu yer",
+              "İç organların duvarında",
+              "İskelete bağlı olarak",
+              "Kalbin duvarında (miyokard)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Kaslar yerine elektrikli motorlar veya pnömatik pistonlar; kemikler için dayanıklı karbon fiber veya alüminyum alaşımlar; kıkırdak ve eklemler için ise sürtünmeyi azaltıcı teflon/silikon kaplamalar ve kayganlaştırıcı sıvılar seçilirdi.",
+              "alt_answers": [
+                "Robotun iskeleti titanyum çubuklardan, kas hareketini taklit eden kısımlar servo motorlardan, eklem ve sürtünme yüzeyleri ise sürtünme katsayısı düşük polimer malzemelerden tasarlanabilirdi.",
+                "Esnek ve sert polimerler iskelet için, hidrolik pistonlar kas gücü için, yağ bazlı sıvılar ise eklem sıvısının görevini görmek üzere kullanılabilirdi."
+              ],
+              "explanation": "Biyomimikri (doğadan esinlenme) ilkeleri kullanılarak biyolojik yapıların mekanik karşılıkları tasarlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "102": {
+      "page": 102,
+      "pdf_page": 102,
+      "activities": [
+        {
+          "title": "Model Karşılaştırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler",
+            "Grubun Modeli",
+            "Bilimsel Model"
+          ],
+          "table_rows": [
+            [
+              "Benzerlikler",
+              "Aktin ve miyofilamentlerin birbiri üzerindeki kayma hareketinin gösterilmesi",
+              "Slianing filament teorisine tam uygun olarak sarkomerin kısalması"
+            ],
+            [
+              "Farklılıklar",
+              "ATP harcanması ve kalsiyum iyonlarının rolünün basitleştirilerek modellenmesi",
+              "Sarkoplazmik retikulumdan Ca⁺² salınımı ve ATP hidrolizinin detaylı basamakları"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek öğrenci çalışma tablosu"
+        }
+      ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Özellik",
+            "1. Durum",
+            "2. Durum"
+          ],
+          "table_rows": [
+            [
+              "Kasın durumu",
+              "Gevşemiş",
+              "Kasılmış"
+            ],
+            [
+              "Sarkomerin boyu",
+              "Uzun",
+              "Kısa"
+            ],
+            [
+              "Kas kütlesi",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "Kas hacmi",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "I bandı",
+              "Geniş (Normal)",
+              "Daralır"
+            ],
+            [
+              "H bandı",
+              "Geniş (Görünür)",
+              "Daralır / Kaybolur"
+            ],
+            [
+              "Z çizgileri",
+              "Birbirinden uzak",
+              "Birbirine yakın"
+            ],
+            [
+              "A bandı",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "Aktin boyu",
+              "Değişmez",
+              "Değişmez"
+            ],
+            [
+              "Miyozin boyu",
+              "Değişmez",
+              "Değişmez"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "1. Durum gevşemiş sarkomeri, 2. Durum kasılmış sarkomeri göstermektedir."
+        }
+      ]
+    },
+    "100": {
+      "page": 100,
+      "pdf_page": 100,
+      "activities": [
+        {
+          "title": "Ön Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görsel İşaretleme",
+              "answer": "Tüm görsellerdeki (yürüyüş yapan, yazı yazan, tekerlekli sandalyedeki bireye eşlik eden ve yüzen kişi) aktivitelerde iskelet kasları (çizgi kaslar) aktif olarak çalıştığı için dördünün de altındaki kutucuklar işaretlenmelidir.",
+              "alt_answers": [
+                "Verilen dört görselde de istemli hareketler yapıldığı için tüm kutucuklar işaretlenir.",
+                "Yürümek, yazmak, koşmak ve yüzmek çizgili kasların faaliyetiyle gerçekleştiği için tümörsel kutucuklar seçilmelidir."
+              ],
+              "explanation": "İskelet kasları (çizgili kaslar) iskeletimize bağlı olan ve istemli hareketlerimizi (yürüme, koşma, yüzme, yazma vb.) gerçekleştiren kas tipleridir."
+            },
+            {
+              "label": "Hareketin oluşması sorusu",
+              "answer": "İskelet kasları sinir sisteminden gelen uyarılar doğrultusunda kasılıp gevşer; bu sırada antagonistik (zıt) çalışan kas çiftleri sırayla kısalıp uzanarak kemiklerin hareketini sağlar ve bu süreçte ATP harcanır.",
+              "alt_answers": [
+                "Hareket, sinirsel uyarımla kasların kasılıp gevşemesi ve eklemlerle birbirine bağlı kemiklerin yer değiştirmesiyle oluşur.",
+                "Çizgili kasların birbirine zıt (antagonistik) çalışması ve enerji (ATP) tüketmesiyle hareket meydana gelir."
+              ],
+              "explanation": "Kaslar ancak kasılma yönünde kuvvet uygulayabilir, bu nedenle bir eklem etrafındaki hareket için bir kas kasılırken diğeri gevşer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "101": {
+      "page": 101,
+      "pdf_page": 101,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çizgili kaslar merkezi sinir sisteminden gelen sinirsel uyarımlar (motor nöronlar aracılığıyla) ile uyarılır; sinir bağlantısı kesilirse uyarı iletilemez ve kasılma gerçekleşmez.",
+              "alt_answers": [
+                "İskelet kasları motor sinirlerden gelen elektrokimyasal uyartılarla uyarılır ve sinir bağlantısı koparsa kasılamaz.",
+                "Uyarımlar sinir hücreleri vasıtasıyla kas zarın ulaşır ve kasın uyarılmasını sağlar."
+              ],
+              "explanation": "Çizgili kasların çalışması somatik sinir sistemi tarafından kontrol edilir ve sinir-kas sinapsı (nöromusküler kavşak) üzerinden uyarı alırlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Yoğun fiziksel egzersiz sırasında miyofibrillerde mikro yırtıklar oluşur; vücut bu yırtıkları proteinlerle daha güçlü bir şekilde onararak kasın zamanla büyümesini ve güçlenmesini sağlar.",
+              "alt_answers": [
+                "Egzersiz kas liflerinde küçük hasarlar yaratır ve protein ağırlıklı beslenme ile bu lifler eskisinden daha kalın ve sağlam onarılarak kas gelişir.",
+                "Kas telciklerindeki yıkım ve sonrasındaki protein sentezi temelli onarım döngüsü kasın hacim kazanmasını sağlar."
+              ],
+              "explanation": "Hipertrofi adı verilen bu süreçte kas hücreleri sayıca artmaz, mevcut hücrelerin içindeki miyofibril kalınlığı ve protein miktarı artar."
+            },
+            {
+              "label": "3.",
+              "answer": "Yetişkin dönemde hasar gören veya ölen çizgili kas hücreleri mitoz bölünme geçiremediği için bölünme yeteneğine sahip değildir; bu bölgeler bağ doku ile doldurulduğu için yara izi kalır.",
+              "alt_answers": [
+                "Çizgili kas hücreleri yetişkinlikte bölünme yeteneğini kaybettiği için yenilenemez ve hasarlı yerler bağ dokuyla onarılır.",
+                "Kas hücreleri öldüğünde hücre bölünmesiyle yenilenme özelliği yoktur, boşluklar bağ doku hücrelerince kapatılır."
+              ],
+              "explanation": "Çok çekirdekli ve özelleşmiş yapıda olan olgun çizgili kas hücreleri sentrozomlarını kaybettikleri için mitoz bölünme yapamazlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
