@@ -1,0 +1,3703 @@
+{
+  "grade": 11,
+  "grade_slug": "11-sinif",
+  "grade_label": "11. Sınıf",
+  "subject_slug": "tarih",
+  "subject": "Tarih",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "tarih-meb-428",
+  "book_id": "11-sinif_tarih-meb-428",
+  "title": "Tarih 11.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-11sinif-ders-kitabi_20260908_185409_780.pdf",
+  "pdf_hash": "8593338d9bc04e0e00480d237e678b942556405dcdf096c30240caf2c07059b3",
+  "updated_at": "2026-12-28T16:46:26.051624+00:00",
+  "pages": {
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "Aşağıdaki cümleleri uygun ifadelerle tamamlayınız.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Karadeniz'in güvenliğini sağlamak ve Rusların güneye inmesini engellemek için stratejik konumdadır.",
+              "alt_answers": [
+                "Karadeniz'deki Türk hâkimiyetini korumak ve Kırım Hanlığı ile kara bağlantısını sürdürmek açısından hayati önem taşır."
+              ],
+              "explanation": "Azak ve Kırım, Osmanlı Devleti'nin Karadeniz'deki egemenliği ve kuzeyden gelebilecek Rus tehlikesine karşı ilk savunma hattıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Orta Avrupa'daki fetihlerin üssü ve Balkanlar'ın güvenliği için kilit konumdadır.",
+              "alt_answers": [
+                "Habsburg İmparatorluğu'na karşı düzenlenen seferlerde stratejik birer lojistik ve askerî merkezdir."
+              ],
+              "explanation": "Belgrad ve Budin, Tuna Nehri üzerindeki hâkimiyeti pekiştiren ve Orta Avrupa'ya ilerleyişi sağlayan en önemli kalelerdir."
+            },
+            {
+              "label": "3.",
+              "answer": "Osmanlı Devleti'nin batıdaki en geniş sınırlarına ulaşmasını sağlamıştır.",
+              "alt_answers": [
+                "Lehistan sınırındaki üstünlüğü korumak ve Orta Avrupa ticaret yollarını denetim altında tutmak için önemlidir."
+              ],
+              "explanation": "Bucaş ve Zoravna antlaşmalarıyla ele geçirilen bu bölgeler, Osmanlı'nın batıdaki siyasi gücünün zirvesini temsil eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "Olay Bilgi Kartı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Olayın adı",
+              "answer": "II. Viyana Kuşatması ve Sonrasındaki Gelişmeler",
+              "alt_answers": [
+                "İkinci Viyana Kuşatması ve Osmanlı-Kutsal İttifak Savaşları",
+                "1683 Viyana Kuşatması"
+              ],
+              "explanation": "Metinde ve kaynaklarda ele alınan temel tarihsel olay II. Viyana Kuşatması ve ardından yaşanan uzun süreli savaşlardır."
+            },
+            {
+              "label": "Olayın tarihi",
+              "answer": "1683 (Kuşatma yılı), 1683-1699 (Savaşlar dönemi)",
+              "alt_answers": [
+                "14 Temmuz - 12 Eylül 1683",
+                "1683 ve devamındaki Kutsal İttifak Savaşları"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Olayın gerçekleştiği dönemin padişahı ve sadrazamı",
+              "answer": "Padişah: IV. Mehmet, Sadrazam: Merzifonlu Kara Mustafa Paşa",
+              "alt_answers": [
+                "IV. Mehmet (Padişah) ve Merzifonlu Kara Mustafa Paşa (Veziriazam)",
+                "Padişah IV. Mehmet devri, Sadrazam Merzifonlu Kara Mustafa Paşa dönemi"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Olayın nedenleri",
+              "answer": "Osmanlı Devleti'nin Orta Avrupa'daki hakimiyetini pekiştirmek ve Avusturya üzerindeki baskıyı artırmak istemesi.",
+              "alt_answers": [
+                "Osmanlı'nın Avusturya'ya karşı üstünlük kurma isteği ve stratejik Viyana şehrini ele geçirme hedefi",
+                "Orta Avrupa'da mutlak üstünlük sağlama arzusu"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Olayın sonuçları",
+              "answer": "Osmanlı bozguna uğramış, Balkanlar'da kargaşa ve iktisadi çöküntü yaşanmış, Kutsal İttifak kurulmuş ve 1699 Karlofça Antlaşması ile sonuçlanmıştır.",
+              "alt_answers": [
+                "Osmanlı ordusu ağır yenilgi almış, uzun süren çok cepheli savaşlar ve toprak kayıpları başlamıştır.",
+                "Kutsal İttifak devletleriyle 14 yıl süren savaşlar ve Karlofça Antlaşması'na giden süreç tetiklenmiştir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Olayla ilgili dikkatinizi en çok çeken gelişme",
+              "answer": "Savaşların uzun sürmesi nedeniyle tecrübeli asker neslinin tamamen kaybedilmesi ve eyaletlerde halkın kendi güvenliğini kendi sağlamak zorunda kalmasıdır.",
+              "alt_answers": [
+                "Osmanlı'nın birden fazla cephede aynı anda savaşmak zorunda kalması ve eğitimli askerlerin yitirilmesi",
+                "Merkezi otoritenin zayıflamasıyla halkın yerel güvenlik tedbirleri almaya başlaması"
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Osmanlı Devleti'nin güç kaybetmesinde bu üç nedenin tümü (merkezi otoritenin bozulması, askeri alanda Avrupalıların gerisinde kalınması ve ekonomik sıkıntılar ile iç isyanlar) birbirini tetikleyen bir bütün olarak etkili olmuştur.",
+              "alt_answers": [
+                "Devletin gerilemesinde askeri yenilgiler kadar mali bozulmalar ve idari zafiyetler de aynı derecede rol oynamıştır.",
+                "Ekonomik ve idari yapıdaki bozulmalar toplumsal huzursuzluğu artırarak Osmanlı'nın gücünü zayıflatmıştır."
+              ],
+              "explanation": "Soru, Osmanlı'nın gerileme nedenlerini sadrazam, yeniçeri ve çiftçinin gözünden çok yönlü olarak değerlendirmeyi amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Sadrazamın Padişaha Mektubu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Mektup",
+              "answer": "Padişahım; II. Viyana Kuşatması'ndan bu yana geçen uzun savaşlar devleti maddi ve manevi olarak yıpratmıştır. Kutsal İttifak devletleri karşısında ardı ardına alınan yenilgiler, kaybedilen toprakların mevcut askeri ve ekonomik imkânlarla kısa vadede geri alınamayacağını göstermektedir. Halkın vergiler altında ezilmesi, ordunun iaşe ve mühimmat tedarikinde yaşadığı büyük zorluklar ve içeride artan huzursuzluklar göz önüne alındığında, devletin bekası için onurlu bir barış anlaşmasının imzalanması kaçınılmaz hale gelmiştir. Aksi takdirde devletimiz çok daha büyük toprak kayıpları ve yıkımlarla karşı karşıya kalacaktır. Takdir ve فرمان padişahımızındır.",
+              "alt_answers": [
+                "Devletimizin içine düştüğü ağır ekonomik ve askeri sıkıntılar, halkın yorgunluğu ve ardı ardına gelen mağlubiyetler nedeniyle devletin varlığını korumak adına Kutsal İttifak ile acilen barış masasına oturulmalıdır.",
+                "Uzun süren savaşlar hazineyi tüketmiş ve ordumuzu zayıflatmıştır; kaybedilen yerleri geri alabilmek ve devleti kurtarmak için şimdi barış yapıp yeniden güçlenme zamanıdır."
+              ],
+              "explanation": "II. Mustafa dönemi savaşların getirdiği ekonomik ve idari çöküntü nedeniyle devlet adamlarının barış politikasına yöneldiği tarihsel bağlama uygun olarak hazırlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "Harita 1.2 Değerlendirmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Orta Avrupa ve Balkanlar'daki toprak kayıpları nedeniyle İstanbul ve Edirne gibi merkezler ile Boğazlar doğrudan tehdit altında kalmıştır. Ayrıca Rusya'nın Azak Kalesi'ni almasıyla Karadeniz ve Kırım bölgesi de güvenlik riskiyle karşılaşmıştır.",
+              "alt_answers": [
+                "Macaristan ve Balkan topraklarının kaybedilmesi sonucunda Osmanlı başkenti ve sınır bölgeleri doğrudan düşman tehdidine açık hale gelmiştir.",
+                "Karlofça ile Avusturya ve Venedik sınırımıza kadar dayanmış, Azak'ın Rusya'ya verilmesiyle de Karadeniz güvenliği tehlikeye girmiştir."
+              ],
+              "explanation": "Haritaya göre kaybedilen toprakların (Budin, Erdel, Mora vb.) Osmanlı merkezine coğrafi olarak yakınlığı, savunma hatlarının zayıflamasına ve yeni stratejik tehditlerin doğmasına yol açmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Olay Bilgi Kartı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi Alanı",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Olayın adı",
+              "Karlofça Antlaşması"
+            ],
+            [
+              "Olayın tarihi",
+              "26 Ocak 1699"
+            ],
+            [
+              "Olayın gerçekleştiği dönemin padişahı ve sadrazamı",
+              "II. Mustafa (Padişah), Amcazade Hüseyin Paşa (Sadrazam)"
+            ],
+            [
+              "Olayın nedenleri",
+              "Osmanlı Devleti'nin II. Viyana Kuşatması'ndan sonra Kutsal İttifak devletleriyle yaptığı uzun savaşlarda arka arkaya büyük yenilgiler alması ve askeri/ekonomik gücünün tükenmesi."
+            ],
+            [
+              "Olayın sonuçları",
+              "Osmanlı Devleti tarihindeki ilk büyük ve kalifiye toprak kaybına uğramış; Macaristan, Erdel ve Mora başka devletlere bırakılmış, Avrupalı devletler karşısında gerileme dönemi resmen başlamıştır."
+            ],
+            [
+              "Olayla ilgili dikkatinizi en çok çeken gelişme",
+              "Osmanlı İmparatorluğu'nun ilk defa müzakere masasında büyük çapta toprak vermeyi kabul etmesi ve batıda ilk kezimi kalıcı olarak toprak kaybına uğraması."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "Olay Bilgi Kartı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi Alanı",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Olayın adı",
+              "Prut Savaşı ve Prut Antlaşması"
+            ],
+            [
+              "Olayın tarihi",
+              "1711 (Savaş ve Antlaşma)"
+            ],
+            [
+              "Olayın gerçekleştiği dönemin padişahı ve sadrazamı",
+              "Padişah: III. Ahmed, Sadrazam: Baltacı Mehmed Paşa"
+            ],
+            [
+              "Olayın nedenleri",
+              "Rusya'nın Karadeniz'e inme politikası, Boğdan'ı işgali ve Osmanlı topraklarına saldırması"
+            ],
+            [
+              "Olayın sonuçları",
+              "Azak Kalesi Osmanlı'ya geri verildi, Lehistan Rus nüfuzundan kurtuldu, Osmanlı'nın kaybettiği toprakları geri alma umutları arttı."
+            ],
+            [
+              "Olayla ilgili dikkatinizi en çok çeken gelişme",
+              "Osmanlı ordusunun Rus ordusunu tamamen imha edebilecekken sadrazamın barış antlaşmasını imzalaması"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Harita 1.4: Dilsiz Harita İşaretlemesi",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Özi (Oçakov) Kalesi ve Kılburnu Karadeniz'in kuzeyinde, Dinyeper Nehri ağzı yakınlarında harita üzerinde işaretlenmelidir.",
+              "alt_answers": [
+                "Rusların 1736-1739 yılları arasında ele geçirdiği Özi ve Kılburnu kaleleri Karadeniz'in kuzey kıyısında, Dinyeper ve Dinyester nehirleri çevresinde konumlandırılmalıdır.",
+                "Harita üzerinde Özi ve Kılburnu kalelerinin konumları Karadeniz'in kuzeybatı kıyısındaki stratejik noktalar olarak işaretlenir."
+              ],
+              "explanation": "Metinde geçen Kaynak S'ye göre Rus ordusu 1736-1739 yıllarında Karadeniz'in kuzeyinde Özi ve Kılburnu merkezlerini ele geçirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><text x=\"280\" y=\"30\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Harita 1.4: Karadeniz Kuzeyi Stratejik Merkezler</text><rect x=\"80\" y=\"50\" width=\"400\" height=\"220\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><path d=\"M120 160 Q200 120 280 160 T440 160 Q460 200 440 240 Q350 260 280 240 Q200 260 120 240 Z\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"140\" r=\"6\" fill=\"#dc2626\"/><text x=\"230\" y=\"125\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"middle\">Özi (Oçakov)</text><circle cx=\"250\" cy=\"165\" r=\"6\" fill=\"#dc2626\"/><text x=\"285\" y=\"175\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"start\">Kılburnu</text><text x=\"280\" y=\"295\" font-size=\"13\" fill=\"#64748b\" text-anchor=\"middle\">Rus ordusunun 1736-1739'da ele geçirdiği noktalar haritada kırmızı noktalarla gösterilmiştir.</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Olay Bilgi Kartı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi Alanı",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Olayın adı",
+              "Belgrad Antlaşması"
+            ],
+            [
+              "Olayın tarihi",
+              "29 Eylül 1739"
+            ],
+            [
+              "Olayın gerçekleştiği dönemin padişahı ve sadrazamı",
+              "I. Mahmud (Padişah), İvaz Mehmed Paşa (Sadrazam)"
+            ],
+            [
+              "Olayın nedenleri",
+              "1736-1739 Osmanlı-Avusturya ve Rusya savaşları, Osmanlı Devleti'nin kaybettiği toprakları geri alma isteği."
+            ],
+            [
+              "Olayın sonuçları",
+              "Belgrad Osmanlı'ya geri verildi, Azak Rusya'da kalacak ancak istihkâmları yıkılacaktı, Rusya Karadeniz'de savaş gemisi bulunduramayacaktı."
+            ],
+            [
+              "Olayla ilgili dikkatinizi en çok çeken gelişme",
+              "Osmanlı ordularının iki büyük devlete (Avusturya ve Rusya) karşı aynı anda başarı kazanarak diplomatik üstünlük sağlaması."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Belgrad Antlaşması olay bilgi kartı doldurulmuştur."
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ruslar, Prut Savaşı'ndaki zaferlerinin ve bu zaferin yıl dönümünün kendileri için taşıdığı psikolojik ve tarihi üstünlük ile moral motivasyonunu Osmanlı Devleti'ne karşı kullanmak istemişlerdir.",
+              "alt_answers": [
+                "Prut Antlaşması'nın yıl dönümünü seçerek Osmanlı Devleti'ne karşı tarihi bir psikolojik üstünlük sağlamayı amaçlamışlardır.",
+                "Bu tarihi özellikle seçerek Rus ordusunun geçmişteki zaferini hatırlatmak ve Osmanlı'ya psikolojik baskı kurmak istemişlerdir."
+              ],
+              "explanation": "Ruslar, 1711 yılında Prut Savaşı'nı kazanmış ancak orduyu kurtarmak için ağır şartları kabul etmek zorunda kalmışlardı. Yıllar sonra Küçük Kaynarca gibi ağır bir antlaşmayı tam da bu tarihte imzalatarak tarihi rövanşı aldıklarını simgelemek istemişlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "Olay Bilgi Kartı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi Alanı",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Olayın adı",
+              "Küçük Kaynarca Antlaşması"
+            ],
+            [
+              "Olayın tarihi",
+              "21 Temmuz 1774"
+            ],
+            [
+              "Olayın gerçekleştiği dönemin padişahı ve sadrazamı",
+              "I. Abdülhamit / Muhsinzade Mehmet Paşa"
+            ],
+            [
+              "Olayın nedenleri",
+              "Osmanlı-Rus Savaşı'nda Osmanlı Devleti'nin askeri açıdan başarısız olması ve mali sıkıntılar yüzünden barış yapmak zorunda kalması"
+            ],
+            [
+              "Olayın sonuçları",
+              "Kırım bağımsız olmuş, Rusya'ya savaş tazminatı ve kapitülasyonlar verilmiş, Rus gemilerine Boğazlardan geçiş hakkı tanınmıştır."
+            ],
+            [
+              "Olayla ilgili dikkatinizi en çok çeken gelişme",
+              "Osmanlı padişahının halifelik unvanı kullanılarak Rus hakimiyetindeki Müslümanlar üzerinde dini liderlik hakkı elde edilmeye çalışılmasıdır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Uygulayalım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Antlaşma / Olay",
+            "Tarihi",
+            "Siyasi ve Askeri Sonuçları"
+          ],
+          "table_rows": [
+            [
+              "II. Viyana Kuşatması",
+              "1683",
+              "Osmanlı ordusu bozguna uğradı; Avrupa devletleri Kutsal İttifak kurarak Osmanlı'ya karşı uzun süren savaşlar başlattı ve Osmanlı taarruz dönemi kapandı."
+            ],
+            [
+              "Karlofça Antlaşması",
+              "1699",
+              "Macaristan ve Erdel'in büyük kısmı Avusturya'ya, Podolya Lehistan'a, Mora ve Dalmaçya kıyıları Venedik'e bırakıldı. Osmanlı ilk defa büyük ölçüde toprak kaybetti."
+            ],
+            [
+              "Prut Antlaşması",
+              "1711",
+              "Rusya'ya kaptırılan Azak Kalesi geri alındı; Rusya'nın Osmanlı iç işlerine karışması engellendi ve İstanbul Antlaşması ile kaybedilen haklar geri kazanıldı."
+            ],
+            [
+              "Pasarofça Antlaşması",
+              "1718",
+              "Belgrad, Sırbistan'ın kuzeyi ve Temeşvar Avusturya'ya bırakıldı; Mora Venedik'te kaldı. Osmanlı Devleti batıda yeniden barış siyasetine yöneldi."
+            ],
+            [
+              "Belgrad Antlaşmaları",
+              "1739",
+              "Avusturya ile yapılan savaşlar sonunda Belgrad geri alındı. Karadeniz'in Türk gölü olduğu son antlaşma onaylandı, Fransa'ya kapitülasyonlar sürekli hâle getirildi."
+            ],
+            [
+              "Küçük Kaynarca Antlaşması",
+              "1774",
+              "Kırım bağımsız oldu ancak dinî açıdan Osmanlı halifesine bağlandı. Rusya'ya savaş tazminatı ödendi ve ilk kez Rusya'ya kapitülasyonlar verildi."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Olay Bilgi Kartı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi Alanı",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Olayın adı",
+              "Pasarofça Antlaşması"
+            ],
+            [
+              "Olayın tarihi",
+              "21 Temmuz 1718"
+            ],
+            [
+              "Olayın gerçekleştiği dönemin padişahı ve sadrazamı",
+              "III. Ahmed (Padişah), Nevşehirli Damad İbrahim Paşa (Sadrazam)"
+            ],
+            [
+              "Olayın nedenleri",
+              "Osmanlı Devleti'nin Venedik ve Avusturya ile yaptığı savaşlarda (özellikle Petervaradin ve Belgrad önlerinde) yenilgiye uğraması ve toprak kaybetmesi."
+            ],
+            [
+              "Olayın sonuçları",
+              "Temeşvar ve Kuzey Sırbistan (Belgrad dahil) Avusturya'ya bırakıldı; Mora Venedik'ten alındı; Osmanlı Devleti Orta Avrupa'daki üstünlüğünü kaybetti ancak iki ülke arasında ticaret ve sınır güvenliği alanında yeni düzenlemeler yapıldı."
+            ],
+            [
+              "Olayla ilgili dikkatinizi en çok çeken gelişme",
+              "Savaş halindeki iki devlet arasında ticaretin ve sınır güvenliğinin (veba salgınına rağmen) özel düzenlemelerle sürdürülmeye çalışılması."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "Keşfedelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lale motifi zarafeti, barışı, güzelliği ve aynı zamanda tektanrıcılığı (Allah'ın birliği) simgelemektedir; Türk kültüründe estetik ve manevi bir değere sahiptir.",
+              "alt_answers": [
+                "Türk-İslam sanatında lale, hem estetik zarafetin hem de tasavvufi olarak ilahi aşkın ve yaratıcının birliğinin simgesi olarak kabul edilmiştir.",
+                "Kültürümüzde lale motifi huzuru, inceliği ve baharın müjdecisi olan doğal güzellikleri temsil eder."
+              ],
+              "explanation": "Lale, hem Osmanlı çini ve minyatür sanatında sıkça kullanılan estetik bir unsur hem de dini/tasavvufi anlamlar yüklenen köklü bir kültürel figürdür."
+            },
+            {
+              "label": "2.",
+              "answer": "Her iki toplumda da barış ve refah dönemlerinin yaşanması, zengin kesimin estetime ve lüks tüketime yönelmesi, ayrıca lalenin nadide bir çiçek olarak statü göstergesi kabul edilmesi bu merakı artırmıştır.",
+              "alt_answers": [
+                "Osmanlı'da III. Ahmed dönemiyle başlayan huzur ortamı ve Hollanda'da ticaretle zenginleşen tüccar sınıfının gösteriş merakı eş zamanlı lale hayranlığını doğurmuştur.",
+                "Lalenin farklı renk ve türlerinin üretilmesindeki zorluk ve nadirlik, her iki coğrafyada da koleksiyonerlik hevesini tetiklemiştir."
+              ],
+              "explanation": "Tarihte Hollanda'da 'lale çılgınlığı' (Tulipomania) olarak bilinen ekonomik ve sosyal olgu ile Osmanlı'daki Lale Devri zihniyeti benzer estetik ve ekonomik dinamiklerden beslenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "Öğrenelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kaynak A Sorusu",
+              "answer": "Avrupa'daki askerî, teknolojik ve bilimsel gelişmelerin zamanında takip edilememesine, Batı'daki ilerlemelerin gerisinde kalınmasına ve savaşlarda üstünlüğün kaybedilmesine yol açmıştır.",
+              "alt_answers": [
+                "Osmanlı Devleti'nin Avrupalı devletlerin niyetlerini, stratejilerini ve teknolojik yeniliklerini geç öğrenmesine ve dolayısıyla diplomatik olarak dezavantajlı duruma düşmesine neden olmuştur.",
+                "Devletin kendini üstün görerek dış dünyadaki değişimleri okuyamaması, uzun vadede hem ekonomik hem de askerî alanda gerilemeyi hızlandırmıştır."
+              ],
+              "explanation": "XVIII. yüzyıla kadar daimi elçiliklerin bulunmaması, dış politika ve teknoloji alanındaki gelişmelerin yakından izlenmesini engellemiş ve Avrupalı devletlerin askerî üstünlük kurmasına zemin hazırlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "Müzakere Gözlem Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "No.",
+            "Değerlendirilecek İfadeler",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "1",
+              "Grubun soruları II. Viyana Kuşatması ile Karlofça, Prut, Pasarofça, Belgrad ve Küçük Kaynarca Antlaşmaları’nın siyasi ve askerî etkilerinden hangisi veya hangilerinin Osmanlı Devleti’ne daha fazla güç kaybettirdiğini sorgulamaya yönelikti.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "2",
+              "Grubun soruları neden-sonuç ve kanıt unsurlarını içermekteydi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "3",
+              "Grubun cevapları gerekçelere ve kaynaklara dayandırıldı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "4",
+              "Grup üyeleri farklı görüşleri açık ve tarafsız şekilde değerlendirdi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "5",
+              "Grup üyeleri görüşlerini ikna edici açıklamalarla destekledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "6",
+              "Grup üyeleri kaynaklardaki sınırlı bilgileri belirledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "7",
+              "Grup üyeleri tarihsel kaynaklardaki farklılıkları analiz etti.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "8",
+              "Grup üyeleri müzakere sürecinde bu gelişmelerin siyasi ve askerî etkilerinden hangisi veya hangilerinin Osmanlı Devleti’ne daha fazla güç kaybettirdiğine odaklandı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "9",
+              "Grup üyeleri müzakere sürecinde bu gelişmelerin siyasi ve askerî etkilerinden hangisi veya hangilerinin Osmanlı Devleti’ne daha fazla güç kaybettirdiğini irdeledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "10",
+              "Grup üyeleri müzakere sürecinde bu gelişmelerin siyasi ve askerî etkilerinden hangisi veya hangilerinin Osmanlı Devleti’ne daha fazla güç kaybettirdiğine dair çıkarımlara ulaştı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "11",
+              "Grup üyeleri ulaştıkları çıkarımları ifade ederken farklı bakış açılarını da ortaya koydu.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "12",
+              "Grup üyeleri ulaşılan çıkarımları açık ve anlaşılır şekilde sundu.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "O dönemde İstanbul'da lale yetiştiriciliğinin çok yaygın olması, bahçelerin lalelerle bezenmesi, Kâğıthane gezmeleri ve Sadâbâd eğlenceleri gibi zevk ve sefa hayatının ön plana çıkması, ayrıca dönemin yenilik arzusu ile lale merakının iç içe geçmesi bu şekilde adlandırılmasında etkili olmuştur.",
+              "alt_answers": [
+                "Lale motifinin dönemin şiirlerine, sanatına ve sosyal hayatına damga vurması, bu ismin hem bir dönemi hem de o dönemin ruhunu yansıtmasını sağlamıştır.",
+                "1718-1730 yılları arasındaki barış döneminde toplumun zevk ve eğlence anlayışının lale kültürü etrafında şekillenmesi bu adlandırmayı doğurmuştur."
+              ],
+              "explanation": "Yahya Kemal'in şiirlerindeki lale teması ile Ahmet Refik Altınay'ın tarihi araştırmalarındaki lale merakı birleşerek döneme adını vermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "Kaynak I ve Kaynak İ Değerlendirmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Karşılaştırma ve Açıklama",
+              "answer": "Emecen, Batılılaşmanın başlangıcını 1718-1730 Lale Devri olarak görür ve toplumda derin bir değişim yaşandığını savunur. İnalcık ise Batı'ya karşı davranış değişiminin 1699 Karlofça Antlaşması ile başladığını, ancak Osmanlıların yükselme döneminde de yararlı teknolojileri ve yenilikleri almakta tereddüt etmediğini belirtir. Benzer yönleri Batı ile ilişkilerin önemini vurgulamaları; farklı yönleri ise Batılılaşmanın başlangıç tarihi ve niteliği hakkındaki tarihsel yaklaşımlarıdır.",
+              "alt_answers": [
+                "Feridun Emecen Batılılaşmayı Lale Devri ile başlatıp köklü bir değişim olarak ele alırken, Halil İnalcık bu sürecin Karlofça'dan sonra bir zorunluluk haline geldiğini, ancak Osmanlı'nın daha önce de Batı teknolojisine kapalı olmadığını ifade eder.",
+                "İki tarihçi de Osmanlı-Batı ilişkilerini incelemiş, ancak Emecen değişimin Lale Devri'nde kurumsal ve toplumsal derinlik kazandığını söylerken, İnalcık bu etkileşimin kökenlerinin daha eskiye dayanıp bir zorunlulukla şekillendiğini savunmuştur."
+              ],
+              "explanation": "Her iki yazar da Osmanlı tarihinde Batı etkisini incelemiş ancak süreçlerin başlangıç noktası ve devletin yeniliklere yaklaşımı konusunda farklı perspektifler sunmuşlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Bilgi Görseli 1.2.a Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lale Devri'nde kurulan ilk Türk matbaası İbrahim Müteferrika ve Mehmed Said Efendi tarafından 1727 yılında faaliyete geçirilmiştir.",
+              "alt_answers": [
+                "Osmanlı'da ilk Türk matbaası 1727 yılında İbrahim Müteferrika ve Yirmisekizçelebizade Mehmed Said Efendi tarafından kurulmuştur.",
+                "1727 yılında İbrahim Müteferrika ve Mehmed Said Efendi tarafından kurulan matbaa, Lale Devri'nin en önemli yeniliklerindendir."
+              ],
+              "explanation": "Metinde yer alan bilgi görseline göre ilk Türk matbaasının kurucuları İbrahim Müteferrika ve Mehmed Said Efendi'dir."
+            },
+            {
+              "label": "2.",
+              "answer": "Paris, Viyana ve Moskova gibi Avrupa başkentlerine ilk defa geçici elçiler gönderilmiştir.",
+              "alt_answers": [
+                "Avrupa'nın önemli başkentleri olan Paris, Viyana ve Moskova'ya Lale Devri'nde geçici elçilikler açılmıştır.",
+                "Lale Devri yenilikleri kapsamında Avrupa'daki bazı başkentlere ilk kez geçici elçiler görevlendirilmiştir."
+              ],
+              "explanation": "Görseldeki bilgilere göre Avrupa ile ilişkileri geliştirmek amacıyla Paris, Viyana ve Moskova'ya geçici elçiler gönderilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "İstanbul'da çok sayıda kütüphane açılmış ve Sultan III. Ahmed tarafından Topkapı Sarayı'nda özel bir kütüphane inşa ettirilmiştir.",
+              "alt_answers": [
+                "Kültürel çalışmaları desteklemek amacıyla İstanbul'da pek çok kütüphane açılmış, ayrıca Topkapı Sarayı'na III. Ahmed Kütüphanesi yapılmıştır.",
+                "Padişah III. Ahmed'in Topkapı Sarayı'nda kurduğu kütüphane ve açılan yeni kütüphaneler kültürel hayatı canlı tutmuştur."
+              ],
+              "explanation": "Lale Devri'nde ilmi çalışmaları teşvik etmek ve el yazması eserleri korumak için kütüphaneciliğe önem verilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "Sosyal Değişimler Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lale Devri'nde şehircilik, imar ve mimari alanda Batı tarzı yenilikler yapılmış, İstanbul'da eğlence ve şenlik kültürü ön plana çıkmıştır.",
+              "alt_answers": [
+                "Batı etkisiyle İstanbul'da mesire yerleri çoğalmış, saray öncülüğünde yeni bir kentli yaşam ve eğlence kültürü ortaya çıkmıştır.",
+                "Toplumsal hayatta zevk ve sefa anlayışı hâkim olmuş, mimari ve sanat eserleri Batı örnek alınarak yeniden düzenlenmiştir."
+              ],
+              "explanation": "Kaynaklarda Lale Devri'nde İstanbul'un batılı üslupta yaşamla tanıştığı, imar faaliyetlerinin arttığı ve eğlence kültürünün geliştiği vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "Eğlence Kültürü Çıkarım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Osmanlı devleti, Batı'daki saray törenlerini, havai fişek gösterilerini ve büyük bahçe düzenlemelerini örnek alarak kendi eğlence kültürünü bu yönde zenginleştirmiştir.",
+              "alt_answers": [
+                "Batı'daki ihtişamlı saray eğlenceleri ve gösteri kültürü Osmanlı şenliklerine ilham kaynağı olmuştur.",
+                "Fransız aristokrasisinin tören ve kutlama biçimleri Lale Devri'ndeki sünnet şenlikleri ve saray organizasyonlarında kendini göstermiştir."
+              ],
+              "explanation": "Surnâme-i Vehbî'deki şenlik minyatürleri ile Versailles Sarayı'ndaki gösteri gravürleri karşılaştırıldığında, dönemin gösteri ve eğlence anlayışında Batı ile benzerlikler kurulduğu görülmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çuha atölyesinin açılması ve çini/kâğıt imalathanelerinin kurulması halkın giyim, ev eşyası ve üretim faaliyetlerini doğrudan etkilemiştir.",
+              "alt_answers": [
+                "Halkın günlük yaşamında kullandığı kumaş ve eşyalara ulaşımını kolaylaştıran üretim faaliyetleri doğrudan etki etmiştir.",
+                "Yeni imalathaneler sayesinde yerli üretim artmış ve halkın tüketim alışkanlıkları değişmiştir."
+              ],
+              "explanation": "Doğrudan üretim ve tüketim alanındaki yenilikler halkın günlük yaşamına doğrudan yansır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Mimari alandaki barok ve rokoko üslupları, estetik anlayışın değişmesine ve kalıcı eserlerle şehir dokusunun uzun vadede dönüşmesine yol açmıştır.",
+              "alt_answers": [
+                "Mimari tarzların değişmesi Osmanlı şehir kültürünün estetik yapısını kalıcı olarak etkilemiştir.",
+                "Sanat ve mimarideki Batı etkileri gelecek nesillere aktarılan kalıcı mimari miraslar bırakmıştır."
+              ],
+              "explanation": "Kalıcı yapılar ve mimari akımlar yüzyıllar boyunca toplumun estetik hafızasını şekillendirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "Kaynak B ve Kaynak C Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kaynak B'de Yirmisekiz Çelebi Mehmed Efendi'nin Paris'e gelişi sırasında halkın gösterdiği yoğun ilgi ve coşku anlatılırken, Kaynak C'deki tabloda bu geçiş töreni ve kalabalık görsel olarak tasvir edilmiştir; her iki kaynak da Osmanlı heyetinin Fransa'da büyük bir merak ve ilgiyle karşılandığını doğrulamaktadır.",
+              "alt_answers": [
+                "Metinde bahsedilen büyük tören ve halkın kalabalık şekilde karşılaması, tablodaki görsel sahnede birebir betimlenmiştir.",
+                "Yazılı metindeki karşılama merasimi ve kalabalık unsuru, resmedilen tablonun ana temasını oluşturarak birbirini desteklemektedir."
+              ],
+              "explanation": "Yazılı tarihî metin (Kaynak B) ile döneme ait resim (Kaynak C) karşılaştırılarak olayların doğruluk payı ve dönemin atmosferi tespit edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Kaynak Ç ve Kaynak D Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Benzer yönleri her iki planda da sarayın merkezde yer alması, geometrik ve simetrik peyzaj düzenlemelerinin tercih edilmesi, su kanalları ile havuzların tasarımda önemli yer tutmasıdır; farklı yönleri ise Sadâbâd'da suyun dereden (Kağıthane Deresi) ve yeraltı kanallarından sağlanıp havuz/çağlayan oluşturması, Versailles'da ise daha geniş ölçekli havuz, fıskiye ve anıtsal eksenlerin yer almasıdır.",
+              "alt_answers": [
+                "İki planda da doğanın geometrik biçimde düzenlenmesi ve su ögelerinin merkeze alınması benzerdir; ancak Versailles daha büyük ölçekli ve anıtsal iken Sadâbâd daha yerel ve dere odaklı bir su mimarisine sahiptir.",
+                "Bahçe planlarında simetri ve su kanalları ortak özellikken, sulama ve su akış sistemleri coğrafi konuma ve saray büyüklüğüne göre farklılık gösterir."
+              ],
+              "explanation": "Lale Devri'nde Batı mimarisi ve peyzaj anlayışının (özellikle Fransa örneklerinin) Osmanlı saray hayatına ve mimarisine etkileri kıyaslanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "Kaynak J ve Kaynak K Değerlendirmesi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kaynak",
+            "Benzerlikler",
+            "Farklılıklar"
+          ],
+          "table_rows": [
+            [
+              "Kaynak J",
+              "Osmanlı'da matbaanın geç kurulmasında toplumsal ve kültürel alışkanlıkların rolü olduğunu vurgular.",
+              "Avrupa dillerinde ilk kitap basanlardan olunduğunu, halkın Kuran ve dinî kitapların basımına saygısızlık olarak bakıp çekindiğini belirtir."
+            ],
+            [
+              "Kaynak K",
+              "Matbaanın gecikmesinde ve ulemanın tavrında yaygın inanışların etkisini ele alır.",
+              "Ulemanın matbaaya karşı çıktığı yönündeki yaygın inancın aksine somut bir direnme olmadığını, hattatların iş alanının korunmuş olduğunu ifade eder."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lale Devri'ndeki mimari eserlerde ve süslemelerde lale motifleri başta olmak üzere, bitkisel bezemeler, vazo ve çiçek figürleri, kıvrık dallar ve natüralist üslupta çizilmiş doğa ögeleri ön plana çıkmıştır.",
+              "alt_answers": [
+                "Dönemin sanat anlayışında özellikle lale motifi ve zengin çiçek figürleri ağırlıklı olarak kullanılmıştır.",
+                "Mimari süslemelerde doğadan ilham alınarak hazırlanan bitkisel motifler ve lale figürleri dikkat çekmektedir."
+              ],
+              "explanation": "Lale Devri adını bu dönemde İstanbul'da yetiştirilen ve sanata yansıyan lale çiçeklerinden ve bu bitkinin motif olarak kullanımının yaygınlaşmasından almıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Sultan III. Ahmed Çeşmesi'nde Batı menşeli barok ve rokoko üsluplarının etkisi, hareketli hatlar, kıvrımlı süslemeler, renkli ve yaldızlı bezemeler, Avrupai süsleme detayları ile çeşmenin genel kabartma ve cephe kurgusunda açıkça görülmektedir.",
+              "alt_answers": [
+                "Çeşmede geleneksel Osmanlı mimari formunun yanı sıra Avrupa sanatının renkli, yaldızlı ve hareketli bezeme unsurlarına yer verilmiştir.",
+                "Avrupa tarzı süsleme anlayışının yansıması olarak çeşmede yaldızlı bezemeler ve kıvrımlı mimari detaylar kullanılmıştır."
+              ],
+              "explanation": "Bu dönemde Osmanlı sanatında Batı ile temasların artması sonucunda mimari yapılarda klasik çizgilerin yanı sıra Barok ve Rokoko tarzı süslemeler de tercih edilmeye başlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Sultan III. Ahmed Has Odası'nda yer alan ahşap panolar üzerindeki natüralist üslupta çizilmiş lale, vazo ve sepet gibi çiçek figürleri; ayrıca panolara yerleştirilen aynalar aracılığıyla mekâna derinlik kazandırılması Batı etkisinin ve yeni estetik anlayışının somut örnekleridir.",
+              "alt_answers": [
+                "Has odanın ahşap duvarlarında doğadan esinlenilen natüralist çiçek motifleri ve iç mekâna derinlik katan aynalı panolar Batı tarzı süslemenin özelliklerini yansıtır.",
+                "Mekânın dekorasyonunda kullanılan vazo içindeki lale motifleri ve aynalarla sağlanan derinlik hissi bu üslubun yansımalarıdır."
+              ],
+              "explanation": "Topkapı Sarayı'ndaki bu oda, Osmanlı iç mimarisinde Batı tarzı natüralist süsleme ve dekorasyon anlayışının dönemin saray hayatına ne kadar hızlı yansıdığını gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 58,
+      "activities": [
+        {
+          "title": "Kaynak O ve Kaynak Ö Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Kaynak O'da belirtildiği üzere Türk kültürü ile Batı Avrupa kültürü arasında kıyafet, kumaş, cam gibi alanlarda karşılıklı bir alışveriş (Turquerie modası) yaşanmış; Kaynak Ö'de ise Lady Montagu'nun mektuplarında görüldüğü gibi Avrupa'nın Osmanlı sosyal hayatını, idaresini ve zihniyetini yakından tanıma çabası iki taraf arasındaki kültürel etkileşimi artırmıştır.",
+              "alt_answers": [
+                "Osmanlı ve Avrupa arasında karşılıklı ticari ve kültürel akış hızlanmış; Avrupalılar Osmanlı sosyal hayatını merak ederken saray ve çevresinde de Batı tarzı tüketim ve yaşam biçimleri benimsenmeye başlamıştır.",
+                "İki medeniyet arasında kıyafetten günlük eşyalara kadar geniş bir alanda karşılıklı etkileşim görülmüş ve Avrupa kamuoyunda Osmanlı kültürü büyük bir ilgi odağı hâline gelmiştir."
+              ],
+              "explanation": "18. yüzyılda diplomatik ve ticari ilişkilerin yanı sıra seyyahların gözlemleri ve karşılıklı moda akımları iki coğrafya arasındaki kültürel köprüleri güçlendirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "Kaynak R Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lale Devri'ndeki lüks yaşam tarzı ve ithal ürün tüketimi, yerli üretimin zarar görmesi ve ekonomik sıkıntılara yol açması nedeniyle israf olarak değerlendirilebilir; ancak dönemin sanatsal ve kültürel yenilikleri açısından bir değişim ve gelişim süreci olarak da görülmektedir.",
+              "alt_answers": [
+                "Halkın ekonomik zorluklar yaşadığı bir dönemde saray çevresindeki aşırı harcamalar ve lüks tüketim açık bir israf olarak kabul edilmiştir.",
+                "Avrupa özentisi tüketim alışkanlıkları ve pahalı ithal mallar ülke ekonomisini olumsuz etkileyerek tepkilere ve israfa neden olmuştur."
+              ],
+              "explanation": "Metinde geçen yüksek ithalat masrafları ve halkın ekonomik sıkıntıları bu değerlendirmenin temelini oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Metin Sonu Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "İran Seferi'nin getirdiği mali yük ve yeni vergiler, Anadolu'dan İstanbul'a göçler, işsizlik, enflasyon, yöneticilerin zevk ve sefa içinde yaşaması, liyakatsiz atamalar ve esnafın yaşadığı zorluklar isyanın çıkışında etkili olmuştur.",
+              "alt_answers": [
+                "Ekonomik bozulmalar, artan vergiler, savaş başarısızlıkları ve idarecilerin lüks hayatı Patrona Halil İsyanı'nı tetikleyen başlıca unsurlardır.",
+                "Halkın ve esnafın ekonomik sıkıntıları ile yöneticilerin halkın sorunlarına duyarsız kalması isyanın çıkış nedenleridir."
+              ],
+              "explanation": "İran seferinin maliyeti, göç dalgaları ve sarayın lüks yaşamı toplumsal huzursuzluğu artırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "Uygulayalım Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Alan",
+            "Değişim Unsuru",
+            "Etkisi"
+          ],
+          "table_rows": [
+            [
+              "Diplomasi",
+              "Avrupa'ya geçici ve kalıcı elçiliklerin gönderilmesi",
+              "Avrupa'daki gelişmelerin yakından takip edilmesi ve Batı tarzı diplomasi anlayışının başlaması sağlanmıştır."
+            ],
+            [
+              "Kültürel",
+              "Matbaanın kurulması, Batı klasiklerinin çevrilmesi ve çiçek yetiştiriciliği",
+              "Kültürel ve ilmî hayat canlanmış, kitap üretimi artmış ve sosyal hayatta yeni zevkler ortaya çıkmıştır."
+            ],
+            [
+              "Mimari",
+              "Barok ve Rokoko tarzı süslemeli saraylar, köşkler, çeşmeler ve sebiller",
+              "Osmanlı mimarisinde Batı etkisiyle estetik anlayış değişmiş, kent dokusu eğlence ve dinlenme mekanlarıyla zenginleşmiştir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "Deprem Çalışmalarının Karşılaştırılması",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Benzer Yönler",
+            "Farklı Yönler"
+          ],
+          "table_rows": [
+            [
+              "Yaraların sarılması, çadır kentlerin kurulması ve geçici barınma alanlarının oluşturulması.",
+              "Osmanlı döneminde padişah iradesiyle vergi muafiyeti ve avans gibi mali destekler sağlanırken, günümüzde sismik tasarım kodları ve ulusal strateji planları geliştirilmiştir."
+            ],
+            [
+              "Uzman raporları hazırlanarak gelecekteki olası depremlere karşı bilimsel tedbirler alınması.",
+              "Şili ve modern dönemde binaların sismik izolasyonla temelleri üzerinde salınacak şekilde inşa edilmesi gibi ileri mühendislik teknikleri uygulanmıştır."
+            ],
+            [
+              "Depremzedelerin gıda, barınma ve temel ihtiyaçlarının karşılanması için komisyonlar veya resmî kurumlar aracılığıyla yardım kampanyalarının düzenlenmesi.",
+              "Günümüzde erken uyarı sistemleri, yapay zekâ destekli hasar tespit çalışmaları ve gelişmiş sismoloji ağları aktif olarak kullanılmaktadır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek karşılaştırma tablosu"
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "Portekiz kralının depremden sonra Bakan Pombal’ı tam yetkiyle görevlendirmesi sürecin gelişimini nasıl etkilemiş olabilir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bakan Pombal’ın tam yetkiyle donatılması, enkaz kaldırma, mülkiyet tespiti, arazi düzenlemesi ve yeni şehir planının uygulanması gibi kriz yönetimi adımlarının hızlı, merkezi ve kararlı bir şekilde atılmasını sağlamıştır.",
+              "alt_answers": [
+                "Merkezi otoritenin tek elden ve hızlı karar alabilmesi sayesinde yeniden yapılanma süreci kısa sürede başlamıştır.",
+                "Yetki karmaşası önlenmiş, askeri ve idari uzmanlar koordine edilerek şehir modern bir planla hızla yeniden inşa edilmiştir."
+              ],
+              "explanation": "Büyük felaketlerde bürokratik engellerin ortadan kaldırılması, kriz anında hızlı ve etkin müdahale imkânı tanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1930 Hakkari Depremi, 1939 Erzincan Depremi, 1944 Gerede Depremi, 1966 Varto Depremi, 1976 Van Çaldıran Depremi, 1999 Gölcük ve Düzce Depremleri, 2023 Kahramanmaraş Depremleri.",
+              "alt_answers": [
+                "Türkiye'de tarihte yaşanan büyük depremler sırasıyla Erzincan (1939), Varto (1966), Çaldıran (1976) ve 1999 depremleri şeklinde kronolojik olarak sıralanabilir.",
+                "Cumhuriyet dönemindeki başlıca büyük depremler 1930 Hakkari, 1939 Erzincan, 1976 Çaldıran ve 1999 Gölcük depremleridir."
+              ],
+              "explanation": "Türkiye aktif deprem kuşağında yer aldığından Cumhuriyet tarihi boyunca çok sayıda yıkıcı deprem yaşanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Büyük depremler toplumlarda derin acılara, korkuya ve travmalara yol açarak sosyal dayanışmayı artırır; mimari anlayışı, yerleşim yerlerini ve devlet politikalarını kalıcı olarak değiştirir.",
+              "alt_answers": [
+                "Depremler halkta ortak bir afet bilinci ve keder bırakır, bu durum geleneklere, türkülere ve sosyal yardımlaşma alışkanlıklarına doğrudan yansır.",
+                "Toplumsal hafızada iz bırakan afetler şehirlerin yeniden kuruluş biçimini ve sosyal yaşamın güvenlik önlemlerini şekillendirir."
+              ],
+              "explanation": "Afetler yalnızca fiziksel yıkım değil, toplumsal psikolojide ve kültürde de derin dönüşümler yaratır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Keşfedelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sınıf ortamında öğretmen rehberliğinde 'Çök-Kapan-Tutun' hareketi yapılarak deprem anında doğru fiziksel korunma pozisyonu uygulanmıştır.",
+              "alt_answers": [
+                "Tatbikat kapsamında sarsıntı anında masanın yanında hayat üçgeni oluşturularak güvenli bir şekilde beklenmiştir."
+              ],
+              "explanation": "Deprem anında panik yapmadan doğru pozisyon almak can güvenliği açısından hayati önem taşır."
+            },
+            {
+              "label": "2.",
+              "answer": "XVIII. yüzyılda modern deprem bilimi ve sığınma yapıları gelişmediğinden evlerden hızla açık alanlara kaçar, ahşap yapıların uzağında güvenli topraklarda sığınırdık.",
+              "alt_answers": [
+                "O dönemin şartlarında evler kerpiç ve taş olduğundan sarsıntı sırasında hemen dışarıya, sokaklara çıkmaya çalışırdık.",
+                "Teknolojik erken uyarı sistemleri olmadığı için geleneksel yöntemlerle korunmaya çalışarak açık alanlara yönelirdik."
+              ],
+              "explanation": "Geçmiş yüzyıllarda afet bilinci dini veya geleneksel kabullerle açıklanmakta olup yapı güvenliği yetersizdi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kilisenin depremi ilahi bir ceza olarak nitelendirmesi ve önceden iddia edilen dokunulmazlık ve dini açıklamaların felaket karşısında yetersiz kalması halkın kiliseye olan güvenini sarsmıştır.",
+              "alt_answers": [
+                "Dini otoritelerin felaketi açıklayamaması ve halkın acılarına çözüm üretememesi inanç sarsıntısına yol açmıştır.",
+                "Depremin dini merkezlerde de yıkıma neden olması ve kilisenin açıklamalarının halkı tatmin etmemesi güveni zedelemiştir."
+              ],
+              "explanation": "Aydınlanma dönemi öncesinde her olayı ilahi iradeye bağlayan din adamlarının depremin yıkıcı etkilerini ve bilimsel gerçeklerini açıklayamaması sorgulamalara neden olmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "Yazar ve düşünürlerin akılcı ve bilimsel yaklaşımları, deprem sonrasında şehirlerin yeniden inşasında barok mimariden vazgeçilerek sismik korumalı modern binaların yapılmasına ve sismoloji biliminin temellerinin atılmasına öncülük etmiştir.",
+              "alt_answers": [
+                "Düşünürlerin sorgulayıcı fikirleri, devlet yöneticilerini körü körüne kaderci bir yaklaşım yerine somut ve pratik tedbirler almaya yönlendirmiştir.",
+                "Aydınlanmacı akıl, felaketlerin doğa kanunlarıyla açıklanmasını sağlayarak şehircilikte bilimsel önlemlerin alınmasını hızlandırmıştır."
+              ],
+              "explanation": "Voltaire ve Rousseau gibi aydınların görüşleri, toplumun olaylara dogmatik bakış açısını zayıflatarak rasyonel ve bilimsel çözümlerin aranmasını sağlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "Metin Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Avrupalı devletlerin Portekiz’e ekonomik destek sağlamasında, Portekiz'in coğrafi keşifler sayesinde elde ettiği küresel ticaret ağının ve sömürge zenginliklerinin zarar görmesini engellemek, uluslararası ticaretin devamlılığını sağlamak ve bölgedeki siyasi-ekonomik nüfuzlarını korumak etkili olmuş olabilir.",
+              "alt_answers": [
+                "Portekiz'in uluslararası ticaretteki önemi ve sömürge bağlantıları nedeniyle devletler ekonomik yardımla bölgedeki çıkarlarını korumak istemiştir.",
+                "Küresel ticaretin aksamaması ve Portekiz ekonomisinin çökerek güç kaybetmesinin önlenmesi amaçlanmıştır."
+              ],
+              "explanation": "Büyük devletler, küresel ticaret yollarını ve sermaye akışını korumak amacıyla müttefik veya stratejik konumdaki ülkelere kriz dönemlerinde ekonomik destek sağlarlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Lizbon Depremi’nden sonra ekonominin merkezileştirilmesinin temel amacı, büyük yıkımın getirdiği ekonomik ve sosyal krizin tek elden ve daha etkin bir şekilde yönetilmesini sağlamak, devlet otoritesini artırmak ve yeniden inşa sürecini hızlandırmaktır.",
+              "alt_answers": [
+                "Kriz döneminde kaynakların daha düzenli ve verimli kullanılabilmesi için ekonomik kontrolün merkezî yönetime bağlanması amaçlanmıştır.",
+                "Yıkım sonrası oluşabilecek otorite boşluğunu önlemek ve mali kaynakları tek elden yönetmek hedeflenmiştir."
+              ],
+              "explanation": "Büyük afetler sonrasında devletler kargaşayı önlemek ve kaynakları en verimli şekilde yönlendirmek amacıyla merkeziyetçi politikaları güçlendirirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "1766 İstanbul Depremi'nin Sosyal Etkileri Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mahallelerde din görevlileri ve esnaf birliklerinin (loncalar) temel ihtiyaçları karşılaması, hayırsever ailelerin evlerini depremzedelere açması, cami ve tekkelerin yardımlaşma merkezi olması ile Rum ve Ermeni kiliselerinin tamiri için Müslüman ustaların gönderilmesi toplumsal dayanışma bilincini geliştirmiştir.",
+              "alt_answers": [
+                "Toplumun tüm kesimlerinin çadır kurma, iaşe dağıtımı ve ev sahipliği gibi konularda bir arada hareket etmesi birlik ve beraberliği pekiştirmiştir.",
+                "Devletin ve vakıf kurumlarının organizasyonuyla kadınların yardım faaliyetlerinde rol alması ve farklı cemaatlerin ortak çalışması dayanışmayı artırmıştır."
+              ],
+              "explanation": "Metinde yer alan Bilgi Görseli 1.8'deki veriler incelendiğinde, afet anında loncaların, vakıfların, din görevlilerinin ve halkın ortak yardımlaşma faaliyetleri toplumsal dayanışmanın temelini oluşturmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yapay zekâ ve robot teknolojisi rutin ve veri tabanlı işlerde insan emeğinin yerini alabilir; ancak yaratıcılık, empati ve stratejik karar gerektiren alanlarda insan unsurunun tamamen yerini alması beklenmemektedir.",
+              "alt_answers": [
+                "Yapay zekâ fiziksel ve sayısal işlemlerde insanı geçebilir fakat sosyal beceriler ve duygusal zekâ gerektiren mesleklerde insan vazgeçilmez kalacaktır.",
+                "Teknolojik gelişmeler bazı meslekleri ortadan kaldırsa da insan zekâsının üretici gücü her zaman yeni alanlar açacaktır."
+              ],
+              "explanation": "Yapay zekânın otomasyon kapasitesi yüksek olmakla birlikte insan bilincini ve yaratıcı düşüncesini birebir taklit etmesi henüz mümkün değildir."
+            },
+            {
+              "label": "2.",
+              "answer": "Günümüzdeki yapay zekâ ve dijital dönüşüm süreçleri de tıpkı XVIII. yüzyıldaki Sanayi Devrimi gibi toplumsal yapıları, üretim biçimlerini ve küresel ekonomiyi kökten değiştirecek potansiyele sahiptir.",
+              "alt_answers": [
+                "Bugünkü teknolojik ilerlemeler Sanayi Devrimi kadar büyük bir kırılma yaratmaktadır çünkü bilgi çağını ve otomasyon toplumunu şekillendirmektedir.",
+                "Dijital devrimler de geçmişteki köklü değişimler gibi iş yapış biçimlerini ve yaşam tarzlarını tamamen dönüştürmektedir."
+              ],
+              "explanation": "Sanayi Devrimi kas gücünün yerini makinelere bırakırken, günümüz dijital devrimi zihinsel ve rutin yönetsel süreçlerin otomasyona devrini sağlamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Keşfedelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Rönesans bilimsel düşüncenin önünü açmış, Reform dinî baskıları azaltarak özgür düşünceyi desteklemiş, sömürgecilik ise sanayileşme için gerekli sermaye ve hammadde birikimini sağlamıştır.",
+              "alt_answers": [
+                "Rönesans ve Reform akılcı ve deneysel bilimi geliştirirken, sömürgecilik faaliyetleri de sanayi devrimine zemin hazırlayan ekonomik gücü ve hammaddeyi temin etmiştir.",
+                "Avrupa'da bilimsel merakın artması, dogmatik düşüncenin zayıflaması ve sömürgelerden aktarılan zenginlikler sanayileşmenin temelini oluşturmuştur."
+              ],
+              "explanation": "Sanayi Devrimi tek bir sebebe değil, yüzyıllar boyunca biriken kültürel, bilimsel ve ekonomik dönüşümlerin ortak sonucuna dayanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "Kavram Bulmacası Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Etkinlik",
+              "answer": "Bulmacada yer alan anahtar kavramlar öğrenci tarafından seçilerek öğretmen eşliğinde tanımlanmış ve ilgili not alanına yazılmıştır.",
+              "alt_answers": [
+                "Seçilen tarihi kavramlar özgün cümlelerle ve tarihsel bağlamları dikkate alınarak açıklanmıştır.",
+                "Öğrenciler bulmaca terimlerini örnekler vererek ve kendi kelimeleriyle ifade etmişlerdir."
+              ],
+              "explanation": "Bu etkinlik, öğrencilerin önceki sayfada verilen bulmacadaki anahtar kavramları pekiştirmesini ve sözlü ifade becerilerini geliştirmesini amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "Zaman Çizelgesi Değerlendirme Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1. James Watt'ın buhar makinesini geliştirmesi (sanayide enerji dönüşümü), 2. İlk demir yolu hattının inşa edilmesi (ulaşım ve ticaretin hızlanması), 3. Karl Benz'in içten yanmalı motorla çalışan ilk otomobili üretmesi (modern ulaşım devrimi).",
+              "alt_answers": [
+                "Buhar makinesinin geliştirilmesi, demir yolu hatlarının açılması ve içten yanmalı motorun icadı Sanayi Devrimi'nin en önemli dönüm noktalarıdır.",
+                "Üretimi kökten değiştiren buhar gücü, kitle ulaşımını sağlayan demir yolları ve otomotivin başlangıcı en kritik üç gelişmedir."
+              ],
+              "explanation": "Sanayi Devrimi'nin akışını ve toplumsal hayatı en çok etkileyen buluşlar enerji, ulaşım ve üretim alanındaki yenilikler arasından seçilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Olumlu olarak ulaşım hızlanmış, üretim artmış, bilgiye erişim kolaylaşmış ve yaşam standartları yükselmiştir. Olumsuz olarak ise çevre kirliliği artmış, doğal kaynaklar tükenmiş, küresel ısınma hızlanmış ve insan ilişkileri zayıflamıştır.",
+              "alt_answers": [
+                "Teknolojik gelişmeler hayatımızı kolaylaştırıp konforumuzu artırırken doğanın tahrip olmasına ve iklim krizine yol açmıştır.",
+                "Sanayi Devrimi'nden beri hayatımızda üretim ve iletişim imkânları artmış ancak sanayileşmeyle birlikte çevre kirliliği gibi ciddi sorunlar ortaya çıkmıştır."
+              ],
+              "explanation": "Teknolojinin çift yönlü etkisi; ekonomik büyüme ve kolaylıklar sağlarken ekolojik dengenin bozulmasına ve endüstriyel atık sorunlarına neden olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "Kavram Bulmaca Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yatay 4.",
+              "answer": "Rönesans",
+              "alt_answers": [],
+              "explanation": "XIV-XVII. yüzyıllarda Avrupa'da Antik Yunan ve Roma kültürünün yeniden canlandığı dönemdir."
+            },
+            {
+              "label": "Yatay 6.",
+              "answer": "Kömür",
+              "alt_answers": [],
+              "explanation": "Sanayi Devrimi'nin ilk dönemlerinde buhar makinelerini çalıştırmak için kullanılan temel fosil yakıttır."
+            },
+            {
+              "label": "Yatay 7.",
+              "answer": "Liberalizm",
+              "alt_answers": [],
+              "explanation": "Bireysel özgürlükleri ve serbest piyasa ekonomisini savunan düşünce akımıdır."
+            },
+            {
+              "label": "Yatay 10.",
+              "answer": "Protestanlık",
+              "alt_answers": [],
+              "explanation": "XVI. yüzyılda Reform hareketleri sonucunda Katolik Kilisesi'ne tepki olarak ortaya çıkan mezheptir."
+            },
+            {
+              "label": "Yatay 11.",
+              "answer": "Devrim",
+              "alt_answers": [],
+              "explanation": "Siyasal, toplumsal ve ekonomik düzende ani ve köklü değişim sağlayan büyük olaydır (ihtilal)."
+            },
+            {
+              "label": "Yatay 13.",
+              "answer": "Aristokrasi",
+              "alt_answers": [],
+              "explanation": "Toprak sahibi ve ayrıcalıklı soylu sınıfı ifade eder."
+            },
+            {
+              "label": "Yatay 14.",
+              "answer": "Sermaye",
+              "alt_answers": [],
+              "explanation": "Üretimi başlatmak için kullanılan para ve üretim araçları birleşimidir."
+            },
+            {
+              "label": "Yatay 16.",
+              "answer": "İşçi",
+              "alt_answers": [],
+              "explanation": "Üretim araçlarına sahip olmayıp emeğini ücret karşılığında satan kimsedir."
+            },
+            {
+              "label": "Yatay 17.",
+              "answer": "Pazar",
+              "alt_answers": [],
+              "explanation": "Mal ve hizmetlerin alınıp satıldığı ticari alandır."
+            },
+            {
+              "label": "Yatay 18.",
+              "answer": "Sanayileşme",
+              "alt_answers": [],
+              "explanation": "El emeğinden makineleşmeye geçişi ifade eden ekonomik süreçtir."
+            },
+            {
+              "label": "Dikey 1.",
+              "answer": "Westfalya",
+              "alt_answers": [],
+              "explanation": "1648'de Otuz Yıl Savaşları'nı bitiren ve modern devletler hukukunun temeli olan antlaşmadır."
+            },
+            {
+              "label": "Dikey 2.",
+              "answer": "Ham madde",
+              "alt_answers": [],
+              "explanation": "Üretimde kullanılan işlenmemiş doğal kaynak veya maddedir."
+            },
+            {
+              "label": "Dikey 3.",
+              "answer": "Burjuva",
+              "alt_answers": [],
+              "explanation": "Ticaret ve sanayi ile zenginleşen kentli üst sınıf."
+            },
+            {
+              "label": "Dikey 5.",
+              "answer": "Sömürgecilik",
+              "alt_answers": [],
+              "explanation": "Devletlerin denizaşırı toprakları işgal ederek kaynaklarını ele geçirme düzenidir."
+            },
+            {
+              "label": "Dikey 8.",
+              "answer": "Buhar gücü",
+              "alt_answers": [],
+              "explanation": "Yüksek ısı ve basınçla çalışan, Sanayi Devrimi'nin motor gücü olan enerji türüdür."
+            },
+            {
+              "label": "Dikey 9.",
+              "answer": "Hümanizm",
+              "alt_answers": [],
+              "explanation": "İnsanı ve aklı merkeze alan düşünce akımıdır."
+            },
+            {
+              "label": "Dikey 12.",
+              "answer": "Fabrika",
+              "alt_answers": [],
+              "explanation": "Maddelerin makinelerle işlenerek tüketime hazır hâle getirildiği sanayi kuruluşudur."
+            },
+            {
+              "label": "Dikey 15.",
+              "answer": "Kapitalizm",
+              "alt_answers": [],
+              "explanation": "Üretim faaliyetlerinin özel teşebbüs ve kâr amacıyla yürütüldüğü ekonomik sistemdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "Sanayi Devrimi'nin aşamaları ile ilgili verilenlerden yararlanarak soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayi Devrimi, İngiltere'de birikimli bir ekonomik altyapı, sermaye birikimi, zengin kömür yatakları, sömürge pazarları ve hukuki/siyasi altyapı (kapitalist sistem) sayesinde başlamıştır. Bu unsurlara sahip olmayan başka bir coğrafyada aynı dönemde başlaması zordu.",
+              "alt_answers": [
+                "İngiltere'nin sahip olduğu sömürge İmparatorluğu, zengin kömür ve demir kaynakları ile güçlü sermaye birikimi bu devrimin başka bir yerde hemen gerçekleşmesini engellemiştir.",
+                "Sanayi Devrimi, İngiltere'nin yüzyıllar süren iktisadi birikimi ve hazırlık sürecinin bir sonucu olduğu için başka bir coğrafyada aynı şartlar oluşmadan başlayamazdı."
+              ],
+              "explanation": "Hobsbawm'ın vurguladığı gibi İngiliz devrimi uzun bir iktisadi gelişme sürecinin hazırlığı üzerinde yükselmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "91": {
+      "page": 91,
+      "pdf_page": 91,
+      "activities": [
+        {
+          "title": "Sanayi Devrimi’ne zemin hazırlayan finansal birikimin oluşmasında etkili olan faktörler nelerdir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sömürge ticareti, köle ticareti, plantasyonlarda üretilen tropik ürünlerin işlenmesi ve iç pazardaki ticari tarım faaliyetleri finansal birikimin oluşmasında etkili olmuştur.",
+              "alt_answers": [
+                "Denizaşırı sömürgelerden elde edilen ham maddeler, köle emeğine dayalı ticaret ve kâr amaçlı tarımsal üretim sermaye birikimini sağlamıştır.",
+                "İngiltere'nin sömürge imparatorluğu kurarak uluslararası ticarette üstünlük ele geçirmesi ve yeni pazarlar oluşturması finansal birikimi hazırlamıştır."
+              ],
+              "explanation": "Kaynak C'de açıkça belirtildiği üzere üçlü ticaret ağı (köleler, plantasyon ürünleri ve mamul mallar) İngiltere'de Endüstri Devrimi'ni finanse eden sermaye birikiminin başlıca kaynağını oluşturmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "92": {
+      "page": 92,
+      "pdf_page": 92,
+      "activities": [
+        {
+          "title": "Tarım Devrimi'nin sonuçları nelerdir? Açıklayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Küçük çiftçiler topraklarını kaybederek işçi sınıfına dönüşmüş, tarımsal üretimde verim artmış ve kentlere göç hızlanarak sanayi için gerekli ucuz iş gücü oluşmuştur.",
+              "alt_answers": [
+                "Çitleme hareketleriyle topraklar büyük çiftliklerde birleşmiş, tarımda verimlilik yükselmiş ve köylüler sanayi sektörüne yönelmiştir.",
+                "Tarımsal üretim ticari bir nitelik kazanmış, köylüler topraklarını yitirerek sanayi kentlerinde ücretli işçi hâline gelmiştir."
+              ],
+              "explanation": "Tarım Devrimi ve Çitleme Yasaları, İngiltere'de geleneksel tarım düzenini ortadan kaldırarak büyük ölçekli ticari çiftliklerin kurulmasını ve kırsaldan kente göçü tetiklemiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "98": {
+      "page": 98,
+      "pdf_page": 98,
+      "activities": [
+        {
+          "title": "Ticari faaliyetler, yeni icatlar ve Sanayi Devrimi arasındaki bağlantılarla ilgili çıkarımlar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sömürge ticareti ve tarım devrimiyle oluşan sermaye birikimi yeni yatırımların ve sanayileşmenin altyapısını hazırlamıştır.",
+              "alt_answers": [
+                "Ticaretin genişlemesi ve sermaye birikimi, yeni teknolojilerin ve fabrikalaşmanın temelini oluşturmuştur.",
+                "Uluslararası ticaretin büyümesi, sanayi devrimini tetikleyen teknik buluşların yayılmasını hızlandırmıştır."
+              ],
+              "explanation": "Metinde ve Kaynak E'de ticaretin genişlemesi ile kok kömürü, buhar motoru ve iplik makineleri gibi teknolojik icatlar arasındaki doğrudan ilişkiye değinilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "102": {
+      "page": 102,
+      "pdf_page": 102,
+      "activities": [
+        {
+          "title": "Kaynak Ğ Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayileşmenin çok daha ileri bir aşamasını temsil etmesi, sadece sanayi bölgelerindeki değil sıradan yurttaşların da yaşamını doğrudan etkilemesi, insan hareketliliğini ve yaşama hızını katbekat artırması, karmaşık program ve tren tarifesi kavramını ortaya çıkarması, diğer teknik faaliyet türlerine göre çok daha gelişmiş ve yaygın olması, örgütlenme ve yöntemlerinin başka hiçbir sanayi dalında benzeri olmayan düzeyde bulunması, elektrikli telgraf gibi bilime dayalı yeni teknolojilerden yararlanması ve ekonominin diğer kesimlerinin çok ilerisinde yer alması.",
+              "alt_answers": [
+                "Demiryollarının sıradan insanların günlük yaşamına kadar girmesi, hızı ve hareket kabiliyetini devasa ölçüde artırması, elektrikli telgraf gibi yeni teknolojileri kullanması ve diğer sanayi kollarının çok ötesinde organize olması.",
+                "Teknik ilerlemenin en üst düzey örneği olması, ulaşım hızını katlaması, ülkenin tümünü kapsayan kesin bir program anlayışı getirmesi ve ultramodernliğin simgesi hâline gelmesi."
+              ],
+              "explanation": "Metinde Eric Hobsbawm'ın ifadelerine dayanarak demir yollarının sıradan bir ulaşım aracı olmanın ötesinde toplumsal, teknolojik ve ekonomik bir devrim niteliği taşıdığı vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "99": {
+      "page": 99,
+      "pdf_page": 99,
+      "activities": [
+        {
+          "title": "Kaynak F Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Geleneksel dokumacılıkta el emeği, usta-çırak ilişkisi ve kişisel beceri ön plandayken; fabrikalarda makinelerin kullanımıyla birlikte beceri gereksinimi azalmış, daha düşük ücretlerle kadın ve çocuk işçiler çalıştırılmaya başlanmıştır.",
+              "alt_answers": [
+                "Geleneksel üretim atölyeleri küçük ölçekli ve zanaatkârlığa dayalıyken, fabrika ortamı büyük makinelerin yer aldığı, toplu ve seri üretime uygun kapalı mekanlardır.",
+                "Eski dokumacılıkta kişisel tecrübe ve el becerisi önemliyken, fabrikalardaki yeni sistemde işçilerin sadece ham maddeyi makineye yerleştirmesi yeterli olmuştur."
+              ],
+              "explanation": "Sanayi Devrimi ile birlikte küçük imalathanelerin yerini buhar gücüyle çalışan büyük fabrikalar almış, bu durum çalışma ortamını ve işçi profolini kökten değiştirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "Tüketim toplumunun ortaya çıkışı...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayi Devrimi ile birlikte seri üretime geçilmiş, teknolojik yenilikler sayesinde ürün çeşitliliği artmış ve maliyetler ile fiyatlar düşmüştür. Bu durum, önceden sadece üst sınıfların alabildiği lüks malların ve moda ürünlerinin işçi sınıfı dahil daha geniş kitleler tarafından satın alınabilmesini sağlamıştır.",
+              "alt_answers": [
+                "Üretim teknolojilerinin gelişmesi maliyetleri düşürerek ürünleri ucuzlatmış ve halkın tüketim mallarına erişimini kolaylaştırmıştır.",
+                "Sanayi Devrimi'nin getirdiği seri üretim ve ucuzluk, alt gelir gruplarının da moda ve tüketim alışkanlıkları edinmesine zemin hazırlamıştır."
+              ],
+              "explanation": "Seri üretim sayesinde arzın artması ve birim maliyetlerin düşmesi tüketim kültürünün yaygınlaşmasının temel ekonomik sebebidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Evlerin bitişik planlı ve altyapı sistemleri olmadan...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Altyapı eksikliği ve kalabalık yaşam koşulları; tifo ve kolera gibi salgın hastalıkların hızla yayılmasına, hijyen sorunlarına, yangınların tüm mahalleye sıçrama riskine ve hava kirliliğine yol açmıştır.",
+              "alt_answers": [
+                "Sağlıksız ve altyapısız konutlar başta salgın hastalıklar olmak üzere çeşitli halk sağlığı sorunlarına ve büyük felaketlere zemin hazırlamıştır.",
+                "Bu tür çarpık kentleşme ve altyapı yetersizliği, özellikle işçi sınıfı arasında bulaşıcı hastalıkların artmasına ve yaşam kalitesinin düşmesine neden olmuştur."
+              ],
+              "explanation": "Sanayi şehirlerinde hızla artan nüfus karşısında yetersiz kalan altyapı, ciddi sağlık ve güvenlik problemlerini beraberinde getirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "100": {
+      "page": 100,
+      "pdf_page": 100,
+      "activities": [
+        {
+          "title": "Kaynak G ve Tablo 1.2'den hareketle Sanayi Devrimi'nin ilk evresinde demir sanayisinin gelişmesiyle meydana gelebilecek değişimleri yazınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Demir üretimi artmış, demir mutfak eşyalarından mimari yapılara (Kristal Saray, Eiffel Kulesi gibi) kadar günlük yaşamın birçok alanında kullanılmaya başlanmıştır.",
+              "alt_answers": [
+                "Demir sanayisinin gelişmesiyle birlikte üretim artmış, demir yapı malzemesi olarak inşaat ve mimaride yaygınlaşmıştır.",
+                "Kok kömürünün kullanımı ve büyük fırınların icadıyla demir üretimi katlanarak büyümiş, günlük yaşamın vazgeçilmez bir parçası haline gelmiştir."
+              ],
+              "explanation": "Abraham Darby ve Henry Cort'un buluşları demir üretimini artırmış, bu durum demirin camla birlikte mimaride (Kristal Saray) ve sanayide kullanımını yaygınlaştırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 104,
+      "activities": [
+        {
+          "title": "Tablo 1.3: 1650-1850 Yılları Arasında Dünya Nüfusu (Milyon)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bölgeler",
+            "1650",
+            "1750",
+            "1800",
+            "1850"
+          ],
+          "table_rows": [
+            [
+              "Avrupa Kıtası",
+              "100",
+              "144",
+              "180",
+              "274"
+            ],
+            [
+              "Asya Kıtası",
+              "300",
+              "437",
+              "575",
+              "656"
+            ],
+            [
+              "Amerika Kıtası",
+              "13",
+              "11",
+              "23",
+              "59"
+            ],
+            [
+              "Afrika Kıtası",
+              "100",
+              "100",
+              "95",
+              "100"
+            ],
+            [
+              "Okyanusya",
+              "2",
+              "2",
+              "2",
+              "2"
+            ],
+            [
+              "Toplam",
+              "515",
+              "694",
+              "875",
+              "1091"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Grafik 1.1",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": {
+            "kind": "bar",
+            "title": "1700-1870 Yılları Arasında Bazı Avrupa Ülke ve Bölgelerindeki Kentleşme Oranları (%)",
+            "x_label": "Ülke ve Bölgeler",
+            "y_label": "Kentleşme Oranı (%)",
+            "labels": [
+              "İskandinavya",
+              "İngiltere",
+              "Hollanda",
+              "Belçika",
+              "Fransa",
+              "İspanya",
+              "Portekiz",
+              "Almanya",
+              "İsviçre"
+            ],
+            "values": [
+              5.0,
+              42.0,
+              30.0,
+              25.0,
+              18.0,
+              16.0,
+              11.0,
+              17.0,
+              8.0
+            ],
+            "unit": "%"
+          },
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Avrupa’daki nüfusun ve kentleşme oranlarının artması ne gibi sonuçlara yol açmış olabilir? Açıklayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayi inkılabıyla birlikte fabrikaların etrafında yeni büyük şehirler kurulmuş, işçi sınıfı doğmuş, alt yapı, konut, sağlık ve hijyen problemleri artmıştır.",
+              "alt_answers": [
+                "Kentlere göçün artması konut sıkıntısı, işsizlik ve salgın hastalıklar gibi toplumsal sorunları beraberinde getirmiştir.",
+                "Şehir nüfusunun hızla büyümesi ucuz iş gücü arzını artırmış ancak işçi sağlığı ve kent altyapısı gibi yeni problemleri ortaya çıkarmıştır."
+              ],
+              "explanation": "Sanayileşme kırsaldan kente göçü tetiklemiş, demografik ve sosyoekonomik yapıyı kökten değiştirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "107": {
+      "page": 107,
+      "pdf_page": 107,
+      "activities": [
+        {
+          "title": "Kaynak J Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hızlı ve denetimsiz kentleşme, altyapı eksikliği, kötü konut koşulları ve belediye hizmetlerinin yetersizliği salgın hastalıklara ve yüksek suç oranlarına yol açmıştır.",
+              "alt_answers": [
+                "Altyapı yetersizliği ve sağlıksız konutlar kent yaşamında salgınlara ve suçların artmasına neden olmuştur.",
+                "Plansız kentleşme ve temizlik hizmetlerinin yokluğu halk sağlığını olumsuz etkilemiştir."
+              ],
+              "explanation": "Sanayi Devrimi döneminde hızlı nüfus artışı ve altyapı yetersizliği büyük kent sorunları doğurmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kaynak K Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayi Devrimi ile birlikte devletlerin görev alanı genişlemiş; altyapı, konut, sağlık ve ulaşım gibi yeni kamusal hizmetler ortaya çıkmış ve merkeziyetçi bürokratik yapılar güçlenmiştir.",
+              "alt_answers": [
+                "Devletin geleneksel savunma ve adalet işlevlerinin yanına kentsel ve idari yeni hizmetler eklenmiş, merkeziyetçilik artmıştır.",
+                "Teknolojik ve kentsel gelişmeler devlet teşkilatında bürokrasiyi artırmış ve ulus devlet formunu güçlendirmiştir."
+              ],
+              "explanation": "Ulaşım ve kentleşme modern kamu yönetimi ve merkezi bürokrasinin doğmasını sağlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "109": {
+      "page": 109,
+      "pdf_page": 109,
+      "activities": [
+        {
+          "title": "Kaynak N Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayi Devrimi süresince yaşanan toplumsal hareketler; işçi haklarının gelişmesine, sendikaların yasal hâle gelmesine, çocuk işçiliğinin sınırlandırılmasına, çalışma saatlerinin düzenlenmesine ve ilkokul eğitiminin zorunlu hâle getirilmesine yol açmıştır.",
+              "alt_answers": [
+                "Toplumsal hareketler sonucunda işçiler örgütlenerek sendikalar kurmuş, çalışma koşullarının iyileştirilmesi ve çocukların korunması için yasal düzenlemeler yapılmıştır.",
+                "Bu süreçte yaşanan isyanlar ve protestolar, sosyal hakların genişletilmesine, çalışma saatlerinin kısaltılmasına ve eğitim reformlarının hayata geçirilmesine zemin hazırlamıştır."
+              ],
+              "explanation": "Sanayi Devrimi'nin getirdiği ağır çalışma koşulları ve eşitsizlikler işçi sınıfının tepkisine yol açmış, bu durum zamanla sosyal reformların ve yasal düzenlemelerin yapılmasını zorunlu kılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "Metin İçi Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Üretim kapasitesinin artmasıyla birlikte yeni pazarlara ve ucuz ham maddeye duyulan ihtiyacın artması, uluslararası ticarette serbest pazar ekonomisine geçişi hızlandırmıştır.",
+              "alt_answers": [
+                "Devletlerin iç pazarları koruma politikalarından vazgeçerek küresel ticarette rekabet gücünü artırmak istemesi bu değişimi tetiklemiştir.",
+                "Sanayileşen devletlerin sömürge ve ham madde akışını kesintisiz sürdürebilmek için korumacı yasaları kaldırması etkili olmuştur."
+              ],
+              "explanation": "Sanayi Devrimi ile birlikte artan üretim miktarı, eski yerli korumacı kanunların uluslararası ticareti kısıtlamasına yol açmış ve serbest piyasa ekonomisi zorunlu hâle gelmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Sanayi Devrimi’nin Siyasi, Sosyal ve Ekonomik Alanlarda Meydana Getirdiği Değişimin Nedenleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Alan",
+            "Değişimin Nedeni / Çıkarım"
+          ],
+          "table_rows": [
+            [
+              "Siyasi Alan",
+              "Sanayi burjuvazisinin güçlenmesi, aristokrasinin siyasi etkisini azaltmış ve temsilî yönetim sistemlerinin gelişmesine zemin hazırlamıştır."
+            ],
+            [
+              "Sosyal Alan",
+              "Köylerden kentlere göçün hızlanması, işçi sınıfının doğmasına ve yeni sosyal sınıflar arası eşitsizliklerin ortaya çıkmasına neden olmuştur."
+            ],
+            [
+              "Ekonomik Alan",
+              "Fabrika üretiminin yaygınlaşması, seri üretime geçilmesi, ham madde ve yeni pazar arayışlarının küresel ticareti artırması."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "112": {
+      "page": 112,
+      "pdf_page": 112,
+      "activities": [
+        {
+          "title": "Öğrenelim Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Siyasi alanda temsilî yönetimler güçlenmiş; sosyal alanda işçi sınıfı doğmuş ve şehirleşme artmış; ekonomik alanda ise seri üretim, kapitalizm ve sömürgecilik yaygınlaşmıştır.",
+              "alt_answers": [
+                "Siyasi dengeler burjuvazi lehine değişmiş, toplumsal yapıda yeni sınıflar türemiş ve ekonomi küresel serbest piyasaya evrilmiştir."
+              ],
+              "explanation": "Sanayi Devrimi toplumsal yapının kökten değişmesine, üretim ilişkilerinin yeniden şekillenmesine ve devletlerin dış politika stratejilerinin dönüşmesine yol açmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "1. Sömürgecilik ve ham madde rekabetinin tırmanması, 2. İşçi sınıfının ortaya çıkışı ve sosyal eşitsizliklerin derinleşmesi.",
+              "alt_answers": [
+                "Devletler arası ekonomik rekabetin artması ve köylerden şehirlere göçle birlikte yeni bir toplumsal yapının oluşması en önemli iki sonuçtur."
+              ],
+              "explanation": "Bu iki sonuç hem küresel güç dengelerini (I. Dünya Savaşı'na giden süreç) hem de modern toplumsal ve ideolojik akımları doğrudan şekillendirmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Sanayi Devrimi insanlığa maddi refah ve teknolojik gelişme sunarken neden aynı oranda gelir adaleti ve küresel barış sağlayamamıştır?",
+              "alt_answers": [
+                "Teknolojik ilerlemelerin getirdiği ekonomik büyüme, toplumsal refahı neden adil bir şekilde tüm dünyaya dağıtamamıştır?"
+              ],
+              "explanation": "Sanayileşme sürecinin yarattığı ekonomik büyüme ile getirdiği sosyal sorunlar arasındaki tezat, tarihsel tartışmaların odağını oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "113": {
+      "page": 113,
+      "pdf_page": 113,
+      "activities": [
+        {
+          "title": "Uygulama - Çevresel Etkiler ve Mektup Yazma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sanayi Devrimi kısa vadede kömür kullanımına bağlı yoğun hava kirliliği ve fabrika atıklarının sulara karışması gibi yerel çevre sorunlarına yol açarken, uzun vadede küresel iklim değişikliği ve sanayi atıklarının doğada kalıcı tahribat yaratmasına neden olmuştur.",
+              "alt_answers": [
+                "İlk dönemlerde fabrika dumanları ve atık sular çevreyi kirletirken, günümüzde bu durum küresel boyutta ekolojik dengenin bozulmasına yol açmıştır.",
+                "Kısa vadede şehir içi hava ve su kirliliği görülmüş, uzun vadede ise tüm dünyayı etkileyen iklim krizleri ortaya çıkmıştır."
+              ],
+              "explanation": "Sanayi Devrimi ile birlikte fosil yakıtların yoğun kullanımı çevre sorunlarının temelini oluşturmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "Fabrika bacalarından çıkan zehirli gazlar hava kirliliğine, kimyasal atıklar ise akarsuların ve göllerin kirlenerek balık ölümlerine ve tarım topraklarının zarar görmesine yol açmıştır.",
+              "alt_answers": [
+                "Sanayi tesislerinin arıtmasız attığı kimyasal atıklar suları zehirlemiş, kömür kullanımı ise havanın solunamaz hale gelmesine neden olmuştur.",
+                "Sanayileşme süreci hem atmosferi zehirleyen gaz salınımlarına hem de su kaynaklarının kirlenmesine sebep olmuştur."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirelim - Balık Kılçığı Diyagramı",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><line x1='40' y1='160' x2='480' y2='160' stroke='#1e293b' stroke-width='3'/><polygon points='480,150 510,160 480,170' fill='#0f766e'/><text x='495' y='140' font-size='11' fill='#0f766e' text-anchor='middle'>Sanayi</text><text x='495' y='153' font-size='11' fill='#0f766e' text-anchor='middle'>Devrimi</text><line x1='120' y1='160' x2='90' y2='100' stroke='#2563eb' stroke-width='2'/><polygon points='90,100 97,105 87,112' fill='#2563eb'/><line x1='220' y1='160' x2='190' y2='100' stroke='#2563eb' stroke-width='2'/><polygon points='190,100 197,105 187,112' fill='#2563eb'/><line x1='320' y1='160' x2='290' y2='100' stroke='#2563eb' stroke-width='2'/><polygon points='290,100 297,105 287,112' fill='#2563eb'/><line x1='420' y1='160' x2='390' y2='100' stroke='#2563eb' stroke-width='2'/><polygon points='390,100 397,105 387,112' fill='#2563eb'/><line x1='120' y1='160' x2='150' y2='220' stroke='#dc2626' stroke-width='2'/><polygon points='150,220 143,215 153,208' fill='#dc2626'/><line x1='220' y1='160' x2='250' y2='220' stroke='#dc2626' stroke-width='2'/><polygon points='250,220 243,215 253,208' fill='#dc2626'/><line x1='320' y1='160' x2='350' y2='220' stroke='#dc2626' stroke-width='2'/><polygon points='350,220 343,215 353,208' fill='#dc2626'/><line x1='420' y1='160' x2='450' y2='220' stroke='#dc2626' stroke-width='2'/><polygon points='450,220 443,215 453,208' fill='#dc2626'/><text x='90' y='85' font-size='10' fill='#2563eb' text-anchor='middle'>Sermaye ve Birikim</text><text x='190' y='85' font-size='10' fill='#2563eb' text-anchor='middle'>Bilimsel Gelişmeler</text><text x='290' y='85' font-size='10' fill='#2563eb' text-anchor='middle'>Hammadde Arayışı</text><text x='390' y='85' font-size='10' fill='#2563eb' text-anchor='middle'>Nüfus Artışı</text><text x='150' y='235' font-size='10' fill='#dc2626' text-anchor='middle'>Sömürgecilik</text><text x='250' y='235' font-size='10' fill='#dc2626' text-anchor='middle'>İşçi Sınıfı</text><text x='320' y='235' font-size='10' fill='#dc2626' text-anchor='middle'>Çevre Kirliliği</text><text x='450' y='235' font-size='10' fill='#dc2626' text-anchor='middle'>Ekonomik Büyüme</text></svg>",
+          "note": "Balık kılçığı diyagramı neden-sonuç özetidir."
+        }
+      ]
+    },
+    "114": {
+      "page": 114,
+      "pdf_page": 114,
+      "activities": [
+        {
+          "title": "1. Ünite Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1774 Küçük Kaynarca Antlaşması, Osmanlı Devleti'nin hem siyasi hem de askerî gücünü en çok zayıflatan gelişmedir. Kırım'ın bağımsız olmasıyla ilk kez Müslüman ve Türk halkın yaşadığı bir toprak kaybedilmiş, ayrıca Rusların Karadeniz'e inmesi ve iç işlerimize karışma hakkı elde etmesi devletin egemenliğini ve güvenliğini sarsmıştır.",
+              "alt_answers": [
+                "Küçük Kaynarca Antlaşması, askeri gücümüzü kıran ve ilk defa Müslüman bir toprağın elden çıkmasına yol açan en ağır antlaşmadır.",
+                "Kırım'ın elden çıkması ve Ruslara iç işlerimize müdahale hakkı verilmesi devletin hem siyasi hem askeri zayıflamasını doruğa ulaştırmıştır."
+              ],
+              "explanation": "Küçük Kaynarca, Osmanlı'nın hem jeopolitik konumunu hem de halifelik/dinî bağlarını zedeleyen ilk antlaşmadır."
+            },
+            {
+              "label": "2.",
+              "answer": "1774 Küçük Kaynarca Antlaşması iç siyaset üzerinde en fazla etkili olan gelişmedir. Çünkü bu antlaşmayla Rusların Ortodoks Hristiyanların haklarını koruma bahanesiyle Osmanlı Devleti'nin iç işlerine doğrudan müdahale etmesine yasal zemin hazırlanmıştır.",
+              "alt_answers": [
+                "Küçük Kaynarca Antlaşması'ndaki Ortodoks azınlıkla ilgili maddeler, yabancı devletlerin iç işlerimize karışmasını kolaylaştırmıştır.",
+                "Rusya'nın iç işlerimize müdahale yetkisi kazanması iç politikada hukuki ve siyasi krizlere neden olmuştur."
+              ],
+              "explanation": "Antlaşmanın ilgili maddeleri yabancı devletlere iç politikada baskı aracı vermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "117": {
+      "page": 117,
+      "pdf_page": 117,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Toplumsal Etkileri",
+              "answer": "Lâle Devri'nde Sadâbâd eğlenceleri ve mesire alanlarındaki toplantılar kent yaşamını canlandırmış, İstanbul'da zevk ve eğlence odaklı yeni bir sosyal yaşam tarzı ortaya çıkmıştır.",
+              "alt_answers": [
+                "Halkın sosyal yaşamında eğlence ve mesire kültürü ön plana çıkmış, İstanbul'da saray çevresiyle birlikte toplumsal hareketlilik artmıştır.",
+                "Zenginleşen kent yaşamıyla birlikte toplumsal hayatta eğlenceler, sünnet düğünleri ve kıyafet alışkanlıklarında değişimler görülmüştür."
+              ],
+              "explanation": "Kaynak A'da belirtilen Sadâbâd eğlenceleri, Tulumbacı Ocağı'nın kurulması ve şehzade sünnet düğünleri toplumsal yaşamın dönüştüğünü gösterir."
+            },
+            {
+              "label": "Kültürel ve Sanatsal Etkileri",
+              "answer": "Avrupa'dan gelen mobilya, kıyafet ve mimari tarzlar etkili olmuş; matbaa kurulmuş, minyatürde Levni ve resimde Vanmour gibi sanatçılar eserler vermiştir.",
+              "alt_answers": [
+                "Batı tarzı mimari (barok ve rokoko) yaygınlaşmış, tercümeler yapılmış ve Türk eserleri matbaada basılmaya başlanmıştır.",
+                "Kültürel alanda Avrupa'daki gelişmeler yakından takip edilmiş, sanat ve estetik anlayışında Batı etkisi görülmeye başlanmıştır."
+              ],
+              "explanation": "Kaynak A, B, C ve Ç görsellerinde ve metninde matbaanın kurulması, barok-rokoko üslubu ve resim sanatındaki Avrupai etkiler vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "119": {
+      "page": 119,
+      "pdf_page": 119,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Portekiz hükûmetinin gıda fiyatlarını kontrol altına alması, İstanbul Depremi'nden sonra temel ihtiyaçların karşılanmasına öncelik verilmesi ve her iki deprem sonrasında da fiyat artışlarının tamamen önlenemeyip dalgalanması idari ve ekonomik düzenlemelerle ilgilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Benzer Etkiler",
+            "Farklı Etkiler"
+          ],
+          "table_rows": [
+            [
+              "Her iki deprem sonrasında da gıda maddelerinde ve temel tüketim ürünlerinde ciddi fiyat artışları (enflasyon) yaşanmıştır.",
+              "Lizbon Depremi'nde devlet doğrudan gıda satışını ve dağıtımını kontrol altına alırken, İstanbul Depremi'nde ekmek temininde sorunlar yaşanmış ve fırınların tamiratına öncelik verilmiştir."
+            ],
+            [
+              "Afetler sonrasında inşaat ve zanaat işçilerinin (marangoz, taş ustası vb.) yevmiyelerinde ve ücretlerinde kayda değer artışlar görülmüştür.",
+              "Lizbon'da kira ve emlak fiyatlarına sınırlama getirilmeye çalışılmış, İstanbul'da ise saray tarafından esnaf zümresinin kethüdaları çağrılarak zam yapmamaları konusunda uyarılar yapılmıştır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fransa'da mutlak monarşinin baskıcı yönetimi, toplumsal eşitsizliğe dayalı sınıf yapısı (aristokrasi ve rahiplerin ayrıcalıkları), ekonomik kriz, kıtlık ve Aydınlanma Dönemi düşünürlerinin özgürlük ve eşitlik fikirleri ihtilalin ortaya çıkmasına zemin hazırlamıştır.",
+              "alt_answers": [
+                "Halkın üzerindeki ağır vergiler, sınıfsal eşitsizlikler ve krallığın adaletsiz yönetim anlayışı Fransız İhtilali'ni doğurmuştur.",
+                "Ekonomik çöküntü, sosyal adaletsizlik ve Aydınlanma fikirlerinin etkisi Fransız İhtilali'nin çıkış koşullarını oluşturmuştur."
+              ],
+              "explanation": "Fransız İhtilali, ekonomik, sosyal ve siyasi pek çok sorunun birleşmesiyle ve Aydınlanma düşüncesinin halk arasında yayılmasıyla patlak vermiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Soyut kavramları somutlaştırarak halkın yeni rejimi ve değerleri daha kolay benimsemesini sağlamak, toplumsal birlikteliği güçlendirmek ve eski dönemin baskılarından kurtuluşu kutlamak amacıyla semboller kullanılmak istenmiştir.",
+              "alt_answers": [
+                "Özgürlük gibi evrensel bir değeri görselleştirip halka benimsetmek ve devrimin coşkusunu kalıcı kılmak için sembollere başvurulmuştur.",
+                "Halkın devrime olan inancını artırmak ve eski düzenin bağlarından kopuşu ortak bir simge etrafında toplamak amaçlanmıştır."
+              ],
+              "explanation": "Devrimler, kitleleri peşinden sürüklemek ve yeni değerleri topluma benimsetmek için bayrak, marş ve ağaç gibi güçlü görsel simgelere ihtiyaç duyarlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Görselde köylülerin ve devrimcilerin birlikte özgürlük ağacı dikmesi, eski feodal bağların ve senyörlük düzeninin yıkılarak yerine halkın dayanışmasına dayalı yeni bir toplum düzeninin kurulduğunu ifade etmektedir.",
+              "alt_answers": [
+                "Resimdeki devrimciler, eski yönetimin baskılarına son verip halkın kendi kaderini tayin ettiği yeni bir dönemin başlangıcını kutlamaktadır.",
+                "Özgürlük ağacı etrafında birleşen farklı kesimler, ihtilalin getirdiği eşitlik ve kardeşlik idealini simgelemektedir."
+              ],
+              "explanation": "Gravürdeki coşku ve bayraklar, Fransız İhtilali'nin toplumsal hayatın her alanında yarattığı radikal değişimi ve halkın ortak iradesini yansıtmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "121": {
+      "page": 121,
+      "pdf_page": 121,
+      "activities": [
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Coğrafi Keşiflerle birlikte sermaye birikiminin oluşması, bilim ve teknik alanındaki gelişmeler (buhar makinesinin icadı) ve sömürgecilik faaliyetleri.",
+              "alt_answers": [
+                "Sermaye birikimi, buhar gücünün üretime uygulanması ve bilimsel birikim.",
+                "Coğrafi Keşiflerin getirdiği zenginlik, hammadde arayışı ve teknolojik yenilikler."
+              ],
+              "explanation": "Sanayi Devrimi'nin temelinde ekonomik birikim, teknik buluşlar ve hammadde/pazar arayışı yatar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Ekonomik alanda seri üretime geçilmiş ve fabrika sistemi kurulmuştur; sosyal alanda işçi sınıfı ortaya çıkmış ve kentleşme hızlanmıştır; siyasi alanda ise devletler arası hammadde ve pazar rekabeti artarak I. Dünya Savaşı'na giden süreç hızlanmıştır.",
+              "alt_answers": [
+                "Ekonomide kapitalizm ve fabrika üretimi güçlenmiş, sosyal hayatta köylerden kentlere göç artmış, siyasi alanda ise sömürgecilik yarışına bağlı devletler arası bloklaşmalar görülmüştür.",
+                "Üretim artışı ve sermaye piyasası gelişmiş (ekonomik), işçi sınıfı doğmuş ve hızlı göç yaşanmıştır (sosyal), büyük devletler arasında sömürge rekabeti kızışmıştır (siyasi)."
+              ],
+              "explanation": "Sanayi Devrimi çok yönlü bir dönüşüm olup toplumsal yapıları, ekonomik modelleri ve küresel siyaseti kökten değiştirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Tablo Etkinliği",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Olumlu Sonuçları",
+            "Olumsuz Sonuçları"
+          ],
+          "table_rows": [
+            [
+              "Üretim miktarında ve çeşitliliğinde büyük artış olması",
+              "Çocuk işçi çalıştırılması gibi ağır ve etik dışı çalışma koşulları"
+            ],
+            [
+              "Ulaşım ve haberleşme ağlarının gelişmesiyle ticaretin kolaylaşması",
+              "Şehirlerde hızlı ve sağlıksız kentleşme ile gecekondulaşma"
+            ],
+            [
+              "Bilimsel ve teknolojik araştırmaların hız kazanması",
+              "Çevre kirliliğinin ve fabrika atıklarının artması"
+            ],
+            [
+              "İşçi sınıfının hak arama mücadelesi sonucu sendikacılığın gelişmesi",
+              "Devletler arası sömürge rekabetinin artması ve savaşlara yol açması"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "En etkili neden buhar makinesinin icadıyla enerji kaynağının çeşitlenmesi ve mekanik üretime geçilmesidir; en etkili sonuç ise sermaye birikimi ve fabrika sisteminin doğurduğu modern kapitalist ekonomik düzen ile işçi sınıfının ortaya çıkışıdır.",
+              "alt_answers": [
+                "Nedenler arasında buhar gücünün keşfi, sonuçlar arasında ise kapitalizm ve kentleşme olgusu en belirleyici değişimlerdir.",
+                "Teknolojik buluşlar dönemi tetiklemiş, sosyal ve ekonomik yapıda ise işçi sınıfı ile fabrika sistemi en kalıcı değişimi yaratmıştır."
+              ],
+              "explanation": "Buhar gücü üretimin sınırlarını kaldırmış, sonuçları ise tüm dünyada toplumsal sınıfları ve ekonomik dengeleri yeniden biçimlendirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "130": {
+      "page": 130,
+      "pdf_page": 130,
+      "activities": [
+        {
+          "title": "Aydınlanma düşüncesi ile ilgili verilen sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Katolik Kilisesi, bu bilim insanlarının ortaya koyduğu teorilerin ve evren modelinin (örneğin dünyanın merkezde olmadığı fikri), kilisenin uzun süredir savunduğu kutsal metinlere dayalı evren anlayışını ve otoritesini sarsmasından çekindiği için bu çalışmaları yakından takip etmiştir.",
+              "alt_answers": [
+                "Kilise, kendi dini öğretileriyle çelişen ve inanç sarsıcı nitelikteki bilimsel görüşlerin yayılmasını engellemek amacıyla bu çalışmaları yakından izlemiştir.",
+                "Bilim insanlarının evrenin yapısına dair bulguları kilisenin skolastik düşünce sistemini tehdit ettiği için yakın takibe alınmışlardır."
+              ],
+              "explanation": "Kilise, orta çağ boyunca evrenin merkezi olarak dünyayı gören ve skolastik felsefeye dayanan bir dogmatik yapıya sahipti. Copernicus ve Galilei'nin gözlemleri bu dogma ile çelişiyordu."
+            },
+            {
+              "label": "2.",
+              "answer": "Isaac Newton'ın yer çekimi yasasını bulması, evrenin mekanik işleyişini matematiksel olarak kanıtladığı ve diğer tüm bilimsel gelişmelere zemin hazırladığı için en önemli olay olarak değerlendirilebilir.",
+              "alt_answers": [
+                "Gözlem ve deney yönteminin sistemleştirilmesi, diğer tüm bilimsel buluşların önünü açtığı için en kritik dönüm noktasıdır.",
+                "Bilimsel yöntemin benimsenmesi, nesnel bilginin üretilmesini sağladığı için en önemli adımdır."
+              ],
+              "explanation": "Öğrencinin kendi gerekçesine göre esnetebileceği yorum sorusudur; bilimsel devrimin geneline etki eden mekanik ve analitik yaklaşım temel alınmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "131": {
+      "page": 131,
+      "pdf_page": 131,
+      "activities": [
+        {
+          "title": "Hobbes ve Locke'un İnsan Doğası ve Yönetim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Benzerlikler",
+              "answer": "Her ikisi de toplumsal düzenin bir sözleşmeye (toplum sözleşmesi) dayandığını savunmuş, devletin ve otoritenin kaynağını ilahi haklarla değil insan iradesiyle açıklamıştır.",
+              "alt_answers": [
+                "İki düşünür de bireylerin hak ve özgürlüklerinin korunması için devlet otoritesine ihtiyaç duyulduğunu belirtmiştir.",
+                "Her ikisi de siyaset felsefesinde toplumsal sözleşme kavramını merkezi bir yere koymuştur."
+              ],
+              "explanation": "Thomas Hobbes ve John Locke, 17. yüzyılda sosyal sözleşme teorisini savunarak mutlak monarşinin tanrısal temellerini sorgulamışlardır."
+            },
+            {
+              "label": "Farklılıklar",
+              "answer": "Hobbes insan doğasının bencil ve kötü olduğunu, bu yüzden mutlak monarşinin şart olduğunu savunurken; Locke insanların özgür ve eşit doğduğunu, yönetimin halkın rızasına ve güçler ayrılığına dayanması gerektiğini savunmuştur.",
+              "alt_answers": [
+                "Hobbes güçlü bir hükümdara mutlak itaati savunurken, Locke halkın haklarını korumayan yönetime karşı direnme hakkı olduğunu belirtmiştir.",
+                "Hobbes'a göre güvenlik her şeyden önemlidir; Locke'a göre ise yaşam, özgürlük ve mülkiyet temel doğal haklardır."
+              ],
+              "explanation": "Hobbes Leviathan adlı eserinde otoriter bir düzen öngörürken, Locke liberal demokrasinin temellerini atmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "135": {
+      "page": 135,
+      "pdf_page": 135,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Göçmenler ekonomik refaha ulaşma, dinî ve siyasi baskılardan kaçma gibi sebeplerle Amerika'ya götürülmüştür. Zamanla bu göçler, köle ticareti ve sözleşmeli işçilik yoluyla plantasyonlara iş gücü sağlamak amacıyla zorunlu bir sömürge düzenine dönüşmüştür.",
+              "alt_answers": [
+                "İlk başta özgürlük ve refah arayan göçmenler gelirken, süreç içinde Afrika'dan zorla getirilen köleler iş gücü olarak kullanılmıştır.",
+                "Göçlerin temel nedeni yeni bir yaşam kurma isteğiyken, zamanla sömürge ekonomisinin insan gücü ihtiyacını karşılayan bir sisteme evrilmiştir."
+              ],
+              "explanation": "Avrupalıların başlangıçta kendi istekleriyle göç etmesi, plantasyon tarımının gelişmesiyle birlikte zorunlu göçe ve köle ticaretine yerini bırakmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Esnek yönetim politikası sayesinde koloniler kendi yasalarını yapıp kendi meclisleriyle yönelebildikleri için güçlü bir öz yönetim bilinci geliştirmişlerdir. İngiltere sonradan vergiler koyup baskıyı artırdığında, bu özerk yapı bağımsızlık mücadelesinin temelini oluşturmuştur.",
+              "alt_answers": [
+                "Kolonilerin uzun süre kendi kendilerini yönetmesi, merkezi otoriteye karşı bağımsız hareket edebilme kapasitelerini artırmıştır.",
+                "Esnek yönetim sayesinde siyasi deneyim kazanan halk, hak kısıtlamalarına karşı daha kolay teşkilatlanmıştır."
+              ],
+              "explanation": "Faydalı ihmal politikasıyla serbest kalan koloniler, sonradan getirilen ağır vergileri ve kısıtlamaları kabul etmeyerek kongreler kurup bağımsızlık ilan etmişlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "Aydınlanma Düşüncesi Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Aydınlanma düşüncesi toplumların akıl, bilim ve özgürlük temelinde şekillenmesini sağlayarak monarşik baskılara ve eşitsizliklere karşı toplumsal bilincin uyanmasında en büyük etkiyi yaratmıştır.",
+              "alt_answers": [
+                "Toplumların geleneksel dogmalardan kurtulup akıl ve bilimi rehber edinmesinde ve eşitlik bilincinin gelişmesinde kilit rol oynamıştır.",
+                "İnsan hakları, demokrasi ve özgürlük gibi evrensel değerlerin halk arasında yayılmasını sağlayarak rejimlerin dönüşümüne zemin hazırlamıştır."
+              ],
+              "explanation": "Aydınlanma filozofları mevcut otoriteleri ve dinî baskıları eleştirerek birey haklarını ön plana çıkaran fikirler yaymışlardır."
+            },
+            {
+              "label": "2.",
+              "answer": "Akıl ve Özgürlüğün Zaferi: Aydınlanma Devrimi başlığını atardım; çünkü bu dönem, insanlığın düşünce yapısını kökten değiştirerek modern dünyayı inşa etmiştir.",
+              "alt_answers": [
+                "Karanlıktan Aydınlığa: Düşünce Dünyasının Dönüşümü başlığını seçerdim; zira akıl çağı geleneksel kalıpları yıkmıştır.",
+                "Reformun Fikir Mimarları: Aydınlanma Çağı başlığı, dönemin toplumsal hareketlere yaptığı entelektüel liderliği en iyi özetleyen ifadedir."
+              ],
+              "explanation": "Makale başlığında aklın ön plana çıkarılması ve toplumsal değişim vurgulanmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "Metin İçi Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İngiltere, Yedi Yıl Savaşları'ndaki ekonomik kayıplarını telafi etmek için kolonilere yeni ve ağır vergiler getirmiş, konaklama yasaları çıkarmıştır. Bu durum kolonilerde tepkiye yol açmış, özgürlük ve bağımsızlık mücadelesinin fitilini ateşlemiştir.",
+              "alt_answers": [
+                "İngiltere'nin mali yükü kolonilere yıkma politikası, kolonicilerin hak arama hareketini başlatmış ve Amerikan Devrimi'ne zemin hazırlamıştır.",
+                "Savaş masraflarını karşılamak amacıyla çıkarılan vergi yasaları, kolonilerde büyük bir huzursuzluk yaratarak bağımsızlık taleplerini güçlendirmiştir."
+              ],
+              "explanation": "Yedi Yıl Savaşları İngiltere'yi mali açıdan zayıflatmış, bu durum sömürgelere yönelik baskıcı mali politikaların uygulanmasına neden olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "141": {
+      "page": 141,
+      "pdf_page": 141,
+      "activities": [
+        {
+          "title": "Grafik ve Veri Analizi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Nüfusun çok büyük bir kısmını oluşturan üçüncü sınıf halk ve köylüler verginin çoğunu öderken, zengin soylular ve ruhban sınıfı neredeyse hiç vergi ödememekte ve tüm vergi yükü yoksul halkın sırtına binmektedir.",
+              "alt_answers": [
+                "Toplumsal eşitsizliğin en somut göstergesi, nüfusun ezici çoğunluğunun vergi yükünü taşımasına rağmen ayrıcalıklı azınlığın vergi vermemesidir.",
+                "Grafikler, vergi adaletsizliğini ve toplumsal sınıflar arasındaki ekonomik uçurumu açıkça gözler önüne sermektedir."
+              ],
+              "explanation": "Grafik 2.1 vergi oranlarını, Grafik 2.2 ise nüfus dağılımını gösterir; üçüncü sınıf nüfusun %97'sini oluşturur ve vergilerin %50'sini öder."
+            },
+            {
+              "label": "2.",
+              "answer": "Birinci kanıt: Nüfus piramidinde en altta yer alan üçüncü sınıf, vergi grafiklerinde de en yüksek vergi yükünü (%50) taşımaktadır. İkinci kanıt: Nüfusun %97'sini oluşturan üçüncü sınıf ekonomik ve sosyal olarak en dezavantajlı gruptur. Üçüncü kanıt: Birinci ve ikinci sınıflar nüfusta çok küçük bir orana sahip olmasına rağmen vergi yükünden muaftır.",
+              "alt_answers": [
+                "Sınıf piramidindeki hiyerarşi, vergi oranları ve nüfus dağılımı grafikleriyle birebir örtüşmektedir.",
+                "Ayrıcalıklı sınıfların azınlıkta fakat imtiyazlı olması, yoksul halkın ise çoğunlukta olup tüm vergileri ödemesi görseller arasındaki temel bağı oluşturur."
+              ],
+              "explanation": "Bilgi görselindeki sosyal sınıf piramidi ile pasta ve sütun grafikleri karşılaştırıldığında eşitsizlik açıkça görülmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kaynak D Karikatür Analizi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1 numaralı kişi kilise kıyafetleri ve haçından dolayı Ruhban sınıfını (din adamlarını), 2 numaralı kişi şık askeri/soylu kıyafetleriyle Soylular sınıfını, 3 numaralı kişiler ise sade kıyafetleri ve tarım aletleriyle Üçüncü sınıfı (köylüleri ve halkı) temsil etmektedir.",
+              "alt_answers": [
+                "Karikatürdeki figürlerden 1 din adamını, 2 soyluyu, 3 ise ağır şartlar altında çalışan köylüleri simgelemektedir.",
+                "Kıyafetler ve duruş biçimleri, dönemin Fransa'sındaki üç temel sosyal sınıfı net bir şekilde yansıtmaktadır."
+              ],
+              "explanation": "Dönemin kıyafet kültürü ve sosyal statü göstergeleri dikkate alındığında figürlerin sınıfsal karşılıkları doğrudan anlaşılmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Birinci unsur: Köylülerin sırtında diğer sınıfların taşıdığı ağır yük ve ezilmişlik hissi. İkinci unsur: Ruhban ve soylu sınıfların rahat, tasasız ve kibirli duruşu. Üçüncü unsur: Arka plandaki verimli toprakların ve zenginliklerin köylülerin değil ayrıcalıklı sınıfların kontrolünde olması.",
+              "alt_answers": [
+                "Halkın sırtındaki ağır ekonomik baskı, soyluların kibirli duruşu ve din adamının korumacı tavrı karikatürde dikkat çeken unsurlardır.",
+                "Eşitsizliği vurgulayan fiziksel yük paylaşımı, kıyafet farkları ve arka plandaki manzara temel kompozisyonu oluşturur."
+              ],
+              "explanation": "Karikatür eleştirel bir dille Eski Rejim dönemindeki sınıf çatışmalarını ve adaletsizlikleri resmetmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "146": {
+      "page": 146,
+      "pdf_page": 146,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bireylerin özgürlük, mülkiyet, güvenlik haklarını güvence altına alarak eşitlikçi ve adil bir toplumsal düzenin temelini oluşturmuştur.",
+              "alt_answers": [
+                "Herkesin kanun önünde eşit sayılmasını ve temel hakların güvenceye alınmasını sağlamıştır.",
+                "Toplumsal ayrıcalıkları ortadan kaldırarak bireylere temel hak ve özgürlükler kazandırmıştır."
+              ],
+              "explanation": "İnsan ve Yurttaş Hakları Bildirgesi, Aydınlanma çağının fikirlerini yansıtarak modern hukuk devletinin ve insan haklarının temelini atmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "İnsan ve Yurttaş Hakları Bildirgesi'ndeki \"insanlar\" ifadesinin uygulamada sadece erkekleri kapsaması ve kadınların hak mahrumiyeti yaşaması bu bildirgenin hazırlanmasında etkili olmuştur.",
+              "alt_answers": [
+                "Kadınların erkeklerle eşit haklara sahip olmadığını görerek kendi haklarını güvence altına almak istemeleridir.",
+                "Toplumsal hayatta ve siyasette pasif vatandaş konumuna itilen kadınların hak arama mücadelesidir."
+              ],
+              "explanation": "Olympe de Gouges önderliğindeki kadınlar, erkeklerle eşit haklara sahip olmak ve yasal alanda varlık göstermek için bu bildirgeyi kaleme almıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "147": {
+      "page": 147,
+      "pdf_page": 147,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fransız İhtilali'nin günümüz dünyasına bıraktığı en önemli miras; insan hakları, demokrasi, laiklik, hukukun üstünlüğü, milliyetçilik ve vatandaşlık bilinci gibi evrensel değerlerin temelinin atılmasıdır.",
+              "alt_answers": [
+                "Demokrasi, adalet ve eşitlik gibi modern evrensel değerlerin tüm dünyaya yayılmasını sağlamıştır.",
+                "Hukukun üstünlüğü ve bireysel hak ve özgürlüklerin güvence altına alınması en büyük mirasıdır."
+              ],
+              "explanation": "Fransız İhtilali ile mutlak monarşiler sarsılmış, halk egemenliği ve anayasal düzen kavramları evrenselleşmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "151": {
+      "page": 151,
+      "pdf_page": 151,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Osmanlı Devleti'nde anayasal çalışmalar sırasıyla Tanzimat Fermanı (1839), Islahat Fermanı (1856) ve Kanun-ı Esasi'nin ilanı (1876) ile gerçekleşmiştir.",
+              "alt_answers": [
+                "1789-1908 döneminde anayasal süreç Tanzimat Fermanı, Islahat Fermanı ve Kanun-ı Esasi'nin kabul edilmesiyle gelişmiştir.",
+                "Osmanlı'nın anayasa çalışmaları idari ve hukuki düzenlemeleri içeren Tanzimat, Islahat ve Kanun-ı Esasi adımlarıyla yürütülmüştür."
+              ],
+              "explanation": "Padişahın yetkilerinin sınırlandırılması ve azınlık isyanları ile dış baskıları önlemek amacıyla bu reformlar yapılmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Fransız İhtilali'nin yaydığı milliyetçilik akımı, azınlık ayaklanmaları, dış borçlar ve Avrupalı devletlerin iç işlerine müdahaleleri anayasal sürece geçişi hızlandırmıştır.",
+              "alt_answers": [
+                "İç politikadaki isyanlar ve dış politikadaki devlet baskıları, devleti bir arada tutmak için reform yapmaya zorlamıştır.",
+                "Avrupalı devletlerin baskıları ve dağılmreyi önleme çabaları anayasal adımların atılmasında temel etken olmuştur."
+              ],
+              "explanation": "Dağılmayı önlemek amacıyla tebaayı Osmanlı vatandaşı bilinciyle bir arada tutma fikri benimsenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "152": {
+      "page": 152,
+      "pdf_page": 152,
+      "activities": [
+        {
+          "title": "Keşfedelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Araştırma Raporu",
+              "answer": "Seçilen Konu: Kanun-ı Esasi ve I. Meşrutiyet. Amaç: Meşrutiyet yönetimine geçişin toplumsal ve yönetim yapısına etkilerini incelemek. Bulgular: Kanun-ı Esasi ile Türk tarihinde ilk kez halk yönetime katılmış, padişahın yanında Mebusan Meclisi açılmıştır.",
+              "alt_answers": [
+                "Konu: Tanzimat Fermanı. Amaç: İdari ve hukuki alandaki değişimleri incelemek. Bulgular: Kanun üstünlüğü ilkesi benimsenmiş ve tüm tebaanın can, mal ve namus güvenliği güvence altına alınmıştır.",
+                "Konu: Şark Meselesi. Amaç: Avrupalı devletlerin Osmanlı'yı paylaşma politikasını analiz etmek. Bulgular: Bu politika Osmanlı'yı sürekli savaşlara ve toprak kayıplarına sürüklemiştir."
+              ],
+              "explanation": "5N1K kuralına uygun olarak hazırlanan bu rapor, seçilen olayın tarihsel bağlamını ve sonuçlarını ortaya koymaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "149": {
+      "page": 149,
+      "pdf_page": 149,
+      "activities": [
+        {
+          "title": "Fransız İhtilali'nin Sonuçları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Olumlu Sonuçları",
+            "Olumsuz Sonuçları"
+          ],
+          "table_rows": [
+            [
+              "İnsan hakları, demokrasi, adalet, eşitlik ve laiklik gibi evrensel değerler dünyaya yayıldı.",
+              "Avrupa genelinde uzun süren Koalisyon Savaşları yaşandı ve binlerce insan hayatını kaybetti."
+            ],
+            [
+              "Milliyetçilik akımı sayesinde ulus devletlerin kurulmasının önü açıldı.",
+              "Çok uluslu imparatorluklarda isyanlar ve siyasi istikrarsızlıklar arttı."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek tablo doldurmasıdır."
+        }
+      ]
+    },
+    "150": {
+      "page": 150,
+      "pdf_page": 150,
+      "activities": [
+        {
+          "title": "Görüş Geliştirme Gözlem Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "No.",
+            "Değerlendirilecek İfadeler",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "1",
+              "Öğrencilerin soruları Fransız İhtilali'nin devlet ve toplum hayatında meydana getirdiği değişimin nedenlerini ve sonuçlarını sorgulamaya yönelikti.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "2",
+              "Öğrencilerin soruları neden-sonuç ve kanıt unsurlarını içermekteydi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "3",
+              "Öğrenciler, soruları gerekçe ve kaynaklara dayandırarak cevapladı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "4",
+              "Öğrenciler farklı görüşleri açık ve tarafsız şekilde değerlendirdi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "5",
+              "Öğrenciler görüşlerini ikna edici açıklamalarla destekledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "6",
+              "Öğrenciler, Fransız İhtilali'nin devlet ve toplum hayatında meydana getirdiği değişimin nedenlerini tüm yönleriyle irdeledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "7",
+              "Öğrenciler, Fransız İhtilali'nin devlet ve toplum hayatında meydana getirdiği değişimden etkilenen unsurları tüm yönleriyle irdeledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "8",
+              "Öğrenciler, Fransız İhtilali'nin devlet ve toplum hayatında meydana getirdiği değişimden etkilenen unsurların niteliğini sorguladı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "9",
+              "Öğrenciler, görüş geliştirme sürecinde Fransız İhtilali'nin devlet ve toplum hayatında meydana getirdiği değişimin tüm sosyal sınıfları etkilediği fikrine odaklandı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "10",
+              "Öğrenciler, Fransız İhtilali'nin devlet ve toplum hayatında meydana getirdiği değişim hakkında farklı görüşler ortaya koydu.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "11",
+              "Öğrenciler, Fransız İhtilali'nin devlet ve toplum hayatında meydana getirdiği değişime ve bunun etkilerine dair farklı çıkarımlara ulaştı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "12",
+              "Öğrenciler ulaştıkları çıkarımları bağlamından kopmadan sözlü olarak ifade etti.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Öğrenci gözlem formunun örnek öğretmen değerlendirmesidir."
+        }
+      ]
+    },
+    "154": {
+      "page": 154,
+      "pdf_page": 154,
+      "activities": [
+        {
+          "title": "Görselden Yararlanarak Soru Cevaplama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Denge siyaseti",
+              "alt_answers": [
+                "Osmanlı'nın toprak bütünlüğünü korumaya ve büyük devletler arasındaki çıkar çatışmalarından yararlanmaya yönelik denge politikası",
+                "Avrupalı devletlerin rekabetinden faydalanarak devleti yalnızlıktan kurtarma ve denge sağlama siyaseti"
+              ],
+              "explanation": "Görselde diğer devletlerin Osmanlı topraklarını paylaşma planlarına karşı Sultan III. Selim'in büyük devletlerin arasındaki çıkar çatışmalarından yararlanarak 'denge siyaseti' izlemesi gerektiği vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "157": {
+      "page": 157,
+      "pdf_page": 157,
+      "activities": [
+        {
+          "title": "XIX. yüzyılda Avrupalı devletlerle mücadele eden Osmanlı Devleti'nin siyasi ve sosyal politikaları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Siyasi Politikalar",
+              "answer": "Büyük devletlerin çıkar çatışmalarından yararlanarak denge siyaseti izlenmeli, toprak bütünlüğünü korumak için ittifaklar kurulmalı ve askeri alanda Nizam-ı Cedit gibi ıslahatlara devam edilmelidir.",
+              "alt_answers": [
+                "Avrupalı devletler arasındaki rekabetten faydalanarak diplomatik ittifaklar kurmak ve devleti kurtarmak için merkeziyetçi idari reformlar yapmak gerekir.",
+                "Uluslararası alanda denge politikalari yürütülerek Avrupalı güçlerin doğrudan Osmanlı aleyhine birleşmesi engellenmelidir."
+              ],
+              "explanation": "Osmanlı Devleti XIX. yüzyılda askeri ve diplomatik zayıflamasını dengelemek için Avrupalı devletlerin rekabetinden (denge siyaseti) yararlanma yoluna gitmiştir."
+            },
+            {
+              "label": "Sosyal Politikalar",
+              "answer": "Millet sistemi korunarak gayrimüslim tebaanın devlete olan bağlılığını artırıcı adımlar atılmalı, Tanzimat ve Islahat fermanlarıyla toplumsal adalet ve eşitlik sağlanmaya çalışılmalıdır.",
+              "alt_answers": [
+                "Farklı din ve milletten unsurların hakları güvence altına alınarak ayrılıkçı akımların ve milliyetçilik etkilerinin yayılması önlenmelidir.",
+                "Toplumsal bütünlüğü korumak amacıyla tüm vatandaşların Osmanlılık üst kimliği altında birleştirilmesi hedeflenmelidir."
+              ],
+              "explanation": "Milliyetçilik akımının yayılmasıyla birlikte Osmanlı toplumsal yapısını bir arada tutmak için eşitlikçi reformlar ve ortak üst kimlik vurgusu önem kazanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "163": {
+      "page": 163,
+      "pdf_page": 163,
+      "activities": [
+        {
+          "title": "Mora İsyanı Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Rum çetelerinin katliamları, bölgedeki Türk nüfusun göç etmesine veya yok olmasına yol açarak Osmanlı’nın demografik ve toplumsal yapısını sarsmış, Müslüman ve gayrimüslim halk arasındaki güven bağlarını tamamen koparmıştır.",
+              "alt_answers": [
+                "Yaşanan bu trajik olaylar toplumsal huzuru bozmuş, millet sistemine dayalı birlikteliği zedelemiştir.",
+                "Katliamlar ve sürgünler Osmanlı'nın Rumeli'deki sosyal dokusunu ve nüfus dengesini olumsuz etkilemiştir."
+              ],
+              "explanation": "Kaynaklarda belirtilen katliamlar ve sürgünler bölgedeki Türk varlığını hedef almış ve toplumsal yapıda derin yaralar açmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Avrupalı devletler hak, eşitlik ve adalet söylemlerini evrensel bir ilke olarak değil, kendi siyasî çıkarları ve Şark Meselesi doğrultusunda tek taraflı ve menfaatçi bir araç olarak kullanmışlardır.",
+              "alt_answers": [
+                "Avrupalıların yaklaşımı çifte standartlıdır; Türklerin yaşadığı acılara ve katliamlara sessiz kalırken sadece Rumların bağımsızlığını savunmuşlardır.",
+                "Adalet ve eşitlik kavramları bu süreçte siyasî çıkarlar uğruna ard plana atılmış, taraflı bir politika izlenmiştir."
+              ],
+              "explanation": "Avrupalı devletlerin temel motivasyonu Hristiyan bir devlet kurmak ve Osmanlı'yı zayıflatmaktır; insani değerler bu süreçte sadece birer bahanedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "pdf_page": 167,
+      "activities": [
+        {
+          "title": "Mısır Meselesi'nde Osmanlı Devleti’nin Rus Çarlığı ve İngiltere ile ittifak yapmasını siyasi ve askerî açıdan değerlendiririz.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Osmanlı Devleti, Kavalalı Mehmed Ali Paşa tehlikesine karşı tek başına yetersiz kaldığı için büyük devletlerin desteğini alarak iç sorunu uluslararası bir boyuta taşımış ve güvenlik dengesi kurmaya çalışmıştır.",
+              "alt_answers": [
+                "Merkezi otoriteyi korumak amacıyla büyük devletlerin çıkarlarından yararlanarak diplomatik ittifaklar kurulmuştur.",
+                "Askerî yenilgiler ve donanma kayıpları karşısında Osmanlı yönetimi, varlığını sürdürebilmek için dış destek arayışına girmiştir."
+              ],
+              "explanation": "Osmanlı Devleti, Mısır valisinin isyanı karşısında zayıf düşmüş, Boğazlar üzerinde Rusya'ya imtiyazlar vererek ve İngiltere ile ticaret antlaşmaları imzalayarak güç dengesi oluşturmaya çalışmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "168": {
+      "page": 168,
+      "pdf_page": 168,
+      "activities": [
+        {
+          "title": "Mısır Meselesi’nin çözümünde Osmanlı Devleti’nin izlediği dış politikayı üç cümleyle özetleyiniz.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Osmanlı Devleti, iç isyanı bastırmakta zorlandığı için Rusya, İngiltere ve Avusturya gibi büyük devletlerin desteğini ve diplomatik müdahalesini istemiştir.",
+              "alt_answers": [
+                "Askerî yenilgiler sonrasında Avrupalı devletlerin çıkarları doğrultusunda Londra Konferansı ve Antlaşması ile meseleye çözüm aranmıştır.",
+                "Büyük devletler arasında denge siyaseti izlenerek Kavalalı Mehmed Ali Paşa'nın faaliyetleri uluslararası baskıyla durdurulmuştur."
+              ],
+              "explanation": "Osmanlı Devleti, Nizip yenilgisi ve donanmanın teslim olması üzerine tek başına Mısır sorununu çözemeyeceğini anlamış, Avrupalı devletlerin ortak baskısıyla Londra Antlaşması'nı imzalayarak sorunu kapatmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "173": {
+      "page": 173,
+      "pdf_page": 173,
+      "activities": [
+        {
+          "title": "Hasta Adam Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Karekod Etkinliği",
+              "answer": "Osmanlı Devleti'nin zayıflama sürecinde Avrupalı büyük devletlerin Osmanlı topraklarını paylaşmak amacıyla onu 'hasta adam' olarak nitelendirdiğini ve bu durumun Kırım Harbi'ne zemin hazırladığını açıklar.",
+              "alt_answers": [
+                "Avrupalı devletlerin Osmanlı'yı paylaşma planlarında kullandıkları 'hasta adam' tabirinin siyasi ve diplomatik arka planını gösterir.",
+                "Osmanlı Devleti'nin 19. yüzyıldaki jeopolitik konumunu ve büyük devletlerin rekabet alanını ifade eder."
+              ],
+              "explanation": "Karekodda yer alan etkinlik, Osmanlı'nın 19. yüzyıldaki siyasi yalnızlığını ve Avrupalı devletlerin paylaşım politikasını kavramaya yöneliktir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "171": {
+      "page": 171,
+      "pdf_page": 171,
+      "activities": [
+        {
+          "title": "Tanzimat Fermanı’nın ilanı Osmanlı yönetim ve toplum yapısını nasıl etkilemiştir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Yönetimde Meclis-i Vükelâ gibi yeni kurumsal yapılar oluşturulmuş, kanun önünde eşitlik ilkesi benimsenmiş, müsadere kaldırılarak özel mülkiyet güvenceye alınmıştır. Toplumda ise Batı tarzı eğitim kurumları yaygınlaşmış, kadınların sosyal yaşamdaki görünürlüğü artmış ve yeni bir aydın sınıfı ortaya çıkmıştır.",
+              "alt_answers": [
+                "Tanzimat Fermanı; bürokrasinin işlerlik kazanmasını, kanun üstünlüğünün ve eşitlik anlayışının yerleşmesini sağlamış, eğitim ve sosyal hayatta Batı tarzı yeniliklerin önünü açmıştır.",
+                "Bu fermanla yönetimde kurumsal modernleşme sağlanmış, tebaa arasında eşitlik hedeflenmiş, özel mülkiyet güvence altına alınarak toplumsal yaşamda Batılılaşma süreci hızlanmıştır."
+              ],
+              "explanation": "Tanzimat Fermanı, hem idari alanda merkeziyetçi ve kurumsal dönüşümleri tetiklemiş hem de toplumsal yapıda hukuki, eğitimsel ve kültürel değişimlere zemin hazırlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "172": {
+      "page": 172,
+      "pdf_page": 172,
+      "activities": [
+        {
+          "title": "Madalyon Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Osmanlı Devleti’nin köklü bir geçmişe sahip olduğunu, Sultan Abdülmecid’in gerçekleştirdiği yeniliklerin (Tanzimat) önceki büyük padişahların mirası üzerine inşa edildiğini ve devletin devamlılığını vurgulamak amacıyla diğer önemli hükümdarların isimlerine de yer verilmiştir.",
+              "alt_answers": [
+                "Osmanlı saltanatının gücünü ve tarihsel sürekliliğini, geçmişteki büyük sultanların başarılarıyla bağdaştırarak göstermek için bu isimler eklenmiştir.",
+                "Yenilik hareketlerinin sadece dönemin padişahıyla sınırlı olmayıp, köklü bir imparatorluk geleneğinin devamı niteliğinde olduğunu belirtmek istenmiştir."
+              ],
+              "explanation": "Madalyonlar dönemin siyasi propagandasını yansıttığı için, devletin tarihsel meşruiyetini ve gücünü geçmişteki ulu padişahların ihtişamıyla birleştirmeyi amaçlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Osmanlı Devleti’nin adalet, eğitim, barış, zayıfların korunması ve hakların güvence altına alınması gibi evrensel değerleri benimsediği ve bu değerler doğrultusunda modernleşerek varlığını güçlenerek sürdürdüğü mesajı verilmek istenmiştir.",
+              "alt_answers": [
+                "Avrupalı devletlere ve kamuoyuna Osmanlı'nın adalet, eğitim ve barış gibi temel insani değerleri uygulayarak imparatorluğun onurunu yükselttiği mesajı aktarılmaya çalışılmıştır.",
+                "Tanzimat'la birlikte tebaaya tanınan hakların ve devletin adaletli yönetim anlayışının uluslararası alanda tanıtılması hedeflenmiştir."
+              ],
+              "explanation": "Madalyonun üzerinde yer alan yabancı dildeki ibareler, özellikle Batı dünyasına Osmanlı'nın yenilikçi, adil ve medeni yüzünü gösterme amacı taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "176": {
+      "page": 176,
+      "pdf_page": 176,
+      "activities": [
+        {
+          "title": "Paris Barış Antlaşması Değerlendirmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Osmanlı Devleti'nin bir Avrupa devleti sayılması ve toprak bütünlüğünün büyük devletlerin garantisi altında kabul edilmesidir.",
+              "alt_answers": [
+                "Osmanlı'nın uluslararası hukuktan yararlanacak bir Avrupalı devlet kabul edilmesi en büyük kazançtır.",
+                "Toprak bütünlüğünün Avrupalı devletlerin güvencesi altına alınması Osmanlı'nın siyasi ömrünü uzatmıştır."
+              ],
+              "explanation": "Paris Barış Antlaşması ile Osmanlı Devleti ilk kez Avrupalı devletler statüsüne yükselmiş ve topraklarının bütünlüğü Avrupalı büyük devletlerin garantisine bırakılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "182": {
+      "page": 182,
+      "pdf_page": 182,
+      "activities": [
+        {
+          "title": "Metin ve Kaynak Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hükümet idaresini güçlendirmek, hukuku sağlamak, halkın ihtiyaçlarını karşılamak, devletin medeni devletler seviyesine ulaşmasını sağlamak ve özellikle Bosna-Hersek ile Bulgaristan gibi bölgelerde yükselen bağımsızlık taleplerinin önüne geçmek amacıyla anayasa taslağı hazırlanmasını istemiştir.",
+              "alt_answers": [
+                "Devletin iç yönetimini düzenlemek, hukuk sistemini iyileştirmek ve azınlıkların ayrılıkçı taleplerini meşruti rejimle engellemek için anayasa hazırlanmıştır.",
+                "Halkın yönetimde söz sahibi olmasını sağlayarak iç huzuru sağlamak ve Avrupalı devletlerin azınlık haklarını bahane ederek iç işlerine karışmasını önlemek istemiştir."
+              ],
+              "explanation": "Metinde geçen resmi belgede (İrade-i Seniyye) yönetim güçlendirilmesi, hukukun tesisi ve azınlık isyanlarının önlenmesi vurgulanmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Avrupalı devletler genellikle Osmanlı Devleti'ndeki Hristiyan azınlıkların haklarını koruma ve kötü yönetim bahanesiyle iç işlerine müdahale etmekteydi. Osmanlı anayasasının ve parlamentosunun varlığı, tüm vatandaşların kanun önünde eşit olduğunu ve haklarının güvence altına alındığını göstereceğinden, dış devletlerin müdahale gerekçelerini büyük ölçüde ortadan kaldırabilirdi.",
+              "alt_answers": [
+                "Avrupalı devletlerin azınlıkların haklarını savunma iddiasını geçersiz kılabilir, çünkü anayasa ile tüm vatandaşların hakları yasal güvenceye kavuşmuş olurdu.",
+                "Demokratik ve hukuki bir yapı kurularak dış devletlerin 'kötü yönetim ve hak ihlalleri' propagandaları boşa çıkarılabilir ve böylece müdahaleler engellenebilirdi."
+              ],
+              "explanation": "Avrupalı devletlerin Osmanlı'ya yönelik baskı ve konferans taleplerinin temelinde azınlık hakları ve isyanlar yer alıyordu; meşrutiyet rejimi bu gerekçeyi hukuki yoldan çözmeyi amaçlıyordu."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "180": {
+      "page": 180,
+      "pdf_page": 180,
+      "activities": [
+        {
+          "title": "Islahat Fermanı Değerlendirmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kaynak N'ye göre ferman gayrimüslim toplulukların birliğini koruyamamış, cemaatler kiliselerinden ayrılarak kendi kiliselerini kurmuş ve yabancılara mülk edinme hakkı tanınması gibi uygulamalar toplumda karışıklıklara ve dış baskılara yol açmıştır. Kaynak O'na göre ise gayrimüslim halk eşitlikten memnuniyet duysa da din adamları ayrıcalıklarını kaybetmekten rahatsız olmuş, bazı kesimler ise diğer gruplarla eşit konuma getirilmekten hoşnut olmamıştır.",
+              "alt_answers": [
+                "Islahat Fermanı toplumda tam bir uyum sağlayamamış; gayrimüslimler arasında ayrılıkçı eğilimleri artırırken Müslümanlar ve bazı gayrimüslim din adamları eşitlik ilkesinden rahatsızlık duyarak toplumsal huzursuzluklar ve çatışmalar yaşamıştır.",
+                "Ferman, Osmanlı toplum yapısında beklenen birleştirici etkiyi yaratmamış, aksine cemaatlerin kiliselerine bağlılığını zayıflatmış, ayrıcalıklarını yitiren din adamlarının tepkisine ve gruplar arası hoşnutsuzluklara neden olmuştur."
+              ],
+              "explanation": "Kaynak N toplumsal düzen bozulmalarını ve dış baskıları vurgularken, Kaynak O farklı dini grupların ve din adamlarının eşitlik karşısındaki bireysel hoşnutsuzluklarını ele almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "188": {
+      "page": 188,
+      "pdf_page": 188,
+      "activities": [
+        {
+          "title": "Tablo 2.1: Bulgaristan'dan Kaçıp 1879'a Kadar Sağ Kalan Türk Mültecilerin (Tahminî) Sayısı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bölge / Vilayet",
+            "Mülteci Sayısı"
+          ],
+          "table_rows": [
+            [
+              "Edirne Vilayeti",
+              "105.000"
+            ],
+            [
+              "Selanik Vilayeti",
+              "60.000"
+            ],
+            [
+              "Kosova ve Manastır Vilayetleri",
+              "140.000"
+            ],
+            [
+              "İstanbul",
+              "120.000"
+            ],
+            [
+              "Osmanlı'nın Asya toprakları",
+              "90.000"
+            ],
+            [
+              "Toplam",
+              "515.000"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "McCarthy, 2020, s. 109."
+        }
+      ]
+    },
+    "189": {
+      "page": 189,
+      "pdf_page": 189,
+      "activities": [
+        {
+          "title": "93 Harbi yıllarında göç etmek zorunda kalan insanlar...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Göç eden insanlar evlerini, topraklarını ve sevdiklerini geride bırakmanın yanı sıra yollarda açlık, soğuk, salgın hastalıklar ve çetelerin saldırıları gibi çok büyük zorluklarla karşılaşmış; derin bir çaresizlik, acı, vatan hasreti ve üzüntü hissetmişlerdir.",
+              "alt_answers": [
+                "Yaşanan ani ve zorunlu göç büyük acılara, açlık ve hastalıklardan kayıplara yol açmış; insanlarda büyük bir yıkım ve vatan hasreti bırakmıştır.",
+                "Göç yollarındaki tehlikeler ve kayıplar nedeniyle insanlar büyük bir trajik süreç yaşamış, çaresizlik ve derin bir keder hissetmiştir."
+              ],
+              "explanation": "93 Harbi sırasında yaşanan göçlerin insan boyutu, mültecilerin karşılaştığı ağır fiziki ve psikolojik şartlar üzerinden değerlendirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tabloya göre 1846-1854 yılları arasındaki mali durum...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Sürekli artan bütçe açıkları Osmanlı Devleti'ni iç ve dış borçlanmaya yöneltmiş, ekonomik bağımsızlığın zayıflamasına ve zamanla mali iflasa (Düyûn-ı Umûmiyye'nin kurulmasına) zemin hazırlamıştır.",
+              "alt_answers": [
+                "Artan bütçe açıkları devletin mali yapısını sarsmış, dış borçlanma sürecini başlatarak siyasi bağımsızlığı olumsuz etkilemiştir.",
+                "Mali sıkıntılar devletin ekonomik olarak dışa bağımlı hâle gelmesine ve iç huzursuzlukların artmasına neden olmuştur."
+              ],
+              "explanation": "Tablodaki gelir-gider dengesizliği Osmanlı'nın bütçe açığının kronikleştiğini ve ekonomik krizin derinleştiğini göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "184": {
+      "page": 184,
+      "pdf_page": 184,
+      "activities": [
+        {
+          "title": "Kanun-ı Esasi Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kanun-ı Esasi, padişahın mutlak yetkilerini sınırlandırarak Osmanlı Devleti'nde anayasal monarşi dönemini başlatmış, halka seçme ve seçilme hakkı tanıyarak yönetimde temsil mekanizmasını (Meclis-i Umumi) oluşturmuştur.",
+              "alt_answers": [
+                "Padişahın yetkilerini anayasal kurallara bağlayan Kanun-ı Esasi, halkın yönetime katılımını sağlamış ve meclisli bir idare biçimini ortaya çıkarmıştır.",
+                "Bu ilk anayasa ile Osmanlı yönetim yapısı teokratik ve mutlakçı yapısından meşruti yönetime evrilmiş, yasama yetkisi Ayan ve Mebusan meclislerine verilmiştir."
+              ],
+              "explanation": "Kanun-ı Esasi, padişahın yanında halkın seçtiği mebusların da kanun yapımına katıldığı Meclis-i Umumi'yi kurarak devlet yönetiminde dengeli bir yapı hedeflemiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "192": {
+      "page": 192,
+      "pdf_page": 192,
+      "activities": [
+        {
+          "title": "Sultan II. Abdülhamid’in siyonist faaliyetlere karşı tutumu ile ilgili sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kaynak Ş Soru",
+              "answer": "XIX. yüzyılda Avrupa'da Yahudi karşıtlığı (antisemitizm); temel insan hakları, adalet, eşitlik ve hoşgörü gibi evrensel insani ve ahlaki değerlerle tamamen çelişmektedir. Din, dil ve ırk farkı gözetmeksizin insan onuruna saygı duyulması gerekirken, Yahudilerin maruz kaldığı baskı, sürgün ve katliamlar ahlaki değerlerin ve insan haklarının hiçe sayıldığını göstermektedir.",
+              "alt_answers": [
+                "Avrupa'da yaşanan Yahudi karşıtlığı, evrensel insan haklarına ve ahlaki değerlere açıkça aykırı olup bireylerin yaşam ve mülkiyet haklarının gasp edilmesine yol açmıştır.",
+                "İnsani değerlerin evrenselleştiği iddia edilen bir dönemde antisemitizm politikaları, hoşgörü ve adalet anlayışının zedelendiğinin en somut göstergesidir."
+              ],
+              "explanation": "Antisemitizm, temel insan hakları ve evrensel ahlak ilkeleri bağlamında ayrımcılık ve zulüm olarak değerlendirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "194": {
+      "page": 194,
+      "pdf_page": 194,
+      "activities": [
+        {
+          "title": "Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Filistin üzerinde hak iddia edebilmek, Osmanlı Devleti'nin merkezi otoritesini ve direncini diplomatik ve siyasi baskıyla kırmak, uluslararası alanda meşruiyet kazanmak ve güçlü devletlerin desteğiyle Filistin'de devlet kurma hedefini hızlandırmak için Avrupalı devletlerden destek istemiştir.",
+              "alt_answers": [
+                "Osmanlı Devleti'nin tek başına karşı koyamayacağı siyasi ve diplomatik baskı oluşturmak amacıyla büyük devletlerin gücünü arkasına almak istemiştir.",
+                "Filistin topraklarında bağımsız bir Yahudi devleti kurma amacını uluslararası bir boyuta taşıyıp Avrupalı güçlerin himayesini sağlamaya çalışmıştır."
+              ],
+              "explanation": "Theodor Herzl, Osmanlı'nın tek başına bu talebi kabul etmeyeceğini bildiği için dönemin süper güçleri olan İngiltere ve Almanya gibi devletlerin liderlerini aracı yaparak Sultan II. Abdülhamid üzerindeki baskıyı artırmayı hedeflemiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "195": {
+      "page": 195,
+      "pdf_page": 195,
+      "activities": [
+        {
+          "title": "Grafik 2.4 Değerlendirme Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evet, başarılı olmuştur; çünkü alınan önlemler ve uygulanan baskılar sayesinde Filistin'deki Yahudi nüfus oranı uzun yıllar boyunca düşük seviyelerde kalmış ve büyük bir demografik değişim engellenmiştir.",
+              "alt_answers": [
+                "Sultan II. Abdülhamid'in kararlı politikaları sayesinde siyonistlerin hedeflerine ulaşması engellenmiş, bölgedeki Yahudi nüfus artışı kontrol altında tutulmuştur.",
+                "Alınan idari tedbirler ve göç kısıtlamaları, Filistin'deki dinî nüfus dengesinin korunmasında etkili olmuştur."
+              ],
+              "explanation": "Grafik incelendiğinde 1860-1915 yılları arasında Yahudi nüfusunun %3 ile %6 arasında değiştiği, Müslüman nüfusun ise çoğunluğunu koruduğu görülmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "196": {
+      "page": 196,
+      "pdf_page": 196,
+      "activities": [
+        {
+          "title": "Uygulayalım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Etkinlikte Edindiğim Bilgiler",
+            "Öğrenelim Bölümünde Edindiğim Bilgiler",
+            "Karşılaştırma Sonucu Ulaştığım Çıkarımlar"
+          ],
+          "table_rows": [
+            [
+              "Osmanlı Devleti'nin son döneminde Filistin topraklarına yönelik Yahudi göçleri ve toprak edinme faaliyetleri başlamıştır.",
+              "Theodor Herzl, Sultan II. Abdülhamid ile görüşerek Filistin'e yerleşim için borçların ödenmesi teklifinde bulunmuş ancak reddedilmiştir.",
+              "Keşif çalışmasındaki genel bilgiler ders kitabındaki resmî belgeler ve verilerle doğrulanmıştır."
+            ],
+            [
+              "Sultan II. Abdülhamid siyonist faaliyetlere karşı kararlı bir duruş sergilemiş ve toprak satışlarını yasaklamıştır.",
+              "Alınan tüm tedbirlere rağmen gayriresmî göçler devam etmiş, ancak Grafik 2.4'e göre Yahudi nüfus oranı uzun süre düşük kalmıştır.",
+              "İlk araştırmadaki bazı eksik bilgiler, ünitedeki grafikler ve istatistiki veriler sayesinde netleşmiştir."
+            ],
+            [
+              "İttihat ve Terakki dönemi de siyonist faaliyetlerin devlet bütünlüğünü tehdit ettiğini görerek kısıtlamaları sürdürmüştür.",
+              "II. Meşrutiyet'in ilanından sonra kısıtlamalar kısa süreliğine kaldırılsa da tehlike görülünce yeniden yürürlüğe konulmuştur.",
+              "Tarihî olayların çok yönlü ele alındığı ve farklı dönemlerde benzer güvenlik politikalarının izlendiği anlaşılmıştır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "197": {
+      "page": 197,
+      "pdf_page": 197,
+      "activities": [
+        {
+          "title": "Akran Değerlendirme Formu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "A.",
+              "answer": "Tarih şeridinde seçilen döneme ait olayların görsellerle zenginleştirilmesi ve kronolojik akışın son derece net ve anlaşılır bir şekilde sunulmasıdır.",
+              "alt_answers": [
+                "Görsel tasarımın ve renk uyumunun tarih şeridinin anlaşılırlığını çok artırmış olmasıdır.",
+                "Olayların neden-sonuç ilişkileriyle birlikte akıcı ve öz bir dille ifade edilmiş olmasıdır."
+              ],
+              "explanation": "Öğrenci bu bölümde arkadaşının hazırladığı çalışmanın en başarılı bulduğu yönünü somut bir gerekçeyle ifade eder."
+            },
+            {
+              "label": "B. 1.",
+              "answer": "Kullanılan harita ve görsel materyallerin dönemin atmosferini çok iyi yansıtması",
+              "alt_answers": [
+                "Görsel ve metinsel içeriklerin birbirini çok iyi tamamlaması",
+                "Kronolojik sıralamanın hatasız ve titizlikle yapılmış olması"
+              ],
+              "explanation": "Çalışmanın güçlü yönlerinden biri olarak görsel zenginlik ve doğruluk vurgulanmıştır."
+            },
+            {
+              "label": "B. 2.",
+              "answer": "Önemli siyasi ve askerî olayların kısa ve öz açıklamalarla özetlenmesi",
+              "alt_answers": [
+                "Metinlerde kullanılan dilin sade, akıcı ve akademik kurallara uygun olması",
+                "Önemli dönüm noktalarının ve antlaşmaların eksiksiz verilmesi"
+              ],
+              "explanation": "İçerik dilinin ve özetleme başarısının takdir edildiği kısımdır."
+            },
+            {
+              "label": "B. 3.",
+              "answer": "Tarih şeridinin genel düzeninin ve sayfa yerleşiminin oldukça estetik olması",
+              "alt_answers": [
+                "Tasarımın özgün fikirler içermesi ve dikkat çekici olması",
+                "Çalışmada kullanılan yazı tipi ve boyutlarının okunabilirliği artırması"
+              ],
+              "explanation": "Estetik ve tasarım açısından beğenilen özellikler belirtilmiştir."
+            },
+            {
+              "label": "C. 1.",
+              "answer": "Bazı tarih aralıklarında toplumsal ve kültürel gelişmelerine daha fazla yer verilebilir.",
+              "alt_answers": [
+                "Ekonomik dönüşüm süreçleri biraz daha detaylandırılabilirdi.",
+                "Kullanılan bazı görsellerin çözünürlüğü ve netliği artırılabilirdi."
+              ],
+              "explanation": "Çalışmanın geliştirilmesi için içerik zenginleştirme önerisinde bulunulmuştur."
+            },
+            {
+              "label": "C. 2.",
+              "answer": "Yazım ve noktalama kurallarına bazı bölümlerde daha fazla dikkat edilebilirdi.",
+              "alt_answers": [
+                "Metin bloklarının hizalanması ve satır aralıkları daha düzenli olabilirdi.",
+                "Bazı uzun açıklamalar maddeler hâline getirilerek daha okunaklı kılınabilirdi."
+              ],
+              "explanation": "Biçimsel ve imla ile ilgili yapısal geliştirme alanı belirtilmiştir."
+            },
+            {
+              "label": "C. 3.",
+              "answer": "Sunum sırasında kullanılan kaynakça ve dipnot gösterimlerine daha ayrıntılı yer verilebilirdi.",
+              "alt_answers": [
+                "Genel ağ kaynaklarının güvenilirlik bilgileri daha açık belirtilebilirdi.",
+                "Tarih şeridinin sonunda bir değerlendirme paragrafı eklenebilirdi."
+              ],
+              "explanation": "Akademik atıf ve kaynak gösterme konusunda yapılabilecek iyileştirmeler ifade edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "201": {
+      "page": 201,
+      "pdf_page": 201,
+      "activities": [
+        {
+          "title": "Anagram Değerlendirme Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Darülfünun: Avrupa'daki üniversite sistemi örnek alınarak kurulan ilk Osmanlı yükseköğretim kurumudur.",
+              "alt_answers": [
+                "Batı tarzı yüksek eğitim vermek amacıyla açılan ve günümüz üniversitesinin temelini oluşturan kurumdur.",
+                "Osmanlı'da modern anlamda akademik eğitim veren ilk yükseköğretim kurumudur."
+              ],
+              "explanation": "Önceki sayfada verilen anagram bulmacadaki kelimelerden biri seçilerek tanımı yapılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "202": {
+      "page": 202,
+      "pdf_page": 202,
+      "activities": [
+        {
+          "title": "Tartışma Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Avrupa karşısında kaybedilen askeri üstünlüğü yeniden sağlamak ve orduyu modernize etmek zorunluluğu, ilk yeniliklerin askeri alanda başlamasına neden olmuştur.",
+              "alt_answers": [
+                "Avrupa'nın teknolojik ve askeri üstünlüğünün savaş meydanlarında hissedilmesi, devletin ilk olarak harp teknolojisi ve askeri kurumlarda reform yapmasını zorunlu kılmıştır.",
+                "Osmanlı bürokrasisi devleti kurtarma refleksini önce orduda gösterdiği için teknik ve bilimsel transferler askeri kurumlar aracılığıyla yapılmıştır."
+              ],
+              "explanation": "Osmanlı Devleti'nde yenileşme hareketleri, acil ihtiyaç duyulan askeri alandaki teknolojik ve teknik açıkların kapatılması amacıyla ordu merkezli başlatılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "199": {
+      "page": 199,
+      "pdf_page": 199,
+      "activities": [
+        {
+          "title": "Bilgi Görseli 2.6 Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yapay zeka destekli hologram iletişim cihazları ve anlık zihin aktarım teknolojileri gelecekteki iletişim araçları olarak tasarlanabilir.",
+              "alt_answers": [
+                "Holografik görüntüleme ve nörolojik bağlantı kuran akıllı çipler gelecekte iletişimin temelini oluşturacaktır.",
+                "Zihin gücüyle çalışan ve fiziksel cihazlara ihtiyaç duymayan kablosuz beyin-bilgisayar arayüzleri tasarlanabilir."
+              ],
+              "explanation": "Öğrencinin geçmişteki teknolojik evrimi baz alarak geleceğe yönelik yenilikçi ve öngörüsel bir çizim yapması beklenir."
+            },
+            {
+              "label": "2.",
+              "answer": "Yazının icadı, bilginin kalıcı hale gelmesi ve kuşaklar arası aktarılması açısından diğer tüm gelişmelerden daha etkili olmuştur.",
+              "alt_answers": [
+                "İnternetin icadı, bilgiye küresel düzeyde anında ulaşılmasını sağladığı için en dönüştürücü gelişmedir.",
+                "Matbaa ve yazının icadı toplumsal hafızanın oluşmasında en kritik rolü oynamıştır."
+              ],
+              "explanation": "Yazı insanlık tarihinin akışını kökten değiştirerek medeniyetin temelini atmıştır; internet ise günümüz dijital çağını başlatmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect x=\"20\" y=\"20\" width=\"520\" height=\"280\" rx=\"12\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"6 6\" stroke-width=\"2\"/><text x=\"280\" y=\"60\" font-size=\"16\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Geleceğin İletişim Aracı Taslağı (Örnek Öngörü)</text><circle cx=\"280\" cy=\"150\" r=\"50\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"280\" y=\"155\" font-size=\"14\" fill=\"#2563eb\" text-anchor=\"middle\">Hologram Çip</text><path d=\"M230 150 Q200 120 160 120\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"150\" y=\"115\" font-size=\"12\" fill=\"#16a34a\" text-anchor=\"middle\">Zihin Bağlantısı</text><path d=\"M330 150 Q360 120 400 120\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"410\" y=\"115\" font-size=\"12\" fill=\"#16a34a\" text-anchor=\"middle\">Anlık Aktarım</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "198": {
+      "page": 198,
+      "pdf_page": 198,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bilimsel gelişmeler: Tıp eğitimi, cerrahi operasyonlar ve modern sağlık uygulamaları; Sanatsal gelişmeler: Batı tarzı mimari yapılar ve resim sanatı; Teknolojik gelişmeler: Demiryolları, tren, telgraf, fotoğraf makinesi ve saat kuleleri.",
+              "alt_answers": [
+                "Görseldeki tıbbi müdahaleler bilimsel; binalar ve mimari sanat; tren, telgraf ve fotoğrafçılık ise teknolojik gelişmeleri temsil eder.",
+                "Bilim alanında tıp, sanat alanında mimari, teknoloji alanında ise ulaşım ve haberleşme araçları yer almaktadır."
+              ],
+              "explanation": "Görselde yer alan detaylar dönemin Osmanlı Devleti'nde batılılaşma etkisiyle giren modern bilim, sanat ve teknoloji ürünlerini yansıtmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Devlet yönetimini merkezîleştirmş, haberleşme ve ulaşım hızlanarak denetimi artırmıştır. Toplumsal hayatta ise modernleşme eğilimleri artmış, eğitimli insan gücü yetişmiş ve günlük yaşam konforu yükselmiştir.",
+              "alt_answers": [
+                "Teknolojik yenilikler merkezi otoritenin ülkeye hakimiyetini kolaylaştırırken, bilim ve sanattaki gelişmeler toplumun kültürel seviyesini yükseltmiştir.",
+                "Yönetimde işlerlik artmış, toplumda ise asri yaşam tarzı ve modern kurumlar yaygınlaşmaya başlamıştır."
+              ],
+              "explanation": "19. yüzyılda Osmanlı'daki yenilikler idari yapının etkinliğini artırmayı ve toplumu Batı standartlarına ulaştırmayı amaçlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

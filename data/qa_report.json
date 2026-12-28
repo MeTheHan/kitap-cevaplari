@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T06:03:32.571680+00:00",
-  "total_pages": 4210,
-  "clean_pages": 3891,
-  "flagged_pages_count": 319,
+  "generated_at": "2026-12-28T16:47:27.262913+00:00",
+  "total_pages": 4585,
+  "clean_pages": 4251,
+  "flagged_pages_count": 334,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.4,
+  "quality_score_pct": 92.7,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -947,6 +947,43 @@
       ]
     },
     {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "100",
+      "pdf_page": 100,
+      "issues": [
+        "[1. Ünite Ölçme ve Değerlendirme Soruları - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[1. Ünite Ölçme ve Değerlendirme Soruları - 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "234",
+      "pdf_page": 234,
+      "issues": [
+        "[Fermanlardan Hareketle Örnekler] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "241",
+      "pdf_page": 241,
+      "issues": [
+        "[2. Padişah kanunnameleriyle yapılan değişiklik ve düzenlemeler hangi ihtiyaçlardan kaynaklanmış olabilir? Açıklayınız.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "287",
+      "pdf_page": 287,
+      "issues": [
+        "[Itri Soruları ve Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
       "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
       "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
       "page_key": "28",
@@ -1812,51 +1849,12 @@
       ]
     },
     {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "15",
-      "pdf_page": 15,
+      "book_id": "11-sinif_tarih-meb-428",
+      "title": "Tarih 11.Sınıf Ders Kitabı",
+      "page_key": "21",
+      "pdf_page": 21,
       "issues": [
-        "[2. b)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "18",
-      "pdf_page": 18,
-      "issues": [
-        "[2. UYGULAMA - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[UYGULAMA - Devamı] 'b)' için kaçamak cevap ('Yatay eksen zaman (saat), dikey eksen yol (km) olmak üz...').",
-        "[UYGULAMA - Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "19",
-      "pdf_page": 19,
-      "issues": [
-        "[Uygulama Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "44",
-      "pdf_page": 44,
-      "issues": [
-        "[2. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "47",
-      "pdf_page": 47,
-      "issues": [
-        "[8. Örnek - Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
       ]
     }
   ]
