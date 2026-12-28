@@ -1,0 +1,934 @@
+{
+  "grade": 9,
+  "grade_slug": "9-sinif",
+  "grade_label": "9. Sınıf",
+  "subject_slug": "tarih",
+  "subject": "Tarih",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "tarih-meb-43",
+  "book_id": "9-sinif_tarih-meb-43",
+  "title": "Tarih 9.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-9sinif-ders-kitabi_20261006_121514_240.pdf",
+  "pdf_hash": "a7bd70d3ddf7ead61f201b10a35079a2d0f87088f5e61bab830cc33a515335fe",
+  "updated_at": "2026-12-28T06:02:14.897920+00:00",
+  "pages": {
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evet, kavrayabilir; ancak şiirde geçen zaferlerin ve tarihî mekânların arka planını bilen bir kişi şiirin hissettirdiği millî coşkuyu ve zafer ruhunu çok daha derinlemesine hisseder.",
+              "alt_answers": [
+                "Şiirin genel duygusu olan vatan sevgisi kısmen anlaşılır ama zaferlerin anlamı bilinmezse coşku eksik kalır.",
+                "Tarihî olayları bilmek, şairin aktarmak istediği millî hafızayı ve gururu tam anlamıyla kavramayı sağlar."
+              ],
+              "explanation": "Şiirde geçen Çaldıran, Mohaç, Kosova gibi zaferler Osmanlı tarihinin dönüm noktalarıdır; bu tarihî referanslar şiirin duygusal yükünü artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "Mehmet Bey Röportajı Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kayıp, Yalnızlık, Çaresizlik, Yabancılık, Korku.",
+              "alt_answers": [
+                "Şaşkınlık, kimsesizlik, boşluk, endişe, bilinmezlik.",
+                "Kimliksizlik, tedirginlik, kimsesizlik, arayış, korku."
+              ],
+              "explanation": "Hafızasını kaybeden bir bireyin kimliğini ve geçmişini hatırlayamamasının yarattığı psikolojik travmayı ifade eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Hafızasını kaybeden bir insan nasıl ki kim olduğunu, değerlerini ve geçmişini bilmediği için hayatta yönünü bulmakta zorlanırsa, geçmişini ve tarihini bilmeyen toplumlar da millî kimliklerini kaybederek geleceğe güvenle bakamazlar.",
+              "alt_answers": [
+                "Bireysel hafıza insanın kimliğini oluşturduğu gibi, toplumsal hafıza yani tarih de milletlerin kimliğini ve benliğini ayakta tutar.",
+                "Geçmişini unutan birey nasıl yalnız ve kaybolmuş hissediyorsa, tarih bilincinden yoksun toplumlar da kültürel köklerinden koparak savunmasız kalır."
+              ],
+              "explanation": "Bireysel bellek ile toplumsal hafıza (tarih) arasında analoji kurularak geçmişin kimlik oluşumundaki kritik rolü vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Deprem Görselleri Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dayanışma, yardımlaşma, birlik ve beraberlik, fedakârlık, vatanseverlik.",
+              "alt_answers": [
+                "Toplumsal aidiyet, imece usulü yardım, merhamet ve kardeşlik.",
+                "Ortak kederde birleşme, ulusal kenetlenme ve yardımlaşma ruhu."
+              ],
+              "explanation": "Türk milletinin tarih boyunca büyük felaketler karşısında sergilediği toplumsal dayanışma ve yardımlaşma değerlerine işaret edilmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Geçmişte yaşanan afetlerin neden ve sonuçlarını bilmek, gelecekteki benzer felaketlere karşı hazırlıklı olmayı, tedbir almayı ve toplumsal dayanışma bilincini artırarak zararları en aza indirmeyi sağlar.",
+              "alt_answers": [
+                "Afetlerin yarattığı yıkımlardan ders çıkararak daha güvenli yapılar inşa etmeyi ve kriz anlarında nasıl hareket edilmesi gerektiğini öğretime kazandırır.",
+                "Tarihî tecrübeler sayesinde benzer acıların tekrar yaşanmaması için gerekli tedbirler alınır ve toplumsal refleks güçlenir."
+              ],
+              "explanation": "Tarihî olayların tahlil edilmesi, topluma tecrübe kazandırarak geleceği planlamada rehberlik eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Milli hafızayı canlı tutmak, geçmişteki kahramanlıkları gelecek nesillere aktarmak ve yaşanan acıların unutulmamasını sağlayarak benzer felaketlerden ders çıkarılmasını amaçlamaktadır.",
+              "alt_answers": [
+                "Toplumsal bilinci korumak ve tarihin gelecek kuşaklara ibret olarak aktarılmasını sağlamak amacıyla yapılmışlardır.",
+                "Geçmişin izlerini yaşatmak, millî birlik duygusunu pekiştirmek ve yaşanan büyük olayları ölümsüzleştirmek için tercih edilmiştir."
+              ],
+              "explanation": "Abideler ve müzeler, toplumların ortak hafızasını ve kolektif kimliğini koruyan en önemli kültürel miras araçlarıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Kaynaklarda \"birlik ve beraberlik içinde çalışmak\", \"vatan sevgisi\", \"bağımsızlık\", \"ortak duygu\", \"milli şuur\" ve \"kahramanlık\" gibi ifadeler yer almaktadır.",
+              "alt_answers": [
+                "Metinlerde milletin birliğinden, ortak değerlerin korunmasından ve vatan toprakları uğruna verilen fedakârlıklardan bahsedilen cümleler vurgulanmıştır.",
+                "Toplumsal aidiyeti canlı tutan ve millî bilincin geliştirilmesine katkı sağlayan ifadeler kullanılmıştır."
+              ],
+              "explanation": "Metinler incelendiğinde ulusal bütünlüğü ve ortak aidiyet duygusunu güçlendiren kelimelerin ön plana çıktığı görülmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Alt-Üst Soy Raporu Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Bireylerin kökenlerini, aile tarihlerini öğrenme merakı ve geçmişteki atalarının kimler olduğunu keşfederek aidiyet duygularını pekiştirme isteği etkilidir.",
+              "alt_answers": [
+                "İnsanların aile ağacını çıkararak nereden geldiklerini öğrenme ve akrabalık bağlarını araştırma arzusundan kaynaklanmaktadır.",
+                "Kişisel kökenleri ve soy geçmişi hakkında bilgi sahibi olma merakı bu yoğun ilginin temel sebebidir."
+              ],
+              "explanation": "İnsanların kökenlerine duyduğu merak ve kimlik arayışı, soy kütüğü araştırmalarına olan ilgiyi artırmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kaynak E Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Tarih ve hafıza ilişkisi nedir, tarihsel hafıza toplumsal kimliğin oluşumunda nasıl bir rol oynar?",
+              "alt_answers": [
+                "Tarih bilimi kimlik inşasında ve hafızanın desteklenmesinde nasıl bir işleve sahiptir?",
+                "Geçmişin toplum kimliğine göre şekillenmesinde hafıza ve tarih arasındaki bağ nedir?"
+              ],
+              "explanation": "Metin, tarih ile hafızanın kimlik inşasındaki karşılıklı etkileşimini ve birbirini nasıl desteklediğini açıklamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "Değerlendirelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarih öğrenmenin bireye ve topluma faydalarını vurgulayan afiş çalışması öğrenci tarafından hazırlanacaktır.",
+              "alt_answers": [
+                "Tarihin bireysel ve toplumsal katkılarını içeren görsel afiş tasarlanmıştır.",
+                "Tarih bilincinin önemini anlatan bilgilendirici afiş oluşturulmuştur."
+              ],
+              "explanation": "Afişte tarih bilincinin kimlik oluşturma, milli birlik ve toplumsal hafızadaki yeri görsellerle desteklenerek işlenmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Zenginleştirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Karekodda yer alan dijital etkinlik yönergeye uygun olarak tamamlanmıştır.",
+              "alt_answers": [
+                "EBA karekodundaki interaktif tarih etkinliği çözülmüştür.",
+                "Dijital ortamdaki konu tamamlama ve pekiştirme çalışması yapılmıştır."
+              ],
+              "explanation": "Karekod içerikleri üniteyi pekiştirmek amacıyla hazırlanan dijital bulmaca, test veya etkileşimli uygulamalardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarih alanının kapsamı insana ve insan faaliyetlerine dayanır; geçmişin toplumsal, siyasal, ekonomik ve kültürel boyutlarını inceler.",
+              "alt_answers": [
+                "Tarih, doğası gereği insanı ve insanlığın geçmişteki eylemlerini konu alan olay ve olguları kapsar.",
+                "İnsanların toplumsal yaşamları, birbirleriyle ilişkileri ve yarattıkları kültürel birikimler tarih kapsamına girer."
+              ],
+              "explanation": "Bloch'un metnine göre tarihin asıl konusu insandır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Sanayi Devrimi, insanlığın ekonomik ve sosyal yapısını kökten değiştirdiği ve günümüz dünyasını doğrudan etkilediği için seçilmiştir.",
+              "alt_answers": [
+                "İstanbul'un Fethi, hem Türk ve dünya tarihi açısından siyasal dengeleri değiştirdiği hem de sonuçları günümüze kadar sürdüğü için araştırma konusudur.",
+                "Fransız İhtilali, yaydığı milliyetçilik ve insan hakları akımlarıyla günümüz ulus devlet yapısını şekillendirdiği için seçilmiştir."
+              ],
+              "explanation": "Tarihçiler bir olayın önemini, o dönemde yaşayanları nasıl etkilediğine ve etkilerinin süresine bakarak belirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "Kaynak C Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kaynak C",
+              "answer": "Olayların öncelik-sonralık ilişkisini kurarak sebep-sonuç, değişim ve süreklilik bağlamında geçmişi doğru anlamayı sağlar.",
+              "alt_answers": [
+                "Kronoloji, tarihsel olaylar arasında sağlam bir köprü kurarak zamanın akışını ve olayların gelişimini kavramamıza yardımcı olur.",
+                "Geçmişteki olayların doğru sıralanması, tarihsel süreçlerin ve değişimlerin mantıklı bir şekilde açıklanabilmesi için şarttır."
+              ],
+              "explanation": "Kronoloji yalnızca tarihleme değil, olaylar arasındaki nedensellik bağını kurma aracıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kaynak Ç Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görsel",
+              "answer": "Evet, kullanılabilir. Minyatür ve resimler o dönemin kıyafetleri, devlet teşkilatı, törenleri ve yaşam tarzı hakkında somut görsel kanıtlar sunar.",
+              "alt_answers": [
+                "Görsel araçlar, dönemin maddî ve kültürel özellikleri hakkında yazılı kaynaklarda bulunmayan ayrıntıları yansıttığı için önemli birer kaynaktır.",
+                "Fotoğraf ve minyatürler geçmişin atmosferini ve olayların nasıl gerçekleştiğini gözler önüne serdiği için tarih araştırmalarında kullanılır."
+              ],
+              "explanation": "Görsel materyaller, dönemin sosyal yapısını ve zihniyetini anlamada birinci elden izler bırakır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kaynak D Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kaynak D",
+              "answer": "Kaynaklar geçmişe ait izleri saklayan materyallerdir; tarihçi bu kaynakları inceleyerek ve metotlarla işleyerek tarihsel bilgiyi üretir.",
+              "alt_answers": [
+                "Tarihsel bilgi, geçmişte bırakılan izlerin kaynaklar aracılığıyla günümüze taşınması ve tarihçiler tarafından yeniden inşa edilmesiyle ortaya çıkar.",
+                "Kaynaklar tarihsel bilginin ham maddesidir, tarihçi bu ham maddeyi işleyerek güvenilir bilgiye ulaşır."
+              ],
+              "explanation": "Acun'a göre tarihçi geçmişin izlerini taşıyan materyallerden yararlanarak bilgi üretir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Metin ve Kaynakları İnceleyerek Soruları Cevaplayınız",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kültürel mirasa sahip çıkılmış ve tarihî eserlerin vatanlarında korunması gerektiği bilinci güçlendirilmiştir.",
+              "alt_answers": [
+                "Tarihî ve kültürel değerlerimize sahip çıkılarak ulusal aidiyet duygusu pekiştirilmiştir.",
+                "Ecdadımızın mirası olan eserlerin korunması ve yaşatılması sağlanmıştır."
+              ],
+              "explanation": "Tarihî eserlerin kaçırıldığı ülkelerden geri getirilmesi, milli mirasa ve kültürel değerlere sahip çıkıldığının en büyük göstergesidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Geçmişini bilen toplumlar, kültürel mirasına sahip çıkarak geleceğe güvenle bakar.",
+              "alt_answers": [
+                "Kültürel mirasımız geçmişin tapusudur, korumak ise geleceğe borcumuzdur.",
+                "Toplumsal hafızamızı yaşatmak için tarihi eserlerimize gözümüz gibi bakalım."
+              ],
+              "explanation": "Kaynak G ve H'deki arkeolojik eserlerin ve bilim insanlarının çalışmalarının önemi vurgulanarak koruma bilincini artıracak sloganlar üretilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "Kaynak I Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarihin İyileştirici Gücü. Çünkü metinde tarihin insanlara huzur verdiği ve sorunlardan uzaklaştırdığı vurgulanmaktadır.",
+              "alt_answers": [
+                "Tarih Okumanın Psikolojik Faydaları. Metin tarih bilincinin ruhsal rahatlama sağladığını belirtir.",
+                "Geçmişin Huzurlu Limanı: Tarih. Tarihin insanı motive eden yönü açıklanmıştır."
+              ],
+              "explanation": "Yazar tarihin sadece bilgi veren değil, aynı zamanda bireye psikolojik olarak iyi gelen yönüne dikkat çekmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Günlük hayatımızda stresli olduğumuz anlarda tarihteki büyük başarıları veya kahramanlık hikâyelerini okuyarak moral bulmamız buna örnek gösterilebilir.",
+              "alt_answers": [
+                "Tarihî bir belgesel izlediğimizde ya da tarihi bir mekanı ziyaret ettiğimizde günlük sıkıntılarımızı unutup huzur bulmamız bu durumu destekler.",
+                "Geçmişteki başarılı liderlerin hayatlarını inceleyerek kendi karşılaştığımız zorluklarla baş etme gücü buluruz."
+              ],
+              "explanation": "Tarih okumanın insan psikolojisi üzerindeki olumlu ve motive edici etkisi günlük yaşamdan örneklerle somutlaştırılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Uygulayalım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Tarih Öğrenmenin Bireye Faydaları",
+            "Tarih Öğrenmenin Topluma Faydaları"
+          ],
+          "table_rows": [
+            [
+              "Eleştirel düşünme ve olayları çok yönlü değerlendirme becerisi kazandırır.",
+              "Toplumsal hafızayı güçlendirerek millî birlik ve beraberliği pekiştirir."
+            ],
+            [
+              "Geçmişten ders çıkararak geleceğe dair doğru kararlar almayı sağlar.",
+              "Ortak değerler etrafında birleşen bireylerin aidiyet duygusunu artırır."
+            ],
+            [
+              "Bireylere millî kimlik kazandırır ve empati yeteneğini geliştirir.",
+              "Toplumların kültürel mirasını koruma ve yaşatma bilincini geliştirir."
+            ],
+            [
+              "Zaman ve mekân algısını geliştirerek dünyaya daha geniş bir pencereden bakmayı sağlar.",
+              "Geçmişte yaşanan başarı ve başarısızlıkları analiz ederek toplumsal kalkınmaya katkı sunar."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "Tarih ve Fen Bilimleri Karşılaştırması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Benzerlikleri: Her iki alan da araştırma yaparken belli yöntemler kullanır, verilerden yararlanır ve bilimsel nitelik taşır. Farklılıkları: Fen bilimleri kesin yasalara ve deney/gözleme dayalıdır, laboratuvar ortamında tekrar edilebilir; tarih ise olgulara, kaynaklara ve tarihçilerin yorumlarına dayalıdır, tekrar gözlemlenmesi mümkün değildir.",
+              "alt_answers": [
+                "Tarih ve fen bilimleri araştırma yöntemleri kullanmaları bakımından benzerdir; ancak fen bilimleri deney ve kanunlara dayanırken tarih geçmiş olayların yorumlanmasına ve kaynaklara dayanır.",
+                "Fen bilimleri laboratuvarda gözlemlenebilen ve evrensel yasalara sahip olan bir alandır. Tarih ise geçmişin izlerini ve olgularını incelediği için kesin yasalardan ziyade belge ve yorumlara dayanır."
+              ],
+              "explanation": "Fen bilimlerinde yerçekimi gibi evrensel ve laboratuvarda tekrar edilebilir yasalar varken, tarihte olaylar bir kez yaşanır ve laboratuvarda tekrarlanamaz; bu nedenle tarihçi belgelere dayanarak yorum ve çıkarım yapar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarihsel nedenler, olaylar arasındaki bağları kurarak tarihsel bilginin anlamlandırılmasını ve geçmişin kavranmasını sağlar.",
+              "alt_answers": [
+                "Tarihsel nedenler, geçmişteki olayların niçin gerçekleştiğini anlamamıza ve tarihsel bilgiyi şekillendirmemize öncülük eder.",
+                "Olayların sebeplerini incelemek, tarihçilerin sağlam çıkarımlar yapmasında temel bir rol oynar."
+              ],
+              "explanation": "Tarihçi sadece olanları sıralamaz, aynı zamanda olayların sebeplerini araştırarak bilgi üretir."
+            },
+            {
+              "label": "2.",
+              "answer": "Tarihî olaylar çok yönlü ve karmaşık süreçler olduğundan tek bir nedene indirsterilemez; genellikle birden fazla siyasi, ekonomik, sosyal ve kültürel nedenin bir araya gelmesiyle ortaya çıkar.",
+              "alt_answers": [
+                "Geçmişteki hiçbir büyük olay tek bir sebepten kaynaklanmaz; birçok faktör bir arada rol oynar.",
+                "Tarihsel olayların oluşumunda pek çok farklı etkenin ortaklaşa etkisi bulunur."
+              ],
+              "explanation": "Tarihsel olgular geniş bir bağlamda meydana geldiği için tekil nedenler olayı açıklamada yetersiz kalır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tablo Etkinliği",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Tarihsel Olay",
+            "Hangi Kanıtlar Kaybolmuş Olabilir?",
+            "Bazı Eksik Parçalar Neden Kaybolmuş Olabilir?",
+            "Bazı Parçaların Kaybolması Neye Sebep Olmuş Olabilir?"
+          ],
+          "table_rows": [
+            [
+              "Yazının İcadı (MÖ 3200)",
+              "İlk kayıtlar, ilk uygulama biçimleri, yazıyı ilk kullanan kişiler",
+              "Yazının çok eski zamanlarda icat edilmiş ve bazı kanıtların günümüze ulaşamamış olması",
+              "Yazının icadına ve gelişim evrelerine dair yeterli bilgiye ulaşılamaması"
+            ],
+            [
+              "Malazgirt Meydan Muharebesi (1071)",
+              "Savaş alanındaki detaylı haritalar, döneme ait bireysel mektuplar, kayıp ordu defterleri",
+              "Zamanla belgelerin yıpranması, yangınlar ve savaş tahribatları",
+              "Savaşın taktiksel detaylarının ve askerî kayıpların tam olarak bilinememesi"
+            ],
+            [
+              "I. Dünya Savaşı'nın başlaması (1914)",
+              "Gizli diplomatik yazışmaların bir kısmı, liderler arasındaki bazı özel telgraflar",
+              "Belgelerin devletler tarafından imha edilmesi veya gizli tutulması",
+              "Savaşın çıkış sürecindeki bazı gizli ittifak detaylarının eksik kalması"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Tarihin temel kavramlarıyla ilgili verilenlerden yararlanarak soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Geçmiş, sadece olup bitenlerin ve izlerin bütünüdür; tarih ise bu geçmişin belgeler ve kanıtlar ışığında günümüzde yeniden yapılan anlamsal anlatımıdır. Bu nedenle geçmişin tamamı doğrudan tarih değildir.",
+              "alt_answers": [
+                "Geçmiş bir hamaddedir, tarih ise bu hamaddenin tarihçiler tarafından ele alınarak bugüne aktarılmış yorumlu halidir.",
+                "Yaşanıp bitmiş olan ham olaylar yığını geçmişi oluştururken, bunların bilimsel yöntemle incelenmiş hali tarihtir."
+              ],
+              "explanation": "Kaynak J metninde açıkça belirtildiği üzere geçmiş ve tarih kavramları birbirinden farklıdır; geçmiş tarihin ham maddesini oluşturur."
+            },
+            {
+              "label": "2.",
+              "answer": "Tarihçi; geçmişteki insanların yaşamlarını öğrenme isteğiyle araştırmalar yapan ve elde ettiği bulguları belgelerle inşa eden bilim insanıdır. Bu niteliklere sahip olmayan kişiler tarihçi sayılamaz.",
+              "alt_answers": [
+                "Geçmiş olayları belgesiz ve taraflı şekilde ele alanlar tarihçi olamaz; tarihçi bilimsel yöntem ve kanıt kullanan kişidir.",
+                "Sadece eski olayları ezbere bilen değil, kaynakları eleştirel süzgeçten geçirerek sentezleyen kişiye tarihçi denir."
+              ],
+              "explanation": "Tarihçi, araştırma soruları soran, kaynakları eleştiren ve olgular arasında bağ kuran kişidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "Metin İçi Sorular ve Tartışma Alanları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Avrupa merkezli çağlara bölünme anlayışı, dünya tarihini tek bir coğrafyanın (Avrupa) gelişim evrelerine göre şekillendirmiş, diğer medeniyetlerin tarihsel süreçlerini ve katkılarını ikinci plana itmiştir.",
+              "alt_answers": [
+                "Bu yaklaşım evrensel tarih anlayışını zedelemiş, tüm insanlık tarihini sadece Avrupa'da yaşanan siyasi ve toplumsal kırılmalara endekslemiştir.",
+                "Asya, Afrika ve Amerika gibi diğer coğrafyaların kendi iç dinamikleriyle yaşadığı tarihsel gelişim süreçleri göz ardı edilmiştir."
+              ],
+              "explanation": "Avrupalı tarihçiler kendi yaşadıkları coğrafyayı daha ileri bir merkez olarak kabul ettikleri için dönemlendirmeyi buna göre yapmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Tarih olayının çok katmanlı ve karmaşık yapısı; nedenleri, sonuçları, tarafların amaçları ve belgelerin niteliği gibi unsurların doğru tespit edilmesini zorunlu kılar. Bu da tarihsel bilginin nesnel ve çok yönlü kurulmasını etkiler.",
+              "alt_answers": [
+                "Olayın yapısındaki çok boyutluluk, tarihçinin olayları incelerken farklı açılardan kanıt aramasını ve olaylar arası neden-sonuç bağı kurmasını gerektirir.",
+                "Olayların kimin tarafından, hangi amaçla kaydedildiği bilgisi tarihsel bilginin doğruluğunu ve güvenilirliğini doğrudan şekillendirir."
+              ],
+              "explanation": "Bıçak (2013) kaynağında belirtildiği gibi bir olayın yapısı; nedenleri, amaçları, sonuçları ve kayıt altına alınma biçimiyle bir bütündür."
+            },
+            {
+              "label": "3.",
+              "answer": "Tarih çalışmalarında yazılı kaynaklar (fermanlar, mektuplar, anlaşmalar), sözlü kaynaklar (destanlar, efsaneler, sözlü anlatımlar), görsel kaynaklar (tablolar, fotoğraflar, minyatürler) ve kalıntılar (silahlar, paralar, binalar) gibi çok farklı kaynaklardan yararlanılır.",
+              "alt_answers": [
+                "Araştırmacılar tapınaklar, kitabeler ve paralar gibi maddi kalıntıların yanı sıra yazılı ve görsel belgeleri de kanıt olarak kullanır.",
+                "Tarihçiler geçmişi aydınlatmak için hem yazılı belgelerden hem de resim, heykel, bina gibi maddi kalıntılardan faydalanır."
+              ],
+              "explanation": "Örneğin Pieter Bruegel'in tablosu gibi görsel kaynaklar o dönemin iklim koşulları ve yaşam şartları hakkında önemli ipuçları verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "Değişim ve Süreklilik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Değişim, tarihsel olayların farklı hız ve yönlere sahip süreçler sonucunda şekillenmesini; süreklilik ise olayların ve toplumsal yapıların kronolojik akış içinde birbirine bağlanarak benzer yönlerini korumasını ifade eder.",
+              "alt_answers": [
+                "Değişim zamanla toplumlarda ve araçlarda meydana gelen farklılaşmayı gösterirken, süreklilik geçmişten günümüze kadar aktarılan ortak değerleri ve bağları temsil eder.",
+                "Tarihsel süreçte bazı unsurlar başkalaşarak yenilenir (değişim), bazı gelenekler veya yapılar ise özünü koruyarak devam eder (süreklilik)."
+              ],
+              "explanation": "Gemilerin gelişiminde (Görsel 1.3-1.6) teknolojinin değiştiği ancak deniz yoluyla ticaret ve ulaşım amacının süreklilik gösterdiği örnek olarak verilebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Tarihin Temel Kavramları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kavram",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Tarih",
+              "İnsanlığın geçmişteki faaliyetlerini, yer ve zaman göstererek, sebeplerini ve sonuçlarını belirleyerek inceleyen sosyal bilim dalıdır."
+            ],
+            [
+              "Tarihçi",
+              "Geçmişteki olayları belgelere dayanarak tarafsız, eleştirel bir gözle inceleyen ve anlamlandıran bilim insanıdır."
+            ],
+            [
+              "Tarihsel bilgi",
+              "Geçmişte yaşanan olayların kanıtlara dayanılarak tarihçiler tarafından ortaya konulan ve yorumlanan bilimsel verileridir."
+            ],
+            [
+              "Kanıt",
+              "Geçmişteki olayları aydınlatmak ve doğrulamak için kullanılan her türlü yazılı, sözlü, görsel ve nesnel kalıntıdır."
+            ],
+            [
+              "Geçmiş",
+              "İnsanlığın başlangıcından bugüne kadar yaşanmış olan ve geri getirilemeyen olayların tümüdür."
+            ],
+            [
+              "Zaman",
+              "Olayların akışının bölümlendiği, tarihin kronolojik iskeletini oluşturan süre dilimidir."
+            ],
+            [
+              "Yöntem",
+              "Tarihçilerin araştırmalarında izledikleri bilgi toplama, sınıflandırma, eleştiri ve sentez yapma yollarıdır."
+            ],
+            [
+              "Olay",
+              "Geçmişte kısa sürede meydana gelen, başlangıcı ve bitişi belli olan somut gelişmelerdir."
+            ],
+            [
+              "Olgu",
+              "Olayların sonucunda ortaya çıkan, uzun süreci kapsayan ve soyut/genel nitelik taşıyan gelişmelerdir."
+            ],
+            [
+              "Neden-sonuç",
+              "Tarihsel olaylar arasındaki sebep ve netice ilişkilerini kurarak olayları anlamlandırma bağıdır."
+            ],
+            [
+              "Değişim ve süreklilik",
+              "Tarihsel süreçte nelerin başkalaştığını (değişim) ve nelerin özünü koruyarak devam ettiğini (süreklilik) inceleyen kavramlardır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect x='200' y='130' width='160' height='60' rx='8' fill='#2563eb' /><text x='280' y='165' fill='#ffffff' font-size='16' font-weight='bold' text-anchor='middle'>Tarihin Temel Kavramları</text><line x1='200' y1='100' x2='120' y2='60' stroke='#94a3b8' stroke-width='2' /><rect x='40' y='30' width='120' height='40' rx='6' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2' /><text x='100' y='55' fill='#1e293b' font-size='13' text-anchor='middle'>Olay ve Olgu</text><line x1='280' y1='100' x2='280' y2='50' stroke='#94a3b8' stroke-width='2' /><rect x='220' y='20' width='120' height='40' rx='6' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2' /><text x='280' y='45' fill='#1e293b' font-size='13' text-anchor='middle'>Zaman ve Mekan</text><line x1='360' y1='100' x2='440' y2='60' stroke='#94a3b8' stroke-width='2' /><rect x='400' y='30' width='120' height='40' rx='6' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2' /><text x='460' y='55' fill='#1e293b' font-size='13' text-anchor='middle'>Kaynak ve Kanıt</text><line x1='200' y1='190' x2='120' y2='250' stroke='#94a3b8' stroke-width='2' /><rect x='40' y='240' width='120' height='40' rx='6' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2' /><text x='100' y='265' fill='#1e293b' font-size='13' text-anchor='middle'>Neden-Sonuç</text><line x1='360' y1='190' x2='440' y2='250' stroke='#94a3b8' stroke-width='2' /><rect x='400' y='240' width='120' height='40' rx='6' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2' /><text x='460' y='265' fill='#1e293b' font-size='13' text-anchor='middle'>Değişim ve Süreklilik</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "6-7. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Arkaik Dönem'e ait seramik sanatının özellikleri, insan ve hayvan figürlerinin işleniş biçimi, kullanılan renkler (siyah figür tekniği) ve dönemin günlük yaşamı veya mitolojik figürleri hakkında bilgi edinilebilir.",
+              "alt_answers": [
+                "Görsellerden hareketle dönemin sanat anlayışı, figüratif betimlemeleri ve çömlekçilik teknolojisi öğrenilebilir.",
+                "Antik Yunan'daki resim ve seramik işçiliğinin estetik özellikleri ile mitolojik anlatılarına ulaşılır."
+              ],
+              "explanation": "Arkeolojik eserler dönemin maddi kültür ve sanat tarihi hakkında doğrudan kanıt sunar."
+            },
+            {
+              "label": "7.",
+              "answer": "Evet, bilimsel nitelik taşır. Çünkü arkeolojik buluntular nesnel veriler sunar, dönemin teknik imkânlarıyla incelenir ve diğer tarihsel kanıtlarla tutarlılığı test edilerek yorumlanır.",
+              "alt_answers": [
+                "Taşır; zira bu eserler uzmanlarca nesnel yöntemler, laboratuvar incelemeleri ve karşılaştırmalı analizlerle değerlendirilir.",
+                "Arkeolojik veriler somut kalıntılar olduğu için tarihi bilgilerin nesnelliğini ve bilimselliğini destekler."
+              ],
+              "explanation": "Tarihsel bilgi subjektif yorumlar barındırsa da kanıta dayalı yönüyle bilimsel bir metodoloji izler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8-9. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Tetikleyici neden doğrudan olayı başlatan ani gelişmedir (örneğin bir devletin diğerine savaş ilan etmesi). Arka plan nedeni ise bu savaşa zemin hazırlayan uzun vadeli ekonomik, siyasi ve sosyal bunalımlardır.",
+              "alt_answers": [
+                "Tetikleyici neden anlık ve dramatik kıvılcımdır; arka plan neden ise olayları hazırlayan derin köklü bağlamdır.",
+                "Örneğin Franz Ferdinand'ın öldürülmesi tetikleyici nedenken, devletler arası bloklaşma ve sömürge yarışları arka plan nedenidir."
+              ],
+              "explanation": "Tarihsel olayların birden fazla nedeni vardır; bazıları anlık görünürken bazıları uzun sürede birikir."
+            },
+            {
+              "label": "9.",
+              "answer": "Yazara göre yeni bir keşif için kabul edilmiş öğretileri sorgulamak, kanıtları yeniden incelemek, daha önce bakılmamış kaynakları keşfetmek ve yeni sorular sormak gerekir.",
+              "alt_answers": [
+                "Tarihçi şüpheci yaklaşmalı, mevcut kalıpları yıkıp kanıtları titizlikle yeniden ele almalıdır.",
+                "Eski kabulleri körü körüne onaylamadan, gizli kalmış kaynakları ve soruları araştırarak yeni bir bakış açısı oluşturulmalıdır."
+              ],
+              "explanation": "Tarih yazımı eleştirel düşünceyi ve kaynakların sürekli sorgulanmasını gerektirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Metin Düzenleme Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Metindeki yanlış ifadelerin düzeltilmiş hâli: Tarih, olayların neden, sonuç ve etkileri dikkate alınarak yapılan eleştirel bir incelemedir. Tarihsel olaylar değiştirilemez niteliktedir; değiştirilebilen ve yeniden inşa edilen ise tarihçilerin yorumlarıdır. Tarihçiler hipotezler geliştirir ve bunları kanıtlarla destekler. Eski Çağ, Orta Çağ gibi adlandırmalar tutarlı bir bütün oluşturur. Tarih boyunca değişim olduğu kadar süreklilik de vardır; toplumlar tamamen aynı kalmaz ancak bazı kültürel unsurlar süreklilik gösterir.",
+              "alt_answers": [
+                "Tarih sadece olayları keşfeden bir hikâye değil, neden-sonuç analizi yapan bilimsel bir disiplindir. Olaylar geçmişte kalıp değiştirilemez, ancak tarihsel yorumlar değişebilir. Tarihçiler hipotez kurup kanıt ararlar. Dönemlendirmeler tutarlı bir bütün sunar ve tarihte hem değişim hem de süreklilik bir arada bulunur.",
+                "Metindeki hatalı cümleler şu şekilde düzeltilmelidir: Tarih neden-sonuç ilişkilerini inceler, tarihçiler hipotez geliştirip kanıt kullanır, tarihsel olaylar değiştirilemez ancak yorumlar yenilenebilir, ayrıca tarihte süreklilik ve değişim unsurları birlikte yer alır."
+              ],
+              "explanation": "Tarih bilimi eleştirel düşünceye, kanıta dayalı hipotezlere, neden-sonuç analizine ve değişim-süreklilik dengesine dayanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "Kavram Haritası Etkinliği",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "Çağ",
+              "alt_answers": [],
+              "explanation": "Zamanın kendi içinde tutarlı dönemlere ayrılmasını ifade eden kavramdır."
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "Kaynak",
+              "alt_answers": [],
+              "explanation": "Takvim ile kronolojik olarak düzenlenen, içinden seçilen unsurlardan oluşan verilerdir."
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "Neden-Sonuç",
+              "alt_answers": [],
+              "explanation": "Tarih biliminin olayları açıklarken kullandığı temel ilişkilerden biridir."
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "Tarihçi",
+              "alt_answers": [],
+              "explanation": "Tarihi inşa eden, kaynakları inceleyen ve geçmişi yorumlayan uzmandır."
+            },
+            {
+              "label": "5. Boşluk",
+              "answer": "Geçmiş",
+              "alt_answers": [],
+              "explanation": "İnsanlığın yaşadığı ve tarihin inceleme alanını oluşturan yaşantılardır."
+            },
+            {
+              "label": "6. Boşluk",
+              "answer": "Kanıt",
+              "alt_answers": [],
+              "explanation": "Tarihsel bilgiyi doğrulamak ve üretmek için kullanılan belgedir."
+            },
+            {
+              "label": "7. Boşluk",
+              "answer": "Olgu",
+              "alt_answers": [],
+              "explanation": "Olayların zaman içindeki genel durumunu ve sürecini ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Evet, benzetilebilir. Tarihçiler de dedektifler gibi geçmişteki olayları aydınlatmak için kanıt toplar, tarafsız bir inceleme yapar ve 5N1K (kim, ne, nerede, ne zaman, nasıl, neden) sorularını sorarak olaylar arasındaki neden-sonuç ilişkilerini ortaya çıkarır.",
+              "alt_answers": [
+                "Benzerler çünkü her iki meslek grubu da ipuçlarından ve kanıtlardan hareket ederek gerçeğe ulaşmaya çalışır.",
+                "Tarihçiler geçmişin izini süren birer dedektif gibi belgeleri inceleyip mantıksal bağlar kurarak olayı çözer."
+              ],
+              "explanation": "Tarih araştırma yöntemi adli soruşturmalara benzer şekilde veri toplama ve eleştirel süzgeçten geçirme süreçlerini içerir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Keşfedelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarafsız bir araştırma için hem Hitit hem de Mısır kaynaklarını karşılaştırırdım. Çünkü tek bir tarafın resmi belgeleri kendi propagandalarını yansıtabilir.",
+              "alt_answers": [
+                "Her iki devletin yazılı anlaşmalarını ve arkeolojik bulgularını birlikte incelerdim ki objektif bir sonuca ulaşabileyim.",
+                "Sadece Mısır veya Hitit perspektifinden değil, dönemin tarafsız arkeolojik verilerini de işin içine katardım."
+              ],
+              "explanation": "Tarihsel araştırmalarda tek bir kaynağa bağlı kalmak yanlışa götürebileceğinden çok yönlü tarama yapılır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bu rölyef hangi amaçla ve kimin emriyle yaptırılmıştır? Savaşın gerçek sonuçları Mısır'ın iddia ettiği gibi midir?",
+              "alt_answers": [
+                "Rölyefte anlatılanlar gerçekte yaşananların ne kadarını yansıtmaktadır? Savaşın kazananı kimdir?",
+                "Bu eser hangi döneme aittir ve yapıldığı tapınaktaki diğer yazıtlarla uyumlu mudur?"
+              ],
+              "explanation": "Görsel kaynakların propaganda amaçlı olup olmadığını anlamak için yapılış bağlamı sorgulanmalıdır."
+            },
+            {
+              "label": "3.",
+              "answer": "Tek başına doğru ve güvenilir bir kaynak olamaz; çünkü kralın kendisini övmek amacıyla hazırlattığı resmi bir sanat eseridir ve abartı barındırabilir. Objektiflık için Hitit tabletleriyle karşılaştırılmalıdır.",
+              "alt_answers": [
+                "Güvenilirliği düşüktür çünkü kralların kendi başarılarını abartarak aktardığı propaganda niteliği taşır.",
+                "Tek taraflı hazırlandığı için doğrudan gerçek kabul edilemez, diğer devletlerin arşivleriyle doğrulanmalıdır."
+              ],
+              "explanation": "Birinci elden kaynak olsa bile hükümdarların hazırlattığı anıtsal eserler sübjektif unsurlar barındırabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

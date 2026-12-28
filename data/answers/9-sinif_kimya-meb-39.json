@@ -11,7 +11,7 @@
   "title": "Kimya 9.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kimya-9sinif-ders-kitabi_20260908_105401_982.pdf",
   "pdf_hash": "428aafc049fc5985987452410a599a8762060b710d384df3b534a27025b4dc4a",
-  "updated_at": "2026-12-27T22:13:32.149511+00:00",
+  "updated_at": "2026-12-28T05:58:29.337077+00:00",
   "pages": {
     "17": {
       "page": 17,
@@ -14987,6 +14987,52 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Periyodik Tabloda Valans Elektron Sayısı Tartışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Evet, vardır. Örneğin Helyum (He) elementinin elektron dizilimi 1s² şeklinde s orbitali ile biter ve valans elektron sayısı 2'dir. Ancak periyodik tabloda 8A grubunun en üstünde yer alır; yani valans elektron sayısı (2) grup numarasıyla (8) doğrudan uyuşmaz, soy gaz olmasından ötürü 8A grubunda bulunur.",
+              "alt_answers": [
+                "Helyum elementi 2 valans elektronuna sahip olmasına rağmen 8A grubunda yer alır ve grup numarasıyla uyuşmaz.",
+                "Geçiş metallerinde de valans elektron sayısı grup numarasından farklılık gösterebilir veya hepsi tek bir grup numarasını doğrudan yansıtmayabilir."
+              ],
+              "explanation": "Helyum, dublet kuralına ulaştığı ve kararlı soy gaz yapı sergilediği için 8A grubunda konumlandırılır ancak son katmanındaki s orbitalinde 2 elektron bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Periyodik Tabloda Yer Bulma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Periyodik Tabloda Yer Bulma Kurallarına Yönelik Oluşturduğunuz Genellemeler",
+            "Bilimsel Bilgiler Sonucunda Değişen Genellemeniz",
+            "Genellemelerinizi Oluştururken Fark Edemediğiniz Noktalar"
+          ],
+          "table_rows": [
+            [
+              "Tüm elementlerin grup numarası, son katmanındaki toplam elektron sayısı ile doğrudan bulunur.",
+              "A grubu elementlerinde valans elektron sayısı grup numarasını verirken, B grubu elementlerinde ns ve (n-1)d orbitallerindeki toplam elektron sayısı grup numarasını belirler.",
+              "B grubu elementlerinin (geçiş metallerinin) elektron dizilimlerinin d orbitalleri ile bittiğini ve grup numarası tespitinde d orbitallerindeki elektronların da hesaba katılması gerektiğini gözden kaçırmışız."
+            ]
+          ],
           "chart": null,
           "svg_diagram": "",
           "note": ""

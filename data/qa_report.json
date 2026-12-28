@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T22:32:06.236037+00:00",
-  "total_pages": 4103,
-  "clean_pages": 3792,
-  "flagged_pages_count": 311,
+  "generated_at": "2026-12-28T06:03:32.571680+00:00",
+  "total_pages": 4210,
+  "clean_pages": 3891,
+  "flagged_pages_count": 319,
   "qa_verified_pages": 0,
   "quality_score_pct": 92.4,
   "flagged": [
@@ -1149,6 +1149,78 @@
       ]
     },
     {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "118",
+      "pdf_page": 118,
+      "issues": [
+        "[Metin İçi Sorular] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "149",
+      "pdf_page": 149,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "158",
+      "pdf_page": 158,
+      "issues": [
+        "[3. ve 4. Soru / Diyagram Çalışması] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "162",
+      "pdf_page": 162,
+      "issues": [
+        "[Ön Değerlendirme - Tartışma Sorusu] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "190",
+      "pdf_page": 190,
+      "issues": [
+        "[Ön Değerlendirme Tartışma Sorusu] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "192",
+      "pdf_page": 192,
+      "issues": [
+        "[6. Etkinlik - Solunum Sistemi ve Homeostazi] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "207",
+      "pdf_page": 207,
+      "issues": [
+        "[8. Etkinlik - Sistemlerin Uyumu] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "11-sinif_biyoloji-meb-400",
+      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "217",
+      "pdf_page": 217,
+      "issues": [
+        "[Kontrol Noktası - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
       "book_id": "11-sinif_fizik-meb-404",
       "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
       "page_key": "32",
@@ -1785,82 +1857,6 @@
       "pdf_page": 47,
       "issues": [
         "[8. Örnek - Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "51",
-      "pdf_page": 51,
-      "issues": [
-        "[UYGULAMA (Devamı)] '4.' için kaçamak cevap ('Bilgisayar veya etkileşimli tahtada f(x) = 2000 / x fon...')."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "70",
-      "pdf_page": 70,
-      "issues": [
-        "[Ön Değerlendirme - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Ön Değerlendirme - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "113",
-      "pdf_page": 113,
-      "issues": [
-        "[12. Sıra Sizde - 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "123",
-      "pdf_page": 123,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "125",
-      "pdf_page": 125,
-      "issues": [
-        "[15. Sıra Sizde - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "127",
-      "pdf_page": 127,
-      "issues": [
-        "[16. Sıra Sizde - 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "129",
-      "pdf_page": 129,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_temel-matematik-meb-429",
-      "title": "Temel Matematik 11.Sınıf Ders Kitabı",
-      "page_key": "133",
-      "pdf_page": 133,
-      "issues": [
-        "[Alıştırmalar I - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Alıştırmalar I - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     }
   ]
