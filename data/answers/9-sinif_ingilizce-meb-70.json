@@ -1,0 +1,3668 @@
+{
+  "grade": 9,
+  "grade_slug": "9-sinif",
+  "grade_label": "9. Sınıf",
+  "subject_slug": "ingilizce",
+  "subject": "İngilizce",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "ingilizce-meb-70",
+  "book_id": "9-sinif_ingilizce-meb-70",
+  "title": "İngilizce Dersi 9.Sınıf Çalışma Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-9sinif-calisma-kitabi_20261013_172611_034.pdf",
+  "pdf_hash": "87c029be2e4fe6df4bed1499117ad3ddff451828a00d43609e374849d5d3dafb",
+  "updated_at": "2026-12-29T15:05:54.502942+00:00",
+  "pages": {
+    "11": {
+      "page": 11,
+      "pdf_page": 11,
+      "activities": [
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "are",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "11.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "12.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "13.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "14.",
+              "answer": "are",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "15.",
+              "answer": "is",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "16.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Japan is famous for its blossom season.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Where can I visit Big Ben?",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "My brother cannot speak English.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "The beaches in Thailand are very beautiful.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Can tourists explore the rainforests in Brazil?",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kyoto",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Edinburgh",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Tokyo",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Countries",
+              "answer": "Japan, Scotland, Australia",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Places to Visit",
+              "answer": "Tokyo National Museum, Kyoto, Edinburgh",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Things in a Museum",
+              "answer": "Traditional paintings, sculptures, historical objects",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Not Mentioned",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "10": {
+      "page": 10,
+      "pdf_page": 10,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "3 Local foods",
+              "alt_answers": [],
+              "explanation": "The listening audio mentions historical places, capital cities, official languages, and tourist attractions, but local foods are not mentioned."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lefkoşa",
+              "alt_answers": [
+                "Nicosia",
+                "Lefkosa"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Girne",
+              "alt_answers": [
+                "Kyrenia"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Gazimağusa",
+              "alt_answers": [
+                "Famagusta"
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Turkish Cypriot",
+              "alt_answers": [
+                "They are Turkish Cypriot."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Lefkoşa",
+              "alt_answers": [
+                "The capital city is Lefkoşa."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Because it is the oldest known ship recovered from the Mediterranean Sea.",
+              "alt_answers": [
+                "It is special because it is the oldest shipwreck found in the Mediterranean."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "St. Nicholas Cathedral (Lala Mustafa Pasha Mosque)",
+              "alt_answers": [
+                "Lala Mustafa Pasha Mosque is the largest medieval building."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "They are about 500 years old.",
+              "alt_answers": [
+                "The Venetian walls are nearly 500 years old."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Germany has a different vowel sound (/dʒɜːrməni/) compared to Mali, Italy, and America."
+            },
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Scotland has a different initial/vowel sound context compared to Canada, France, and Mexico."
+            },
+            {
+              "label": "3.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Coast has an /oʊ/ sound, whereas cinema, centre, and city start with /sɪ/ or /sɛ/."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Canadian has a different stress and ending sound compared to Pakistan, Afghanistan, and Guatemala."
+            },
+            {
+              "label": "5.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Ukraine starts with a /juː/ sound, whereas Brazil, Spain, and Malaysia start with /b/, /sp/, and /m/."
+            },
+            {
+              "label": "6.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Place has a long /eɪ/ sound, while language, nationality, and map have different vowel sounds."
+            },
+            {
+              "label": "7.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Waterfall has a short /ɔː/ or /æ/ structure differently from calm, sauna, and draw."
+            },
+            {
+              "label": "8.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Attraction has a primary stress on the second syllable, unlike square, chair, and airport."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "a Listen to the audio and match each sentence to its speaker: Ted or Liz.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Liz",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Ted",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Liz",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Ted",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Ted",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Liz",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "Ted",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "Liz",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b Listen to the audio again and circle the correct option to complete each sentence.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Listen to the audio again and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "She checks her messages first and then gets out of bed.",
+              "alt_answers": [
+                "After getting out of bed, she checks her messages first.",
+                "She looks at her messages before getting out of bed."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Ted keeps his books in a locker.",
+              "alt_answers": [
+                "Ted uses a locker for his books.",
+                "It is Ted who keeps his books in a locker."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "He sometimes stays in the classroom and works on his tasks.",
+              "alt_answers": [
+                "He remains in the classroom to work on his assignments sometimes.",
+                "He sometimes works on his tasks while staying inside the classroom."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "He relaxes before he starts working on his tasks at home.",
+              "alt_answers": [
+                "He takes a rest before starting his home tasks.",
+                "He usually relaxes before working on his tasks at home."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d Listen to the audio and circle the sentences you hear.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "h Read the text quickly and match the sentences to the correct person, Bora or Bartu.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bora",
+              "alt_answers": [],
+              "explanation": "The text states that Bora makes his bed and takes a shower in the morning."
+            },
+            {
+              "label": "2.",
+              "answer": "Bartu",
+              "alt_answers": [],
+              "explanation": "The text states that Bartu cleans his face in the morning and charges his phone."
+            },
+            {
+              "label": "3.",
+              "answer": "Bora",
+              "alt_answers": [],
+              "explanation": "Bora walks to school because he likes to be active in the mornings."
+            },
+            {
+              "label": "4.",
+              "answer": "Bartu",
+              "alt_answers": [],
+              "explanation": "Bartu listens to the teacher carefully and usually reads during breaks."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i Read the text carefully to complete the table.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Time of Day",
+            "Bora...",
+            "Bartu..."
+          ],
+          "table_rows": [
+            [
+              "In the Morning",
+              "makes his bed and takes a shower",
+              "goes to the bathroom first and cleans his face"
+            ],
+            [
+              "Before Leaving Home",
+              "checks his emails",
+              "charges his phone"
+            ],
+            [
+              "To School",
+              "walks",
+              "takes the bus"
+            ],
+            [
+              "At School",
+              "takes notes quickly",
+              "listens to the teacher carefully"
+            ],
+            [
+              "During Breaks",
+              "chats with his friends",
+              "usually reads a book"
+            ],
+            [
+              "After School",
+              "relaxes for a while",
+              "does his homework immediately"
+            ],
+            [
+              "In the Evening",
+              "helps his mother with household chores and plays football with his friends",
+              "watches a film or a documentary and goes shopping with his father"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "j Read the text again and circle the answers to the questions.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "According to the text, Bartu goes to the bathroom first to clean his face."
+            },
+            {
+              "label": "2.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Bora walks to school because he likes to be active in the mornings."
+            },
+            {
+              "label": "3.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Before bed, they both plan their tasks for the next day."
+            },
+            {
+              "label": "4.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Twins have different routines because they have different preferences and daily activities."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k Complete the paragraph below with the correct forms of the words and phrases highlighted in the text. One is extra.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "get dressed",
+              "alt_answers": [],
+              "explanation": "Morning routine action of putting on clothes quickly."
+            },
+            {
+              "label": "2.",
+              "answer": "takes the bus",
+              "alt_answers": [],
+              "explanation": "Means of transportation used because it is too far."
+            },
+            {
+              "label": "3.",
+              "answer": "take notes",
+              "alt_answers": [],
+              "explanation": "Action done while listening to the teacher carefully."
+            },
+            {
+              "label": "4.",
+              "answer": "relaxes",
+              "alt_answers": [],
+              "explanation": "What is done for a while instead of homework sometimes."
+            },
+            {
+              "label": "5.",
+              "answer": "go to bed",
+              "alt_answers": [],
+              "explanation": "Action done at night to rest for the next day."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l Use the clues below to complete the crossword puzzle.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 4",
+              "answer": "join",
+              "alt_answers": [],
+              "explanation": "To take part in an activity."
+            },
+            {
+              "label": "ACROSS 5",
+              "answer": "learn",
+              "alt_answers": [],
+              "explanation": "To get knowledge or skill."
+            },
+            {
+              "label": "ACROSS 7",
+              "answer": "slowly",
+              "alt_answers": [],
+              "explanation": "Not quickly."
+            },
+            {
+              "label": "ACROSS 8",
+              "answer": "seldom",
+              "alt_answers": [],
+              "explanation": "Almost never."
+            },
+            {
+              "label": "DOWN 1",
+              "answer": "occasionally",
+              "alt_answers": [],
+              "explanation": "Sometimes but not often."
+            },
+            {
+              "label": "DOWN 2",
+              "answer": "attend",
+              "alt_answers": [],
+              "explanation": "To be present at the class."
+            },
+            {
+              "label": "DOWN 3",
+              "answer": "repeat",
+              "alt_answers": [],
+              "explanation": "To say or write something again."
+            },
+            {
+              "label": "DOWN 6",
+              "answer": "never",
+              "alt_answers": [],
+              "explanation": "Not at any time."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "a",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "architect",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "architectural office",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "pharmacist",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "pharmacy",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "software developer",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "company",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "journalist",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "news agency",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "security guard",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "building",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Lara needs to write about jobs for her school project."
+            },
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Cousin Jeremy is a software developer."
+            },
+            {
+              "label": "3.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Cousin Emily travels as a journalist to report news."
+            },
+            {
+              "label": "4.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Lara wants to be an architect like her uncle Larry in the listening text."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Four doctors drop a box of hot chocolate in the shop.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Mum makes many nice meals on Monday morning.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Singing and running in the evening is exhausting.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Pharmacists prepare perfect pills for patients.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mum, I need to write about jobs for my project.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "That sounds interesting. Okay, then let’s start with your uncle, Larry.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "He has his own law firm, and he defends people in court.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "g) Complete the dialogues below, using too or enough with the words in parentheses.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. 1",
+              "answer": "too big",
+              "alt_answers": [],
+              "explanation": "Cümlede 'for me' yapısından önce olumsuz anlam veren 'too' kullanılmalıdır."
+            },
+            {
+              "label": "1. 2",
+              "answer": "warm enough",
+              "alt_answers": [],
+              "explanation": "Yeterli sıcaklık anlamı için sıfattan sonra 'enough' kullanılır."
+            },
+            {
+              "label": "1. 3",
+              "answer": "thick enough",
+              "alt_answers": [],
+              "explanation": "Yeterince kalın anlamı için sıfattan sonra 'enough' kullanılır."
+            },
+            {
+              "label": "1. 4",
+              "answer": "comfortable enough",
+              "alt_answers": [],
+              "explanation": "Rahatlık yeterliliği için sıfattan sonra 'enough' kullanılır."
+            },
+            {
+              "label": "2. 1",
+              "answer": "too short",
+              "alt_answers": [],
+              "explanation": "Şekillendirmek için aşırı kısa anlamı verir."
+            },
+            {
+              "label": "2. 2",
+              "answer": "stylish enough",
+              "alt_answers": [],
+              "explanation": "Yeterince şık anlamı için sıfattan sonra 'enough' gelir."
+            },
+            {
+              "label": "2. 3",
+              "answer": "too curly",
+              "alt_answers": [],
+              "explanation": "Kolayca şekil vermeyi engelleyecek kadar kıvırcık anlamı katar."
+            },
+            {
+              "label": "2. 4",
+              "answer": "thick enough",
+              "alt_answers": [],
+              "explanation": "Her tarzda güzel duracak kadar kalın anlamı verir."
+            },
+            {
+              "label": "3. 1",
+              "answer": "too full",
+              "alt_answers": [],
+              "explanation": "Kapatılamayacak kadar dolu olduğunu belirtir."
+            },
+            {
+              "label": "3. 2",
+              "answer": "big enough",
+              "alt_answers": [],
+              "explanation": "Her şey için yeterli büyüklükte olmadığını belirtir."
+            },
+            {
+              "label": "3. 3",
+              "answer": "light enough",
+              "alt_answers": [],
+              "explanation": "Kolayca taşınabilecek kadar hafif olması gerektiğini belirtir."
+            },
+            {
+              "label": "4. 1",
+              "answer": "too small",
+              "alt_answers": [],
+              "explanation": "Tüm kitaplar için küçük kalacağı anlamı verir."
+            },
+            {
+              "label": "4. 2",
+              "answer": "too big",
+              "alt_answers": [],
+              "explanation": "Taşımak için fazla büyük olduğunu ifade eder."
+            },
+            {
+              "label": "4. 3",
+              "answer": "spacious enough",
+              "alt_answers": [],
+              "explanation": "Eşyalar için yeterince geniş olduğunu belirtir."
+            },
+            {
+              "label": "4. 4",
+              "answer": "strong enough",
+              "alt_answers": [],
+              "explanation": "Dizüstü bilgisayarı taşıyacak kadar sağlam olduğunu sorar."
+            },
+            {
+              "label": "4. 5",
+              "answer": "too expensive",
+              "alt_answers": [],
+              "explanation": "Satın alınamayacak kadar pahalı olmadığını ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h) Read the paragraphs about three students who prepare for their school's talent show. Complete each paragraph, using too or enough with the words given in parentheses.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "too fast",
+              "alt_answers": [],
+              "explanation": "İnsanların onu takip edememesinin sebebi çok hızlı konuşmasıdır."
+            },
+            {
+              "label": "2",
+              "answer": "loud enough",
+              "alt_answers": [],
+              "explanation": "Herkesin duyması için sesinin yeterince yüksek olduğunu belirtir."
+            },
+            {
+              "label": "3",
+              "answer": "confident enough",
+              "alt_answers": [],
+              "explanation": "Büyük kalabalıklar önünde performans sergileyecek kadar özgüvenli olduğunu gösterir."
+            },
+            {
+              "label": "4",
+              "answer": "quick enough",
+              "alt_answers": [],
+              "explanation": "Müziğin ritmine ayak uydurabilecek kadar hızlı olduğunu ifade eder."
+            },
+            {
+              "label": "5",
+              "answer": "too slippery",
+              "alt_answers": [],
+              "explanation": "Dans ederken dikkatli olmasını gerektirecek kadar kaygan bir zemin olduğunu gösterir."
+            },
+            {
+              "label": "6",
+              "answer": "expressive enough",
+              "alt_answers": [],
+              "explanation": "Seyircilerin duyguları net görebilmesi için yeterince ifade gücüne sahip olduğunu belirtir."
+            },
+            {
+              "label": "7",
+              "answer": "too quiet",
+              "alt_answers": [],
+              "explanation": "Daha net konuşma pratikleri yapmasının sebebi sesinin bazen çok sessiz/kısık olmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "e Read the text and complete the sentences with on, in, or at.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "in",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "at",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "in",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "at",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "at",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "in",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "at",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "in",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "at",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "on",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "11.",
+              "answer": "in",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f Circle the correct preposition in each sentence.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "at",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "at, at",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "on",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "on",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "in",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "on",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "on",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "in",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g Complete each sentence below, using a correct preposition and a suitable workplace as in the example.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "at a laboratory",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "in a courtroom",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "at a photography studio",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "at a clinic",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "at home or in a studio",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "h Read the texts quickly and write what the job description is.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Reporter",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Bank customer service representative",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Software developer",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Marketing specialist / Manager",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i Read the texts quickly again and circle the topic that is not mentioned.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "k",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The text mentions Sandra's short, straight hair."
+            },
+            {
+              "label": "2.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The text mentions Sandra is neither slim nor overweight."
+            },
+            {
+              "label": "3.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The text mentions Sandra has fair skin and Stefan has pale skin."
+            },
+            {
+              "label": "4.",
+              "answer": "Not checked",
+              "alt_answers": [],
+              "explanation": "Nationality is not mentioned in the text."
+            },
+            {
+              "label": "5.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "Personality traits like generosity, kindness, and shyness are mentioned."
+            },
+            {
+              "label": "6.",
+              "answer": "Not checked",
+              "alt_answers": [],
+              "explanation": "Age is not specified in the text."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "generous / kind",
+              "alt_answers": [
+                "kind / generous",
+                "helpful / caring"
+              ],
+              "explanation": "Sandra supports charities and helps young artists."
+            },
+            {
+              "label": "2.",
+              "answer": "quiet",
+              "alt_answers": [
+                "shy / reserved",
+                "silent / introverted"
+              ],
+              "explanation": "Stefan is surprisingly quiet in social settings."
+            },
+            {
+              "label": "3.",
+              "answer": "confident",
+              "alt_answers": [
+                "sure of himself / self-assured",
+                "bold / courageous"
+              ],
+              "explanation": "Diallo has a confident attitude and is an exceptional player."
+            },
+            {
+              "label": "4.",
+              "answer": "smart",
+              "alt_answers": [
+                "clever / intelligent",
+                "bright / brilliant"
+              ],
+              "explanation": "Sandra is described as a smart actress."
+            },
+            {
+              "label": "5.",
+              "answer": "shy",
+              "alt_answers": [
+                "nervous / timid",
+                "introverted / reserved"
+              ],
+              "explanation": "Stefan feels shy in front of crowds."
+            },
+            {
+              "label": "6.",
+              "answer": "generous",
+              "alt_answers": [
+                "kind / charitable",
+                "giving / helpful"
+              ],
+              "explanation": "Diallo regularly donates large amounts of money to support schools."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Her generosity and kindness make her stand out.",
+              "alt_answers": [
+                "People value her positive attitude, generosity, and kindness.",
+                "Her kind and generous nature makes her noticeable."
+              ],
+              "explanation": "She actively supports charities and helps young artists."
+            },
+            {
+              "label": "2.",
+              "answer": "He is not very tall, has pale skin and messy brown hair, and is quiet and shy.",
+              "alt_answers": [
+                "He does not look like a typical celebrity because of his physical traits and introverted personality.",
+                "His appearance and shy nature differ from the standard celebrity image."
+              ],
+              "explanation": "He is a gifted composer who is quiet in social settings and shy in front of crowds."
+            },
+            {
+              "label": "3.",
+              "answer": "He donates large amounts of money to support schools and provide resources for students in need.",
+              "alt_answers": [
+                "By giving money to schools and helping students in need within his community.",
+                "He provides financial support to local schools and needy students."
+              ],
+              "explanation": "He gives back to his community by donating money to support schools."
+            },
+            {
+              "label": "4.",
+              "answer": "He is polite, generous, dedicated, and confident.",
+              "alt_answers": [
+                "He has a polite, generous, and confident personality.",
+                "He is hard-working, confident, kind, and generous."
+              ],
+              "explanation": "His dedication, confident attitude, polite and generous nature are mentioned."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Word Search",
+              "answer": "Completed in puzzle grid.",
+              "alt_answers": [],
+              "explanation": "Students find the listed adjectives hidden horizontally, vertically, or diagonally."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Jada greets Lance and says 'You look amazing!' regarding his new sweatshirt."
+            },
+            {
+              "label": "2.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Jada responds with 'What a good person!' after hearing about the teacher's friendly and funny nature."
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Jada accepts the introduction by saying 'That sounds great! Thanks.'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "p",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "'That sounds great!' is used when an idea sounds exciting."
+            },
+            {
+              "label": "2.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "'What a good person!' is used when someone does a kind act like feeding stray cats."
+            },
+            {
+              "label": "3.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "'You look amazing!' is a compliment for a new hairstyle."
+            },
+            {
+              "label": "4.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "'He is too young!' is used when someone is not old enough for a horror film."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "q",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Notes",
+              "answer": "She has long brown hair, wears a backpack and glasses, and she seems smart, hardworking, and friendly.",
+              "alt_answers": [
+                "Appearance: Long straight hair, casual clothes. Personality: Studious, kind, and cheerful.",
+                "She has medium-length hair and carries a laptop; she appears to be clever and helpful."
+              ],
+              "explanation": "Student takes descriptive notes based on the photo of the girl in the library."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "r",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Dialogue",
+              "answer": "- Do you know our new classmate? - Yes, I do. Her name is Elif. - What type of person is she? - She is very smart and helpful. - That sounds great!",
+              "alt_answers": [
+                "- Have you met the new girl? - Yes! She looks amazing with her new bag. She is very friendly too.",
+                "- What do you think of our new classmate? - She seems a bit shy, but she is very clever."
+              ],
+              "explanation": "Students write a short dialogue using phrases from Exercise o to describe the new student."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "She is neither slim nor overweight. She has short, straight hair in a stylish cut and fair skin.",
+              "alt_answers": [
+                "She has fair skin, short straight hair, and a balanced weight.",
+                "She has a stylish short straight haircut, fair skin, and an average build."
+              ],
+              "explanation": "Based on the description of Sandra Wealthmere in the reading text corresponding to the first photo."
+            },
+            {
+              "label": "2.",
+              "answer": "He has pale skin, messy brown hair, and is not very tall.",
+              "alt_answers": [
+                "He has short stature, pale skin, and messy brown hair.",
+                "He is not very tall, with messy brown hair and pale skin."
+              ],
+              "explanation": "Based on the description of Stefan Sonfield corresponding to the second photo."
+            },
+            {
+              "label": "3.",
+              "answer": "He is of medium height and does not have the typical body shape expected in basketball.",
+              "alt_answers": [
+                "He has a medium height and an athletic build different from typical basketball players.",
+                "He is of medium height and does not match the usual body shape for basketball."
+              ],
+              "explanation": "Based on the description of Diallo Vaylen corresponding to the third photo."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Best Title",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "The text emphasizes that success comes from character, talent, and actions rather than physical appearance."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "j Read the texts carefully and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "News Media looks for a five-year-experienced reporter.",
+              "alt_answers": [
+                "They are looking for a reporter with five years of experience.",
+                "A five-year-experienced reporter is wanted by News Media."
+              ],
+              "explanation": "The text states: 'We are looking for a five-year-experienced reporter.'"
+            },
+            {
+              "label": "2.",
+              "answer": "Language Learning offers the service to millions of users to learn foreign languages.",
+              "alt_answers": [
+                "It helps millions of users learn foreign languages.",
+                "The service is offered to people who want to learn foreign languages."
+              ],
+              "explanation": "The text states: 'help millions of our users learn foreign languages.'"
+            },
+            {
+              "label": "3.",
+              "answer": "Vivid Bank wants the employee to contact clients through meaningful conversations.",
+              "alt_answers": [
+                "Through meaningful conversations.",
+                "By building a personal connection with customers through meaningful conversations."
+              ],
+              "explanation": "The text states: 'build a personal connection with customers through meaningful conversations.'"
+            },
+            {
+              "label": "4.",
+              "answer": "Local Textile looks for a peer because they want someone to work with to succeed in global textile marketing.",
+              "alt_answers": [
+                "In order to work with a peer to help market globally and benefit from company success.",
+                "To collaborate and work with a peer in global textile marketing."
+              ],
+              "explanation": "The text mentions working with a peer for global textile marketing and business success."
+            },
+            {
+              "label": "5.",
+              "answer": "Example: I would like to work as a software developer because I enjoy building innovative AI-powered products.",
+              "alt_answers": [
+                "Example: I would like to work as a reporter because I like interviewing people and writing news.",
+                "Example: I want to work as a bank clerk to help customers with financial accounts."
+              ],
+              "explanation": "This is a personal opinion question based on the reading texts."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k Match the highlighted words and phrases in the texts to the definitions below. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "bank",
+              "alt_answers": [],
+              "explanation": "An organisation that provides financial services."
+            },
+            {
+              "label": "2.",
+              "answer": "report",
+              "alt_answers": [],
+              "explanation": "To give people information about something heard, seen, or done."
+            },
+            {
+              "label": "3.",
+              "answer": "manage",
+              "alt_answers": [],
+              "explanation": "To control or be in charge of a business or organisation."
+            },
+            {
+              "label": "4.",
+              "answer": "news agency",
+              "alt_answers": [],
+              "explanation": "An organisation that collects news and supplies it to media companies."
+            },
+            {
+              "label": "5.",
+              "answer": "serve",
+              "alt_answers": [],
+              "explanation": "To provide an area or group of people with a product or service."
+            },
+            {
+              "label": "6.",
+              "answer": "software",
+              "alt_answers": [],
+              "explanation": "Programs used by a computer for doing particular jobs."
+            },
+            {
+              "label": "7.",
+              "answer": "develop",
+              "alt_answers": [],
+              "explanation": "To start to have a skill or ability that becomes better and stronger."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l Do the crossword puzzle below, using the given clues.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 3",
+              "answer": "lawyer",
+              "alt_answers": [],
+              "explanation": "A person who advises people about the law."
+            },
+            {
+              "label": "ACROSS 6",
+              "answer": "accountant",
+              "alt_answers": [],
+              "explanation": "Keeps or checks financial accounts."
+            },
+            {
+              "label": "ACROSS 9",
+              "answer": "psychologist",
+              "alt_answers": [],
+              "explanation": "Studies and is trained in psychology."
+            },
+            {
+              "label": "ACROSS 10",
+              "answer": "bank clerk",
+              "alt_answers": [],
+              "explanation": "Deals with customers in a bank."
+            },
+            {
+              "label": "DOWN 1",
+              "answer": "scientist",
+              "alt_answers": [],
+              "explanation": "Is expert in the natural sciences."
+            },
+            {
+              "label": "DOWN 2",
+              "answer": "pharmacist",
+              "alt_answers": [],
+              "explanation": "Sells medicines to the public in a shop."
+            },
+            {
+              "label": "DOWN 4",
+              "answer": "journalist",
+              "alt_answers": [],
+              "explanation": "Collects and writes news."
+            },
+            {
+              "label": "DOWN 5",
+              "answer": "businessman",
+              "alt_answers": [],
+              "explanation": "Works in business, especially at a high level."
+            },
+            {
+              "label": "DOWN 7",
+              "answer": "photographer",
+              "alt_answers": [],
+              "explanation": "Takes photographs, especially as a job."
+            },
+            {
+              "label": "DOWN 8",
+              "answer": "architect",
+              "alt_answers": [],
+              "explanation": "Designs buildings."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "m Complete the dialogue with the expressions given below. One is extra.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c) he's responsible for",
+              "alt_answers": [],
+              "explanation": "An architect designs plans, so he is responsible for designing them."
+            },
+            {
+              "label": "2.",
+              "answer": "b) she's in charge of",
+              "alt_answers": [],
+              "explanation": "A security guard is in charge of the building and order."
+            },
+            {
+              "label": "3.",
+              "answer": "a) great job",
+              "alt_answers": [],
+              "explanation": "Expressing admiration for becoming a lawyer: 'Wow, great job!'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n Choose two different jobs you have learnt throughout this theme and write a short paragraph to compare them.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "An architect and a security guard have very different jobs. An architect usually works indoors in an office designing buildings, whereas a security guard works at public places like shopping centres. Architects need creativity and drawing skills, but security guards need to be alert and physically fit. Both jobs have important responsibilities, but their work settings and daily tasks are completely distinct.",
+              "alt_answers": [
+                "Comparing a teacher and a doctor: Teachers work in schools educating students indoors, while doctors work in hospitals examining patients. Both need strong communication skills and patience, but doctors require specialized medical training and often work flexible or night shifts.",
+                "An engineer works in an office or on site designing structures, while a chef works in a restaurant kitchen preparing meals. Engineers need strong math and problem-solving skills, whereas chefs need creativity and culinary skills."
+              ],
+              "explanation": "Students compare two chosen jobs using the guiding points provided in the book."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "a Listen to the audio and circle what it is about.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Renting a flat",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b Listen to the audio again to complete the sentences below.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "sofa",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "dishwasher",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "desk",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "bathtub",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Listen to the audio again to choose the correct answer for each question.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d Put the words in the correct category. Then listen and check your answers.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Category",
+            "Words"
+          ],
+          "table_rows": [
+            [
+              "quilt",
+              "cash, cushion, glass, mirror"
+            ],
+            [
+              "round",
+              "bus, queen, room, sun"
+            ],
+            [
+              "sofa",
+              "bouquet, equipment, shampoo"
+            ],
+            [
+              "shiny",
+              "(None)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e Listen and say the tongue twisters aloud.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1-4",
+              "answer": "Pronunciation practice activity focusing on specific sounds.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "i Read the text quickly and circle the best topic.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "i",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text discusses three different traditional houses from various cultures, making 'Traditional houses from different parts of the world' the best topic."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j Read the text quickly again and write the names of the houses in the photos below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "hanok",
+              "alt_answers": [],
+              "explanation": "A traditional Korean house with curved tile roofs."
+            },
+            {
+              "label": "2",
+              "answer": "yurt",
+              "alt_answers": [],
+              "explanation": "A round tent used in Central Asia."
+            },
+            {
+              "label": "3",
+              "answer": "mudhif",
+              "alt_answers": [],
+              "explanation": "A special guest house made with reeds and mud in southern Iraq."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k Read the text carefully and write True (T), False (F), or Not Mentioned (NM) for the statements below.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "The text states: 'It has a wooden frame and thick fabric walls. These walls help keep the heat in... and cool air in...'"
+            },
+            {
+              "label": "2",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": "Yurts are described as having a single round room with a low table in the centre, not more than one room."
+            },
+            {
+              "label": "3",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "The text states: 'Many hanoks have a small wooden terrace outside. Families sit there to rest...'"
+            },
+            {
+              "label": "4",
+              "answer": "NM",
+              "alt_answers": [],
+              "explanation": "The text mentions that people sit on the floor, often on soft cushions, but does not mention beds."
+            },
+            {
+              "label": "5",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": "The text states that people build mudhifs specifically with reeds and mud from the marshes, so they use them frequently."
+            },
+            {
+              "label": "6",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "The text states: 'It does not have many rooms but a big hall; there, guests sit, talk, and often drink tea together.'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "a Listen to the audio and match each sentence to its speaker: Eren or Lena.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lena",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Eren",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Eren",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Lena",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Lena",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Eren",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "Lena",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "Eren",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b Listen to the audio again and circle the correct option to complete each sentence.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Listen to the audio again and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Seafood and falafel.",
+              "alt_answers": [
+                "She talks about seafood and falafel from the previous year.",
+                "Seafood and falafel were the dishes she mentioned."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Coconut cake and chocolate biscuits.",
+              "alt_answers": [
+                "Visitors can try coconut cake and chocolate biscuits.",
+                "Coconut cakes and chocolate biscuits are available."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Couscous with yoghurt sauce.",
+              "alt_answers": [
+                "He wants to try couscous.",
+                "Couscous with yoghurt sauce is new for him."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "She describes it as sweet and refreshing.",
+              "alt_answers": [
+                "It is described as a sweet and refreshing dish.",
+                "She says it has a sweet and refreshing taste."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "At 10 PM.",
+              "alt_answers": [
+                "The fair finishes at ten o'clock in the evening.",
+                "It ends at 10:00 PM."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Her family.",
+              "alt_answers": [
+                "She is going to the fair with her family members.",
+                "Her family will accompany her."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d Listen to the audio and circle the sentences you hear.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "e Complete the sentences, using the correct form of The Simple Present Tense or The Present Progressive Tense and the words in parentheses.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "celebrate",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "visit",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "are gathering",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "are preparing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "buy",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "are not doing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "does not love",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "is planning",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "am wondering",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f Rewrite the sentences below, using the words in parentheses and considering the other changes in the sentences.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Aslı is planning a trip to Amasya to attend the local food festival.",
+              "alt_answers": [
+                "A trip to Amasya to attend the local food festival is being planned by Aslı.",
+                "Aslı plans to attend the local food festival by taking a trip to Amasya."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Daisy has enough time to prepare her projects for next week.",
+              "alt_answers": [
+                "Projects for next week can be prepared by Daisy as she has enough time.",
+                "Daisy possesses enough time for preparing her projects for next week."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Why do people put so much importance on the local events in their city?",
+              "alt_answers": [
+                "For what reason do people place great importance on local events in the city?",
+                "Why is so much importance placed on local city events by people?"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "It is Jack's turn to make dinner, but Henry and Alice are not preparing a meal in the kitchen now.",
+              "alt_answers": [
+                "Although it is Jack's turn to make dinner, Henry and Alice are currently not preparing a meal in the kitchen.",
+                "Henry and Alice are not preparing a meal in the kitchen now, even though it is Jack's turn to make dinner."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Why is Dad wearing something so elegant? Is he going to an official meeting?",
+              "alt_answers": [
+                "For what reason is Dad dressed so elegantly, and is he heading to an official meeting?",
+                "Is Dad going to an official meeting? Why is he wearing such elegant clothes?"
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g Look at the photos and write what is happening in each.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "They are having dinner together at a family gathering.",
+              "alt_answers": [
+                "Family members are sharing a meal and enjoying time together.",
+                "People are celebrating and eating around a festive table."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "A businesswoman is working on her laptop in an office.",
+              "alt_answers": [
+                "A woman is sitting at her desk with a laptop and a cup of coffee.",
+                "An office worker is busy with her computer tasks."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "An adult and a child are studying or doing homework together.",
+              "alt_answers": [
+                "A man and a boy are working on a project with colorful pens and papers.",
+                "They are sitting at a table and drawing or writing."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Two people are talking and working in a greenhouse.",
+              "alt_answers": [
+                "A man and a woman are examining plants in a garden center.",
+                "Gardener colleagues are discussing flowers inside a glasshouse."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "h Read the text quickly and circle the title of it.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "4. The Spirit of Diwali: Light, Joy, and Giving",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "i Read the text quickly to match the topics below to the paragraphs. One is extra.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Paragraph D",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Paragraph A",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Extra",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Paragraph C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Paragraph E",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Paragraph B",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j Read the text and write True (T), False (F), or Not Mentioned (NM) for the statements below.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "False",
+              "alt_answers": [
+                "F"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "True",
+              "alt_answers": [
+                "T"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "False",
+              "alt_answers": [
+                "F"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "True",
+              "alt_answers": [
+                "T"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "False",
+              "alt_answers": [
+                "F"
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "o Read the dialogue and complete it with the given expressions below. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "June expresses her admiration upon entering the house, saying 'What a nice house!'."
+            },
+            {
+              "label": "2.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Nehir mentions the comfort and feeling of being in one's own place, matching 'There's no place like home'."
+            },
+            {
+              "label": "3.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Nehir offers hospitality by telling June to 'Make yourself at home'."
+            },
+            {
+              "label": "4.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "June looks forward to her new place and finishing touches, exclaiming 'Home sweet home'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "p Look at the photo. Describe and write a paragraph about it, considering the prompts below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "The photo shows a modern and spacious open-plan living room combined with a kitchen. There is a comfortable sofa, a coffee table, a dining table with chairs, and contemporary lighting fixtures. It is a warm and inviting space to relax, have meals, and spend time with friends or family.",
+              "alt_answers": [
+                "This is a contemporary living area and kitchen. It features stylish furniture, a dining set, and soft carpets, making it ideal for relaxing and socializing.",
+                "The room is a modern combination of a kitchen and lounge area, furnished with a cozy sofa, wooden dining table, and nice lamps for family activities and dinner."
+              ],
+              "explanation": "Students use the provided visual prompts (type of room, furniture, activities) to write a descriptive paragraph."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "n Complete the dialogue with the statements below. One is extra.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Janette talks about the rich spices immediately after, which fits 'This tastes amazing!'."
+            },
+            {
+              "label": "2.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Fredrik's reply 'Me neither' matches Janette expressing that she is full but cannot stop eating."
+            },
+            {
+              "label": "3.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Janette's comment about wanting to eat Turkish pizza all day follows 'What a delicious meal!'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "o Read the situations below and match them to the statements (a-d) in Exercise n.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d",
+              "alt_answers": [
+                "d) You are good at cooking!",
+                "You say: d"
+              ],
+              "explanation": "Complimenting someone on their cooking skills corresponds to statement d."
+            },
+            {
+              "label": "2.",
+              "answer": "b",
+              "alt_answers": [
+                "b) I'm full, but I can't stop eating!",
+                "You say: b"
+              ],
+              "explanation": "Eating a lot but not being able to stop corresponds to statement b."
+            },
+            {
+              "label": "3.",
+              "answer": "c",
+              "alt_answers": [
+                "c) This tastes amazing!",
+                "You say: c"
+              ],
+              "explanation": "Describing a savory and tender spicy curry corresponds to statement c."
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [
+                "a) What a delicious meal!",
+                "You say: a"
+              ],
+              "explanation": "Praising a fantastic-tasting chocolate cake corresponds to statement a."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "p Imagine you are a food blogger. Use the sentence starter below and the statements in Exercise n to write a review about a food festival you are attending.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Review",
+              "answer": "I am at the festival area at the moment, and there are food stalls serving delicious food. I’m full, but I can’t stop eating. I think this tastes amazing! What a delicious meal!",
+              "alt_answers": [
+                "I am at the festival area at the moment, and there are food stalls serving delicious food. I’m full, but I can’t stop eating. I think you're good at cooking and this tastes amazing!",
+                "I am at the festival area at the moment, and there are food stalls serving delicious food. I’m full, but I can’t stop eating. I think the dishes are wonderful and what a delicious meal!"
+              ],
+              "explanation": "Student creates a short blog review combining the provided starter with sentences from exercise n."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "a Look at the photos and match them to the given expressions",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c (upcycle)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "d (reducing consumption)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "b (waste materials)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b Listen to the audio and circle the topics below that are not mentioned",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Not mentioned topics",
+              "answer": "2, 3 and 5",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Listen to the audio carefully and complete the table below",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Actions",
+            "Results"
+          ],
+          "table_rows": [
+            [
+              "Spending time in nature",
+              "Reduces stress and makes us feel peaceful"
+            ],
+            [
+              "Reducing daily energy consumption",
+              "Saves natural resources and lowers bills"
+            ],
+            [
+              "Throwing waste into the dustbin",
+              "Keeps the environment clean and prevents pollution"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d Answer the questions below according to the audio",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Because it provides us with clean air, water, food, and a healthy habitat to survive.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "By turning off unnecessary lights, saving water, and using energy-efficient appliances.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "It means reusing discarded objects or materials in such a way as to create a product of a higher quality or value than the original.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "We can deliver them to local recycling bins, waste collection centers, or municipal recycling plants.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "I always separate my plastic and paper waste, save water, and plant trees whenever possible.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "l Read the text again and circle the answers to the questions.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m Use the clues below to complete the crossword puzzle.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 4",
+              "answer": "grassland",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 6",
+              "answer": "overfishing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 7",
+              "answer": "reduce",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 8",
+              "answer": "hide",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 1",
+              "answer": "rainforest",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 2",
+              "answer": "volunteer",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 3",
+              "answer": "prevent",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 5",
+              "answer": "disease",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "f",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "will change",
+              "alt_answers": [],
+              "explanation": "Future predictions use 'will change'."
+            },
+            {
+              "label": "2",
+              "answer": "do not use",
+              "alt_answers": [],
+              "explanation": "General facts and habits in the present use the Simple Present Tense."
+            },
+            {
+              "label": "3",
+              "answer": "will not need",
+              "alt_answers": [],
+              "explanation": "Future expectation uses the Simple Future Tense."
+            },
+            {
+              "label": "4",
+              "answer": "do",
+              "alt_answers": [],
+              "explanation": "Simple Present Tense for current habits."
+            },
+            {
+              "label": "5",
+              "answer": "will use",
+              "alt_answers": [],
+              "explanation": "Future plan/prediction uses 'will use'."
+            },
+            {
+              "label": "6",
+              "answer": "will remove",
+              "alt_answers": [],
+              "explanation": "Future prediction."
+            },
+            {
+              "label": "7",
+              "answer": "will be",
+              "alt_answers": [],
+              "explanation": "Future state."
+            },
+            {
+              "label": "8",
+              "answer": "will adopt",
+              "alt_answers": [],
+              "explanation": "Future prediction about adoption."
+            },
+            {
+              "label": "9",
+              "answer": "do not trust",
+              "alt_answers": [],
+              "explanation": "Simple Present Tense for general attitudes."
+            },
+            {
+              "label": "10",
+              "answer": "will not stop",
+              "alt_answers": [],
+              "explanation": "Future tense for expected action."
+            },
+            {
+              "label": "11",
+              "answer": "will help",
+              "alt_answers": [],
+              "explanation": "Future role of AI."
+            },
+            {
+              "label": "12",
+              "answer": "will not replace",
+              "alt_answers": [],
+              "explanation": "Future expectation."
+            },
+            {
+              "label": "13",
+              "answer": "will not read",
+              "alt_answers": [],
+              "explanation": "Future prediction."
+            },
+            {
+              "label": "14",
+              "answer": "will be",
+              "alt_answers": [],
+              "explanation": "Future state."
+            },
+            {
+              "label": "15",
+              "answer": "will bring",
+              "alt_answers": [],
+              "explanation": "Future outcome."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Will the whole world speak one language?",
+              "alt_answers": [
+                "Will one language be spoken by the whole world?",
+                "Is the whole world going to speak one language?"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "People will work from home in the future.",
+              "alt_answers": [
+                "In the future, people will work from home.",
+                "People in the future will work from home."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Will some artificial intelligence replace jobs by 2050?",
+              "alt_answers": [
+                "Will artificial intelligence replace some jobs by 2050?",
+                "By 2050, will some jobs be replaced by artificial intelligence?"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "I do not think scientists will discover new planets in the next five years.",
+              "alt_answers": [
+                "I think scientists will not discover new planets in the next five years.",
+                "Scientists will not discover new planets in the next five years, I think."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "Renewable energy sources will take the place of fossil fuels.",
+              "alt_answers": [
+                "Fossil fuels will be replaced by renewable energy sources.",
+                "Renewable energy will replace fossil fuels."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "In 2100, humans will travel to other galaxies with advanced spaceships.",
+              "alt_answers": [
+                "Humans will travel to other galaxies with advanced spaceships in 2100.",
+                "Advanced spaceships will take humans to other galaxies in 2100."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "In the future, I think robots will do all the housework.",
+              "alt_answers": [
+                "I think robots will help us with daily chores in the future.",
+                "Robots will become our best friends in the future, I think."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "I expect that space travel will be common for everyone.",
+              "alt_answers": [
+                "Space travel will be affordable for tourists in the future.",
+                "I expect that people will spend their holidays in space."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Because of advances in medicine, I believe humans will live longer.",
+              "alt_answers": [
+                "I believe people will live up to 120 years thanks to medical advances.",
+                "Medical technology will cure all major diseases."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "In my opinion, in the next fifty years, technology will control most cities.",
+              "alt_answers": [
+                "Technology will become completely integrated into our bodies.",
+                "Smart cities will dominate the world in fifty years."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "I think that in the future, self-driving cars will prevent all accidents.",
+              "alt_answers": [
+                "Self-driving cars will make traffic much safer.",
+                "Nobody will own traditional cars in the future."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "I believe that in the future, artificial intelligence will compose symphonies.",
+              "alt_answers": [
+                "Artificial intelligence will make human life completely effortless.",
+                "AI will manage all global systems."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Summary",
+              "answer": "The text is about the evolution of cinema through modern technologies like VR, AI, AR, and 5G, and Türkiye's technological advancements.",
+              "alt_answers": [
+                "It discusses how cutting-edge technologies transform filmmaking and development plans in Türkiye.",
+                "The passage explains modern film-making technologies and Gebze Informatics Valley."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Technology helps the film-making process reduce cost and time.",
+              "alt_answers": [
+                "1",
+                "Technology reduces cost and time in filmmaking."
+              ],
+              "explanation": "The text mentions efficiency and automation, but reducing 'cost' is not explicitly stated as a main topic compared to the others."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "k Read the text carefully and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "It provides audiences the feeling of being involved in the film.",
+              "alt_answers": [
+                "Virtual reality offers viewers the sensation of participating directly in the movie.",
+                "It gives the audience a sense of engagement inside the film using special headsets."
+              ],
+              "explanation": "Based on the reading text about virtual reality in filmmaking."
+            },
+            {
+              "label": "2.",
+              "answer": "It considers their previous performance by using facial recognition software.",
+              "alt_answers": [
+                "Artificial intelligence evaluates past performances through facial recognition to choose the best actor.",
+                "It uses software to analyze previous acting records and facial features."
+              ],
+              "explanation": "AI analyzes past roles and facial recognition data to decide the best fit."
+            },
+            {
+              "label": "3.",
+              "answer": "Because it puts digital features into real-world scenes, creating an interactive experience.",
+              "alt_answers": [
+                "It blends fiction and reality by adding digital components into physical environments.",
+                "AR takes filmmaking further by introducing interactive digital elements into actual settings."
+              ],
+              "explanation": "Augmented reality merges virtual objects with the real physical world."
+            },
+            {
+              "label": "4.",
+              "answer": "It offers a place where information turns into technology, and technology turns into products that make life easier.",
+              "alt_answers": [
+                "It provides an environment for developing technologies and transforming ideas into practical products.",
+                "Gebze Informatics Valley serves as an innovation hub in Türkiye."
+              ],
+              "explanation": "As stated in the final paragraph of the preceding reading text."
+            },
+            {
+              "label": "5.",
+              "answer": "I think fully immersive holographic cinemas and AI-generated personalized storylines will be available.",
+              "alt_answers": [
+                "Cinemas in the future might feature complete sensory immersion and interactive plots.",
+                "Future movies could be fully experienced through direct neural interfaces."
+              ],
+              "explanation": "Open-ended personal prediction question based on the sci-fi cinema theme."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l Match the highlighted words and phrases in the text to the definitions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "crew",
+              "alt_answers": [],
+              "explanation": "A group of people with special skills working together."
+            },
+            {
+              "label": "2.",
+              "answer": "artificial intelligence",
+              "alt_answers": [],
+              "explanation": "Computer systems mimicking human intelligence."
+            },
+            {
+              "label": "3.",
+              "answer": "technological",
+              "alt_answers": [],
+              "explanation": "Connected with technology."
+            },
+            {
+              "label": "4.",
+              "answer": "explore",
+              "alt_answers": [],
+              "explanation": "To examine a subject or possibility to find out more."
+            },
+            {
+              "label": "5.",
+              "answer": "director",
+              "alt_answers": [],
+              "explanation": "Person in charge of a film or play telling actors and staff what to do."
+            },
+            {
+              "label": "6.",
+              "answer": "virtual reality",
+              "alt_answers": [],
+              "explanation": "Computer-created images and sounds that seem almost real."
+            },
+            {
+              "label": "7.",
+              "answer": "actor",
+              "alt_answers": [],
+              "explanation": "A person who performs on stage or in films."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m Do the crossword puzzle below, using the given clues.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 2",
+              "answer": "animation",
+              "alt_answers": [],
+              "explanation": "A funny film or TV show for children (or cartoon/animation)."
+            },
+            {
+              "label": "ACROSS 6",
+              "answer": "documentary",
+              "alt_answers": [],
+              "explanation": "A film or TV program giving facts about something."
+            },
+            {
+              "label": "ACROSS 7",
+              "answer": "thriller",
+              "alt_answers": [],
+              "explanation": "An exciting story, especially about crime or spying."
+            },
+            {
+              "label": "ACROSS 8",
+              "answer": "musical",
+              "alt_answers": [],
+              "explanation": "Connected with or containing music."
+            },
+            {
+              "label": "DOWN 1",
+              "answer": "detective",
+              "alt_answers": [],
+              "explanation": "A police officer or investigator whose job is to catch criminals."
+            },
+            {
+              "label": "DOWN 3",
+              "answer": "comedy",
+              "alt_answers": [],
+              "explanation": "A play, film, or TV show intended to be funny."
+            },
+            {
+              "label": "DOWN 4",
+              "answer": "historical",
+              "alt_answers": [],
+              "explanation": "Connected with the past."
+            },
+            {
+              "label": "DOWN 5",
+              "answer": "horror",
+              "alt_answers": [],
+              "explanation": "A feeling of great shock or fear."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

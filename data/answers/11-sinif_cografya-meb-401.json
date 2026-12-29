@@ -11,7 +11,7 @@
   "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi-11sinif-ders-kitabi_20261004_192901_442.pdf",
   "pdf_hash": "933c8e8493dcfd8527b73fb6b4c19037f889b7de5e8d7a64903abd1407baecda",
-  "updated_at": "2026-12-29T02:11:01.335620+00:00",
+  "updated_at": "2026-12-29T14:54:06.026674+00:00",
   "pages": {
     "13": {
       "page": 13,
@@ -11401,6 +11401,405 @@
                 "Ülkenin maden dış ticaretindeki artış veya azalış eğilimlerini tek bakışta anlamayı sağlar."
               ],
               "explanation": "Çizgi grafikler, özellikle zaman serisi verilerinin trendini ve dalgalanmalarını en net gösteren grafik türleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "94": {
+      "page": 94,
+      "pdf_page": 94,
+      "activities": [
+        {
+          "title": "3. Adım Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Mekânsal Organizasyon",
+            "Direnç Kazanılan Afet"
+          ],
+          "table_rows": [
+            [
+              "I. Haber (Bursa Nilüfer ilçesi: Planlı kentsel büyüme, mikrobölgeleme çalışmaları, yapı denetim sistemleri, yeşil alanlar, drenaj sistemleri)",
+              "Deprem, sel ve sıcak hava dalgaları"
+            ],
+            [
+              "II. Haber (Rotterdam: Yeşil çatılar, Room for the River projesi, su depolama, taşkın alanları ve set düzenlemeleri)",
+              "Su baskını, sel ve kentsel ısı adası etkileri"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek çalışma yaprağı doldurması"
+        },
+        {
+          "title": "Çalışma Yaprağı - Metin Oluşturma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Afetlere dirençli yerleşmeler oluşturmak için mekânsal unsurların doğru organize edilmesi gerekir. Planlı bir mekânsal desen, afet risklerini en aza indirerek yerleşmelerin güvenliğini artırır.",
+              "alt_answers": [
+                "Yerleşmelerde afet risklerine karşı direnç kazanmak amacıyla mekânsal unsurlar etkin bir şekilde organize edilmelidir.",
+                "Afetlere dayanıklı yerleşmeler kurabilmek için mekânsal desenin doğru planlanması ve organize edilmesi şarttır."
+              ],
+              "explanation": "Verilen anahtar kelimeler (Afet, Afete dirençli olmak, Mekânsal desen, Mekânsal unsur, Organize etmek, Yerleşme) kullanılarak mantıklı ve coğrafi terimlere uygun bir paragraf oluşturulmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Toplu taşıma sistemlerinin geliştirilmesi, raylı sistemlerin yaygınlaştırılması, alternatif çevre dostu yolların planlanması ve akıllı ulaşım sistemlerinin kurulması.",
+              "alt_answers": [
+                "Raylı sistemlerin ve toplu taşımanın artırılması ile trafik yoğunluğu azaltılabilir.",
+                "Ulaşım ağının coğrafi planlama ile genişletilmesi ve akıllı kavşakların yapılması."
+              ],
+              "explanation": "Coğrafi bilgi sistemleri ve mekânsal planlama ilkeleri kullanılarak trafik sıkışıklığı önlenebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Şehircilik ve Mimarlık, Sosyoloji, Ekonomi, Çevre Mühendisliği ve İstatistik.",
+              "alt_answers": [
+                "Sosyoloji, çevre mühendisliği, şehir planlama ve iktisat bilimleriyle ortak çalışmalar yapılabilir.",
+                "Mühendislik, sosyoloji ve ekonomi gibi disiplinlerle iş birliği sağlanır."
+              ],
+              "explanation": "Mekânsal sorunların çok boyutlu yapısı nedeniyle beşeri ve fen bilimlerinin ortak çalışması gerekir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Tüketim alışkanlıklarının değişmesi ve artması, Sanayi ve tarımsal atıkların doğaya bilinçsizce bırakılması, Geri dönüşüm sistemlerinin yetersizliği, Çöp ayrıştırma alışkanlığının yaygın olmaması",
+              "alt_answers": [],
+              "explanation": "Metne göre nüfus artışı, bilinçsiz atık bırakımı ve geri dönüşüm eksikliği mekânsal atık sorununa yol açmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Hava, su ve toprak kirliliği, kötü koku, ekosistem bozulmaları, haşere artışı ve insan sağlığının olumsuz etkilenmesi.",
+              "alt_answers": [
+                "Çevre kirliliği, insan sağlığı sorunları ve ekosistemin zarar görmesi gibi sonuçlar doğurur.",
+                "Toprak ve su kaynaklarının kirlenmesiyle birlikte yaşam kalitesi düşer."
+              ],
+              "explanation": "Düzensiz atıklar çevreye yayılıp doğal ortamı ve insan sağlığını tehdit eden ikincil sorunlar üretir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Coğrafi Bilgi Sistemleri (CBS) ile uygun depolama alanlarının tespiti, mekânsal analizler ve sürdürülebilir atık yönetimi planlaması.",
+              "alt_answers": [
+                "CBS ve uzaktan algılama teknikleriyle atık sahalarının doğru konumlandırılması.",
+                "Mekânsal analizler yapılarak atık kaynaklarının haritalandırılması ve bertaraf planlarının hazırlanması."
+              ],
+              "explanation": "Coğrafya bilimi mekânsal verileri analiz ederek en uygun yer seçimi ve planlama çözümleri sunar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Mekânsal Sorun",
+            "Açıklama"
+          ],
+          "table_rows": [
+            [
+              "Tanım",
+              "Doğal veya beşeri süreçler sonucunda bir mekânda ortaya çıkan ve insan yaşamını, çevreyi olumsuz etkileyen problemler bütünü."
+            ],
+            [
+              "Özellikler",
+              "İnsan faaliyetleriyle ilişkilidir, yeryüzünde farklı ölçeklerde görülür ve mekânsal planlama ile çözülebilir."
+            ],
+            [
+              "Örnek",
+              "Mumbai'de görülen gecekondulaşma, altyapı yetersizliği ve atık sorunları."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "219": {
+      "page": 219,
+      "pdf_page": 219,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Eğirdir Gölü'ndeki su seviyesinin azalması ve kuruma eğilimi, tatlı su kaynaklarının miktarının ve kalitesinin azalması anlamına gelir; bu durum gezegen sınırlarından tatlı sulardaki değişiklik sınırı ile doğrudan ilişkilidir.",
+              "alt_answers": [
+                "Gölün su kaybı, tatlı su sistemlerinin taşıma kapasitesini aşarak gezegen sınırları içindeki tatlı su dengesini bozmaktadır.",
+                "Eğirdir Gölü'nde yaşanan değişim, küresel ölçekte tatlı su kaynaklarının azalması ve ekolojik dengenin bozulması sınırının ihlal edildiğini gösterir."
+              ],
+              "explanation": "Tatlı sulardaki değişiklik sınırı, tatlı su döngüsünün insan faaliyetleri nedeniyle sürdürülemez düzeyde etkilenmesini ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Gezegen Sınırları",
+            "İşaretleme"
+          ],
+          "table_rows": [
+            [
+              "İklim değişikliği",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Atmosferdeki ozon incelmesi",
+              "Boş bırakılır"
+            ],
+            [
+              "Okyanusların asitlenmesi",
+              "Boş bırakılır"
+            ],
+            [
+              "Tatlı sulardaki değişiklik",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Biyosfer bütünlüğündeki değişiklik",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Kimyasal kirlilik",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Arazi kullanımındaki değişim",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Biyojeokimyasal dönüşüm",
+              "Boş bırakılır"
+            ],
+            [
+              "Atmosferik aerosol yükünün değişimi",
+              "Boş bırakılır"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Doğal ortamda biyoçeşitlilik azalır ve sucul ekosistemler çöker; beşerî ortamda ise tarımsal sulama suyu temini zorlaşır, balıkçılık biter ve bölgenin iklimi karasallaşarak olumsuz etkilenir.",
+              "alt_answers": [
+                "Gölün kuraması göçlere, tarımsal üretimde düşüşe ve yerel ekonomik faaliyetlerin zayıflamasına neden olur.",
+                "Sucul yaşam alanları yok olurken ekonomik olarak tarım ve turizm faaliyetleri olumsuz etkilenir."
+              ],
+              "explanation": "Bir sulak alanın kuruması hem ekolojik zinciri kırar hem de o havzada yaşayan insanların geçim kaynaklarını ortadan kaldırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Çalışmalar",
+            "İşaretleme"
+          ],
+          "table_rows": [
+            [
+              "Sürdürülebilir su yönetimi uygulamaları yapılması",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Yasal düzenlemelerle kısıtlamalar getirilmesi",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Gölün etrafında bulunan yerleşim yerlerinin büyütülmesi",
+              "Boş bırakılır"
+            ],
+            [
+              "Göle ulaşan atık suların arıtılması",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Bilinçlendirme ve eğitim faaliyetleri yapılması",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Gölü besleyen kaynaklar üzerine barajlar yapılması",
+              "Boş bırakılır"
+            ],
+            [
+              "İklim değişikliğiyle mücadele amacıyla düzenlemeler yapılması",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Ekolojik tarım ve turizm teşviki ile göl çevresinin korunması",
+              "İşaretlenir (X)"
+            ],
+            [
+              "Gölden daha fazla kullanım suyu çekilmesi",
+              "Boş bırakılır"
+            ],
+            [
+              "Göl restorasyon projeleri gerçekleştirilmesi",
+              "İşaretlenir (X)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Gelecek Derse Hazırlık - 1. Çalışma",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Grup",
+            "2. Grup",
+            "3. Grup",
+            "4. Grup"
+          ],
+          "table_rows": [
+            [
+              "Türkiye'de suyun çevresel etkileri",
+              "Türkiye'de suyun ekonomik etkileri",
+              "Türkiye'de suyun politik etkileri",
+              "Türkiye'de suyun sosyokültürel etkileri"
+            ],
+            [
+              "Suyun ekosistem, iklim, biyoçeşitlilik ve sürdürülebilirlik üzerindeki etkileri",
+              "Suyun tarım, sanayi, enerji, turizm, ticaret, ulaşım ve madencilik üzerindeki etkileri",
+              "Suyun ulusal ve uluslararası ilişkiler, anlaşmalar, stratejiler, güvenlik, kıta sahanlığı ve münhasır ekonomik bölge, Mavi Vatan, sınıraşan sular, sınır oluşturan sular, enerji üretimi üzerindeki etkileri",
+              "Suyun insan yaşamı, medeniyetlerin gelişimi, sağlık, göç, kültürel miras, gelenekler, inançlar üzerindeki etkileri"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Gelecek Derse Hazırlık - Araştırma Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Seçilen grubun çalışma alanına yönelik temel araştırma sorusu (Örn: Suyun tarımsal sulamada verimsiz kullanımı ekonomik ve çevresel açıdan hangi sonuçları doğurmaktadır?).",
+              "alt_answers": [
+                "Seçilen konunun ülke ekonomisine ve ekosisteme etkileri nelerdir?",
+                "Su kaynaklarının yanlış kullanımının gelecekteki olumsuz yansımaları neler olabilir?"
+              ],
+              "explanation": "Öğrencinin seçtiği grubun alt başlığına uygun 3 adet özgün araştırma sorusu oluşturması beklenmektedir."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "İkinci araştırma sorusu (Örn: Mavi Vatan doktrininin ülkemizin deniz yetki alanlarındaki ekonomik ve stratejik önemi nedir?).",
+              "alt_answers": [
+                "Ülkemizin deniz kaynaklarından yararlanmasında uluslararası hukukun yeri nedir?",
+                "Deniz yetki alanlarının korunması güvenliğimizi nasıl etkiler?"
+              ],
+              "explanation": "Konunun uluslararası ilişkiler ve güvenlik boyutunu irdeleyen sorulardır."
+            },
+            {
+              "label": "3. Soru",
+              "answer": "Üçüncü araştırma sorusu (Örn: Geleneksel su kültürümüzün korunması su tasarrufuna ve toplumsal bilince nasıl katkı sağlar?).",
+              "alt_answers": [
+                "Geçmişten günümüze medeniyetlerin su etrafında şekillenmesinde inanç ve geleneklerin rolü nedir?",
+                "Toplumsal su bilincinin artırılması için hangi kültürel çalışmalar yapılabilir?"
+              ],
+              "explanation": "Konunun sosyokültürel ve tarihsel yönünü inceleyen sorulardır."
             }
           ],
           "table_headers": [],

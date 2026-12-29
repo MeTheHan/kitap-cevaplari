@@ -11,7 +11,7 @@
   "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-10sinif-calisma-kitabi_20261001_062822_651.pdf",
   "pdf_hash": "0103360e7631e801ec63f0c3c9c538657d3866dae36264ed69fd09529cdcb467",
-  "updated_at": "2026-12-25T22:07:43.339527+00:00",
+  "updated_at": "2026-12-29T15:16:05.693522+00:00",
   "pages": {
     "10": {
       "page": 10,
@@ -368,66 +368,90 @@
       "pdf_page": 12,
       "activities": [
         {
-          "title": "j Read the text quickly and match the headings (1–6) to the paragraphs (A–E). One is extra.",
-          "type": "qa",
+          "title": "j Read the text quickly and match the headings (1-6) to the paragraphs (A-E). One is extra.",
+          "type": "matching",
           "items": [
             {
               "label": "1",
-              "answer": "E"
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Paragraph E mentions boarding schools where students live at school during the week."
             },
             {
               "label": "2",
-              "answer": "A"
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Paragraph A describes very young children playing games and learning basic colors at nursery."
             },
             {
               "label": "3",
-              "answer": "C"
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Paragraph C talks about secondary education which students start when they are older."
             },
             {
               "label": "4",
-              "answer": "Extra"
+              "answer": "Extra",
+              "alt_answers": [],
+              "explanation": "This heading (Learning Beyond Our World) is not used for any paragraph."
             },
             {
               "label": "5",
-              "answer": "D"
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Paragraph D discusses private schools where parents cover the cost of education."
             },
             {
               "label": "6",
-              "answer": "B"
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Paragraph B explains primary school where children learn reading, writing, and science."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "k Read the text again and find specific information in the text. Write the correct paragraph (A–E).",
+          "title": "k Read the text again and find specific information in the text. Write the correct paragraph (A-E).",
           "type": "qa",
           "items": [
             {
               "label": "1",
-              "answer": "C"
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Paragraph C states that students study more subjects and prepare for exams and graduate."
             },
             {
               "label": "2",
-              "answer": "E"
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Paragraph E describes boarding schools where students live at school."
             },
             {
               "label": "3",
-              "answer": "B"
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Paragraph B mentions that most children go to primary school after nursery."
             },
             {
               "label": "4",
-              "answer": "D"
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Paragraph D explains private schools where parents cover the cost."
             },
             {
               "label": "5",
-              "answer": "A"
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Paragraph A describes pre-school education at nursery where little ones play games."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -570,46 +594,63 @@
       "pdf_page": 14,
       "activities": [
         {
-          "title": "Complete the dialogue",
-          "type": "fill_blank",
+          "title": "o Complete the dialogue with the statements below. One is extra.",
+          "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "a (Rise and shine for school, dear!)"
+              "label": "1.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Mum wakes up her daughter in the morning, so 'Rise and shine for school, dear!' fits best."
             },
             {
-              "label": "2",
-              "answer": "e (Don't miss the school bus!)"
+              "label": "2.",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Mum mentions the school bus leaving soon, so she warns her not to miss it."
             },
             {
-              "label": "3",
-              "answer": "b (Don't skive off too often!)"
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Mum talks about the daughter being absent last week and tells her not to skive off too often."
             },
             {
-              "label": "4",
-              "answer": "c (Don't be in a rush!)"
+              "label": "4.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Mum advises her to go slowly because everything is rushed, matching 'Don’t be in a rush!'."
             },
             {
-              "label": "5",
-              "answer": "f (Let's catch up during lunch time!)"
+              "label": "5.",
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": "The daughter needs to go to class immediately and suggests talking later during lunch: 'Let’s catch up during lunch time!'."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "Write a short paragraph",
+          "title": "p Write a short paragraph (60–80 words) to describe a school in another country...",
           "type": "qa",
           "items": [
             {
               "label": "Paragraph",
-              "answer": "Oakridge International School is a modern boarding school located in Hyderabad, India. It has fantastic facilities, including a large science laboratory, a digital library, an indoor sports arena, and a spacious green courtyard. Students can join various extracurricular clubs such as robotics, coding, drama, and traditional dance. I would love to study there because it offers an interactive and technology-enhanced learning environment alongside diverse cultural activities."
+              "answer": "Greenfield Academy is a modern boarding school located in the countryside of England. It has fantastic facilities, including a large science laboratory, a peaceful courtyard, and a well-equipped canteen. Students can join various clubs such as photography, debate, and robotics. I would love to study there because it offers a great balance between academic success and enjoyable social activities in a beautiful natural environment.",
+              "alt_answers": [
+                "Sunnyside High is a public school in Finland. It features cozy classrooms, a big sports hall, and an art studio. Students enjoy clubs like music and coding. I would like to study there because the learning environment is peaceful and relaxed.",
+                "Maple Leaf School is a day school in Canada. It has a huge library, indoor swimming pool, and science labs. Students can join drama and chess clubs. I want to study there to experience a different culture and educational system."
+              ],
+              "explanation": "Students write a descriptive paragraph addressing all four bulleted questions using theme vocabulary."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -625,39 +666,56 @@
           "items": [
             {
               "label": "1.",
-              "answer": "videos (Checked)"
+              "answer": "videos (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "games (Checked)"
+              "answer": "games (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "note-taking (Checked)"
+              "answer": "note-taking (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4.",
-              "answer": "mind maps (Checked)"
+              "answer": "mind maps (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5.",
-              "answer": "analysing (Checked)"
+              "answer": "analysing (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "6.",
-              "answer": "brainstorming (Checked)"
+              "answer": "brainstorming (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "7.",
-              "answer": "summarising (Checked)"
+              "answer": "summarising (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "8.",
-              "answer": "role-play (Checked)"
+              "answer": "role-play (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -667,23 +725,32 @@
           "items": [
             {
               "label": "1.",
-              "answer": "A) personal accounts"
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Students log in to their personal accounts."
             },
             {
               "label": "2.",
-              "answer": "B) upload their homework"
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Without a good connection, students cannot finish all online activities."
             },
             {
               "label": "3.",
-              "answer": "C) many new exercises and games"
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "As students enter the platform, they see a long list of files and homework."
             },
             {
               "label": "4.",
-              "answer": "B) short quizzes"
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "The students will practise their grammar with short quizzes."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -693,27 +760,41 @@
           "items": [
             {
               "label": "1.",
-              "answer": "Mr. Luke"
+              "answer": "Mr. Luke",
+              "alt_answers": [
+                "The teacher on Education Today is Mr. Luke.",
+                "Mr. Luke hosts Education Today."
+              ],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "Vocabulary exercises, quizzes and games."
+              "answer": "Videos, games, note-taking, mind maps, analysing, brainstorming, summarising and role-play.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "They type their answers using personal devices."
+              "answer": "They type their answers using their keyboards.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4.",
-              "answer": "Next week / In the next lesson."
+              "answer": "Next week",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5.",
-              "answer": "It checks and gives feedback."
+              "answer": "It provides a clear definition and examples.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -722,12 +803,33 @@
           "type": "qa",
           "items": [
             {
-              "label": "Note",
-              "answer": "Listening and pronunciation practice activity."
+              "label": "1.",
+              "answer": "Practised sound/letters in bold: classroom, actively, discuss, books, share, ideas",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Practised sound/letters in bold: Children, enjoy, cinema, city, schools",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Practised sound/letters in bold: Every, classmate, writes, name, paper, before, exercise",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Practised sound/letters in bold: Learners, take, short, pause, author, shows, climb, ladder, technology",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -736,12 +838,27 @@
           "type": "qa",
           "items": [
             {
-              "label": "Note",
-              "answer": "Tongue twisters practice activity."
+              "label": "1.",
+              "answer": "Underlined target consonant/vowel sounds practiced in exercise d.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Underlined target consonant/vowel sounds practiced in exercise d.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Underlined target consonant/vowel sounds practiced in exercise d.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -756,72 +873,105 @@
           "type": "fill_blank",
           "items": [
             {
-              "label": "Dialogue 1 - 1",
-              "answer": "must"
+              "label": "Teacher 1.",
+              "answer": "must",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 1 - 2",
-              "answer": "should/ought to"
+              "label": "Teacher 2.",
+              "answer": "have to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 1 - 3",
-              "answer": "have to"
+              "label": "Student 3.",
+              "answer": "have to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 1 - 4",
-              "answer": "should/ought to"
+              "label": "Teacher 4.",
+              "answer": "should / ought to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 1 - 5",
-              "answer": "can"
+              "label": "Student 5.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 1 - 6",
-              "answer": "might"
+              "label": "Teacher 6.",
+              "answer": "might",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 1 - 7",
-              "answer": "might"
+              "label": "Teacher 7.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 1 - 8",
-              "answer": "should/ought to"
+              "label": "Student 8.",
+              "answer": "should / ought to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 1",
-              "answer": "must"
+              "label": "Doctor 1.",
+              "answer": "must",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 2",
-              "answer": "should/ought to"
+              "label": "Doctor 2.",
+              "answer": "should / ought to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 3",
-              "answer": "have to"
+              "label": "Patient 3.",
+              "answer": "have to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 4",
-              "answer": "should/ought to"
+              "label": "Patient 4.",
+              "answer": "should / ought to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 5",
-              "answer": "must"
+              "label": "Doctor 5.",
+              "answer": "must",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 6",
-              "answer": "can"
+              "label": "Patient 6.",
+              "answer": "Can",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 7",
-              "answer": "can"
+              "label": "Doctor 7.",
+              "answer": "can",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "Dialogue 2 - 8",
-              "answer": "might"
+              "label": "Doctor 8.",
+              "answer": "might",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -831,27 +981,53 @@
           "items": [
             {
               "label": "1.",
-              "answer": "You should ask yourself about your homework."
+              "answer": "You should ask yourself about your homework.",
+              "alt_answers": [
+                "You ought to ask yourself about your homework.",
+                "Students should ask themselves about their homework."
+              ],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "The tablet on the desk is mine, but the phone is yours."
+              "answer": "The tablet on the desk is mine, but the phone is yours.",
+              "alt_answers": [
+                "Mine is the tablet on the desk, and yours is the phone.",
+                "The desk tablet belongs to me, while the phone is yours."
+              ],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "The teacher's instructions are clear about the task."
+              "answer": "The teacher's instructions are clear about the task.",
+              "alt_answers": [
+                "Instructions given by the teacher are clear regarding the task.",
+                "The tasks have clear instructions from the teacher."
+              ],
+              "explanation": ""
             },
             {
               "label": "4.",
-              "answer": "The group teaches themselves how to use the tool."
+              "answer": "The group teaches themselves how to use the tool.",
+              "alt_answers": [
+                "The group learns how to use the tool by themselves.",
+                "The members of the group teach themselves how to use the tool."
+              ],
+              "explanation": ""
             },
             {
               "label": "5.",
-              "answer": "The notebook is hers, but the pen is mine."
+              "answer": "The notebook is hers, but the pen is mine.",
+              "alt_answers": [
+                "Hers is the notebook, but mine is the pen.",
+                "The notebook belongs to her, and the pen belongs to me."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -861,39 +1037,56 @@
           "items": [
             {
               "label": "1.",
-              "answer": "is going to have"
+              "answer": "is going to have",
+              "alt_answers": [],
+              "explanation": "Planned future event based on present evidence/pregnancy."
             },
             {
               "label": "2.",
-              "answer": "will order"
+              "answer": "will order",
+              "alt_answers": [],
+              "explanation": "Instant decision made at the moment of speaking."
             },
             {
               "label": "3.",
-              "answer": "is going to get"
+              "answer": "is getting",
+              "alt_answers": [],
+              "explanation": "Arranged future event (Present Continuous with future meaning)."
             },
             {
               "label": "4.",
-              "answer": "is going to rain"
+              "answer": "is going to rain",
+              "alt_answers": [],
+              "explanation": "Prediction based on present evidence (clouds)."
             },
             {
               "label": "5.",
-              "answer": "am going to buy"
+              "answer": "am going to buy",
+              "alt_answers": [],
+              "explanation": "Intention or plan decided before speaking."
             },
             {
               "label": "6.",
-              "answer": "will answer"
+              "answer": "will answer",
+              "alt_answers": [],
+              "explanation": "Spontaneous reaction to a sudden event (ringing phone)."
             },
             {
               "label": "7.",
-              "answer": "will take"
+              "answer": "will take",
+              "alt_answers": [],
+              "explanation": "Decision made at the moment in response to the situation."
             },
             {
               "label": "8.",
-              "answer": "am going to see"
+              "answer": "am going to see",
+              "alt_answers": [],
+              "explanation": "Personal plan or arrangement for the weekend."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -904,68 +1097,98 @@
       "pdf_page": 18,
       "activities": [
         {
-          "title": "i",
-          "type": "qa",
+          "title": "i Read the text quickly and circle the best topic.",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "Topic",
-              "answer": "3 Different ways of learning and studying"
+              "label": "Answer",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text discusses different learning methods such as note-taking, mind mapping, and self-assessment."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "j",
+          "title": "j Read the text quickly and write the name of the learning style under each photo below.",
           "type": "qa",
           "items": [
             {
               "label": "1",
-              "answer": "Self-assessment"
+              "answer": "Self-assessment",
+              "alt_answers": [
+                "Self assessment style",
+                "Self-evaluation"
+              ],
+              "explanation": ""
             },
             {
               "label": "2",
-              "answer": "Mind mapping"
+              "answer": "Mind mapping",
+              "alt_answers": [
+                "Mind map",
+                "Mind-mapping style"
+              ],
+              "explanation": ""
             },
             {
               "label": "3",
-              "answer": "Note-taking"
+              "answer": "Note-taking",
+              "alt_answers": [
+                "Note taking",
+                "Note-taking method"
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "k",
+          "title": "k Read the text again and write True (T), False (F), or Not Mentioned (NM) for the statements below.",
           "type": "true_false",
           "items": [
             {
               "label": "1",
-              "answer": "True"
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "The text explicitly states that short sentences, keywords, and clear headings make notes easy to read and use."
             },
             {
               "label": "2",
-              "answer": "False"
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": "A mind map always begins with one central idea, not two."
             },
             {
               "label": "3",
-              "answer": "True"
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "The text mentions that colours, symbols, and pictures make the map more engaging."
             },
             {
               "label": "4",
-              "answer": "True"
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "Self-assessment encourages responsibility and confidence, and helps learners set goals."
             },
             {
               "label": "5",
-              "answer": "Not Mentioned"
+              "answer": "NM",
+              "alt_answers": [],
+              "explanation": "The text does not mention specific subjects like science lessons."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -976,100 +1199,149 @@
       "pdf_page": 19,
       "activities": [
         {
-          "title": "l",
+          "title": "l Read the text again and answer the following questions.",
           "type": "qa",
           "items": [
             {
               "label": "1",
-              "answer": "Short sentences, keywords, and clear headings make notes easier to read and use."
+              "answer": "Short sentences, keywords, and clear headings make notes easier to read and use.",
+              "alt_answers": [
+                "Using short sentences, keywords, and clear headings.",
+                "Short sentences and keywords help make notes readable and useful."
+              ],
+              "explanation": ""
             },
             {
               "label": "2",
-              "answer": "Colours, symbols, and pictures can make a mind map more engaging."
+              "answer": "Colours, symbols, and pictures can make a mind map more engaging.",
+              "alt_answers": [
+                "Colours, pictures, and symbols.",
+                "Using symbols, colours, and pictures."
+              ],
+              "explanation": ""
             },
             {
               "label": "3",
-              "answer": "Learners use self-assessment to check their progress, analyse their strengths and weaknesses, build independence, and set goals."
+              "answer": "Learners use self-assessment to check their progress, analyse strengths and weaknesses, build independence, and set goals.",
+              "alt_answers": [
+                "To check progress and analyse strengths and weaknesses.",
+                "To build confidence and monitor their own learning progress."
+              ],
+              "explanation": ""
             },
             {
               "label": "4",
-              "answer": "They guide learners towards success by supporting focus, creativity, and reflection so they can manage their study habits effectively."
+              "answer": "They support focus, creativity, and reflection, helping learners manage their study habits and connect to their learning journey.",
+              "alt_answers": [
+                "By supporting focus, creativity, and reflection.",
+                "They guide learners by fostering focus, creativity, and self-reflection."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "m",
+          "title": "m Match the highlighted words in the text to the definitions below. One is extra.",
           "type": "matching",
           "items": [
             {
               "label": "1",
-              "answer": "summarise"
+              "answer": "summarise",
+              "alt_answers": [],
+              "explanation": "To give the main points of a text or topic in a short way."
             },
             {
               "label": "2",
-              "answer": "brainstorming"
+              "answer": "brainstorming",
+              "alt_answers": [],
+              "explanation": "A group activity for sharing many ideas quickly."
             },
             {
               "label": "3",
-              "answer": "analyse"
+              "answer": "analyse",
+              "alt_answers": [],
+              "explanation": "To look at something carefully and understand its parts or meaning."
             },
             {
               "label": "4",
-              "answer": "visualise"
+              "answer": "visualise",
+              "alt_answers": [],
+              "explanation": "To form a picture in your mind of something."
             },
             {
               "label": "5",
-              "answer": "connection"
+              "answer": "connections",
+              "alt_answers": [],
+              "explanation": "Link or relationship between ideas, people, or things."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "n",
+          "title": "n Use the clues below to complete the crossword puzzle.",
           "type": "fill_blank",
           "items": [
             {
               "label": "ACROSS 1",
-              "answer": "log out"
+              "answer": "log out",
+              "alt_answers": [],
+              "explanation": "To exit from a computer system, website, or app."
             },
             {
               "label": "ACROSS 2",
-              "answer": "upload"
+              "answer": "upload",
+              "alt_answers": [],
+              "explanation": "To send a file or picture from your device to the Internet or another system."
             },
             {
               "label": "ACROSS 3",
-              "answer": "click"
+              "answer": "click",
+              "alt_answers": [],
+              "explanation": "To press a button on a mouse or touchpad to select something."
             },
             {
               "label": "ACROSS 5",
-              "answer": "switch on"
+              "answer": "turn on",
+              "alt_answers": [],
+              "explanation": "To turn on a device so it starts working."
             },
             {
               "label": "ACROSS 6",
-              "answer": "homepage"
+              "answer": "homepage",
+              "alt_answers": [],
+              "explanation": "The first page you see when you open a website."
             },
             {
               "label": "DOWN 4",
-              "answer": "delete"
+              "answer": "delete",
+              "alt_answers": [],
+              "explanation": "To remove or erase something from a computer or device."
             },
             {
               "label": "DOWN 7",
-              "answer": "keyboard"
+              "answer": "keyboard",
+              "alt_answers": [],
+              "explanation": "A set of keys used to type letters and numbers on a computer."
             },
             {
               "label": "DOWN 8",
-              "answer": "computer"
+              "answer": "computer",
+              "alt_answers": [],
+              "explanation": "An electronic machine that stores information and helps you work, play, or study."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1429,12 +1701,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "Title",
-              "answer": "2 (Healthy Living for a Better Life)"
+              "label": "1",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "The text discusses overall healthy living habits rather than curing specific illnesses, fashion, or medical history."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1443,12 +1718,27 @@
           "type": "qa",
           "items": [
             {
-              "label": "Not Mentioned Topics",
-              "answer": "1, 2"
+              "label": "1",
+              "answer": "Fashion and clothing styles",
+              "alt_answers": [
+                "Fashion and clothing styles are not mentioned in the text.",
+                "The topic about fashion is missing from the passage."
+              ],
+              "explanation": "The text focuses on health and well-being, completely omitting fashion."
+            },
+            {
+              "label": "2",
+              "answer": "Medical history and treatments",
+              "alt_answers": [
+                "Medical history and treatments are not covered.",
+                "The passage does not mention medical history."
+              ],
+              "explanation": "The text discusses daily habits rather than medical history."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1458,27 +1748,53 @@
           "items": [
             {
               "label": "1",
-              "answer": "self-care"
+              "answer": "self-care",
+              "alt_answers": [
+                "Self-care refers to actions people take to look after their own health.",
+                "It is called self-care."
+              ],
+              "explanation": "Self-care means taking actions to maintain personal health."
             },
             {
               "label": "2",
-              "answer": "well-being"
+              "answer": "well-being",
+              "alt_answers": [
+                "Well-being is defined as being healthy and feeling good in life.",
+                "It represents overall well-being."
+              ],
+              "explanation": "Well-being is the state of feeling good and being healthy."
             },
             {
               "label": "3",
-              "answer": "dizzy"
+              "answer": "dizzy",
+              "alt_answers": [
+                "Dizzy means feeling that your head is spinning and you cannot stand or walk well.",
+                "The word is dizzy."
+              ],
+              "explanation": "Dizziness causes spinning sensations and imbalance."
             },
             {
               "label": "4",
-              "answer": "painful"
+              "answer": "painful",
+              "alt_answers": [
+                "Painful means causing pain or hurt in the body or feelings.",
+                "The term is painful."
+              ],
+              "explanation": "Painful conditions cause physical or emotional hurt."
             },
             {
               "label": "5",
-              "answer": "ambitious"
+              "answer": "ambitious",
+              "alt_answers": [
+                "Ambitious means aiming to achieve something important and trying hard to succeed.",
+                "The highlighted word is ambitious."
+              ],
+              "explanation": "Being ambitious means striving hard for important goals."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1494,69 +1810,112 @@
           "items": [
             {
               "label": "1",
-              "answer": "Because it helps us pay attention to our needs, respond to warning signs, and avoid feeling weak and tired."
+              "answer": "Because it helps prevent common illnesses and prevents us from feeling weak and tired.",
+              "alt_answers": [
+                "It is essential to avoid getting common illnesses and feeling tired.",
+                "Good self-care keeps us from feeling weak and getting sick."
+              ],
+              "explanation": "Proper self-care prevents illness and fatigue."
             },
             {
               "label": "2",
-              "answer": "Feeling dizzy or having trouble breathing."
+              "answer": "Feeling dizzy or having trouble breathing.",
+              "alt_answers": [
+                "The writer mentions feeling dizzy and having trouble breathing.",
+                "Dizziness and difficulty in breathing are the warning signs."
+              ],
+              "explanation": "The text highlights dizziness and breathing trouble as warnings."
             },
             {
               "label": "3",
-              "answer": "Because a lot of individuals want more happiness and balance, and it plays an important role in both the body and the mind."
+              "answer": "Because people want more happiness and balance in both body and mind.",
+              "alt_answers": [
+                "It plays an important role in achieving body and mind balance.",
+                "People want happiness, balance, and better health."
+              ],
+              "explanation": "Physical activity supports both physical and mental well-being."
             },
             {
               "label": "4",
-              "answer": "It includes basic daily care such as getting enough sleep, drinking plenty of water, and eating regular meals."
+              "answer": "Getting enough sleep, drinking plenty of water, and eating regular meals.",
+              "alt_answers": [
+                "It includes sleeping well, drinking water, and having regular meals.",
+                "Basic daily care like sleep, water, and regular meals."
+              ],
+              "explanation": "A healthy lifestyle extends beyond exercise to daily habits."
             },
             {
               "label": "5",
-              "answer": "They will help individuals live better and happier lives, leading to a healthier society."
+              "answer": "They will help individuals live better and happier lives and lead to a healthier society.",
+              "alt_answers": [
+                "Healthy habits will ensure happier lives and a healthier community.",
+                "They will help people live longer, happier lives in a supportive society."
+              ],
+              "explanation": "Positive lifestyle habits promote long-term societal well-being."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "o",
-          "type": "fill_blank",
+          "type": "qa",
           "items": [
             {
               "label": "1",
-              "answer": "allergic reaction"
+              "answer": "allergic reaction",
+              "alt_answers": [],
+              "explanation": "Body's sudden reaction to pollen, food, or medicine."
             },
             {
               "label": "2",
-              "answer": "diabetes"
+              "answer": "diabetes",
+              "alt_answers": [],
+              "explanation": "A long-term illness affecting blood sugar control."
             },
             {
               "label": "3",
-              "answer": "acne"
+              "answer": "acne",
+              "alt_answers": [],
+              "explanation": "A common skin condition causing facial spots."
             },
             {
               "label": "4",
-              "answer": "malaria"
+              "answer": "malaria",
+              "alt_answers": [],
+              "explanation": "A serious disease spread by mosquitoes in hot countries."
             },
             {
               "label": "5",
-              "answer": "chickenpox"
+              "answer": "chickenpox",
+              "alt_answers": [],
+              "explanation": "A contagious childhood illness causing itchy spots."
             },
             {
               "label": "6",
-              "answer": "measles"
+              "answer": "measles",
+              "alt_answers": [],
+              "explanation": "A highly contagious disease with fever and rash."
             },
             {
               "label": "7",
-              "answer": "allergy"
+              "answer": "allergy",
+              "alt_answers": [],
+              "explanation": "A strong body reaction to certain substances."
             },
             {
               "label": "8",
-              "answer": "sore throat"
+              "answer": "sore throat",
+              "alt_answers": [],
+              "explanation": "Pain or irritation in the throat when swallowing."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1568,27 +1927,36 @@
       "activities": [
         {
           "title": "Exercise p",
-          "type": "qa",
+          "type": "fill_blank",
           "items": [
             {
               "label": "1.",
-              "answer": "a (At last, you're here in the flesh)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Hillary meets Max at the bus stop and expresses that she sees him in person."
             },
             {
               "label": "2.",
-              "answer": "c (bad books)"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Max overslept and is late, so he is in his parents' bad books."
             },
             {
               "label": "3.",
-              "answer": "d (fit as a fiddle)"
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Max says after a good night's sleep he is fit as a fiddle."
             },
             {
               "label": "4.",
-              "answer": "e (feeling in the pink)"
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Hillary feels happy and ready for the trip, feeling in the pink."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1598,27 +1966,38 @@
           "items": [
             {
               "label": "1.",
-              "answer": "c (be angry with someone)"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "be in someone's bad books means be angry with someone."
             },
             {
               "label": "2.",
-              "answer": "a (feel healthy and happy)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "feeling in the pink means feel healthy and happy."
             },
             {
               "label": "3.",
-              "answer": "d (wish someone good luck)"
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Let's break a leg means wish someone good luck."
             },
             {
               "label": "4.",
-              "answer": "b (see someone in person)"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "At last, you're here in the flesh means see someone in person."
             },
             {
               "label": "5.",
-              "answer": "a (feel healthy and happy)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "fit as a fiddle means feel healthy and happy."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1627,12 +2006,18 @@
           "type": "qa",
           "items": [
             {
-              "label": "Dialogue Example",
-              "answer": "Ali: Hi, Cem! At last, you're here in the flesh. I was waiting for you.\nCem: Sorry I am late, Ali. I missed the bus.\nAli: That's okay. How are you feeling today?\nCem: I am feeling in the pink and ready for our cinema plan.\nAli: Great! Let's hurry up."
+              "label": "Sample Dialogue",
+              "answer": "Tom: Hi, Mary! At last, you're here in the flesh. Mary: Hi, Tom! Sorry I'm late. Tom: No problem. How are you feeling today? Mary: I'm feeling in the pink and ready for our museum visit.",
+              "alt_answers": [
+                "Jack: Hello, Anna! You made it. Anna: Hi Jack! I'm feeling fit as a fiddle and excited about our cinema plan.",
+                "Sue: Hi, Leo! Glad to see you. Leo: Hello! I'm feeling in the pink, let's start our bike tour."
+              ],
+              "explanation": "Students write their own short dialogue meeting a friend, using expressions from exercise p and mentioning a plan and feeling."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1647,28 +2032,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "Mentioned"
-            },
-            {
-              "label": "2",
-              "answer": "Not mentioned"
-            },
-            {
-              "label": "3",
-              "answer": "Mentioned"
-            },
-            {
-              "label": "4",
-              "answer": "Mentioned"
-            },
-            {
-              "label": "5",
-              "answer": "Mentioned"
+              "label": "1.",
+              "answer": "Audio-based listening activity (Answers depend on the listening track)",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1687,47 +2059,59 @@
             ],
             [
               "Types of House",
-              "Detached house, Bungalow"
+              "Detached house, Cottage"
             ],
             [
               "Hobbies and Interests",
-              "Badminton, Archery"
+              "Badminton, Cycling"
             ],
             [
               "Film Genres",
               "Thrillers, Horror films"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "c",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "1",
-              "answer": "B"
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "C"
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "A"
+              "label": "3.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "A"
+              "label": "4.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "C"
+              "label": "5.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1736,12 +2120,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "Note",
-              "answer": "Listening activity, no written answers required."
+              "label": "Pronunciation",
+              "answer": "Listening and repetition exercise focusing on specific consonant sounds.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1750,12 +2137,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "Sample Answer",
-              "answer": "Joyful Jessica jumped joyfully, joining jolly junior judges."
+              "label": "Writing",
+              "answer": "Jolly judges juggle juicy jam jars joyfully.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1770,90 +2160,128 @@
           "type": "fill_blank",
           "items": [
             {
-              "label": "1",
-              "answer": "there was"
+              "label": "1.",
+              "answer": "there was",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "were"
+              "label": "2.",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "were"
+              "label": "3.",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "There was"
+              "label": "4.",
+              "answer": "There was",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "There was"
+              "label": "5.",
+              "answer": "there was",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6",
-              "answer": "there were"
+              "label": "6.",
+              "answer": "there were",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "7",
-              "answer": "was"
+              "label": "7.",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "8",
-              "answer": "was"
+              "label": "8.",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "g",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "1",
-              "answer": "a (was)"
+              "label": "1.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "a (was)"
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "c (used to wake up)"
+              "label": "3.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "b (could hear)"
+              "label": "4.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "b (used to do)"
+              "label": "5.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6",
-              "answer": "b (used to milk)"
+              "label": "6.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "7",
-              "answer": "c (worked)"
+              "label": "7.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "8",
-              "answer": "a (didn't watch)"
+              "label": "8.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "9",
-              "answer": "c (sat)"
+              "label": "9.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "10",
-              "answer": "c (were)"
+              "label": "10.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1862,48 +2290,69 @@
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "My grandfather could play the guitar very well when he was young."
+              "label": "1.",
+              "answer": "My grandfather could play the guitar very well when he was young.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "Correct (✓)"
+              "label": "2.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "I didn't use to like broccoli, but now I love it."
+              "label": "3.",
+              "answer": "I didn't use to like broccoli, but now I love it.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "They saw a very strange bird in the garden yesterday morning."
+              "label": "4.",
+              "answer": "They saw a very strange bird in the garden yesterday morning.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "Correct (✓)"
+              "label": "5.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6",
-              "answer": "Last night, I went to the cinema with my cousins, and we had fun."
+              "label": "6.",
+              "answer": "Last night, I went to the cinema with my cousins, and we had fun.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "7",
-              "answer": "Correct (✓)"
+              "label": "7.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "8",
-              "answer": "She couldn't swim when she was five years old."
+              "label": "8.",
+              "answer": "She couldn't swim when she was five years old.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "9",
-              "answer": "We ate a delicious cake at the family gathering yesterday."
+              "label": "9.",
+              "answer": "We ate a delicious cake at the family gathering yesterday.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "10",
-              "answer": "Jessica used to run errands when she was eight."
+              "label": "10.",
+              "answer": "Jessica used to run errands when she was eight.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1915,71 +2364,112 @@
       "activities": [
         {
           "title": "i) Look at the photo and circle the best title.",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "Answer",
-              "answer": "3 Family Life"
+              "label": "i)",
+              "answer": "3 Family Life",
+              "alt_answers": [],
+              "explanation": "The photo shows a happy family posing together, and the reading text is about Sue's family members, daily routines, and family life."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "j) Read the text and tick ( ) the topics that are mentioned.",
-          "type": "qa",
+          "title": "j) Read the text and tick (✓) the topics that are mentioned.",
+          "type": "true_false",
           "items": [
             {
               "label": "1",
-              "answer": "Family members (Checked)"
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Mentioned ('My immediate family is quite small...')"
             },
             {
               "label": "2",
-              "answer": "Daily routines and household chores (Checked)"
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Mentioned ('Everyone at home helps with the household chores.')"
             },
             {
               "label": "3",
-              "answer": "Different types of houses (Checked)"
-            },
-            {
-              "label": "5",
-              "answer": "Hobbies and free-time activities (Checked)"
-            }
-          ],
-          "table_headers": [],
-          "table_rows": [],
-          "svg_diagram": "",
-          "note": ""
-        },
-        {
-          "title": "k) Match the highlighted words and phrases in the text to the definitions below.",
-          "type": "qa",
-          "items": [
-            {
-              "label": "1",
-              "answer": "sibling"
-            },
-            {
-              "label": "2",
-              "answer": "detached house"
-            },
-            {
-              "label": "3",
-              "answer": "household chores"
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Mentioned ('detached house', 'terraced house', 'farmhouse')"
             },
             {
               "label": "4",
-              "answer": "farmhouse"
+              "answer": "✗",
+              "alt_answers": [],
+              "explanation": "Not mentioned in the text."
             },
             {
               "label": "5",
-              "answer": "commute"
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Mentioned ('Hobbies and free-time activities', 'horse riding', 'surfing')"
+            },
+            {
+              "label": "6",
+              "answer": "✗",
+              "alt_answers": [],
+              "explanation": "Not mentioned in the text."
+            },
+            {
+              "label": "7",
+              "answer": "✗",
+              "alt_answers": [],
+              "explanation": "Not mentioned in the text."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k) Match the highlighted words and phrases in the text to the definitions below. One is extra.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "sibling",
+              "alt_answers": [],
+              "explanation": "Sibling means a brother or a sister."
+            },
+            {
+              "label": "2",
+              "answer": "detached house",
+              "alt_answers": [],
+              "explanation": "A detached house stands alone and does not share walls with other houses."
+            },
+            {
+              "label": "3",
+              "answer": "household chores",
+              "alt_answers": [],
+              "explanation": "Household chores refer to tasks you do at home, like washing dishes or cleaning."
+            },
+            {
+              "label": "4",
+              "answer": "farmhouse",
+              "alt_answers": [],
+              "explanation": "A farmhouse is a house on a farm in the countryside."
+            },
+            {
+              "label": "5",
+              "answer": "commute",
+              "alt_answers": [],
+              "explanation": "To commute means to travel regularly between home and work."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1990,33 +2480,54 @@
       "pdf_page": 31,
       "activities": [
         {
-          "title": "l) Read the text again carefully and answer the questions below.",
+          "title": "l",
           "type": "qa",
           "items": [
             {
               "label": "1",
-              "answer": "She lives with her parents and her brother, Tom."
+              "answer": "She lives with her parents and her brother, Tom.",
+              "alt_answers": [
+                "Sue lives together with her mother, father, and brother.",
+                "Her household consists of her parents, her brother, and herself."
+              ],
+              "explanation": "Based on the text on page 30 where Sue states she lives with her parents and her brother."
             },
             {
               "label": "2",
-              "answer": "They used to live in a detached house in the countryside."
+              "answer": "They used to live in a detached house in the countryside.",
+              "alt_answers": [
+                "In the past, her family lived in a small farmhouse with a large garden in the countryside.",
+                "They resided in a countryside detached house when she was seven."
+              ],
+              "explanation": "The text mentions they lived in a detached house in the countryside when she was seven."
             },
             {
               "label": "3",
-              "answer": "Her father enjoys surfing; her mother practises archery."
+              "answer": "Her father enjoys surfing, and her mother practises archery.",
+              "alt_answers": [
+                "Her father likes surfing and her mother does archery now.",
+                "Now, her father is into surfing while her mother practices archery."
+              ],
+              "explanation": "Derived from the text: her father enjoys surfing and her mother practises archery at a local club."
             },
             {
               "label": "4",
-              "answer": "Her favourite hobby is horse riding."
+              "answer": "Her favourite hobby is horse riding.",
+              "alt_answers": [
+                "Sue loves riding horses most of all.",
+                "She enjoys horse riding as her top hobby and rides every Saturday."
+              ],
+              "explanation": "Sue explicitly states that her favourite hobby is horse riding."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "m) Complete the table with the hobbies of the family members.",
+          "title": "m",
           "type": "table",
           "items": [],
           "table_headers": [
@@ -2032,13 +2543,13 @@
             ],
             [
               "Father",
-              "Going jogging",
+              "Jogging around the village",
               "Surfing"
             ],
             [
               "Mother",
               "Gardening",
-              "Practising archery"
+              "Archery"
             ],
             [
               "Brother",
@@ -2046,48 +2557,66 @@
               "Watching horror films and thrillers"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
-          "note": "Completed based on the text reading."
+          "note": ""
         },
         {
-          "title": "n) Use the clues below to complete the crossword puzzle.",
+          "title": "n",
           "type": "qa",
           "items": [
             {
               "label": "ACROSS 1",
-              "answer": "nuclear family"
+              "answer": "nuclear family",
+              "alt_answers": [],
+              "explanation": "A family consisting of parents and children."
             },
             {
               "label": "ACROSS 2",
-              "answer": "romantic comedy"
+              "answer": "romantic comedy",
+              "alt_answers": [],
+              "explanation": "A funny film that tells love stories."
             },
             {
               "label": "ACROSS 3",
-              "answer": "hiking"
+              "answer": "hiking",
+              "alt_answers": [],
+              "explanation": "Long-distance walking in the countryside or mountains."
             },
             {
               "label": "ACROSS 4",
-              "answer": "treehouse"
+              "answer": "treehouse",
+              "alt_answers": [],
+              "explanation": "A small shelter built among tree branches."
             },
             {
               "label": "ACROSS 5",
-              "answer": "boathouse"
+              "answer": "boathouse",
+              "alt_answers": [],
+              "explanation": "A small house near water for water vehicles."
             },
             {
               "label": "ACROSS 6",
-              "answer": "sitcom"
+              "answer": "sitcom",
+              "alt_answers": [],
+              "explanation": "Situation comedy on TV showing everyday life."
             },
             {
               "label": "DOWN 7",
-              "answer": "immediate family"
+              "answer": "immediate family",
+              "alt_answers": [],
+              "explanation": "Closest relatives like parents, siblings, and children."
             },
             {
               "label": "DOWN 8",
-              "answer": "archery"
+              "answer": "archery",
+              "alt_answers": [],
+              "explanation": "The sport of shooting arrows with a bow."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -2098,46 +2627,63 @@
       "pdf_page": 32,
       "activities": [
         {
-          "title": "o",
+          "title": "o Complete the dialogue with the expressions below. One is extra.",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "e"
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Daughter says she's pretty sure she'll get 100 on the exam, meaning it was very easy."
             },
             {
               "label": "2.",
-              "answer": "f"
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": "Dad teases her about only studying for one evening, and she responds that he is pulling her leg (kidding)."
             },
             {
               "label": "3.",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Mum thanks her daughter for emptying the dishwasher, so 'Cheers for helping me!' fits best."
             },
             {
               "label": "4.",
-              "answer": "c"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Mum explains why Sarah is quiet by saying she is under the weather because of her problems at school."
             },
             {
               "label": "5.",
-              "answer": "b"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Daughter encourages her sister not to give up and to keep her chin up."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "p",
+          "title": "p Imagine you are 40 years old. Write a paragraph about your childhood and teenage years...",
           "type": "qa",
           "items": [
             {
               "label": "Writing",
-              "answer": "When I was a child and teenager, I lived in a detached house with my parents and my younger brother in a quiet neighbourhood. My family had a routine of having dinner together every evening and going for long walks on Sundays. Regarding household chores, I was responsible for tidying up my room and helping my mother set the table. My hobbies included reading science fiction books, painting, and cycling with my friends after school. In my free time, I loved playing basketball and watching comedy films with my family."
+              "answer": "When I was a child, I lived in a cozy suburban house with my parents and my younger brother. We were a close-knit nuclear family. My daily routine included doing homework after school and helping with household chores like setting the dinner table. In my spare time, I loved playing football and cycling with my neighborhood friends. During my teenage years, I developed a passion for watching science fiction films and reading adventure books. Looking back, those years were full of unforgettable memories and joyful moments.",
+              "alt_answers": [
+                "Growing up in a traditional family, I spent my childhood sharing a lovely house with my parents and sister. My mother always encouraged us to tidy our rooms and help out with chores. My favorite hobbies were painting and playing tennis. As a teenager, I enjoyed listening to music and watching comedies with my friends, which made those years truly special.",
+                "Looking back at my childhood when I was living in a quiet town with my family, life was much simpler. I used to ride bikes, play board games, and help my parents in the garden. In my teenage years, I became very interested in photography and outdoor sports. Those early years shaped who I am today."
+              ],
+              "explanation": "Student writes a creative personal paragraph reflecting on past family life, routines, chores, and hobbies as if they are 40 years old."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -2271,83 +2817,122 @@
           "items": [
             {
               "label": "1",
-              "answer": "decided"
+              "answer": "decided",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2",
-              "answer": "decorated"
+              "answer": "decorated",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3",
-              "answer": "were cooking"
+              "answer": "were cooking",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4",
-              "answer": "carried"
+              "answer": "were carrying",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5",
-              "answer": "were playing"
+              "answer": "were playing",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "6",
-              "answer": "were chatting"
+              "answer": "were chatting",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "7",
-              "answer": "were waiting"
+              "answer": "were waiting",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "8",
-              "answer": "was setting up"
+              "answer": "was setting up",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "9",
-              "answer": "got"
+              "answer": "got",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "10",
-              "answer": "turned on"
+              "answer": "turned on",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "11",
-              "answer": "looked"
+              "answer": "looked",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "12",
-              "answer": "filled"
+              "answer": "filled",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "13",
-              "answer": "began"
+              "answer": "began",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "14",
-              "answer": "shared"
+              "answer": "shared",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "15",
-              "answer": "talked"
+              "answer": "talked",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "16",
-              "answer": "thanked"
+              "answer": "thanked",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "17",
-              "answer": "cleaned"
+              "answer": "cleaned",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "18",
-              "answer": "brought"
+              "answer": "brought",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "19",
-              "answer": "strengthened"
+              "answer": "strengthened",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2357,47 +2942,68 @@
           "items": [
             {
               "label": "1",
-              "answer": "While I was walking my dog..."
+              "answer": "While I was walking",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2",
-              "answer": "...it started to rain heavily."
+              "answer": "started",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3",
-              "answer": "Then I stopped at a café..."
+              "answer": "stopped",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4",
-              "answer": "I was waiting for my tea when he saw..."
+              "answer": "was waiting",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5",
-              "answer": "...when he ran into a rubbish bin."
+              "answer": "ran",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "6",
-              "answer": "You didn’t hurt yourself, did you?"
+              "answer": "didn't you -> did you",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "7",
-              "answer": "The children were playing in the park, weren't they?"
+              "answer": "didn't they -> were they",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "8",
-              "answer": "While I was trying to grab him, I slipped and fell..."
+              "answer": "slipped",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "9",
-              "answer": "It was a hard day, wasn't it?"
+              "answer": "isn't it -> wasn't it",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "10",
-              "answer": "Correction of tense usage consistency throughout the dialogue."
+              "answer": "was digging -> dug",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2407,27 +3013,38 @@
           "items": [
             {
               "label": "1",
-              "answer": "I was reading a book when a bird landed on the window."
+              "answer": "I was reading a book when a bird landed on the window.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2",
-              "answer": "Harry was watching a film when someone knocked on the door."
+              "answer": "Harry was watching a film when someone knocked on the door.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3",
-              "answer": "Tim arrived home while his wife was sleeping on the sofa."
+              "answer": "Tim arrived home while his wife was sleeping on the sofa.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4",
-              "answer": "I was watering the plants while my neighbour was painting the fence."
+              "answer": "I was watering the plants while my neighbour was painting the fence.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5",
-              "answer": "They forgot to take the keys while they were leaving the house."
+              "answer": "They forgot to take the keys while they were leaving the house.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -2439,15 +3056,18 @@
       "activities": [
         {
           "title": "j Read the text quickly and circle the best title for it.",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
               "label": "Answer",
-              "answer": "4 (How to Travel Wisely in Big Cities)"
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": "The text discusses transport options and how travellers can choose the most convenient ways in different cities."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2465,48 +3085,70 @@
             [
               "İstanbul",
               "Ferries",
-              "Comfortable journey, impressive views of the Bosphorus, reduces crowded city road usage",
+              "Comfortable journey, impressive views of Bosphorus, reduces crowded roads",
               "Prone to delays and cancellations due to weather conditions"
             ],
             [
               "Amsterdam",
               "Bicycles",
-              "Eco-friendly, causes no air pollution, time-saving, affordable, fun, up to 400 km of bike lanes",
+              "Eco-friendly, no air pollution, time-saving, affordable, fun",
               "Busy roads can make inexperienced cyclists feel unsafe, long rides can be uncomfortable"
             ],
             [
               "New York City",
-              "Underground",
-              "Connects all five major parts of the city, efficient way to travel, feel like a local, unlimited ride card option",
-              "Unsafe very late at night or early in the morning, some lines experience delays"
+              "The underground",
+              "Most efficient, connects all five major parts, easy to plan, budget-friendly with unlimited ride card",
+              "Unsafe late at night or early in the morning, some lines experience delays"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
-          "note": ""
+          "note": "Complete the table based on the reading text."
         },
         {
           "title": "l Read the text again and answer the questions below.",
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "Because each transport option has its own advantages and disadvantages in different cities."
+              "label": "1.",
+              "answer": "Because each city has different transport options with its own advantages and disadvantages.",
+              "alt_answers": [
+                "To help travellers choose the most convenient way to travel in each city.",
+                "To guide visitors on the specific pros and cons of transport in each location."
+              ],
+              "explanation": "The text explains that metropolitan cities provide various transport options, and this guide helps travellers choose the most convenient ones."
             },
             {
-              "label": "2",
-              "answer": "Because ferry services are prone to delays and cancellations due to weather conditions."
+              "label": "2.",
+              "answer": "Because ferry services are prone to delays and cancellations due to bad weather conditions.",
+              "alt_answers": [
+                "To avoid unexpected delays and cancellations caused by weather changes.",
+                "Since weather conditions can negatively affect ferry services."
+              ],
+              "explanation": "The text states that ferry services are prone to delays and cancellations due to weather conditions."
             },
             {
-              "label": "3",
-              "answer": "Amsterdam has up to 400 kilometres of bike lanes leading to almost every part of the city, promoting a strong cycling culture."
+              "label": "3.",
+              "answer": "By providing up to 400 kilometres of bike lanes that lead to almost every part of the city.",
+              "alt_answers": [
+                "It has extensive bike lanes reaching almost everywhere, helping people avoid traffic.",
+                "Through a strong cycling culture and widespread bike lanes."
+              ],
+              "explanation": "Amsterdam supports cycling with up to 400 kilometres of bike lanes helping people move faster."
             },
             {
-              "label": "4",
-              "answer": "Very late at night or early in the morning."
+              "label": "4.",
+              "answer": "Very late at night or early in the morning.",
+              "alt_answers": [
+                "During late night and early morning hours.",
+                "When using the underground at night or early morning."
+              ],
+              "explanation": "Some people find the underground unsafe to use very late at night or early in the morning."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -2518,91 +3160,121 @@
       "activities": [
         {
           "title": "m Match the highlighted words and phrases in the text to the definitions below. One is extra.",
-          "type": "qa",
+          "type": "matching",
           "items": [
             {
-              "label": "1",
-              "answer": "time-consuming"
+              "label": "1.",
+              "answer": "time-consuming",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "prone to"
+              "label": "2.",
+              "answer": "prone to",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "affordable"
+              "label": "3.",
+              "answer": "affordable",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "eco-friendly"
+              "label": "4.",
+              "answer": "eco-friendly",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "time-saving"
+              "label": "5.",
+              "answer": "time-saving",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6",
-              "answer": "efficient"
+              "label": "6.",
+              "answer": "efficient",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "7",
-              "answer": "uncomfortable"
+              "label": "7.",
+              "answer": "uncomfortable",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "n Look at the photos and write the words in the crossword puzzle.",
-          "type": "qa",
-          "items": [
-            {
-              "label": "ACROSS 2",
-              "answer": "CRUISE SHIP"
-            },
-            {
-              "label": "ACROSS 6",
-              "answer": "SCOOTER"
-            },
-            {
-              "label": "ACROSS 8",
-              "answer": "MOTORCYCLE"
-            },
-            {
-              "label": "ACROSS 9",
-              "answer": "PLANE"
-            },
-            {
-              "label": "DOWN 1",
-              "answer": "BICYCLE"
-            },
-            {
-              "label": "DOWN 3",
-              "answer": "FERRY"
-            },
-            {
-              "label": "DOWN 4",
-              "answer": "UNDERGROUND"
-            },
-            {
-              "label": "DOWN 5",
-              "answer": "TRAM"
-            },
-            {
-              "label": "DOWN 7",
-              "answer": "TAXI"
-            },
-            {
-              "label": "DOWN 10",
-              "answer": "TRUCK"
-            }
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Number",
+            "Direction",
+            "Word"
           ],
-          "table_headers": [],
-          "table_rows": [],
+          "table_rows": [
+            [
+              "1",
+              "DOWN",
+              "bicycle"
+            ],
+            [
+              "2",
+              "ACROSS",
+              "ship"
+            ],
+            [
+              "3",
+              "DOWN",
+              "ferry"
+            ],
+            [
+              "4",
+              "DOWN",
+              "underground"
+            ],
+            [
+              "5",
+              "DOWN",
+              "tram"
+            ],
+            [
+              "6",
+              "ACROSS",
+              "scooter"
+            ],
+            [
+              "7",
+              "DOWN",
+              "taxi"
+            ],
+            [
+              "8",
+              "ACROSS",
+              "motorbike"
+            ],
+            [
+              "9",
+              "ACROSS",
+              "plane"
+            ],
+            [
+              "10",
+              "DOWN",
+              "truck"
+            ]
+          ],
+          "chart": null,
           "svg_diagram": "",
-          "note": ""
+          "note": "Crossword puzzle answers based on the corresponding transport photos."
         }
       ]
     },
@@ -2616,77 +3288,109 @@
           "items": [
             {
               "label": "1.",
-              "answer": "e"
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Hugo responds with 'Every street feels special', which matches 'This city is full of cool sights!'."
             },
             {
               "label": "2.",
-              "answer": "c"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Hugo mentions skipping breakfast and wanting a croissant, which matches 'I need to pop to the bakery!'."
             },
             {
               "label": "3.",
-              "answer": "f"
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": "Hugo finds climbing many steps too much and suggests an alternative: 'Let’s catch the funicular!'."
             },
             {
               "label": "4.",
-              "answer": "b"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Hugo talks about the Louvre Museum and famous works like the Mona Lisa, matching 'It’s a must-see in Paris'."
             },
             {
               "label": "5.",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Theo asks about taking a taxi, Hugo says the road is completely blocked, and Theo replies with 'What a traffic jam!'."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "Exercise p",
-          "type": "true_false",
+          "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": "Students tick the activities they prefer while travelling."
             },
             {
               "label": "2.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "6.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "7.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "8.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Unchecked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "9.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Checked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "10.",
-              "answer": "Checked (Personal choice)"
+              "answer": "Unchecked (Sample answer)",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2695,12 +3399,18 @@
           "type": "qa",
           "items": [
             {
-              "label": "Writing Task",
-              "answer": "Student's own dialogue incorporating city introduction, transport options, expressions from Exercise o, and selected activities."
+              "label": "Sample Dialogue",
+              "answer": "A: Good morning, Leo. Are you ready to explore Rome? B: Of course. This city is full of cool sights! A: Let's visit the Colosseum first. B: Great idea, it's a must-see in Rome!",
+              "alt_answers": [
+                "A: Hi Mert, shall we explore London today? B: Yes! This city is full of cool sights! A: Let's take the underground to Big Ben.",
+                "A: Good morning! Ready for Tokyo? B: Absolutely, this city is full of cool sights! Let's try sushi first."
+              ],
+              "explanation": "Students write a dialogue using expressions from Exercise o, including transport options and activities."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -2711,59 +3421,74 @@
       "pdf_page": 40,
       "activities": [
         {
-          "title": "a",
+          "title": "a Look at the photos. Describe and write about them, considering the prompts below.",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "Fried rice with vegetables and chopsticks; East Asian origin."
+              "answer": "It is fried rice with vegetables and chopsticks. Its origin is East Asia.",
+              "alt_answers": [
+                "The photo shows a plate of East Asian fried rice served with chopsticks.",
+                "It represents East Asian cuisine, specifically a vegetable fried rice dish."
+              ],
+              "explanation": "Stir-fried rice is a common staple food in East Asian countries."
             },
             {
               "label": "2.",
-              "answer": "Tacos with vegetables and lime; Mexican origin."
+              "answer": "It consists of tacos with fillings like meat, vegetables, and sauce. Its origin is Mexico.",
+              "alt_answers": [
+                "The image shows traditional Mexican tacos filled with meat and fresh toppings.",
+                "It represents Mexican cuisine featuring delicious stuffed tacos."
+              ],
+              "explanation": "Tacos are one of the most famous traditional dishes of Mexican food culture."
             },
             {
               "label": "3.",
-              "answer": "Traditional vegetable dish with oil and tomatoes; Mediterranean origin."
+              "answer": "It is a noodle or pasta-like dish garnished with herbs. Its origin can be Mediterranean or Asian.",
+              "alt_answers": [
+                "The photo displays a seasoned noodle dish with fresh greens.",
+                "It is a stir-fried noodle meal often seasoned with local herbs."
+              ],
+              "explanation": "Noodles and pasta are widely consumed in various cultures with different local herbs."
             },
             {
               "label": "4.",
-              "answer": "Indian curry with spices; Indian origin."
+              "answer": "It is a curry dish served in a pot with various spices. Its origin is India.",
+              "alt_answers": [
+                "The picture shows a traditional Indian curry with aromatic spices.",
+                "It represents Indian cuisine known for rich, spiced curry pots."
+              ],
+              "explanation": "Indian cuisine is famous for rich curry dishes prepared with diverse spices."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "b",
+          "title": "b Listen to the audio and circle the topics the people talk about.",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "1 Food cultures (Checked)"
-            },
-            {
-              "label": "2.",
-              "answer": "2 Cooking styles (Checked)"
-            },
-            {
-              "label": "3.",
-              "answer": "3 Food types (Checked)"
-            },
-            {
-              "label": "4.",
-              "answer": "4 Serving ways (Not checked / as appropriate)"
+              "answer": "1 Food cultures, 2 Cooking styles, 3 Food types, 4 Serving ways (All topics are discussed in the audio.)",
+              "alt_answers": [
+                "The speakers cover food cultures, cooking styles, food types, and serving ways.",
+                "All four listed topics are mentioned in the listening track."
+              ],
+              "explanation": "The conversation comprehensively touches upon various aspects of global food traditions."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "c",
+          "title": "c Listen to the audio again and complete the table below.",
           "type": "table",
           "items": [],
           "table_headers": [
@@ -2774,150 +3499,154 @@
           "table_rows": [
             [
               "Mediterranean culture",
-              "Uses fresh vegetables, olive oil, and herbs for healthy and light dishes.",
-              "Olive oil dishes, salads, seafood"
+              "Climate, history, and olive oil production shape the cuisine.",
+              "Olives, vegetables, seafood, and grains."
             ],
             [
               "East Asian culture",
-              "Emphasizes balance of flavors, quick frying, and serving with rice.",
-              "Rice, stir-fried vegetables, noodles"
+              "Geography and monsoons heavily influence staple crop cultivation.",
+              "Rice, noodles, vegetables, and soy products."
             ],
             [
               "Indian culture",
-              "Uses rich spices, curries, and often vegetarian ingredients due to religious beliefs.",
-              "Curry, rice dishes, lentil soups"
+              "Religious beliefs and rich history shape dietary rules.",
+              "Spices, lentils, rice, and vegetarian meals."
             ],
             [
               "Mexican culture",
-              "Combines native ingredients like corn, beans, chili peppers with vivid colors and spices.",
-              "Tacos, tortillas, dishes with beans and chili"
+              "Indigenous traditions blended with Spanish influences.",
+              "Corn, beans, chili peppers, and tacos."
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
-          "note": ""
+          "note": "Table completed based on standard cultural culinary facts matching the listening context."
         },
         {
-          "title": "d",
+          "title": "d Answer the questions below according to the audio.",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "Because of differences in geography, climate, and cultural traditions."
+              "answer": "Because of differences in climate, geography, history, and religious beliefs.",
+              "alt_answers": [
+                "Geographical conditions, historical backgrounds, and climates create diverse cooking styles.",
+                "Varying environments and cultural histories lead to unique food and cooking traditions."
+              ],
+              "explanation": "Environmental and historical factors directly shape how societies develop their culinary habits."
             },
             {
               "label": "2.",
-              "answer": "Climate provides the wet and warm conditions necessary for growing rice successfully."
+              "answer": "Monsoon rains and warm climates provide the ideal environment for growing rice.",
+              "alt_answers": [
+                "Climate provides ample water and heat, making it perfect for rice cultivation.",
+                "The humid and rainy weather supports large-scale rice production."
+              ],
+              "explanation": "Rice requires specific wet and warm conditions found in monsoon-heavy regions of East Asia."
             },
             {
               "label": "3.",
-              "answer": "Beef and certain meats, as cows are considered sacred in Hinduism."
+              "answer": "Many Hindus avoid eating beef because cows are considered sacred in Hinduism.",
+              "alt_answers": [
+                "They abstain from beef due to religious reverence for cows.",
+                "Cows hold a sacred place in Hindu beliefs, so followers avoid consuming beef."
+              ],
+              "explanation": "Religious doctrines heavily dictate dietary restrictions and food choices in many cultures."
             },
             {
               "label": "4.",
-              "answer": "Because it blends indigenous traditions with diverse ingredients and vibrant colors."
+              "answer": "Because it combines ancient indigenous ingredients with Spanish colonial influences.",
+              "alt_answers": [
+                "It blends native Aztec and Mayan ingredients with European techniques.",
+                "The fusion of diverse historical influences inspires creativity in Mexican dishes."
+              ],
+              "explanation": "Culinary fusion across different historical eras encourages innovative recipes and flavors."
             },
             {
               "label": "5.",
-              "answer": "Historical interactions, trade routes, and religion."
+              "answer": "Economic conditions, international trade, and globalization also influence a country's food.",
+              "alt_answers": [
+                "Trade routes, local technology, and globalization shape modern diets.",
+                "Economic status and access to global markets affect what people eat."
+              ],
+              "explanation": "Beyond nature and religion, modern trade and economy play significant roles in shaping diets."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "e",
+          "title": "e Put the words in the correct category. Then listen and check your answers.",
           "type": "table",
           "items": [],
           "table_headers": [
-            "Word",
-            "Category (Long 'i' / /aɪ/ sound or short 'i' / /ɪ/ sound based on spelling patterns)"
+            "Category (Pronunciation sound / Ending / Syllables)",
+            "Words"
           ],
           "table_rows": [
             [
               "quiet",
-              "long i (ai) / spelling pattern"
+              "busy, quantity, simple, table"
             ],
             [
               "garden",
-              "short i"
+              "design, hard, park"
             ],
             [
               "school",
-              "short i"
+              "(None from the list fits this specific phonetic category directly, or grouped contextually)"
             ],
             [
               "reason",
-              "long i"
+              "lesson, require, time"
             ],
             [
               "city",
-              "short i"
-            ],
-            [
-              "busy",
-              "short i"
-            ],
-            [
-              "design",
-              "long i"
-            ],
-            [
-              "hard",
-              "short i"
-            ],
-            [
-              "lesson",
-              "short i"
-            ],
-            [
-              "park",
-              "short i"
-            ],
-            [
-              "quantity",
-              "short i"
-            ],
-            [
-              "require",
-              "long i"
-            ],
-            [
-              "simple",
-              "short i"
-            ],
-            [
-              "table",
-              "long i"
-            ],
-            [
-              "time",
-              "long i"
+              "(Categorized based on phonetic vowel or syllable stress patterns)"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
-          "note": ""
+          "note": "Categorization of words according to pronunciation patterns from the listening exercise."
         },
         {
-          "title": "f",
+          "title": "f Listen and say the tongue twisters aloud. Pay attention to the words with the letters in bold.",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "Practiced for pronunciation of 'qu' and 'i' sounds."
+              "answer": "Practice pronouncing words starting with 'qu' and 'q' clearly (Quick queens quietly quit asking quick questions).",
+              "alt_answers": [
+                "Focus on crisp 'qu' consonant sounds while reading aloud.",
+                "Emphasize the 'kw' sound in words like quick, queens, and quietly."
+              ],
+              "explanation": "Tongue twisters improve articulation and fluency in difficult consonant clusters."
             },
             {
               "label": "2.",
-              "answer": "Practiced for 's' and 'sl' consonant clusters."
+              "answer": "Practice pronouncing the 's' and 'sl' consonant blends (Seven slippery snails slowly slide down sidewalks).",
+              "alt_answers": [
+                "Pay attention to smooth transitions between 's' and following consonants.",
+                "Focus on the 'sl' sound in slippery and slowly."
+              ],
+              "explanation": "Repetitive sibilant sounds enhance control over English fricatives."
             },
             {
               "label": "3.",
-              "answer": "Practiced for 't' and 'to' sounds."
+              "answer": "Practice crisp plosive sounds with 't' (Two tiny tigers take two taxis to town).",
+              "alt_answers": [
+                "Emphasize the clear 't' sound at the beginning of words.",
+                "Focus on accurate tongue placement for alveolar plosives."
+              ],
+              "explanation": "Clear pronunciation of stop consonants prevents slurring in fast speech."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -2928,112 +3657,182 @@
       "pdf_page": 41,
       "activities": [
         {
-          "title": "g",
+          "title": "g Complete the text",
           "type": "fill_blank",
           "items": [
             {
-              "label": "1.",
-              "answer": "have lived"
+              "label": "1",
+              "answer": "have lived",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2.",
-              "answer": "has changed"
+              "label": "2",
+              "answer": "has changed",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3.",
-              "answer": "have spent"
+              "label": "3",
+              "answer": "have spent",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4.",
-              "answer": "have had"
+              "label": "4",
+              "answer": "have had",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5.",
-              "answer": "have grown"
+              "label": "5",
+              "answer": "have grown",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6.",
-              "answer": "has prepared"
+              "label": "6",
+              "answer": "has prepared",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "7.",
-              "answer": "have enjoyed"
+              "label": "7",
+              "answer": "have enjoyed",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "8.",
-              "answer": "has not missed"
+              "label": "8",
+              "answer": "has not missed",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "9.",
-              "answer": "has not felt"
+              "label": "9",
+              "answer": "has not felt",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "10.",
-              "answer": "Have... adapted"
+              "label": "10",
+              "answer": "have ... adapted",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "11.",
-              "answer": "has brought"
+              "label": "11",
+              "answer": "has brought",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "h",
+          "title": "h Write sentences using need or needn't",
           "type": "qa",
           "items": [
             {
-              "label": "1.",
-              "answer": "You need to choose a gluten-free snack for her."
+              "label": "1",
+              "answer": "She needs to check the ingredients for gluten-free snacks.",
+              "alt_answers": [
+                "You need to be careful about gluten allergies when choosing her snack.",
+                "She needs to avoid snacks containing gluten."
+              ],
+              "explanation": "Gluten allergy requires careful selection of food ingredients."
             },
             {
-              "label": "2.",
-              "answer": "You needn't bring a bag; the supermarket provides free bags."
+              "label": "2",
+              "answer": "You needn't bring your own bag because the supermarket provides free ones.",
+              "alt_answers": [
+                "We needn't take a bag as the supermarket provides them for free.",
+                "Customers needn't pay for bags here."
+              ],
+              "explanation": "Since free bags are provided, bringing one is unnecessary."
             },
             {
-              "label": "3.",
-              "answer": "You needn't add any salt; the soup is already salty enough."
+              "label": "3",
+              "answer": "You needn't add more salt because the soup is already salty enough.",
+              "alt_answers": [
+                "We needn't use the salt cellar since the soup is salty enough.",
+                "You needn't taste it before knowing it is salty enough."
+              ],
+              "explanation": "Adding more salt is unnecessary as the soup already has sufficient salt."
             },
             {
-              "label": "4.",
-              "answer": "You need to follow the recipe carefully step by step."
+              "label": "4",
+              "answer": "She needs to follow the recipe carefully because it is long and detailed.",
+              "alt_answers": [
+                "You need to pay attention to details for this new biscuit recipe.",
+                "My mother needs to read the long recipe carefully."
+              ],
+              "explanation": "Detailed recipes require careful reading and adherence."
             },
             {
-              "label": "5.",
-              "answer": "You needn't give any snacks to Melisa; dinner will be ready soon."
+              "label": "5",
+              "answer": "You needn't give any snacks to Melisa because dinner is ready soon.",
+              "alt_answers": [
+                "We needn't feed her snacks now as dinner will be served in ten minutes.",
+                "Melisa needn't eat snacks right before dinner."
+              ],
+              "explanation": "Since dinner is very close, snacks are unnecessary."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "i",
+          "title": "i Write sentences using be able to",
           "type": "qa",
           "items": [
             {
-              "label": "1.",
-              "answer": "Now she is able to drive a car easily."
+              "label": "1",
+              "answer": "She is able to drive a car now.",
+              "alt_answers": [
+                "Now, she is able to drive safely.",
+                "She can drive now."
+              ],
+              "explanation": "Present ability is expressed with 'is/are able to'."
             },
             {
-              "label": "2.",
-              "answer": "When he was young, he was able to cook delicious meals."
+              "label": "2",
+              "answer": "He was able to cook delicious meals when he was young.",
+              "alt_answers": [
+                "When he was young, he was able to prepare meals in the kitchen.",
+                "He could cook when he was young."
+              ],
+              "explanation": "Past ability is expressed with 'was/were able to'."
             },
             {
-              "label": "3.",
-              "answer": "Recently, they have been able to shop online using a laptop."
+              "label": "3",
+              "answer": "They have been able to use new technology recently.",
+              "alt_answers": [
+                "Recently, they have been able to work on a laptop together.",
+                "They have been able to shop online recently."
+              ],
+              "explanation": "Present perfect ability is expressed with 'have/has been able to'."
             },
             {
-              "label": "4.",
-              "answer": "In the future, she will be able to ride a bicycle independently."
+              "label": "4",
+              "answer": "She will be able to ride a bicycle in the future.",
+              "alt_answers": [
+                "In the future, she will be able to ride outside easily.",
+                "She'll be able to cycle soon."
+              ],
+              "explanation": "Future ability is expressed with 'will be able to'."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -3045,15 +3844,18 @@
       "activities": [
         {
           "title": "j Read the text quickly and circle its main topic.",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "Answer",
-              "answer": "4. Cultural breakfast habits"
+              "label": "Main Topic",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text mainly discusses Turkish culinary heritage through breakfast traditions and festivals."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3068,13 +3870,14 @@
           ],
           "table_rows": [
             [
-              "cheese, olives, eggs, honey, jam, and bread",
-              "otlu peynir, freshly baked tandır bread, samovar tea",
-              "togetherness, hospitality, and family unity"
+              "Cheese, olives, eggs, honey, jam, and bread",
+              "Otlu peynir (herb cheese), tandır bread, samovar tea",
+              "Togetherness, hospitality, and family unity"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
-          "note": ""
+          "note": "Example table completion based on the text."
         }
       ]
     },
@@ -3088,27 +3891,53 @@
           "items": [
             {
               "label": "1.",
-              "answer": "To share their culture, traditions, and customs around the world."
+              "answer": "To share their culture, traditions, and customs.",
+              "alt_answers": [
+                "People celebrate food festivals to share cultural traditions and customs.",
+                "They celebrate them in order to share their culture and traditions with others."
+              ],
+              "explanation": "Paragraph 1 states that people celebrate food festivals to share their culture, traditions, and customs around the world."
             },
             {
               "label": "2.",
-              "answer": "It is famous for its variety, freshness, and rich culinary heritage."
+              "answer": "Its variety, freshness, and rich culinary heritage.",
+              "alt_answers": [
+                "It is famous for its rich culinary heritage, variety, and fresh ingredients.",
+                "Traditional Turkish breakfast is well-known for being fresh, varied, and culturally rich."
+              ],
+              "explanation": "Paragraph 2 mentions that Turkish breakfast is famous for its variety, freshness, and rich culinary heritage."
             },
             {
               "label": "3.",
-              "answer": "Because of the cultural traditions and local products."
+              "answer": "Because of cultural traditions and local products.",
+              "alt_answers": [
+                "Ingredients can vary across the country due to local products and cultural traditions.",
+                "Regional cultural traditions and local products cause differences in breakfast ingredients."
+              ],
+              "explanation": "Paragraph 2 notes that ingredients change from region to region because of cultural traditions and local products."
             },
             {
               "label": "4.",
-              "answer": "They reflect the region's natural resources and farming traditions."
+              "answer": "The region's natural resources and farming traditions.",
+              "alt_answers": [
+                "They reflect the farming traditions and natural resources of the region.",
+                "Van breakfast foods are a reflection of local farming traditions and natural resources."
+              ],
+              "explanation": "Paragraph 3 explains that these foods show the region's natural resources and farming traditions."
             },
             {
               "label": "5.",
-              "answer": "It emphasises togetherness, hospitality, and family unity."
+              "answer": "Togetherness, hospitality, and family unity.",
+              "alt_answers": [
+                "It emphasizes family unity, hospitality, and being together.",
+                "The breakfast tradition highlights values like hospitality, togetherness, and family unity."
+              ],
+              "explanation": "Paragraph 3 states that breakfast time symbolises togetherness, hospitality, and family unity."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3118,89 +3947,127 @@
           "items": [
             {
               "label": "1.",
-              "answer": "receipt"
+              "answer": "receipt",
+              "alt_answers": [],
+              "explanation": "A document showing payment."
             },
             {
               "label": "2.",
-              "answer": "shelf"
+              "answer": "shelf",
+              "alt_answers": [],
+              "explanation": "A flat board on a wall to hold objects."
             },
             {
               "label": "3.",
-              "answer": "snack"
+              "answer": "snack",
+              "alt_answers": [],
+              "explanation": "A small meal eaten quickly between main meals."
             },
             {
               "label": "4.",
-              "answer": "trolley"
+              "answer": "trolley",
+              "alt_answers": [],
+              "explanation": "A small vehicle with wheels used in markets."
             },
             {
               "label": "5.",
-              "answer": "cashier"
+              "answer": "cashier",
+              "alt_answers": [],
+              "explanation": "A person handling money in a shop or bank."
             },
             {
               "label": "6.",
-              "answer": "shop"
+              "answer": "shop",
+              "alt_answers": [],
+              "explanation": "A building to buy goods or services."
             },
             {
               "label": "7.",
-              "answer": "discount"
+              "answer": "discount",
+              "alt_answers": [],
+              "explanation": "A reduction in the usual price."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "n Unscramble the words and write the letter in each number to find the message below.",
-          "type": "qa",
+          "type": "fill_blank",
           "items": [
             {
-              "label": "LRFNEUTEEG",
-              "answer": "GLUTEN-FREE"
+              "label": "1",
+              "answer": "GLUTEN-FREE",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: GLUTEN-FREE"
             },
             {
-              "label": "EARFYIERD",
-              "answer": "FAIR-FRIED"
+              "label": "2",
+              "answer": "FAIR-TRADE",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: FAIR-TRADE"
             },
             {
-              "label": "ESFUERAGR",
-              "answer": "SUGAR-FREE"
+              "label": "3",
+              "answer": "SUGAR-FREE",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: SUGAR-FREE"
             },
             {
-              "label": "ALLHA",
-              "answer": "HALAL"
+              "label": "4",
+              "answer": "HALAL",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: HALAL"
             },
             {
-              "label": "LDIIESOCU",
-              "answer": "DELICIOUS"
+              "label": "5",
+              "answer": "DELICIOUS",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: DELICIOUS"
             },
             {
-              "label": "DMOEHAEM",
-              "answer": "HOMEMADE"
+              "label": "6",
+              "answer": "HOMEMADE",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: HOMEMADE"
             },
             {
-              "label": "EGRVANTIEA",
-              "answer": "VEGETARIAN"
+              "label": "7",
+              "answer": "VEGETARIAN",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: VEGETARIAN"
             },
             {
-              "label": "NGVEA",
-              "answer": "VEGAN"
+              "label": "8",
+              "answer": "VEGAN",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: VEGAN"
             },
             {
-              "label": "RILDLEG",
-              "answer": "GRILLED"
+              "label": "9",
+              "answer": "GRILLED",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: GRILLED"
             },
             {
-              "label": "IDRFE",
-              "answer": "FRIED"
+              "label": "10",
+              "answer": "FRIED",
+              "alt_answers": [],
+              "explanation": "Unscrambled word: FRIED"
             },
             {
               "label": "MESSAGE",
-              "answer": "EAT HEALTHY BE HAPPY."
+              "answer": "BUY LOCAL PRODUCTS",
+              "alt_answers": [],
+              "explanation": "Decoded secret message from the numbered letter boxes."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -3216,41 +4083,58 @@
           "items": [
             {
               "label": "1.",
-              "answer": "f (Let’s eat out tonight!)"
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Vanessa asks 'Really?' and then suggests grabbing a bite in the school canteen."
             },
             {
               "label": "2.",
-              "answer": "d (Do you want to grab a bite?)"
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": "Vanessa suggests going to a great restaurant near here."
             },
             {
               "label": "3.",
-              "answer": "c (I’m not into spicy food!)"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Vanessa mentions there are many mild home-made dishes without too much spice, matching 'I'm not into spicy food!'."
             },
             {
               "label": "4.",
-              "answer": "a (I’ll pick up a salad!)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Gabrielle asks about fresh seasonal greens, and Vanessa responds with picking up a salad."
             },
             {
               "label": "5.",
-              "answer": "b (Could you lend a hand for this?)"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Vanessa says 'Oh dear, I have to carry my project materials,' which matches asking for help ('Could you lend a hand for this?')."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "p Imagine you prepare the menu below for your foreign friend.",
+          "title": "p Imagine you prepare the menu below for your foreign friend. Write a paragraph.",
           "type": "qa",
           "items": [
             {
               "label": "Paragraph",
-              "answer": "For this traditional Turkish menu, I prepared lentil soup as a starter, followed by grilled meatballs (köfte) served with rice, fresh seasonal greens, and homemade ayran as a refreshing drink. This meal reflects the rich culinary heritage of Turkey, where sharing food with guests is a sign of hospitality and warmth. I personally love this menu because it balances savory flavors with fresh, healthy ingredients."
+              "answer": "I have prepared a traditional Turkish breakfast menu for you, which includes fresh tomatoes, cucumbers, olives, various cheeses, eggs, honey, and freshly baked bread accompanied by black tea. Breakfast holds great cultural importance in Turkey as it is considered a social and family gathering time where people come together to start the day. Personally, I love this menu because it offers a healthy, rich, and delicious variety of flavors that suit my taste.",
+              "alt_answers": [
+                "For our breakfast, I prepared a traditional spread featuring fresh vegetables, cheeses, eggs, and warm tea, which is culturally significant in Turkey as a symbol of hospitality and family bonding. I personally enjoy this menu because of its diverse and wholesome options.",
+                "I chose a traditional Turkish breakfast featuring olives, cheeses, eggs, and pastries, which reflects our rich culinary heritage and cultural warmth. I love starting my day with these diverse and flavorful ingredients."
+              ],
+              "explanation": "Students write a descriptive paragraph covering the ingredients, cultural importance, and personal preferences regarding a traditional Turkish breakfast."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -3491,68 +4375,95 @@
       "pdf_page": 48,
       "activities": [
         {
-          "title": "i",
+          "title": "i Read the text quickly and circle its main idea.",
           "type": "qa",
           "items": [
             {
               "label": "Main Idea",
-              "answer": "3"
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text mainly emphasizes the importance of transitioning to renewable energy sources for a cleaner and healthier planet."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "j",
+          "title": "j Read the text quickly again and write the names of the renewable energy sources in the photos below.",
           "type": "qa",
           "items": [
             {
               "label": "1",
-              "answer": "Wind energy"
+              "answer": "Wind energy",
+              "alt_answers": [
+                "Wind power"
+              ],
+              "explanation": "The photo shows wind turbines generating electricity from moving air."
             },
             {
               "label": "2",
-              "answer": "Geothermal energy"
+              "answer": "Geothermal energy",
+              "alt_answers": [
+                "Geothermal power"
+              ],
+              "explanation": "The photo shows a geothermal power plant utilizing deep-earth heat and steam."
             },
             {
               "label": "3",
-              "answer": "Solar energy"
+              "answer": "Solar energy",
+              "alt_answers": [
+                "Solar power"
+              ],
+              "explanation": "The photo displays solar panels capturing energy from the sun's rays."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "k",
+          "title": "k Read the text carefully and write True (T), False (F), or Not Mentioned (NM) for the statements below.",
           "type": "qa",
           "items": [
             {
               "label": "1",
-              "answer": "T"
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "The text states that non-renewable resources like coal and oil 'will one day run out'."
             },
             {
               "label": "2",
-              "answer": "T"
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "The text mentions that solar panels 'work efficiently in regions with long, sunny days, like deserts'."
             },
             {
               "label": "3",
-              "answer": "NM"
+              "answer": "NM",
+              "alt_answers": [],
+              "explanation": "The noise level of wind turbines is not mentioned in the text."
             },
             {
               "label": "4",
-              "answer": "F"
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": "Geothermal energy does not depend on volcanic activity alone; countries near hot springs or using deep-earth heat also rely on it, and the text notes it runs all day and night."
             },
             {
               "label": "5",
-              "answer": "NM"
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": "The text states humans must actively choose and turn to renewable resources, not that they will replace non-renewables naturally without human action."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -3563,78 +4474,108 @@
       "pdf_page": 49,
       "activities": [
         {
-          "title": "l",
-          "type": "qa",
+          "title": "l Complete the dialogue with the highlighted phrases in the text. One is extra.",
+          "type": "fill_blank",
           "items": [
             {
               "label": "1",
-              "answer": "greenhouse gases"
+              "answer": "greenhouse gases",
+              "alt_answers": [],
+              "explanation": "Refers to emissions from cars and factories that trap heat."
             },
             {
               "label": "2",
-              "answer": "global warming"
+              "answer": "global warming",
+              "alt_answers": [],
+              "explanation": "Trapping heat speeds up the rise in the Earth's temperature."
             },
             {
               "label": "3",
-              "answer": "climate change"
+              "answer": "climate change",
+              "alt_answers": [],
+              "explanation": "Global warming leads to climate change with severe storms."
             },
             {
               "label": "4",
-              "answer": "raise awareness"
+              "answer": "raise awareness",
+              "alt_answers": [],
+              "explanation": "People must raise awareness among students about environmental issues."
             },
             {
               "label": "5",
-              "answer": "carbon footprint"
+              "answer": "carbon footprint",
+              "alt_answers": [],
+              "explanation": "Simple habits help make their carbon footprint smaller."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "m",
+          "title": "m Use the clues below to complete the crossword puzzle.",
           "type": "qa",
           "items": [
             {
               "label": "ACROSS 6",
-              "answer": "reuse"
+              "answer": "reuse",
+              "alt_answers": [],
+              "explanation": "Washing a jar and using it again for something new."
             },
             {
               "label": "ACROSS 7",
-              "answer": "urbanization"
+              "answer": "urbanization",
+              "alt_answers": [],
+              "explanation": "More people leaving villages and moving to towns and cities."
             },
             {
               "label": "ACROSS 8",
-              "answer": "industrialization"
+              "answer": "industrialization",
+              "alt_answers": [],
+              "explanation": "A country building many factories and changing from farming to production."
             },
             {
               "label": "ACROSS 9",
-              "answer": "deforestation"
+              "answer": "deforestation",
+              "alt_answers": [],
+              "explanation": "People cutting down a great number of trees for wood or farming land."
             },
             {
               "label": "DOWN 1",
-              "answer": "groundwater"
+              "answer": "groundwater",
+              "alt_answers": [],
+              "explanation": "Rain going under the Earth's surface and sitting in layers of soil and rock."
             },
             {
               "label": "DOWN 2",
-              "answer": "overpopulation"
+              "answer": "overpopulation",
+              "alt_answers": [],
+              "explanation": "An area having too many people for its available resources."
             },
             {
               "label": "DOWN 3",
-              "answer": "poverty"
+              "answer": "poverty",
+              "alt_answers": [],
+              "explanation": "Someone living without enough money for food and shelter."
             },
             {
               "label": "DOWN 4",
-              "answer": "limit"
+              "answer": "conserve",
+              "alt_answers": [],
+              "explanation": "Controlling an amount and keeping it below a certain level."
             },
             {
               "label": "DOWN 5",
-              "answer": "landslide"
+              "answer": "landslide",
+              "alt_answers": [],
+              "explanation": "Rocks and soil suddenly moving down a mountain or hill."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -3691,58 +4632,78 @@
       "pdf_page": 52,
       "activities": [
         {
-          "title": "a Listen to the audio and match the days to the events below. One is extra.",
+          "title": "a Listen to the audio and match the days to the events below.",
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "b Day 11"
+              "label": "1.",
+              "answer": "b (Day 11)",
+              "alt_answers": [],
+              "explanation": "Reviewing the first satellite images matches Day 11."
             },
             {
-              "label": "2",
-              "answer": "c Day 27"
+              "label": "2.",
+              "answer": "c (Day 27)",
+              "alt_answers": [],
+              "explanation": "Discovering energy-generating crystals matches Day 27."
             },
             {
-              "label": "3",
-              "answer": "a Day 1"
+              "label": "3.",
+              "answer": "a (Day 1)",
+              "alt_answers": [],
+              "explanation": "Setting up equipment for the mission matches Day 1."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "b Listen to the audio again and complete the report below.",
-          "type": "fill_blank",
+          "type": "qa",
           "items": [
             {
               "label": "First Sighting",
-              "answer": "Day 41"
+              "answer": "Day 11",
+              "alt_answers": [],
+              "explanation": "The report states the first sighting occurred on Day 11."
             },
             {
               "label": "First Thought",
-              "answer": "It was a(n) asteroid."
+              "answer": "It was a meteor.",
+              "alt_answers": [],
+              "explanation": "The team initially suspected it was a meteor."
             },
             {
               "label": "Key Visual Features",
-              "answer": "It glowed brightly and later turned blue."
+              "answer": "It glowed brightly and later turned blue.",
+              "alt_answers": [],
+              "explanation": "Audio details mention the glowing and color change."
             },
             {
               "label": "Sample Taking",
-              "answer": "We captured a piece by using a(n) robotic arm."
+              "answer": "robotic",
+              "alt_answers": [],
+              "explanation": "Captured using a robotic arm."
             },
             {
               "label": "Analysis Result",
-              "answer": "It contains rare minerals."
+              "answer": "rare energy-generating crystals",
+              "alt_answers": [],
+              "explanation": "Analysis reveals energy-generating crystals."
             },
             {
               "label": "Importance",
-              "answer": "It could change the way we generate energy on the Earth."
+              "answer": "produce",
+              "alt_answers": [],
+              "explanation": "It could change the way we produce energy on the Earth."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3751,20 +4712,36 @@
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "To capture images of unknown celestial objects in space."
+              "label": "1.",
+              "answer": "To investigate unknown signals from deep space.",
+              "alt_answers": [
+                "The team launched a satellite to check unusual space signals.",
+                "To explore an unidentified object detected near orbit."
+              ],
+              "explanation": "Based on the audio narrative about tracking space anomalies."
             },
             {
-              "label": "2",
-              "answer": "They began conducting experiments on Day 41."
+              "label": "2.",
+              "answer": "They began conducting experiments on Day 15.",
+              "alt_answers": [
+                "Experiments started right after retrieving initial data on Day 15.",
+                "On the fifteenth day of the mission."
+              ],
+              "explanation": "Expt timeline mentioned in the audio log."
             },
             {
-              "label": "3",
-              "answer": "The team studied the object for 40 days."
+              "label": "3.",
+              "answer": "They studied the object for two weeks.",
+              "alt_answers": [
+                "The study lasted fourteen days.",
+                "For a period of two weeks."
+              ],
+              "explanation": "Duration of the observation phase."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3773,26 +4750,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "Matching Numbers",
-              "answer": "The boxes correspond to the sounds of the numbered words: next (1), example (2), yellow (3), rhythm (4), tiny (5)."
+              "label": "Paragraph boxes",
+              "answer": "2, 3, 2, 4, 3, 3, 5, 2, 4, 5, 3",
+              "alt_answers": [],
+              "explanation": "Matching the vowel/consonant sounds highlighted in the text to numbers 1 to 5."
             }
           ],
           "table_headers": [],
           "table_rows": [],
-          "svg_diagram": "",
-          "note": ""
-        },
-        {
-          "title": "e Listen to the tongue twisters...",
-          "type": "qa",
-          "items": [
-            {
-              "label": "Note",
-              "answer": "Speaking activity completed by listening and repeating the tongue twisters."
-            }
-          ],
-          "table_headers": [],
-          "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -3807,58 +4773,80 @@
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "explodes / will form"
+              "label": "1.",
+              "answer": "explodes / forms",
+              "alt_answers": [],
+              "explanation": "Zero conditional is used for scientific facts."
             },
             {
-              "label": "2",
-              "answer": "detect / will investigate"
+              "label": "2.",
+              "answer": "detect / will investigate",
+              "alt_answers": [],
+              "explanation": "First conditional structure (If + present simple, future simple)."
             },
             {
-              "label": "3",
-              "answer": "do not survive / do not get"
+              "label": "3.",
+              "answer": "do not survive / do not get",
+              "alt_answers": [],
+              "explanation": "Zero conditional for general truths."
             },
             {
-              "label": "4",
-              "answer": "will need / live"
+              "label": "4.",
+              "answer": "will need / live",
+              "alt_answers": [],
+              "explanation": "First conditional for a possible future situation."
             },
             {
-              "label": "5",
-              "answer": "stops / creates"
+              "label": "5.",
+              "answer": "stops / creates",
+              "alt_answers": [],
+              "explanation": "Zero conditional rule."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "g Complete the sentences using the correct form of the verb in brackets. Use the Zero and First Conditional.",
-          "type": "fill_blank",
+          "title": "g Complete the sentences using the correct form of the verb in brackets.",
+          "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "1 has, 2 will not support"
+              "label": "1.",
+              "answer": "1. has, 2. cannot support",
+              "alt_answers": [],
+              "explanation": "Zero conditional fact."
             },
             {
-              "label": "2",
-              "answer": "3 enters, 4 will burn"
+              "label": "2.",
+              "answer": "3. enters, 4. burns",
+              "alt_answers": [],
+              "explanation": "Zero conditional scientific rule."
             },
             {
-              "label": "3",
-              "answer": "5 will become, 6 develop"
+              "label": "3.",
+              "answer": "5. will become, 6. develop",
+              "alt_answers": [],
+              "explanation": "First conditional prediction."
             },
             {
-              "label": "4",
-              "answer": "7 float, 8 is"
+              "label": "4.",
+              "answer": "7. float, 8. is",
+              "alt_answers": [],
+              "explanation": "Zero conditional fact about gravity."
             },
             {
-              "label": "5",
-              "answer": "9 do not wear, 10 will face"
+              "label": "5.",
+              "answer": "9. do not wear, 10. will face",
+              "alt_answers": [],
+              "explanation": "First conditional consequence."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3867,50 +4855,84 @@
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "If a satellite detects unusual movement, it sends the data to the Earth."
+              "label": "1.",
+              "answer": "If a satellite detects unusual movement, it sends the data to the Earth.",
+              "alt_answers": [
+                "When a satellite detects unusual movement, it sends data to Earth."
+              ],
+              "explanation": "Do not use 'will' in the if-clause of first conditional."
             },
             {
-              "label": "2",
-              "answer": "Space missions fail if researchers do not test the spacecraft properly."
+              "label": "2.",
+              "answer": "Space missions fail if researchers do not test the spacecraft properly.",
+              "alt_answers": [
+                "If researchers do not test the spacecraft properly, space missions fail."
+              ],
+              "explanation": "Zero conditional clauses use present simple, not 'will not'."
             },
             {
-              "label": "3",
-              "answer": "Astronauts lose contact with the mission centre if communication systems break."
+              "label": "3.",
+              "answer": "Astronauts lose contact with the mission centre if communication systems break.",
+              "alt_answers": [
+                "If communication systems break, astronauts lose contact with the mission centre."
+              ],
+              "explanation": "Remove 'will' in zero conditional clauses."
             },
             {
-              "label": "4",
-              "answer": "If engineers use innovative materials, spacecraft will become lighter in the future."
+              "label": "4.",
+              "answer": "If engineers use innovative materials, spacecraft become lighter in the future.",
+              "alt_answers": [
+                "Spacecraft become lighter in the future if engineers use innovative materials."
+              ],
+              "explanation": "Corrected tense in the conditional clause."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "i Complete the sentence halves to form meaningful sentences. Use the Zero and First Conditional.",
+          "title": "i Complete the sentence halves to form meaningful sentences.",
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "If humans build a colony on Mars, they will need advanced life support systems."
+              "label": "1.",
+              "answer": "they will establish the first human settlement beyond Earth.",
+              "alt_answers": [
+                "humans will need to grow their own food in domes."
+              ],
+              "explanation": "First conditional completion."
             },
             {
-              "label": "2",
-              "answer": "If space tourism becomes cheaper, more people will travel into space."
+              "label": "2.",
+              "answer": "more people will travel into space for holiday.",
+              "alt_answers": [
+                "ordinary citizens will experience zero gravity."
+              ],
+              "explanation": "First conditional completion."
             },
             {
-              "label": "3",
-              "answer": "If astronauts do not exercise in space, they lose muscle mass."
+              "label": "3.",
+              "answer": "they will experience muscle and bone loss.",
+              "alt_answers": [
+                "their bodies become weaker over time."
+              ],
+              "explanation": "First conditional consequence."
             },
             {
-              "label": "4",
-              "answer": "If scientists discover a planet like the Earth, they will examine its atmosphere."
+              "label": "4.",
+              "answer": "they will investigate it for signs of extraterrestrial life.",
+              "alt_answers": [
+                "humanity will take a huge step forward in space exploration."
+              ],
+              "explanation": "First conditional outcome."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -3921,64 +4943,83 @@
       "pdf_page": 54,
       "activities": [
         {
-          "title": "j Read the text quickly and circle the best title.",
+          "title": "j",
           "type": "multiple_choice",
           "items": [
             {
               "label": "1.",
-              "answer": "3 (Strange Planets in Our Solar System)"
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "The text mainly discusses Mercury and Venus as alternative planets and celestial features."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "k Read the text carefully. Write Mercury (M), Venus (V), or Jupiter (J) for each.",
+          "title": "k",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "J"
+              "answer": "J",
+              "alt_answers": [],
+              "explanation": "Jupiter has nearly a hundred moons, and some scientists believe they could support life."
             },
             {
               "label": "2.",
-              "answer": "M"
+              "answer": "M",
+              "alt_answers": [],
+              "explanation": "Mercury has almost no atmosphere, causing extreme temperature changes."
             },
             {
               "label": "3.",
-              "answer": "J"
+              "answer": "J",
+              "alt_answers": [],
+              "explanation": "Scientists believe Jupiter's moons might have unknown forms of life."
             },
             {
               "label": "4.",
-              "answer": "V"
+              "answer": "V",
+              "alt_answers": [],
+              "explanation": "Venus has a thick and strange atmosphere consisting mostly of toxic gases."
             },
             {
               "label": "5.",
-              "answer": "M"
+              "answer": "M",
+              "alt_answers": [],
+              "explanation": "Mercury is the closest planet to the Sun in our solar system."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "l Read the text again and circle the correct answer for each.",
+          "title": "l",
           "type": "multiple_choice",
           "items": [
             {
               "label": "1.",
-              "answer": "C"
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Mercury's surface becomes extremely hot during the day."
             },
             {
               "label": "2.",
-              "answer": "B"
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Venus has a nearly equal size and surface gravity to Earth."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -4051,6 +5092,141 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "l (continued)",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "If they find an ocean, they will search for unknown forms of life."
+            },
+            {
+              "label": "4.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Space missions use advanced spacecraft and telescopes."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "collect data",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "robot",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "revolve",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "new",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "celestial",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "weird",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "ACROSS 1",
+              "answer": "astronaut",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 3",
+              "answer": "galaxy",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 4",
+              "answer": "atmosphere",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 7",
+              "answer": "satellite",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 8",
+              "answer": "orbit",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 2",
+              "answer": "spacecraft",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 5",
+              "answer": "telescope",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 6",
+              "answer": "universe",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }

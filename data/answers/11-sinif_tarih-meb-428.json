@@ -11,7 +11,7 @@
   "title": "Tarih 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-11sinif-ders-kitabi_20260908_185409_780.pdf",
   "pdf_hash": "8593338d9bc04e0e00480d237e678b942556405dcdf096c30240caf2c07059b3",
-  "updated_at": "2026-12-29T01:50:27.061027+00:00",
+  "updated_at": "2026-12-29T14:53:11.015938+00:00",
   "pages": {
     "13": {
       "page": 13,
@@ -8181,6 +8181,92 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "295": {
+      "page": 295,
+      "pdf_page": 295,
+      "activities": [
+        {
+          "title": "Afiş Hazırlama Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Afişte Çanakkale'de sergilenen millî birlik, beraberlik, Seyit Onbaşı'nın fedakârlığı ve 'Çanakkale Geçilmez' ruhu görsel ve sloganlarla vurgulanmalıdır.",
+              "alt_answers": [
+                "Türk askerinin imkansızı başardığı fedakârlıklar resim ve kahramanlık sözleriyle afişte işlenmelidir.",
+                "Çanakkale Zaferi'nin kazanılmasında kahraman Mehmetçiğin özverisi afiş çalışmasında ön plana çıkarılmalıdır."
+              ],
+              "explanation": "Öğrencinin tarihsel bilinci görsel tasarımla ifade etmesi amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "318": {
+      "page": 318,
+      "pdf_page": 318,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Balkan göçleri ve salgınlar; büyük can kayıplarına, ekonomik ve sosyal çöküntülere, göçmenlerin evlerini ve mallarını terk ederek trajik şartlarda yollara düşmesine, şehirlerde ise barınma, gıda ve sağlık krizlerinin yaşanmasına yol açmıştır.",
+              "alt_answers": [
+                "Savaş ve göç dalgaları toplumsal yapıyı sarsmış, salgın hastalıklar binlerce insanın ölümüne ve zorunlu iskân sorunlarının doğmasına neden olmuştur.",
+                "Göçler ve beraberindeki salgın hastalıklar, Osmanlı halkının yaşam koşullarını ağırlaştırmış, büyük bir insani dram ve ekonomik yük oluşturmuştur."
+              ],
+              "explanation": "Balkan Savaşları sırasında yaşanan ani toprak kayıpları yüzbinlerce insanın yurtsuz kalmasına ve yetersiz hijyen/beslenme koşulları nedeniyle tif kolera gibi salgınların yayılmasına sebep olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Balkan Göçleri ile İlgili Boyutlar",
+            "Açıklama / Çıkarım"
+          ],
+          "table_rows": [
+            [
+              "Dönemin Koşulları",
+              "Balkan Savaşları'ndaki ağır yenilgiler, toprak kayıpları ve Osmanlı ülkesine yönelik büyük bir göç dalgasının yaşandığı bunalımlı bir dönemdir."
+            ],
+            [
+              "Savaşların İnsanların Hayatında Yol Açtığı Değişimler",
+              "İnsanlar ani bir kararla evlerini, topraklarını ve anılarım terk etmek zorunda kalmış; göç yollarında güvenlik, barınma ve gıda sorunlarıyla karşı karşıya kalmıştır."
+            ],
+            [
+              "Yeni Yaşam Koşulları",
+              "Göçmenler geçici olarak cami, medrese ve hanlara ya da kurulan ahşap barakalara yerleştirilmiş; daha sonra kırsal kesimde yeni iskân bölgelerine sevk edilmiştir."
+            ],
+            [
+              "Göçmenlerin Karşılaştığı Ekonomik Zorluklar",
+              "Mal varlıklarını arkalarında bırakarak elbiselerinden başka bir şey alamadan göç etmişler, işsizlik, yoksulluk ve temel gıdaya erişimde büyük sıkıntılar çekmişlerdir."
+            ],
+            [
+              "Göçün Osmanlı Devleti’ne Maliyeti",
+              "Barınma, iaşe, sağlık hizmetleri ve arazi tahsisi gibi masraflar devlete ekonomik bir yük getirmiş; maliye ve idari mekanizmalar bu krizi yönetmek için yeniden yapılandırılmıştır."
+            ]
+          ],
           "chart": null,
           "svg_diagram": "",
           "note": ""

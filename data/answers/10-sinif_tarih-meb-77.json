@@ -11,7 +11,7 @@
   "title": "Tarih 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-10sinif-ders-kitabi_20261013_153142_277.pdf",
   "pdf_hash": "153da42644c9ae772a4fa85a722c2e970eff7e04c00b9807256cb1697e09a439",
-  "updated_at": "2026-12-29T01:47:16.445257+00:00",
+  "updated_at": "2026-12-29T14:53:04.366402+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -9077,6 +9077,76 @@
                 "Sömürge döneminde şekillenen batı merkezli kurumlar ve sosyal yapılar bugünkü Güney Amerika'nın temelini oluşturmaktadır."
               ],
               "explanation": "Avrupalıların kurduğu devletler sistemi ve kültürel kalıntılar sömürge dönemi sona erse bile kalıcı izler bırakmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "239": {
+      "page": 239,
+      "pdf_page": 239,
+      "activities": [
+        {
+          "title": "Kuruluş Dönemi Yönetim Yapısı Değerlendirmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yönetimde merkeziyetçiliği daha da güçlendirerek hanedan içi taht kavgalarını önlemek amacıyla net bir veraset sistemi getirir ve taşradaki idari denetimi artırırdım.",
+              "alt_answers": [
+                "Merkezî otoriteyi artırmak için divan teşkilatının yetkilerini kurumsallaştırır ve şehzadelerin eğitim sürecini daha sıkı denetlerdim.",
+                "Devletin büyüme hızına uygun olarak idari ve askeri teşkilatlanmayı genişletir, liyakat esaslı bir yönetimi teşvik ederdim."
+              ],
+              "explanation": "Kuruluş Dönemi'nde devletin hızla büyümesiyle birlikte merkezi otoritenin korunması ve idari birimlerin kurumsallaşması hayati önem taşımıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Göçebe yaşam tarzından yerleşik hayata geçişle birlikte şehirlerde kervansaraylar, imaretler, medreseler, çarşılar ve camiler inşa edilmiş; ticaret yolları üzerinde yerleşim merkezleri gelişerek kalıcı mimari eserlerle şehirleşme anlayışı güçlenmiştir.",
+              "alt_answers": [
+                "Türklerin yerleşik hayata geçmesi, ticaret ve tarımın gelişmesini sağlamış, bu da kervansaray ve pazar yerleri gibi yeni mimari yapıların ortaya çıkmasına ve şehirlerin büyümesine yol açmıştır.",
+                "Göçebelikten yerleşikliğe geçiş süreci, şehirlerin imar edilmesini, ticaret yolları üzerinde konaklama ve üretim merkezlerinin kurulmasını hızlandırmıştır."
+              ],
+              "explanation": "Türklerin Anadolu'da kalıcı olabilmesi için askerî, ticari ve dini yapıların bulunduğu yerleşimler kurması şehirleşme anlayışını kökten değiştirmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Dürüstlük, yardımlaşma, misafirperverlik, helal kazanç ve çalışkanlık gibi ahlaki değerler ön plandadır. Bu değerler ticaret hayatında güven ortamı oluşturmuş, esnaf arasında haksız rekabeti önlemiş ve kaliteli üretimi teşvik etmiştir.",
+              "alt_answers": [
+                "Fütüvvet ve Ahilikte ön plana çıkan adalet, dayanışma ve hakkaniyet ilkeleri, ekonomik hayatın dürüst esnaflar eliyle yürütülmesini ve toplumsal refahın artmasını sağlamıştır.",
+                "Teşkilatlardaki ahlaki esaslar, ticari hayatta güvenilirliği artırırken sosyal yardımlaşma bilincini güçlendirmiştir."
+              ],
+              "explanation": "Ahilik ve fütüvvet anlayışı sadece mesleki eğitim vermekle kalmamış, aynı zamanda üyelerinin ahlaki olgunluğa ulaşmasını hedeflemiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "İhtiyaç sahiplerine yardım etmeleri, yolda kalan tüccarlara kervansaraylarda ücretsiz barınma ve güvenlik sağlamaları, zorda kalan esnafa maddi destek (ortak sandık) vermeleri dayanışma ve fedakârlıklarına örnektir.",
+              "alt_answers": [
+                "Kervanlara güvenlik garantisi verilmesi, misafirlere karşılıksız ikramlarda bulunulması ve dar günde esnaf arkadaşına borç verilmesi en somut dayanışma örnekleridir.",
+                "Üyelerin gelirlerinin bir kısmını yoksullarla paylaşması ve ticari ortaklıklarında dürüstlüğü ön planda tutması fedakârlıklarının göstergesidir."
+              ],
+              "explanation": "Teşkilat mensupları toplumsal dayanışmayı esas alarak hem sosyal adaleti sağlamış hem de ticaretin güvenle yapılmasını temin etmiştir."
             }
           ],
           "table_headers": [],

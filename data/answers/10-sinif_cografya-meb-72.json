@@ -11,7 +11,7 @@
   "title": "Coğrafya Dersi 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi-10sinif-ders-kitabi_20261004_200628_795.pdf",
   "pdf_hash": "e476155872d082c0189ee38e38585541ad50dbd074c3db1ce4e64c24050a03f4",
-  "updated_at": "2026-12-29T02:04:08.194639+00:00",
+  "updated_at": "2026-12-29T14:53:46.272289+00:00",
   "pages": {
     "16": {
       "page": 16,
@@ -3758,11 +3758,17 @@
           "items": [
             {
               "label": "8.",
-              "answer": "Levha sınırlarına yakın, tektonik açıdan hareketli alanlar; aktif volkanik sahalar, deprem kuşakları ve jeotermal kaynakların (sıcak su) dağılışıyla doğrudan paralellik gösterir. Bu alanlar yer kabuğunun zayıf ve kırıklı (faylı) hatlarıdır."
+              "answer": "Tektonik açıdan hareketli alanlar; aktif volkanlar, deprem kușakları ve sıcak su kaynaklarıyla doğrudan paralellik gösterir. Bu alanların tamamı levha sınırlarında ve diri fay hatları üzerinde yer alır.",
+              "alt_answers": [
+                "Levha hareketlerinin yoğun olduğu fay hatları; depremlerin, volkanik faaliyetlerin ve jeotermal kaynakların da ortak dağılış alanını oluşturur.",
+                "Jeolojik olarak hareketli bölgeler, levha tektoniği etkisiyle deprem, volkanizma ve sıcak su kaynaklarının da en sık görüldüğü yerlerdir."
+              ],
+              "explanation": "Levha sınırları yer kabuğunun kırıklı ve zayıf hatları olduğundan magmatizma, sismisite ve sıcak su çıkışları bu alanlarda kümelenir."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3772,11 +3778,17 @@
           "items": [
             {
               "label": "9.",
-              "answer": "Afrika Levhası, Arabistan Levhası ve Avrasya Levhası işaretlenecektir."
+              "answer": "Afrika Levhası, Arabistan Levhası ve Avrasya Levhası işaretlenmelidir.",
+              "alt_answers": [
+                "Anadolu Levhası'nın sıkışmasında ve tektonik gelişiminde kuzeyde Avrasya, güneyde Afrika ve Arabistan levhaları etkilidir.",
+                "İşaretlenecek levhalar: Afrika Levhası, Arabistan Levhası ve Avrasya Levhası'dır."
+              ],
+              "explanation": "Türkiye'nin de üzerinde bulunduğu Anadolu Levhası, kuzeydeki Avrasya ile güneydeki Afrika ve Arabistan levhalarının birbirine yaklaşması sonucu sıkışma altındadır."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3786,11 +3798,17 @@
           "items": [
             {
               "label": "10.",
-              "answer": "Türkiye arazisinde Kuzey Anadolu Fay Hattı (KAF), Batı Anadolu Fay Hattı (BAF) ve Doğu Anadolu Fay Hattı (DAF) olmak üzere başlıca doğrultu atımlı ve normal fay sistemleri oluşmuştur."
+              "answer": "Kuzey Anadolu Fay Hattı (KAF), Batı Anadolu Fay Sistemi (BAF) ve Doğu Anadolu Fay Hattı (DAF) başlıca fay sistemleridir.",
+              "alt_answers": [
+                "Türkiye arazisinde Kuzey Anadolu Fay Hattı, Doğu Anadolu Fay Hattı ve Ege Bölgesi'ndeki horst-graben sistemine bağlı Batı Anadolu Fay Hattı yer alır.",
+                "Ülkemizde levha sıkışmalarına bağlı olarak KAF, DAF ve BAF olmak üzere üç önemli aktif fay sistemi gelişmiştir."
+              ],
+              "explanation": "Anadolu levhasının sıkışması ve batıya doğru kaçış hareketi (tektonik kaçış), ülkemizde bu büyük doğrultu atımlı ve kırıklı fay sistemlerini oluşturmuştur."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -3800,11 +3818,17 @@
           "items": [
             {
               "label": "11.",
-              "answer": "Türkiye'deki dağ kuşakları genellikle doğu-batı doğrultulu uzanmaktadır. Bunun temel nedeni, kuzeydeki Avrasya Levhası ile güneydeki Afrika ve Arabistan levhalarının birbirine yaklaşarak Anadolu'yu sıkıştırmasıdır."
+              "answer": "Türkiye'deki dağ kuşakları (özellikle Doğu-Batı yönlü uzanan sıradağlar), çevre levhaların (güneyden Arabistan ve Afrika'nın) sıkıştırma yönüne dik veya paralel bir uyum göstererek genellikle Doğu-Batı doğrultusunda uzanır.",
+              "alt_answers": [
+                "Levhaların kuzey ve güneyden uyguladığı sıkışma kuvvetleri, dağların genel olarak doğu-batı yönünde kıvrılıp yükselmesine neden olmuştur.",
+                "Çevredeki levhaların hareket yönleri ile dağların uzanış doğrultusu arasında sıkışma eksenine bağlı doğrudan bir jeotektonik ilişki bulunmaktadır."
+              ],
+              "explanation": "Levha tektoniğinde dağlar genellikle sıkışma yönüne dik doğrultuda kıvrım veya kırık dağları olarak gelişir; Türkiye'de de Alp-Himalaya kıvrım sistemi bu mekanizma ile Doğu-Batı uzanımlıdır."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -8845,56 +8869,62 @@
       "pdf_page": 222,
       "activities": [
         {
-          "title": "1. Soru",
+          "title": "7. Ünite Ölçme ve Değerlendirme Soruları - 1. Soru",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "Azerbaycan, Bosna Hersek, Moğolistan ve İran seçenekleri işaretlenmelidir (İsveç ve Yemen Türk kültürünün temel yayılış alanı dışındadır)."
+              "answer": "Azerbaycan, Bosna Hersek, İran ve Moğolistan işaretlenmelidir.",
+              "alt_answers": [
+                "Türk kültürünün yayılış sahası içinde yer alan Azerbaycan, Bosna Hersek, İran ve Moğolistan ülkelerinde Türk kültürüne ait unsurlar bulunur.",
+                "Haritaya göre Türk kültür izleri barındıran ülkeler: Azerbaycan, Bosna Hersek, İran ve Moğolistan'dır."
+              ],
+              "explanation": "Türklerin tarihi göçler ve imparatorluklar yoluyla yayıldığı coğrafi alanlar dikkate alındığında bu ülkelerde yoğun Türk kültürü izleri görülür."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "2. Soru",
+          "title": "7. Ünite Ölçme ve Değerlendirme Soruları - 2. Soru",
           "type": "qa",
           "items": [
             {
-              "label": "Azerbaycan",
-              "answer": "Şeki Han Sarayı (Somut miras) / Mugam müziği (Somut olmayan miras)"
-            },
-            {
-              "label": "Bosna Hersek",
-              "answer": "Mostar Köprüsü (Somut miras) / Sevdalinka türküleri (Somut olmayan miras)"
-            },
-            {
-              "label": "Moğolistan",
-              "answer": "Orhun Abideleri (Somut miras) / Göçebe yaşam kültürü (Somut olmayan miras)"
-            },
-            {
-              "label": "İran",
-              "answer": "Tebriz Tarihi Çarşı Kompleksi (Somut miras) / Nevruz bayramı gelenekleri (Somut olmayan miras)"
+              "label": "2.",
+              "answer": "Azerbaycan: Şeki Han Sarayı (Somut) / Mugam müziği (Somut olmayan). Bosna Hersek: Mostar Köprüsü (Somut). İran: Tebriz Çarşısı (Somut). Moğolistan: Orhun Yazıtları (Somut).",
+              "alt_answers": [
+                "Azerbaycan için Kız Kulesi, Bosna Hersek için Sokullu Mehmet Paşa Köprüsü, İran için İsfahan Şah Camii, Moğolistan için Tonyukuk Anıtları yazılabilir.",
+                "İşaretlenen ülkelerdeki kültürel miraslara örnek olarak Moğolistan'daki Orhun Abideleri veya Bosna Hersek'teki Mostar Köprüsü verilebilir."
+              ],
+              "explanation": "İşaretlenen ülkelerdeki Türk ve İslam dönemine ait eserler somut kültürel miras; gelenekler, el sanatları veya müzikler ise somut olmayan kültürel mirası oluşturur."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "3. Soru",
+          "title": "7. Ünite Ölçme ve Değerlendirme Soruları - 3. Soru",
           "type": "qa",
           "items": [
             {
               "label": "3.",
-              "answer": "Türk kültürünün farklı coğrafi mekânlardan (bozkır, dağlık alanlar, vaha yerleşmeleri vb.) izler taşıması; kültürün zenginleşmesine, farklı yaşam tarzlarına uyum sağlamasına, maddi ve manevi unsurlarda çeşitlilik (mimari, el sanatları, beslenme alışkanlıkları vb.) görülmesine neden olmuştur."
+              "answer": "Türk kültürünün farklı coğrafi mekânlardan izler taşıması, kültürel unsurların çeşitlenmesine, zenginleşmesine ve farklı medeniyetlerle etkileşim kurarak dinamik bir yapı kazanmasına yol açmıştır.",
+              "alt_answers": [
+                "Geniş bir coğrafyaya yayılan Türk kültürü, etkileşimde bulunduğu diğer kültürlerden etkilenmiş ve unsurlarında büyük bir zenginlik ve çeşitlilik ortaya çıkmıştır.",
+                "Farklı coğrafyalarla temas, Türk kültürünün mimariden mutfağa kadar çok yönlü ve renkli bir kimlik kazanmasını sağlamıştır."
+              ],
+              "explanation": "Kültürlerarası etkileşim ve farklı coğrafyaların iklim, yer şekli gibi şartları kültürlerin maddi ve manevi ögelerini çeşitlendirir."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -9201,6 +9231,41 @@
             ],
             "unit": "hektar"
           },
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "217": {
+      "page": 217,
+      "pdf_page": 217,
+      "activities": [
+        {
+          "title": "Türk Dünyasının Ortak Kültürel Mirası Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "UNESCO tarafından tescillenen ortak kültürel miras unsurlarından Nevruz, Dede Korkut ve Nasreddin Hoca fıkra anlatma geleneği gibi öğeler Türk dünyasındaki devletler arasında güçlü bağlar kurmaktadır.",
+              "alt_answers": [
+                "Türk dünyasında paylaşılan somut olmayan kültürel miras ögeleri, ortak bir tarih ve aidiyet bilincinin gelişmesini sağlamaktadır.",
+                "Kültürel değerlerin birden fazla ülkede ortak olarak yaşatılması Türk dünyasının kültürel bağlarını güçlendirmektedir."
+              ],
+              "explanation": "Türk kültürünün yayılış alanlarında coğrafi sınırları aşan ortak gelenek ve görenekler, milletler arası sosyal dayanışmayı pekiştirir."
+            },
+            {
+              "label": "2.",
+              "answer": "Türkiye ve komşu devletlerin birçoğunda Nevruz, İftar gelenekleri, Minyatür sanatı ve Tezhip gibi unsurların ortak olması tarihsel süreçte etkileşimin yoğun olduğunu gösterir.",
+              "alt_answers": [
+                "Kültürel ögelerin dağılış haritası incelendiğinde Türk kültürünün Orta Asya'dan Orta Doğu ve Balkanlar'a kadar geniş bir coğrafyayı etkilediği görülür.",
+                "Ortak kültürel miras ögeleri ortak bir medeniyet havzasının varlığına işaret etmektedir."
+              ],
+              "explanation": "Haritadaki dağılış, Türk kültürünün komşu medeniyetlerle de etkileşim içinde geniş bir coğrafyaya yayıldığını kanıtlamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }

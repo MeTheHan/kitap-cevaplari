@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T02:13:52.148287+00:00",
-  "total_pages": 5100,
-  "clean_pages": 4737,
-  "flagged_pages_count": 363,
+  "generated_at": "2026-12-29T15:17:40.701755+00:00",
+  "total_pages": 5357,
+  "clean_pages": 4937,
+  "flagged_pages_count": 420,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.9,
+  "quality_score_pct": 92.2,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -346,29 +346,121 @@
     {
       "book_id": "10-sinif_ingilizce-meb-412",
       "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "49",
-      "pdf_page": 49,
+      "page_key": "19",
+      "pdf_page": 19,
       "issues": [
-        "[Exercise g] '1' test şıkkı belirsiz: 'Student's own quiz choice (A, '."
+        "[Exercise j] '1.' test şıkkı belirsiz: '1'."
       ]
     },
     {
       "book_id": "10-sinif_ingilizce-meb-412",
       "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "50",
-      "pdf_page": 50,
+      "page_key": "22",
+      "pdf_page": 22,
       "issues": [
-        "[a Read the text quickly and circle the best title.] 'Answer' test şıkkı belirsiz: '3 (A Digital Platform for Engl'."
+        "[g] 'Topic' test şıkkı belirsiz: '1'."
       ]
     },
     {
       "book_id": "10-sinif_ingilizce-meb-412",
       "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
-      "page_key": "64",
-      "pdf_page": 64,
+      "page_key": "32",
+      "pdf_page": 32,
       "issues": [
-        "[b] 'Answer' test şıkkı belirsiz: '4 Archery Art'.",
-        "[c] 1 ile 3 arasındaki soru(lar) atlanmış olabilir."
+        "[b] '1' test şıkkı belirsiz: 'School concert'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "36",
+      "pdf_page": 36,
+      "issues": [
+        "[a] '1.' test şıkkı belirsiz: '3'.",
+        "[b] '1.' test şıkkı belirsiz: '3'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "37",
+      "pdf_page": 37,
+      "issues": [
+        "[b] '1.' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "60",
+      "pdf_page": 60,
+      "issues": [
+        "[b] '1.' test şıkkı belirsiz: '1'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "62",
+      "pdf_page": 62,
+      "issues": [
+        "[b Read the text quickly and circle the main topic.] 'b' test şıkkı belirsiz: '3 Well-being in daily life'.",
+        "[c Read the text quickly and choose the best main idea.] 'c' test şıkkı belirsiz: '3 Habits and well-being'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "72",
+      "pdf_page": 72,
+      "issues": [
+        "[b] 'b' test şıkkı belirsiz: '2'.",
+        "[c] 'c' test şıkkı belirsiz: '3'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "78",
+      "pdf_page": 78,
+      "issues": [
+        "[a Read the text quickly and circle the best title.] 'a' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "90",
+      "pdf_page": 90,
+      "issues": [
+        "[b] 'b' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "92",
+      "pdf_page": 92,
+      "issues": [
+        "[a Look at the photos and title of the text to circle what the text is about.] 'Answer' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "93",
+      "pdf_page": 93,
+      "issues": [
+        "[b Listen to the audio and circle the topic of the conversation.] 'Answer' test şıkkı belirsiz: '4'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "100",
+      "pdf_page": 100,
+      "issues": [
+        "[c Read the text quickly and circle its main topic.] 'Main Topic' test şıkkı belirsiz: '4'."
       ]
     },
     {
@@ -377,7 +469,34 @@
       "page_key": "102",
       "pdf_page": 102,
       "issues": [
-        "[a] '1' test şıkkı belirsiz: 'Cultural activities'."
+        "[Exercise a] 'a' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "120",
+      "pdf_page": 120,
+      "issues": [
+        "[a Read the text quickly and circle the best title.] 'Answer' test şıkkı belirsiz: '3'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "141",
+      "pdf_page": 141,
+      "issues": [
+        "[Rating Scale for Grammar] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "18",
+      "pdf_page": 18,
+      "issues": [
+        "[i Read the text quickly and circle the best topic.] 'Answer' test şıkkı belirsiz: '3'."
       ]
     },
     {
@@ -386,7 +505,7 @@
       "page_key": "30",
       "pdf_page": 30,
       "issues": [
-        "[j) Read the text and tick ( ) the topics that are mentioned.] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
+        "[i) Look at the photo and circle the best title.] 'i)' test şıkkı belirsiz: '3 Family Life'."
       ]
     },
     {
@@ -401,10 +520,37 @@
     {
       "book_id": "10-sinif_ingilizce-meb-414",
       "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "36",
+      "pdf_page": 36,
+      "issues": [
+        "[j Read the text quickly and circle the best title for it.] 'Answer' test şıkkı belirsiz: '4'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "42",
+      "pdf_page": 42,
+      "issues": [
+        "[j Read the text quickly and circle its main topic.] 'Main Topic' test şıkkı belirsiz: '3'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
       "page_key": "54",
       "pdf_page": 54,
       "issues": [
-        "[j Read the text quickly and circle the best title.] '1.' test şıkkı belirsiz: '3 (Strange Planets in Our Sola'."
+        "[j] '1.' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "55",
+      "pdf_page": 55,
+      "issues": [
+        "[l (continued)] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -1323,6 +1469,15 @@
     {
       "book_id": "11-sinif_cografya-meb-401",
       "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "27",
+      "pdf_page": 27,
+      "issues": [
+        "[6. Soru] '6.' test şıkkı belirsiz: 'Tüketim alışkanlıklarının deği'."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
       "page_key": "71",
       "pdf_page": 71,
       "issues": [
@@ -1694,163 +1849,6 @@
       "pdf_page": 122,
       "issues": [
         "[Alıştırmalar] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "125",
-      "pdf_page": 125,
-      "issues": [
-        "[8. Deney ve Etkinlik Soruları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "159",
-      "pdf_page": 159,
-      "issues": [
-        "[3. Soru Devamı - Dengeye Etki Eden Faktörler] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "176",
-      "pdf_page": 176,
-      "issues": [
-        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "185",
-      "pdf_page": 185,
-      "issues": [
-        "[2.15. Etkinlik - 2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "215",
-      "pdf_page": 215,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "248",
-      "pdf_page": 248,
-      "issues": [
-        "[Değerlendirme - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[2.5. Çalışma Yaprağı - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "263",
-      "pdf_page": 263,
-      "issues": [
-        "[2-17. Boşluk Doldurma] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "265",
-      "pdf_page": 265,
-      "issues": [
-        "[19. Soru (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "284",
-      "pdf_page": 284,
-      "issues": [
-        "[Neler Hatırlıyorum?] '1.' için kaçamak cevap ('Öğrencinin kendi ön bilgilerine göre işaretleyeceği ala...')."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "286",
-      "pdf_page": 286,
-      "issues": [
-        "[Değerlendirme] 2 ile 5 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "287",
-      "pdf_page": 287,
-      "issues": [
-        "[Fermantasyon Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
-        "[Fermantasyon Soruları] 2 ile 5 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "313",
-      "pdf_page": 313,
-      "issues": [
-        "[Boşluk Doldurma Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "41",
-      "pdf_page": 41,
-      "issues": [
-        "[Bölüm Soruları ve Açıklamaları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "62",
-      "pdf_page": 62,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "67",
-      "pdf_page": 67,
-      "issues": [
-        "[4. Soru Devamı] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "74",
-      "pdf_page": 74,
-      "issues": [
-        "[Ön Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Ön Değerlendirme 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "79",
-      "pdf_page": 79,
-      "issues": [
-        "[2. Uygulama - Dörtgenlerde Açı Özellikleri] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
       ]
     }
   ]
