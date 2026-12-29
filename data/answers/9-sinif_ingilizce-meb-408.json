@@ -11,7 +11,7 @@
   "title": "İngilizce Dersi 9.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-9sinif-ders-kitabi_20261001_182308_053.pdf",
   "pdf_hash": "38df09e6d2b232be1e08523e3f93d0bc9d00f1f5e4043436fe706b3e29b8d1ae",
-  "updated_at": "2026-12-29T15:03:32.950920+00:00",
+  "updated_at": "2026-12-29T23:26:16.023967+00:00",
   "pages": {
     "17": {
       "page": 17,
@@ -11106,6 +11106,4653 @@
               "answer": "Setting Priorities: During the city meeting, people discuss many topics and need to put aside some discussions to focus on the most urgent problem.",
               "alt_answers": [],
               "explanation": "This card encourages decision-making and prioritizing urban issues."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "10 Listen to the podcast and write if the statements are true (T) or false (F).",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11 Listen to the podcast again to choose the correct answer.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12 Listen again to give short answers to the questions.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "A blue tracksuit and trainers",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Tennis",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Apple pie",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "At university",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "His grandma",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13 Work in pairs or small groups...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Speaking Task",
+              "answer": "Student-dependent speaking and podcast recording activity based on the provided sample text.",
+              "alt_answers": [
+                "Students talk about a family member following the guideline questions.",
+                "An oral activity describing a chosen relative's daily routine and current actions."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "13",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The text discusses both healthy habits (Sara) and future ambitions/well-being (Ahmet)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "of her healthy lifestyle",
+              "alt_answers": [
+                "she maintains healthy daily habits",
+                "she keeps a healthy routine"
+              ],
+              "explanation": "Based on the sentence: 'Her friends say she is always in high spirits because of her healthy lifestyle.'"
+            },
+            {
+              "label": "2.",
+              "answer": "a doctor",
+              "alt_answers": [
+                "a medical doctor",
+                "a physician"
+              ],
+              "explanation": "Based on the text: 'Sara... dreams of becoming a doctor.'"
+            },
+            {
+              "label": "3.",
+              "answer": "he wants to design creative architectural projects",
+              "alt_answers": [
+                "he works on his computer to study architecture",
+                "he spends every night designing on the computer"
+              ],
+              "explanation": "Ahmet wants to study architecture and works on creative designs."
+            },
+            {
+              "label": "4.",
+              "answer": "recharge his batteries instead of spending every night on the computer",
+              "alt_answers": [
+                "take a rest instead of working on the computer all night",
+                "rest and stop spending every night on his computer"
+              ],
+              "explanation": "His father told him to 'recharge his batteries' to avoid exhaustion."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "a professional email",
+              "alt_answers": [],
+              "explanation": "The email starts with 'Dear Sir/Madam', uses formal language, and discusses education and internship experience."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16",
+          "type": "qa",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "Student's own email writing based on personal education, experience, skills, and goals.",
+              "alt_answers": [
+                "Writing a formal email detailing qualifications and professional targets.",
+                "Composing a professional message sharing academic background and career goals."
+              ],
+              "explanation": "This is a free-writing exercise where students apply the formal email structure provided in the text."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "6",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "The passage covers landmarks and cultural events alongside issues like pollution and traffic in different cities."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "'...long queues and overcrowding sometimes make the experience less pleasant.'"
+            },
+            {
+              "label": "2.",
+              "answer": "NG",
+              "alt_answers": [],
+              "explanation": "The text states it is 'one of the most iconic landmarks in Europe', but does not state whether it is the tallest."
+            },
+            {
+              "label": "3.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": "The text says 'if more people use public transport', implying some locals do not use it enough, not that they *never* use it."
+            },
+            {
+              "label": "4.",
+              "answer": "NG",
+              "alt_answers": [],
+              "explanation": "The text mentions music and traditional performances, but sports competitions are not mentioned."
+            },
+            {
+              "label": "5.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": "'The famous Mostar Bridge becomes a centre of celebration.'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Student's own travel blog post outlining reasons for choosing a capital city.",
+              "alt_answers": [
+                "Writing a blog entry explaining why a specific capital city is worth visiting.",
+                "Creating a travel post detailing personal motivation for visiting a capital."
+              ],
+              "explanation": "Guided writing activity based on personal choice of a capital city, landmarks, customs, and advice."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "9",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "a",
+              "answer": "a campaign to protect natural resources",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "They had been planting trees and cleaning up the local river.",
+              "alt_answers": [
+                "Nora and her team had been working on river cleanup and afforestation.",
+                "They had been engaged in environmental cleanup activities before the floods."
+              ],
+              "explanation": "Listening audio mentions their pre-flood environmental volunteering."
+            },
+            {
+              "label": "2",
+              "answer": "There would have been less waste in the local landfills.",
+              "alt_answers": [
+                "The city's garbage problem might have been significantly reduced.",
+                "More recycling would have decreased pollution levels."
+              ],
+              "explanation": "Third conditional structure used for counterfactual past events."
+            },
+            {
+              "label": "3",
+              "answer": "They organised recycling campaigns and workshops.",
+              "alt_answers": [
+                "Her team launched awareness campaigns and tree-planting events.",
+                "They educated people and cleaned up public spaces."
+              ],
+              "explanation": "Summarizes the team's practical conservation steps."
+            },
+            {
+              "label": "4",
+              "answer": "Because their work is only the beginning of a much larger challenge.",
+              "alt_answers": [
+                "There are many more environmental problems waiting to be solved.",
+                "The current actions are just a small part of what needs to be done."
+              ],
+              "explanation": "Idiomatic expression meaning only a small fraction of a problem is visible."
+            },
+            {
+              "label": "5",
+              "answer": "They will have built eco-friendly smart cities worldwide.",
+              "alt_answers": [
+                "Scientists predict humans will have established sustainable energy networks.",
+                "They suggest global carbon emissions will have been eliminated."
+              ],
+              "explanation": "Future perfect tense used for predicted actions by 2100."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "problem",
+            "cause",
+            "comment/solution"
+          ],
+          "table_rows": [
+            [
+              "forest fires",
+              "dry conditions and human activity",
+              "If people had been more careful, many fires could have been prevented."
+            ],
+            [
+              "water shortage",
+              "overuse of water and pollution of rivers",
+              "By 2050, scientists will have been developing new clean water technologies for decades."
+            ],
+            [
+              "space debris",
+              "too many satellites left in orbit",
+              "That’s the tip of the iceberg! More action is needed to protect future space missions."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "problem",
+            "cause",
+            "comment/solution"
+          ],
+          "table_rows": [
+            [
+              "air pollution",
+              "heavy traffic and factory emissions",
+              "If governments had promoted electric vehicles earlier, air quality would be better."
+            ],
+            [
+              "plastic waste",
+              "excessive use of single-use plastics",
+              "By next year, our school will have stopped using plastic bottles completely."
+            ],
+            [
+              "global warming",
+              "greenhouse gas emissions from fossil fuels",
+              "Renewable energy sources must replace coal and oil immediately."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "1 a",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Extra",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1 b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Guess",
+              "answer": "Italy",
+              "alt_answers": [],
+              "explanation": "The Colosseum and rich history point directly to Italy."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1 c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Clues",
+              "answer": "People love sushi and visit ancient temples in this country.",
+              "alt_answers": [
+                "Mount Fuji is a famous landmark in this country.",
+                "Cherry blossoms bloom widely in spring here."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 a",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Tick",
+              "answer": "6 a school performance",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 b & c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Poster",
+              "answer": "Title: Spring Musical; Symbol: A guitar icon; Slogan: Music brings us together!",
+              "alt_answers": [
+                "Title: Art Exhibition; Symbol: A paint palette; Slogan: Colors of our school.",
+                "Title: Drama Club; Symbol: Drama masks; Slogan: Step into the spotlight."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "details",
+            "who",
+            "where"
+          ],
+          "table_rows": [
+            [
+              "gives permission to perform",
+              "The headmaster",
+              "In the school office"
+            ],
+            [
+              "talks about traditional dance",
+              "A student",
+              "In the school yard"
+            ],
+            [
+              "plays the guitar",
+              "A student",
+              "In the music room"
+            ],
+            [
+              "fixes the microphone",
+              "A student",
+              "On the stage"
+            ],
+            [
+              "talks about diversity/teamwork",
+              "The teacher",
+              "In the classroom"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5 a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Activity",
+              "answer": "A school music concert",
+              "alt_answers": [
+                "A traditional dance show",
+                "A school drama play"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Who does what",
+              "answer": "Ali plays the guitar, Ayşe sings songs.",
+              "alt_answers": [
+                "Can designs the posters, Zeynep organizes the stage."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Where",
+              "answer": "In the school conference hall",
+              "alt_answers": [
+                "In the school garden"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "When",
+              "answer": "Next Friday afternoon",
+              "alt_answers": [
+                "At the end of the term"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "What needed",
+              "answer": "Microphones, musical instruments, and costumes",
+              "alt_answers": [
+                "Speakers, stage lights, and chairs"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "How to organise",
+              "answer": "We will form committees for advertising, stage design, and rehearsals.",
+              "alt_answers": [
+                "We will assign specific tasks to each group member."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "2 a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Falling (↓)",
+              "alt_answers": [],
+              "explanation": "Statements end with a falling intonation."
+            },
+            {
+              "label": "2.",
+              "answer": "Rising (↑)",
+              "alt_answers": [],
+              "explanation": "Exclamations or encouraging expressions often use rising intonation."
+            },
+            {
+              "label": "3.",
+              "answer": "Falling (↓)",
+              "alt_answers": [],
+              "explanation": "Declarative sentences finish with falling intonation."
+            },
+            {
+              "label": "4.",
+              "answer": "Rising (↑)",
+              "alt_answers": [],
+              "explanation": "Yes-no questions require rising intonation at the end."
+            },
+            {
+              "label": "5.",
+              "answer": "Falling (↓)",
+              "alt_answers": [],
+              "explanation": "Affirmative statements take falling intonation."
+            },
+            {
+              "label": "6.",
+              "answer": "Rising (↑)",
+              "alt_answers": [],
+              "explanation": "Tag questions expecting confirmation or looking for an answer can have rising intonation."
+            },
+            {
+              "label": "7.",
+              "answer": "Falling (↓)",
+              "alt_answers": [],
+              "explanation": "Statements conclude with falling intonation."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Falling (↓)",
+              "alt_answers": [],
+              "explanation": "Positive statements use falling intonation."
+            },
+            {
+              "label": "2.",
+              "answer": "Falling (↓)",
+              "alt_answers": [],
+              "explanation": "Negative statements use falling intonation."
+            },
+            {
+              "label": "3.",
+              "answer": "Rising (↑)",
+              "alt_answers": [],
+              "explanation": "Yes-no questions use rising intonation."
+            },
+            {
+              "label": "4.",
+              "answer": "Rising (↑)",
+              "alt_answers": [],
+              "explanation": "Question tags seeking confirmation often use rising intonation."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Sentences a and b are statements (falling intonation), whereas sentence c is a yes-no question (rising intonation)."
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Sentence a is a wh-/auxiliary question (rising intonation), whereas b and c are tag questions/statements."
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Sentences a and c are questions (rising intonation), whereas sentence b is a negative statement (falling intonation)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Pronunciation Feedback Checklist",
+            "Check"
+          ],
+          "table_rows": [
+            [
+              "Falling intonation is used correctly in statements.",
+              "✓"
+            ],
+            [
+              "Rising intonation is used correctly in yes-no questions.",
+              "✓"
+            ],
+            [
+              "Intonation in tag questions is used appropriately.",
+              "✓"
+            ],
+            [
+              "The speech is delivered naturally and expressively.",
+              "✓"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "1. Watch and Discuss",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Rising intonation shows curiosity or uncertainty, while falling intonation shows certainty, confidence, or closure.",
+              "alt_answers": [
+                "Changes in voice pitch help express different emotions and attitudes.",
+                "When our voice goes up or down, it changes how the listener feels about our message."
+              ],
+              "explanation": "Intonation adds emotional context to spoken words."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Listen and Tick",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "No",
+            "Sentence",
+            "Intonation"
+          ],
+          "table_rows": [
+            [
+              "1",
+              "I used to believe more training meant more success.",
+              "falling"
+            ],
+            [
+              "2",
+              "Running longer and pushing harder, that sounded like discipline, right?",
+              "rising"
+            ],
+            [
+              "3",
+              "But it wasn’t.",
+              "falling"
+            ],
+            [
+              "4",
+              "Rest is not weakness; it’s part of strength.",
+              "falling"
+            ],
+            [
+              "5",
+              "It knows better than I do, doesn’t it?",
+              "falling"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Complete the chart",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "sentence type",
+            "intonation pattern"
+          ],
+          "table_rows": [
+            [
+              "Positive statements",
+              "falling"
+            ],
+            [
+              "Negative statements",
+              "falling"
+            ],
+            [
+              "Yes-no questions",
+              "rising"
+            ],
+            [
+              "Question tags (when you are not sure)",
+              "rising"
+            ],
+            [
+              "Question tags (when you are sure)",
+              "falling"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. b. Write one short sentence",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5. b)",
+              "answer": "I learnt that intonation helps convey true feelings and makes communication more natural.",
+              "alt_answers": [
+                "I realized that my voice tone can show confidence or uncertainty.",
+                "Practicing voice rise and fall improved my speaking expression."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "1. a. Listen and Tick",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. a)",
+              "answer": "All listed words (anxiety, addiction, relaxation, infection, therapy, fever, acceptance, mindfulness, injury, trust, empathy, severe, adaptation, symptom, relieved, loneliness, mentor, surgery, conflict, joint) are heard and ticked.",
+              "alt_answers": [],
+              "explanation": "These are key vocabulary items related to personal health and well-being."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. c. Group the words",
+          "type": "qa",
+          "items": [
+            {
+              "label": "PHYSICAL HEALTH",
+              "answer": "fever, injury, infection, surgery, addiction, symptom, joint, severe",
+              "alt_answers": [
+                "fever, injury, surgery, joint, infection, symptom, severe, addiction"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "MENTAL & EMOTIONAL HEALTH",
+              "answer": "anxiety, relaxation, acceptance, mindfulness, empathy, relief, loneliness",
+              "alt_answers": [
+                "anxiety, mindfulness, relaxation, acceptance, empathy, relief, loneliness"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "SOCIAL HEALTH",
+              "answer": "conflict, trust, mentor, adaptation",
+              "alt_answers": [
+                "conflict, trust, mentor, adaptation"
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. a. Complete each sentence",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "injury",
+              "alt_answers": [],
+              "explanation": "Clues 'get better, operation' point to physical injury or surgery."
+            },
+            {
+              "label": "2.",
+              "answer": "mindfulness",
+              "alt_answers": [],
+              "explanation": "Clues 'breathing, focus' point to mental well-being practices like mindfulness."
+            },
+            {
+              "label": "3. (First)",
+              "answer": "symptom",
+              "alt_answers": [],
+              "explanation": "Coughing is a common physical symptom of a cold."
+            },
+            {
+              "label": "3. (Second)",
+              "answer": "loneliness",
+              "alt_answers": [],
+              "explanation": "Clues 'disconnected, alone' refer to social isolation and loneliness."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. a. Read and Match",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Story",
+            "Topic"
+          ],
+          "table_rows": [
+            [
+              "Strong Outside, Strong Inside (Aslı)",
+              "recovering from illness (b)"
+            ],
+            [
+              "A Calm Mind is Powerful (Amir)",
+              "managing emotions (c)"
+            ],
+            [
+              "We Grow Through Connection (Sofia)",
+              "building social connection (a)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "5",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Joints",
+              "alt_answers": [],
+              "explanation": "Context: Doctors Explain How to Keep Your Joints Healthy and Flexible."
+            },
+            {
+              "label": "2",
+              "answer": "Infection",
+              "alt_answers": [],
+              "explanation": "Context: City Hospitals Report Rise in Throat Infection Cases."
+            },
+            {
+              "label": "3",
+              "answer": "Fever",
+              "alt_answers": [],
+              "explanation": "Context: High Fever Keeps Hundreds of People Home This Week."
+            },
+            {
+              "label": "4",
+              "answer": "Mentor",
+              "alt_answers": [],
+              "explanation": "Context: Local Coach Becomes a True Mentor for Young Athletes."
+            },
+            {
+              "label": "5",
+              "answer": "Addiction",
+              "alt_answers": [],
+              "explanation": "Context: Experts Warn: Screen Time Turning into a Major Addiction."
+            },
+            {
+              "label": "6",
+              "answer": "Severe",
+              "alt_answers": [],
+              "explanation": "Context: Doctors Say Winter Flu Is More Severe This Year."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "LET'S TALK!",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Encouraging a friend who is nervous before an exam: You are stronger than you think!"
+            },
+            {
+              "label": "2",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Responding to someone saying resting is a waste of time: Self-care isn't selfish!"
+            },
+            {
+              "label": "3",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Wanting to relax after finishing a long project: Let's chill for a bit!"
+            },
+            {
+              "label": "4",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Comforting oneself after failing a test: I just need a break today!"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "2",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Relaxing music helps your body slow down and your muscles relax."
+            },
+            {
+              "label": "2",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Music in hospitals changes your heartbeat, breathing, and brain waves."
+            },
+            {
+              "label": "3",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Music therapy uses sound to improve emotional and physical health."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "3. Listen to the recording carefully to choose the word you hear in each sentence.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "b) mussels",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "b) much",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "a) beg",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "b) couch",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "a) backpack",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "b) exhausted",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. a Underline the words that contain the sounds in the previous exercises.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "relaxed, palace",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "subtle, code, analyse",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "hiking, group, climbed",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "82": {
+      "page": 82,
+      "pdf_page": 82,
+      "activities": [
+        {
+          "title": "1. Look at the example sentences below. Then, watch Scene 4 of Digital Story 4. Write similar sentences in the second column.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "example sentences",
+            "sentences from the digital story"
+          ],
+          "table_rows": [
+            [
+              "We have been living in this neighbourhood for ten years.",
+              "She has been living in this city for a long time."
+            ],
+            [
+              "She hasn’t mentioned that before.",
+              "She hasn’t seen her grandparents recently."
+            ],
+            [
+              "We have just left the centre.",
+              "We have just arrived at home."
+            ],
+            [
+              "Have you ever been to a foreign country?",
+              "Have you ever lived in an apartment?"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "TOOL BOX - 1. Work in pairs. Read the examples in the table and complete the functions using the words below.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "example sentences",
+            "meaning",
+            "Function"
+          ],
+          "table_rows": [
+            [
+              "We have lived here since 2020.",
+              "We started living here in 2020, and we are still living here.",
+              "We describe ongoing actions from past to now."
+            ],
+            [
+              "We have been helping our grandparents for years.",
+              "We started helping them in the past, and we are still helping now.",
+              "We describe actions still continuing."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Work in pairs. Ask and answer the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "I have been living in this city for fifteen years.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "My father has worked in his job for ten years.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "My family has visited our grandparents recently.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Students discuss in groups and guess what happens in the picture strip story based on the title 'A Weekend Recharge'.",
+              "alt_answers": [
+                "Students talk about how the characters take a break from studying to relax in nature.",
+                "The story is about friends taking some time off to refresh their minds and bodies."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "(1)",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "May says her brain is working in slow motion, so she needs a break today."
+            },
+            {
+              "label": "(2)",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Greg feels guilty for not studying, and May tells him to chill for a bit."
+            },
+            {
+              "label": "(3)",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Enjoying nature and taking care of oneself shows that self-care isn't selfish."
+            },
+            {
+              "label": "(4)",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Having a healthy mind and balanced life makes the weekly session a great idea."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "My favourite way to relax after a busy week is listening to calm music and going for a long walk in the park.",
+              "alt_answers": [
+                "I like reading a good book and drinking herbal tea to unwind.",
+                "Spending time with my friends and playing guitar helps me relax."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "I keep my mind and body healthy by eating nutritious food, exercising regularly, and sleeping at least eight hours a night.",
+              "alt_answers": [
+                "I do regular sports and practice mindfulness to keep healthy.",
+                "Eating a balanced diet and staying active help me stay healthy."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "When I feel stressed or tired, I take deep breaths, listen to upbeat songs, or talk to someone I trust.",
+              "alt_answers": [
+                "I try to stay positive by focusing on the good things and taking a short break.",
+                "Meditating and writing down my feelings help me stay positive."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Drinking a glass of fresh water in the morning, writing in a journal, and smiling at people make me feel happy every day.",
+              "alt_answers": [
+                "Small habits like listening to my favourite morning song bring me joy.",
+                "Taking a short walk outside every day makes me feel happy."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "b",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "base form",
+            "comparative/superlative"
+          ],
+          "table_rows": [
+            [
+              "good",
+              "better/the best"
+            ],
+            [
+              "bad",
+              "worse/the worst"
+            ],
+            [
+              "far",
+              "further/the furthest"
+            ],
+            [
+              "much",
+              "more/the most"
+            ],
+            [
+              "little",
+              "less/the least"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "TOOL BOX",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "change completely",
+              "alt_answers": [],
+              "explanation": "Irregular adjectives change their forms completely in comparative and superlative degrees."
+            },
+            {
+              "label": "2.",
+              "answer": "more, than, the",
+              "alt_answers": [],
+              "explanation": "We use more and than for comparative forms, and the for superlative forms."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c) I'll handle the grill by myself.",
+              "alt_answers": [
+                "I will take care of the grill on my own.",
+                "I am going to manage the grill by myself."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "e) Dave can set the table by himself, too.",
+              "alt_answers": [
+                "Also, Dave is able to set the table alone.",
+                "Dave can arrange the table by himself as well."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "a) I can take care of myself.",
+              "alt_answers": [
+                "I am capable of looking after myself.",
+                "I can look after myself without any trouble."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "b) I'm proud that we've organised this dinner all by ourselves.",
+              "alt_answers": [
+                "I feel proud because we prepared this dinner entirely on our own.",
+                "We arranged this dinner by ourselves, and I am proud of it."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "TOOL BOX",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Reflexive pronouns show that the subject performs an action on itself."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Daily chores, screen time, or responsibilities.",
+              "alt_answers": [
+                "Arguments usually start over household tasks and device usage.",
+                "Disagreements in families often stem from chores and screen time."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "They can sit and negotiate calmly without interrupting each other.",
+              "alt_answers": [
+                "People can listen carefully and discuss their needs peacefully.",
+                "They can hold regular family talk evenings and communicate openly."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "matching",
+          "items": [
+            {
+              "label": "(1)",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "(2)",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "(3)",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Most quarrels start with simple misunderstandings."
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Negotiating helps people listen and understand each other's feelings."
+            },
+            {
+              "label": "3.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Not interrupting shows respect and ensures everyone is heard."
+            },
+            {
+              "label": "4.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Adjust means to change and adapt routines or habits."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "matching",
+          "items": [
+            {
+              "label": "a",
+              "answer": "contribute",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "assist",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "connect",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d",
+              "answer": "welcome",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "e",
+              "answer": "promote",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "f",
+              "answer": "volunteer",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Organising regular family talk evenings is the most helpful idea.",
+              "alt_answers": [
+                "Listening carefully without interrupting helps our family life a lot.",
+                "Learning to negotiate instead of trying to win is very useful."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "We can share responsibilities differently and give each other personal space.",
+              "alt_answers": [
+                "We can adjust our daily routines and assist one another with chores.",
+                "We can learn to welcome each other's opinions and adapt our schedules."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "When family members have a disagreement, they sit down and negotiate instead of arguing. They promote mutual understanding by listening to each other and contribute to a peaceful home by adjusting their daily routines.",
+              "alt_answers": [
+                "Families can solve problems by talking calmly. They negotiate their tasks, support each other, and adjust their schedules to maintain harmony at home."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "1. Work in pairs to discuss the questions below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "I have lived in my current home for about five years.",
+              "alt_answers": [
+                "We have been living in our house since 2018.",
+                "My family and I have lived in this home for almost ten years."
+              ],
+              "explanation": "Personal opinion and experience sharing question."
+            },
+            {
+              "label": "2.",
+              "answer": "I like the bright and cosy living room the most because we spend time together there.",
+              "alt_answers": [
+                "My favourite place is my room because I decorated it myself.",
+                "I love our garden because it is quiet and full of flowers."
+              ],
+              "explanation": "Personal opinion question about home preferences."
+            },
+            {
+              "label": "3.",
+              "answer": "My family has taught me honesty, kindness, and respect for others.",
+              "alt_answers": [
+                "They have taught me the importance of helping people and sharing responsibilities.",
+                "Kindness and supporting one another are the core values my family taught me."
+              ],
+              "explanation": "Personal values acquired from family life."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Read the blog quickly and match the paragraphs to the topics below.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Paragraph 1 describes the two-storey house, rooms, and favourite places."
+            },
+            {
+              "label": "2",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Paragraph 2 talks about family relationships, shared memories, and small conflicts."
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Paragraph 3 discusses life lessons, kindness, and family values."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Read the blog post carefully and complete the sentences.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sara",
+              "alt_answers": [],
+              "explanation": "In paragraph 1, Sara states that she spends quiet mornings reading on the balcony."
+            },
+            {
+              "label": "2.",
+              "answer": "Sara's brother",
+              "alt_answers": [],
+              "explanation": "Paragraph 2 mentions noise conflict caused when her brother plays the guitar loudly."
+            },
+            {
+              "label": "3.",
+              "answer": "Sara's parents",
+              "alt_answers": [],
+              "explanation": "Paragraph 3 states that her parents encouraged them to help neighbours and join community events."
+            },
+            {
+              "label": "4.",
+              "answer": "Sara and her family",
+              "alt_answers": [],
+              "explanation": "Paragraph 2 mentions that as a family they have played games and celebrated birthdays."
+            },
+            {
+              "label": "5.",
+              "answer": "Sara",
+              "alt_answers": [],
+              "explanation": "Paragraph 3 notes that living with her family has taught her to care for others."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Match the highlighted words/word groups in the blog post to their meanings.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "a",
+              "answer": "fall out",
+              "alt_answers": [],
+              "explanation": "To have a small argument or disagreement."
+            },
+            {
+              "label": "b",
+              "answer": "get on well",
+              "alt_answers": [],
+              "explanation": "To live or work in harmony, to have a good relationship."
+            },
+            {
+              "label": "c",
+              "answer": "truly",
+              "alt_answers": [],
+              "explanation": "Completely, altogether."
+            },
+            {
+              "label": "d",
+              "answer": "apology",
+              "alt_answers": [],
+              "explanation": "Saying sorry to someone."
+            },
+            {
+              "label": "e",
+              "answer": "noise conflict",
+              "alt_answers": [],
+              "explanation": "A problem caused by loud or disturbing sounds."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. a. Examine the chart below to plan a blog post.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "The chart is a planning guide for writing a 3-paragraph blog post about home, family life, and values.",
+              "alt_answers": [],
+              "explanation": "Pre-writing organizational tool for students."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. b. Write an online blog post.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sample",
+              "answer": "My Home and Family - I live in a comfortable apartment in Ankara. My family enjoys cooking and watching movies together. We have learned that sharing responsibilities makes life easier.",
+              "alt_answers": [
+                "Our home is a warm place with a lovely garden. We sometimes argue over chores, but we always talk it out. Kindness is our main family value."
+              ],
+              "explanation": "Sample student writing output following the guided structure."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. a. Complete the sentence below to evaluate your blog post.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "that sharing my family traditions and values helps me appreciate them more.",
+              "alt_answers": [
+                "how important clear communication and organization are when writing about family life.",
+                "that structuring a blog into three distinct parts makes writing much easier."
+              ],
+              "explanation": "Self-evaluation reflection sentence completion."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. b. Now, exchange your blog post with a friend and answer the questions.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yes, the blog is divided into three clear paragraphs covering home, family life, and values.",
+              "alt_answers": [],
+              "explanation": "Peer feedback question assessing paragraph structure."
+            },
+            {
+              "label": "2.",
+              "answer": "Yes, values such as kindness, respect, and support are expressed clearly.",
+              "alt_answers": [],
+              "explanation": "Peer feedback question evaluating thematic content."
+            },
+            {
+              "label": "3.",
+              "answer": "Yes, theme-related vocabulary like 'get on well', 'fall out', and 'apology' is used correctly.",
+              "alt_answers": [],
+              "explanation": "Peer feedback question checking vocabulary usage."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "1. Read the text and match the headings to the paragraphs.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1 Japan",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Japan paragraph matches 'Respect through Silence' due to non-verbal communication and bowing."
+            },
+            {
+              "label": "2 Brazil",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Brazil paragraph matches 'Warmth and Togetherness' due to hugging, laughing, and eating together."
+            },
+            {
+              "label": "3 Türkiye",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Türkiye paragraph matches 'Family Loyalty and Care' due to solidarity, sharing, and respecting elders."
+            },
+            {
+              "label": "4 Sweden",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Sweden paragraph matches 'Balance and Independence' due to personal space and equality."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Read the text again and choose the correct option to complete the sentences.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "In Japan, people show love mostly through actions and small acts of kindness rather than direct words."
+            },
+            {
+              "label": "2",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "In Brazil, time is considered flexible because time spent together matters more than strict rules."
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "In Türkiye, young people show respect to elders by kissing their hands and touching them to their foreheads."
+            },
+            {
+              "label": "4",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "In Sweden, families value personal space and independence in relationships."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Discuss the questions below with your peer or group.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "I prefer a warm and close relationship style because spending quality time and expressing affection openly makes me feel secure.",
+              "alt_answers": [
+                "I prefer a balanced style that combines warmth with personal space to grow independently."
+              ],
+              "explanation": "Personal discussion question based on cultural preferences."
+            },
+            {
+              "label": "2.",
+              "answer": "We can learn the importance of respecting personal boundaries from Sweden and the value of strong family solidarity from Türkiye.",
+              "alt_answers": [
+                "Other cultures teach us different ways to show respect, appreciate time together, and maintain harmony."
+              ],
+              "explanation": "Intercultural reflection question."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "1. a",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "e (skyscraper)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "d (two-storey house)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "g (triplex house)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "f (hut)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "b (bungalow)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "c (slum)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Discussion",
+              "answer": "I would like to live in a single-family house because it offers a quiet environment and a private garden.",
+              "alt_answers": [
+                "I prefer living in a bungalow because it is comfortable and easy to clean.",
+                "I would like to live in a two-storey house because it has enough space for a large family."
+              ],
+              "explanation": "Students discuss their housing preferences and give reasons with their peers."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. a",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d (Housing & Housing Types - cottage, two-storey house, triplex house, tent, skyscraper, bungalow)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "c (Intergenerational Issues & Family Problems - freedom, criticism, distance, cooperation, bond, quarrel)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "a (Parts of a House - balcony, attic, cellar, basement, chimney, terrace)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Extra Title",
+              "answer": "b (Community Attractions is extra)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Her apartment is special because it holds warm family memories and represents safety.",
+              "alt_answers": [
+                "It is special to her because she grew up there with her family.",
+                "It is a meaningful place where her family shares happy and difficult moments."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "They solve small disagreements by talking openly and listening to each other.",
+              "alt_answers": [
+                "They communicate calmly and try to understand different points of view.",
+                "They resolve issues through discussion and showing mutual respect."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Damla's family has learnt to stay resilient and support each other through hard times.",
+              "alt_answers": [
+                "They have learned that difficulties can strengthen family bonds.",
+                "They realized the importance of unity when facing challenges."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "They agree that family support and love are the most important things in life.",
+              "alt_answers": [
+                "They conclude that understanding each other makes family life happier.",
+                "They agree that every family faces problems, but love helps overcome them."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Reflection",
+              "answer": "I have learned that family relationships require patience, empathy, and constant communication.",
+              "alt_answers": [
+                "The story made me feel grateful for the strong bond I share with my family.",
+                "I realized how important it is to appreciate small moments with family members."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "In my family, we sometimes disagree about household chores and screen time limits.",
+              "alt_answers": [
+                "We usually have minor arguments about who will clean the kitchen or walk the dog.",
+                "Small routines like waking up early often cause minor discussions at home."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "When there is tension, we sit down, take a deep breath, and talk about our feelings calmly.",
+              "alt_answers": [
+                "We usually give each other some space and then discuss the problem peacefully.",
+                "My family solves tension by listening to everyone's perspective and finding a compromise."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. b",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "Sentence",
+              "answer": "This story reminded me that family means being there for each other through thick and thin.",
+              "alt_answers": [
+                "This story reminded me that family means unconditional love and mutual support.",
+                "This story reminded me that family means a safe haven where you are always accepted."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "1. Look at the title. In groups, guess and discuss what happens in the picture strip story.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Family members are having breakfast together, arguing, doing chores, and looking at old photo albums, which shows how they resolve conflicts and bond.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Complete the story with the statements below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Put the sentences in the correct order according to the scenes.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Order",
+              "answer": "b, d, c, a",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Work in pairs. Discuss the following questions.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "I agree with the expression 'We argue, yet we still care about each other as a family' because disagreements are normal, but love and support matter most.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "An example is 'Ağaç yaşken eğilir' or 'Birlikten kuvvet doğar', emphasizing unity and family values.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "SELF EVALUATION AND REFLECTION - 1",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a",
+              "answer": "respect",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "arguments",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "responsibility",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "SELF EVALUATION AND REFLECTION - 2",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a",
+              "answer": "have lived",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "have known",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "finished",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d",
+              "answer": "have helped",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "SELF EVALUATION AND REFLECTION - 3",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a",
+              "answer": "himself",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "themselves",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "ourselves",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "REFLECTIONS ON COLLABORATION - 2",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "sharing creative ideas and listening to others",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "managing time effectively during tasks",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "taking more initiative in speaking up during discussions",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 90,
+      "activities": [
+        {
+          "title": "Flashback",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Digital story and flashback activities accessed via QR code.",
+              "alt_answers": [],
+              "explanation": "Students scan the QR code to complete the interactive digital story warm-up."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "The pictures are about city life, crowd management, pedestrian crossings, and urban density.",
+              "alt_answers": [
+                "They show busy urban streets and crowds of people walking.",
+                "The images illustrate city traffic and daily urban lifestyle."
+              ],
+              "explanation": "Students discuss in pairs what they observe in the photo."
+            },
+            {
+              "label": "b)",
+              "answer": "Yes, the connections match the predictions about city life and crowded streets.",
+              "alt_answers": [
+                "Our predictions were similar to the events in the digital story.",
+                "The story aligns with what we guessed from the pictures."
+              ],
+              "explanation": "Students compare their initial predictions with the digital story content."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "95": {
+      "page": 95,
+      "pdf_page": 95,
+      "activities": [
+        {
+          "title": "Vocabulary Hub - 3. b",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "overpopulation",
+              "alt_answers": [],
+              "explanation": "Refers to too many people living in one area."
+            },
+            {
+              "label": "2",
+              "answer": "budget",
+              "alt_answers": [],
+              "explanation": "Refers to the amount of money available for a plan."
+            },
+            {
+              "label": "3",
+              "answer": "consultants",
+              "alt_answers": [],
+              "explanation": "Refers to experts who study data and give professional advice."
+            },
+            {
+              "label": "4",
+              "answer": "shelter",
+              "alt_answers": [],
+              "explanation": "Refers to a safe place where people can stay in emergencies."
+            },
+            {
+              "label": "5",
+              "answer": "migration",
+              "alt_answers": [],
+              "explanation": "Refers to the movement of people into a region."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Read the hotel guest requests. Fill in the blanks",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "(1)",
+              "answer": "authentic",
+              "alt_answers": [],
+              "explanation": "Reflects local culture and doesn't look like a standard chain hotel."
+            },
+            {
+              "label": "(2)",
+              "answer": "lively",
+              "alt_answers": [],
+              "explanation": "Too noisy and busy with people going up and down stairs."
+            },
+            {
+              "label": "(3)",
+              "answer": "tranquil",
+              "alt_answers": [],
+              "explanation": "No traffic or loud music, just birds and a small fountain."
+            },
+            {
+              "label": "(4)",
+              "answer": "efficient",
+              "alt_answers": [],
+              "explanation": "Quick check-in, immediate responses, and on-time service."
+            },
+            {
+              "label": "(5)",
+              "answer": "commercial",
+              "alt_answers": [],
+              "explanation": "Surrounded by banks, offices, and stores."
+            },
+            {
+              "label": "(6)",
+              "answer": "charming",
+              "alt_answers": [],
+              "explanation": "Features fairy lights, flowers, and handwritten welcome notes."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Let's Talk! - 1. a",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "(1)",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Let's meet up at the new café!"
+            },
+            {
+              "label": "(2)",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "There's a cool spot near the square!"
+            },
+            {
+              "label": "(3)",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "It's quicker if we take the tram."
+            },
+            {
+              "label": "(4)",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "This city never sleeps!"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Let's Talk! - 1. b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Students make a similar conversation in pairs using neighbourhood places and expressions from exercise 1a.",
+              "alt_answers": [
+                "Pairs practice dialogues about local spots using the target language.",
+                "Students converse in pairs discussing locations in their own neighbourhood."
+              ],
+              "explanation": "Speaking activity for student interaction."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "Tool Box 1",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "prohibition",
+              "alt_answers": [],
+              "explanation": "We use mustn't and can't to express prohibition (rules or actions that are not allowed)."
+            },
+            {
+              "label": "2.",
+              "answer": "lack of prohibition/permission",
+              "alt_answers": [],
+              "explanation": "We use can, may, and could to express lack of prohibition / permission."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tool Box 2",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "advice",
+              "alt_answers": [],
+              "explanation": "We use should, ought to, had better, and could to give advice."
+            },
+            {
+              "label": "2.",
+              "answer": "present or future ability",
+              "alt_answers": [],
+              "explanation": "We use be able to to express ability in present or future contexts."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5 b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "You mustn't use your phone during the school film screening.",
+              "alt_answers": [
+                "Mustn't shows prohibition.",
+                "Sentence 1 expresses that something is forbidden."
+              ],
+              "explanation": "Mustn't indicates rules and prohibition."
+            },
+            {
+              "label": "2.",
+              "answer": "You can bring your own snacks to the international sports festival.",
+              "alt_answers": [
+                "Can shows lack of prohibition / permission.",
+                "Sentence 2 expresses that you are allowed to do something."
+              ],
+              "explanation": "Can indicates permission or lack of prohibition."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6 a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Prohibition",
+              "answer": "You must not use flash photography during the Global Music Night.",
+              "alt_answers": [
+                "You can't bring external drinks to the International Food Festival.",
+                "You mustn't talk loudly during the World Film Day screenings."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Permission",
+              "answer": "You may enter the backstage area after the Global Music Night concert.",
+              "alt_answers": [
+                "You can taste free samples at the International Food Festival.",
+                "You may bring your camera to the World Film Day outdoor exhibition."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7 b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "You should try local dishes, even if your preference is for fusion food.",
+              "alt_answers": [
+                "Should indicates advice.",
+                "Sentence 1 gives a recommendation."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Visitors will be able to watch live matches online in the future.",
+              "alt_answers": [
+                "Be able to indicates future ability.",
+                "Sentence 2 shows capability in the future."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "should / ought to / had better",
+              "alt_answers": [],
+              "explanation": "Expresses strong advice or necessity to get a visa on time."
+            },
+            {
+              "label": "2.",
+              "answer": "be able to",
+              "alt_answers": [],
+              "explanation": "Forms future ability question with 'Will'."
+            },
+            {
+              "label": "3.",
+              "answer": "could / should",
+              "alt_answers": [],
+              "explanation": "Offers a helpful suggestion or advice."
+            },
+            {
+              "label": "4.",
+              "answer": "had better / should / ought to",
+              "alt_answers": [],
+              "explanation": "Gives strong advice due to bad weather conditions."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "1 b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "The sentences combine two different ideas into a single complex sentence with relative clauses.",
+              "alt_answers": [
+                "Each bold sentence gives extra defining or non-defining information about a noun.",
+                "They use relative pronouns to provide additional details about people or things."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "The words who, which, and that connect the two ideas.",
+              "alt_answers": [
+                "Relative pronouns such as who, which, and that link the clauses together.",
+                "Who, which, and that act as connectors between the main noun and the relative clause."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tool Box 1",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Relative clauses refer to people or things by providing information that identifies them."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 a",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": "We use 'who' for people."
+            },
+            {
+              "label": "2.",
+              "answer": "which (or that)",
+              "alt_answers": [],
+              "explanation": "We use 'which' or 'that' for things."
+            },
+            {
+              "label": "3.",
+              "answer": "that",
+              "alt_answers": [],
+              "explanation": "We use 'that' for both people and things."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 b",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "who (or that)",
+              "alt_answers": [],
+              "explanation": "'A woman' is a person, so we use 'who' or 'that'."
+            },
+            {
+              "label": "2.",
+              "answer": "which (or that)",
+              "alt_answers": [],
+              "explanation": "'His car' is a thing, so we use 'which' or 'that'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": "'Town' is a place/thing."
+            },
+            {
+              "label": "2.",
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": "'Flood' is a thing."
+            },
+            {
+              "label": "3.",
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": "'Soil' is a thing."
+            },
+            {
+              "label": "4.",
+              "answer": "who / that",
+              "alt_answers": [],
+              "explanation": "'Farmers' are people."
+            },
+            {
+              "label": "5.",
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": "'The river' is a thing."
+            },
+            {
+              "label": "6.",
+              "answer": "who / that",
+              "alt_answers": [],
+              "explanation": "'Engineers' are people."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 104,
+      "activities": [
+        {
+          "title": "FLASHBACK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Students scan the QR code to complete the flashback activity online.",
+              "alt_answers": [
+                "Students access and complete the online flashback activity via the QR code.",
+                "The flashback activity is completed by scanning the provided QR code."
+              ],
+              "explanation": "Bu soru QR kod ile dijital platformdaki hazırlık/tekrar etkinliğinin yapılmasını gerektirir."
+            },
+            {
+              "label": "2. a)",
+              "answer": "The pictures are about sports, international sports events, and different types of balls used in sports (basketball, volleyball, tennis, American football).",
+              "alt_answers": [
+                "They show various sports equipment and balls related to international sports.",
+                "The images represent different popular sports like tennis, basketball, and volleyball."
+              ],
+              "explanation": "Görsellerde farklı spor dallarına ait toplar ve bir raket bulunmaktadır."
+            },
+            {
+              "label": "2. b)",
+              "answer": "Yes, the connections found between the pictures and the story match the predictions.",
+              "alt_answers": [
+                "Our predictions about the pictures matched the events in Digital Story 6.",
+                "The story successfully confirmed our initial ideas based on the sports pictures."
+              ],
+              "explanation": "Dijital hikaye izlendikten sonra yapılan tahminlerin doğruluğu kontrol edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "110": {
+      "page": 110,
+      "pdf_page": 110,
+      "activities": [
+        {
+          "title": "1. b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sentences 1 ('There must be thousands of spectators here.') and 4 ('The African team looks really confident. They might win today.') show speculation and deduction.",
+              "alt_answers": [
+                "Speculation and deduction are shown in sentences 1 and 4.",
+                "Sentence 1 and sentence 4 express deduction and speculation based on evidence."
+              ],
+              "explanation": "'Must' ve 'might' kalıpları ipuçlarına dayalı çıkarım ve ihtimal bildirir."
+            },
+            {
+              "label": "2.",
+              "answer": "Sentence 2 ('That team in red might be from Spain.') shows probability/deduction, and sentence 3 ('That can’t be Spain!') shows lack of probability/deduction.",
+              "alt_answers": [
+                "Sentence 2 indicates probability/deduction, whereas sentence 3 indicates lack of probability/deduction.",
+                "Probability is shown in sentence 2, and lack of probability is shown in sentence 3."
+              ],
+              "explanation": "'Might' olasılık, 'can't' ise imkansızlık/olumsuz çıkarım bildirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "TOOL BOX (1)",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "possibility",
+              "alt_answers": [],
+              "explanation": "may, might, could, must olasılık bildirmek için kullanılır."
+            },
+            {
+              "label": "2.",
+              "answer": "lack of probability",
+              "alt_answers": [],
+              "explanation": "can't ve couldn't olumsuz olasılık/imkansızlık bildirir."
+            },
+            {
+              "label": "3.",
+              "answer": "deduction",
+              "alt_answers": [],
+              "explanation": "Çıkarım yapmak için geniş bir modal yelpazesi kullanılır."
+            },
+            {
+              "label": "4.",
+              "answer": "probability",
+              "alt_answers": [],
+              "explanation": "Kuvvetli veya zayıf olasılık ifadeleri bu modallarla sağlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. a)",
+              "answer": "must",
+              "alt_answers": [],
+              "explanation": "Kafeteryada sushi ve taco gibi uluslararası yiyecekler olması sıradan okul menüsü olamayacağını kesin olarak gösterir."
+            },
+            {
+              "label": "1. b)",
+              "answer": "could",
+              "alt_answers": [],
+              "explanation": "Okulun o gün Küresel Yemek Festivali yapıyor olması muhtemel bir ihtimaldir."
+            },
+            {
+              "label": "2. a)",
+              "answer": "may",
+              "alt_answers": [],
+              "explanation": "Parkta farklı ülke filmlerinin afişleri olması çok kültürlü bir film gecesi olabileceğini gösterir."
+            },
+            {
+              "label": "2. b)",
+              "answer": "must",
+              "alt_answers": [],
+              "explanation": "Afişin en büyük olması o Kore filmimin çok popüler olduğu sonucunu doğurur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sentences 1 ('must') and 2 ('need to') show present obligation/necessity, and sentence 4 ('had to') shows past obligation/necessity.",
+              "alt_answers": [
+                "Present obligation is expressed in sentences 1 and 2, while past obligation is in sentence 4.",
+                "Sentences 1 and 2 indicate current necessity, and sentence 4 indicates past necessity."
+              ],
+              "explanation": "Şimdiki zorunluluklar must/need to ile, geçmişteki zorunluluklar had to ile ifade edilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Sentence 3 ('don’t have to') shows lack of present obligation/necessity.",
+              "alt_answers": [
+                "Lack of present obligation is shown in sentence 3.",
+                "Sentence 3 expresses that there is no obligation at present."
+              ],
+              "explanation": "Don't have to kalıbı şimdiki zamanda zorunluluk olmadığını belirtir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "TOOL BOX (2)",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "obligation & necessity",
+              "alt_answers": [],
+              "explanation": "Zorunluluk ve gereklilik must, have to, need to ile ifade edilir."
+            },
+            {
+              "label": "2.",
+              "answer": "past obligation",
+              "alt_answers": [],
+              "explanation": "Geçmişteki zorunluluklar had to ile ifade edilir."
+            },
+            {
+              "label": "3.",
+              "answer": "lack of obligation",
+              "alt_answers": [],
+              "explanation": "Zorunluluğun olmadığını belirtmek için don't have to kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "obligation & necessity",
+            "lack of obligation",
+            "past obligation"
+          ],
+          "table_rows": [
+            [
+              "2",
+              "1",
+              "3"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "126": {
+      "page": 126,
+      "pdf_page": 126,
+      "activities": [
+        {
+          "title": "1. Work in pairs...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Students talk about the pictures showing a climber on Everest and a snowplow during a winter storm.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Read the text quickly to tick",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Natural disasters and survival (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "Environmental impact of storms (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Human strength and teamwork (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "Technological innovation in rescue operations (Not ticked)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 a Discuss the highlighted words...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Students discuss the meanings of forecast, maintain, overcome, obtain, anticipate, and progress.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 b Read the text carefully to complete",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "forecast",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "anticipate",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "maintain",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "progress",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "overcome",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "obtain",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 Read the text again to answer",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "The storm was stronger than expected, blocked several routes, and damaged communication systems.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "Teamwork and quick decisions helped the climbers support each other and reach safety.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Specialists warned that the sudden storm might harm fragile ecosystems that support rare species.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "It shows that nature has unstoppable power that can ruin plans, but working together can heal our spirits.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5 Complete the sentence",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "human courage and strong teamwork are essential to survive against the unpredictable power of nature.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "127": {
+      "page": 127,
+      "pdf_page": 127,
+      "activities": [
+        {
+          "title": "1 a Read the article...",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The text mainly focuses on an avalanche in Roldal and its effects on transportation and daily life."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1 b Complete the dialogues...",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "desperately",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "dramatically",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "inevitably",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Now, write your own article...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Article",
+              "answer": "In February 2023, a massive earthquake struck southern Türkiye, causing severe damage to infrastructure and daily life. Local communities had to act fast to overcome the difficulties. Advanced early-warning apps and satellite communication systems helped rescue teams coordinate their efforts more efficiently and save many lives.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 a Exchange your article with a peer...",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Does the text have two clear sections? (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "Does it include vocabulary related to disasters and technology? (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Does the technological solution sound realistic and useful? (Ticked)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "141": {
+      "page": 141,
+      "pdf_page": 141,
+      "activities": [
+        {
+          "title": "1. a",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "potentially",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "elsewhere",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "essentially",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "universally",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "144": {
+      "page": 144,
+      "pdf_page": 144,
+      "activities": [
+        {
+          "title": "Self Evaluation 1",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a",
+              "answer": "observation",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "satellite",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "potential",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d",
+              "answer": "mysterious",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Self Evaluation 2",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a",
+              "answer": "we protect nature",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "we discover a habitable planet",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "I had the opportunity",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Self Evaluation 3",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "a",
+              "answer": "solved global warming",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "traveled to other galaxies",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Reflections on Collaboration 2",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "sharing creative ideas",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "time management",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "listening to others more carefully",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "135": {
+      "page": 135,
+      "pdf_page": 135,
+      "activities": [
+        {
+          "title": "2 b",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Word Category",
+            "Words / Phrases from the Text"
+          ],
+          "table_rows": [
+            [
+              "galaxy",
+              "distant galaxy"
+            ],
+            [
+              "vibration",
+              "zero-gravity"
+            ],
+            [
+              "wind",
+              "oxygen, energy"
+            ],
+            [
+              "young",
+              "volunteers"
+            ],
+            [
+              "zone",
+              "closed system"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "We hear the word 'weasel' in the audio recording."
+            },
+            {
+              "label": "2",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'vibration'."
+            },
+            {
+              "label": "3",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'wave'."
+            },
+            {
+              "label": "4",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'legacy'."
+            },
+            {
+              "label": "5",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'zone'."
+            },
+            {
+              "label": "6",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'technology'."
+            },
+            {
+              "label": "7",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'byte'."
+            },
+            {
+              "label": "8",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'whole'."
+            },
+            {
+              "label": "9",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'system'."
+            },
+            {
+              "label": "10",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "The recorded word is 'exist'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "voice, increased, velocity",
+              "alt_answers": [],
+              "explanation": "Underlining words with matching pronunciation patterns."
+            },
+            {
+              "label": "2",
+              "answer": "wire, sensor, wave",
+              "alt_answers": [],
+              "explanation": "Underlining words with matching pronunciation patterns."
+            },
+            {
+              "label": "3",
+              "answer": "radar, zero, zoomed",
+              "alt_answers": [],
+              "explanation": "Underlining words with matching pronunciation patterns."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "140": {
+      "page": 140,
+      "pdf_page": 140,
+      "activities": [
+        {
+          "title": "1 a",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "a",
+              "alt_answers": [
+                "They are part of daily life.",
+                "Common characteristic is being part of everyday routines."
+              ],
+              "explanation": "All the pictured items (water filter, solar panels, sensor) are commonly used in daily life."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1 b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "Water filtration systems were likely developed first to provide clean drinking water in various communities before advanced solar panels.",
+              "alt_answers": [
+                "Water filters because basic sanitation needs arose earlier in history.",
+                "I think water purification systems were invented first because human settlements always required clean water."
+              ],
+              "explanation": "Basic water treatment has historical roots preceding modern space-age solar technology."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "b",
+              "alt_answers": [
+                "Three NASA Technologies We Use Today",
+                "Option b is the best title for the reading text."
+              ],
+              "explanation": "The text outlines memory foam, water filtration, and solar technology created by NASA that are used today."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "matching",
+          "items": [
+            {
+              "label": "(1)",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Paragraph 1 discusses memory foam, which reduces body pressure."
+            },
+            {
+              "label": "(2)",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Paragraph 2 discusses water filtration solutions for space missions."
+            },
+            {
+              "label": "(3)",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Paragraph 3 discusses solar technology for daily life."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "implement",
+              "alt_answers": [],
+              "explanation": "To put a plan, system, or idea into action means to implement it."
+            },
+            {
+              "label": "2",
+              "answer": "observe",
+              "alt_answers": [],
+              "explanation": "To watch something carefully in order to learn more about it is to observe."
+            },
+            {
+              "label": "3",
+              "answer": "launch",
+              "alt_answers": [],
+              "explanation": "To send something, such as a rocket or spacecraft, into space is to launch."
+            },
+            {
+              "label": "4",
+              "answer": "estimate",
+              "alt_answers": [],
+              "explanation": "To guess size or amount from available information is to estimate."
+            },
+            {
+              "label": "5",
+              "answer": "detect",
+              "alt_answers": [],
+              "explanation": "To discover or notice something that is not easy to see is to detect."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "To protect astronauts from high pressure on their bodies during launch.",
+              "alt_answers": [
+                "It was designed to absorb high pressure forces during space launches.",
+                "Astronauts needed protection from high pressure when launching into space."
+              ],
+              "explanation": "Memory foam was originally engineered to cushion astronauts against intense launch pressures."
+            },
+            {
+              "label": "2",
+              "answer": "To keep astronauts safe because clean water is limited in space.",
+              "alt_answers": [
+                "Because water is scarce in space and any contamination makes it unsafe.",
+                "To ensure the limited water supply on spacecraft remains free of harmful particles."
+              ],
+              "explanation": "Detecting harmful particles prevents water from becoming unsafe in closed spacecraft environments."
+            },
+            {
+              "label": "3",
+              "answer": "By providing solar energy systems that supply power in remote places far from power networks.",
+              "alt_answers": [
+                "Space missions helped develop solar systems that generate electricity anywhere.",
+                "Through solar technology innovations that work independently of power grids."
+              ],
+              "explanation": "Solar technology allows people living far from traditional power grids to generate their own electricity."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "129": {
+      "page": 129,
+      "pdf_page": 129,
+      "activities": [
+        {
+          "title": "1 Look at the title. In groups, guess and discuss what happens in the picture strip story.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Students discuss in groups and share predictions about the picture strip story based on the title.",
+              "alt_answers": [
+                "Learners talk about what might happen in the story using clues from the title and images.",
+                "Groups brainstorm possible events in the story before reading."
+              ],
+              "explanation": "This is a pre-listening/pre-reading speaking activity to activate prior knowledge."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Complete the story with the statements below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "The sentence 'The volcano, which had been quiet for years, surprised many people.' matches the context of discussing a recent volcanic eruption."
+            },
+            {
+              "label": "2",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "The statement 'Nature often adapts, even after major changes.' fits the discussion about wildlife habitats near volcanoes."
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The phrase 'So, that kind of technology helps communities plan recovery more efficiently.' follows the conversation about satellite data."
+            },
+            {
+              "label": "4",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "The conclusion 'Small actions matter for our world after all.' wraps up the theme of everyday choices and impacts."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 Work in pairs. One of you tells the story from memory...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Students retell the story from memory in pairs and correct any missing details.",
+              "alt_answers": [
+                "Pairs practice speaking by summarizing the story and checking each other's recall.",
+                "Learners take turns recalling and recounting the story details."
+              ],
+              "explanation": "A speaking and comprehension reinforcement task."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 Work in groups and talk about what people can do...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Students discuss safety measures and actions to take before, during, and after a natural disaster.",
+              "alt_answers": [
+                "Groups converse about preparation and safety steps regarding natural disasters.",
+                "Learners share ideas on disaster risk management and personal safety."
+              ],
+              "explanation": "Collaborative discussion activity related to the unit theme."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "134": {
+      "page": 134,
+      "pdf_page": 134,
+      "activities": [
+        {
+          "title": "1 Look at the pictures. Guess and match them to the correct options.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Image 1 shows the International Space Station (ISS)."
+            },
+            {
+              "label": "2",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Image 2 shows communication towers / satellites."
+            },
+            {
+              "label": "3",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Image 3 shows a ground station satellite dish."
+            },
+            {
+              "label": "4",
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": "Image 4 shows the Earth viewed from space."
+            },
+            {
+              "label": "5",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Image 5 shows an astronaut performing a gravity experiment."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Work in pairs. Tick (✓) the topics you remember from Digital Story 8.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "life in space (Checked)",
+              "alt_answers": [],
+              "explanation": "Discussed as a core topic in the digital story."
+            },
+            {
+              "label": "2",
+              "answer": "how astronauts communicate (Checked)",
+              "alt_answers": [],
+              "explanation": "Featured in radio communication scenes."
+            },
+            {
+              "label": "3",
+              "answer": "technology and teamwork (Checked)",
+              "alt_answers": [],
+              "explanation": "Highlighted through shared tasks and space tools."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 a Choose the best heading for each category in the table below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Category 1 contains space technology items like solar panels, satellite, control module, waveform, and antenna."
+            },
+            {
+              "label": "2",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Category 2 contains daily routine items in space like floating bubbles, sleeping bag, catching things, crumbs, and boiling water."
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Category 3 contains communication and cooperation terms like live radio call, sharing tasks, stand by, mission briefing, and disagreement."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 Watch Digital Story 8 again to match each idea to the correct speaker.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Alex talks about living without gravity."
+            },
+            {
+              "label": "2",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Commander Hayes discusses working in teams."
+            },
+            {
+              "label": "3",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Ms Ellis organizes the radio test."
+            },
+            {
+              "label": "4",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Maya wonders about the view from space."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5 Read the statements inspired by Digital Story 8. Tick (✓) the ones you agree with.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Students tick the statements they agree with and explain their reasons to their partner.",
+              "alt_answers": [
+                "Learners select statements of personal agreement and justify them orally.",
+                "Pairs discuss their opinions on space exploration and Earth protection."
+              ],
+              "explanation": "Personal opinion and justification speaking task."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6 Work in pairs. Imagine you could ask Commander Hayes one more question.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "If I could ask one more question, I would ask how the astronauts handle homesickness because being far from family must be hard.",
+              "alt_answers": [
+                "I would ask what food they miss the most because space food is very different from home-cooked meals.",
+                "I would ask how they exercise daily to stay healthy in zero gravity."
+              ],
+              "explanation": "Creative writing and speaking practice asking a hypothetical question with a reason."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7 Record a short message about Digital Story 8.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "I learnt that cooperation is vital in space missions because astronauts depend on each other every single day.",
+              "alt_answers": [
+                "I discovered that living in zero gravity requires special routines and equipment.",
+                "I realized how important technology is for connecting space crews with ground stations."
+              ],
+              "explanation": "Reflection and summarization activity based on key takeaways."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "163": {
+      "page": 163,
+      "pdf_page": 163,
+      "activities": [
+        {
+          "title": "Activity 3.1 - Situation Cards",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Card 1",
+              "answer": "I would call in sick, rest at home, and ask my teacher to postpone the presentation.",
+              "alt_answers": [
+                "I'd stay in bed to recover and email my teacher for an extension.",
+                "I would inform the school about my illness and request to present another day."
+              ],
+              "explanation": "Students give a practical solution for handling health issues during a busy day."
+            },
+            {
+              "label": "Card 2",
+              "answer": "Take a deep breath! You've studied hard and you are going to do great. I'm here to help if you need to review anything.",
+              "alt_answers": [
+                "Calm down; you are well-prepared and will pass easily.",
+                "Don't panic! Take it easy and trust your preparation."
+              ],
+              "explanation": "Giving reassuring and supportive words to a friend who is anxious about an exam."
+            },
+            {
+              "label": "Card 3",
+              "answer": "Thank you for your advice, but I think I'll try a different approach.",
+              "alt_answers": [
+                "I appreciate your perspective, though I see it a bit differently.",
+                "Thanks for sharing that, but I'd prefer to handle it my way."
+              ],
+              "explanation": "Polite disagreement maintains positive relationships while expressing one's own stance."
+            },
+            {
+              "label": "Card 4",
+              "answer": "I could invite them to sit with us at lunch and include them in our group activities.",
+              "alt_answers": [
+                "I would start a friendly conversation and ask them to join our study group.",
+                "I can spend some time talking to them and make them feel welcome."
+              ],
+              "explanation": "Proposing inclusive actions to help a lonely classmate feel valued."
+            },
+            {
+              "label": "Card 5",
+              "answer": "I will set a daily time limit for social media and keep my phone in another room while studying.",
+              "alt_answers": [
+                "I'll turn off notifications and use app blockers to reduce screen time.",
+                "My plan is to replace screen hours with outdoor hobbies and reading."
+              ],
+              "explanation": "Formulating a digital detox or screen-time management plan."
+            },
+            {
+              "label": "Card 6",
+              "answer": "I would offer them some water, ask them to sit down in a quiet place, and tell the teacher or nurse.",
+              "alt_answers": [
+                "I'd help them find a shaded spot, give them a painkiller if available, and get medical help.",
+                "I can bring them water and let them rest for a few minutes."
+              ],
+              "explanation": "Providing first aid assistance and practical care for a teammate."
+            },
+            {
+              "label": "Card 7",
+              "answer": "Actually, self-care is essential because you cannot pour from an empty cup.",
+              "alt_answers": [
+                "Not at all; taking care of yourself allows you to help others better.",
+                "It's necessary health maintenance, not selfishness."
+              ],
+              "explanation": "Using common expressions to defend the importance of personal well-being."
+            },
+            {
+              "label": "Card 8",
+              "answer": "I plan to sleep in, watch my favorite movie, and spend time outdoors.",
+              "alt_answers": [
+                "I will treat myself to a nice meal and relax with a good book all weekend.",
+                "I'll take a long walk in nature and disconnect from all work."
+              ],
+              "explanation": "Describing healthy relaxation and self-reward habits."
+            },
+            {
+              "label": "Card 9",
+              "answer": "Get well soon! Let me know if you need any notes or homework while you are resting at home.",
+              "alt_answers": [
+                "Wishing you a speedy recovery! I'll send you all the class notes.",
+                "Hope you feel better soon. Take all the time you need to heal!"
+              ],
+              "explanation": "Writing a thoughtful and supportive get-well message."
+            },
+            {
+              "label": "Card 10",
+              "answer": "It felt like a huge weight was lifted off my shoulders and I could finally breathe freely.",
+              "alt_answers": [
+                "It was an instant wave of calm and peace washing over me.",
+                "I felt completely comforted and reassured."
+              ],
+              "explanation": "Using descriptive language to articulate emotional relief."
             }
           ],
           "table_headers": [],

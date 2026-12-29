@@ -11,7 +11,7 @@
   "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi-11sinif-ders-kitabi_20261004_192901_442.pdf",
   "pdf_hash": "933c8e8493dcfd8527b73fb6b4c19037f889b7de5e8d7a64903abd1407baecda",
-  "updated_at": "2026-12-29T14:54:06.026674+00:00",
+  "updated_at": "2026-12-29T23:24:57.568949+00:00",
   "pages": {
     "13": {
       "page": 13,
@@ -11800,6 +11800,123 @@
                 "Toplumsal su bilincinin artırılması için hangi kültürel çalışmalar yapılabilir?"
               ],
               "explanation": "Konunun sosyokültürel ve tarihsel yönünü inceleyen sorulardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "248": {
+      "page": 248,
+      "pdf_page": 248,
+      "activities": [
+        {
+          "title": "Grafik 7.5: Ülkelere göre demir üretim yüzdeleri",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": {
+            "kind": "pie",
+            "title": "Ülkelere göre demir üretim yüzdeleri",
+            "x_label": "",
+            "y_label": "",
+            "labels": [
+              "AVUSTRALYA",
+              "BREZİLYA",
+              "ÇİN",
+              "HİNDİSTAN",
+              "RUSYA",
+              "DİĞER ÜLKELER"
+            ],
+            "values": [
+              37.7,
+              17.5,
+              12.2,
+              10.9,
+              3.4,
+              18.3
+            ],
+            "unit": "%"
+          },
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Grafik 7.6: Ülkelere göre lityum üretim yüzdeleri",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": {
+            "kind": "pie",
+            "title": "Ülkelere göre lityum üretim yüzdeleri",
+            "x_label": "",
+            "y_label": "",
+            "labels": [
+              "AVUSTRALYA",
+              "ŞİLİ",
+              "ÇİN",
+              "ZİMBABVE",
+              "ARJANTİN",
+              "DİĞER ÜLKELER"
+            ],
+            "values": [
+              40.8,
+              22.6,
+              21.3,
+              6.8,
+              3.7,
+              4.8
+            ],
+            "unit": "%"
+          },
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Gelecek Derse Hazırlık",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Avustralya'nın maden ihracatındaki küresel payını ve başlıca maden türlerinin üretim oranlarını karşılaştırmalı olarak göstermek.",
+              "alt_answers": [
+                "Avustralya'nın dünya madenciliğindeki stratejik konumunu ve ekonomik etkisini görselleştirmek.",
+                "Ülkenin demir ve lityum gibi stratejik madenlerdeki üretim payını analiz etmek."
+              ],
+              "explanation": "Etkinlik amacı, öğrencinin verileri kullanarak doğru grafik ve tablo türünü seçme becerisini geliştirmektir."
+            },
+            {
+              "label": "2.",
+              "answer": "Cetvel, milimetrik kâğıt, pergel, açı ölçer, kurşun ve renkli boya kalemleri, silgi.",
+              "alt_answers": [
+                "Grafik ve tablo çizimi için gerekli kırtasiye malzemeleri ile dijital çizim araçları.",
+                "Çizim ve veri görselleştirme ekipmanları."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Karekodda yer alan Avustralya madencilik raporları, Dünya Madencilik Verileri (World Mining Data) ve güvenilir ekonomi sitelerinden veriler temin edilmiştir.",
+              "alt_answers": [
+                "Resmî istatistik kurumları ve uluslararası madencilik raporlarındaki güncel veriler kullanılmıştır.",
+                "Güvenilir veri tabanlarından elde edilen üretim ve ihracat rakamları toplanmıştır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Toplanan veriler enerji hammaddeleri, metal madenler ve endüstriyel hammaddeler şeklinde kategorize edilerek tasnif edilmiştir.",
+              "alt_answers": [
+                "Veriler türlerine ve üretim oranlarına göre gruplandırılarak sınıflandırılmıştır.",
+                "İstatistiksel bilgiler kullanım alanlarına göre ayrı başlıklar altında toplanmıştır."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],

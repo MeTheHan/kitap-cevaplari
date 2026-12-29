@@ -11,7 +11,7 @@
   "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-10sinif-calisma-kitabi_20261001_062822_651.pdf",
   "pdf_hash": "0103360e7631e801ec63f0c3c9c538657d3866dae36264ed69fd09529cdcb467",
-  "updated_at": "2026-12-29T15:16:05.693522+00:00",
+  "updated_at": "2026-12-29T23:27:55.392153+00:00",
   "pages": {
     "10": {
       "page": 10,
@@ -35,7 +35,7 @@
             [
               "cheering",
               "sports hall",
-              "watching a match"
+              "playing basketball"
             ],
             [
               "page turns",
@@ -44,10 +44,11 @@
             ],
             [
               "a whistle blowing",
-              "basketball court",
-              "playing basketball"
+              "football pitch",
+              "starting the match"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -57,31 +58,44 @@
           "items": [
             {
               "label": "1",
-              "answer": "c"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "dormitory is on the first floor"
             },
             {
               "label": "2",
-              "answer": "d"
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "canteen is on the ground floor"
             },
             {
               "label": "3",
-              "answer": "b"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "library is on the top floor"
             },
             {
               "label": "4",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "sports hall is next to the sports hall / main building area"
             },
             {
               "label": "5",
-              "answer": "e"
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "courtyard is behind the main building"
             },
             {
               "label": "6",
-              "answer": "Extra"
+              "answer": "Extra",
+              "alt_answers": [],
+              "explanation": "basketball court has no match in this context"
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -91,35 +105,50 @@
           "items": [
             {
               "label": "1",
-              "answer": "Checked"
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "Students are having breakfast in the canteen."
             },
             {
               "label": "2",
-              "answer": "Checked"
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "Friends are walking through the gate."
             },
             {
               "label": "3",
-              "answer": "Checked"
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "Students are chatting in the corridors."
             },
             {
               "label": "4",
-              "answer": "Unchecked"
+              "answer": "Unchecked",
+              "alt_answers": [],
+              "explanation": "Not mentioned as a current action in the audio."
             },
             {
               "label": "5",
-              "answer": "Checked"
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "Two school teams are getting ready for the match."
             },
             {
               "label": "6",
-              "answer": "Checked"
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The teacher is blowing the whistle."
             },
             {
               "label": "7",
-              "answer": "Checked"
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "Students are playing football."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -129,65 +158,103 @@
           "items": [
             {
               "label": "1",
-              "answer": "He stays in the school dormitory during the week."
+              "answer": "He stays at the school dormitory during the week.",
+              "alt_answers": [
+                "Mustafa stays in the school dormitory on weekdays.",
+                "During the week, Mustafa lives at the dormitory."
+              ],
+              "explanation": ""
             },
             {
               "label": "2",
-              "answer": "They chat with their friends and wait for the lessons to start."
+              "answer": "They chat and meet their friends before lessons.",
+              "alt_answers": [
+                "Students gather and talk in the courtyard.",
+                "They spend time together in the courtyard before classes start."
+              ],
+              "explanation": ""
             },
             {
               "label": "3",
-              "answer": "It rings at 8:30 a.m."
+              "answer": "It rings at eight o'clock.",
+              "alt_answers": [
+                "The first bell rings at 8:00 a.m."
+              ],
+              "explanation": ""
             },
             {
               "label": "4",
-              "answer": "His favourite places are the library and the sports hall."
+              "answer": "His favourite places are the library and the sports hall.",
+              "alt_answers": [
+                "He likes the sports hall and the library best."
+              ],
+              "explanation": ""
             },
             {
               "label": "5",
-              "answer": "Because it is the first day of the new school year and the school basketball match takes place."
+              "answer": "Because there is a traditional school football match.",
+              "alt_answers": [
+                "It is important due to the big match between school teams."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "e",
-          "type": "qa",
+          "type": "fill_blank",
           "items": [
             {
-              "label": "Aden (1)",
-              "answer": "(↘)"
+              "label": "1",
+              "answer": "downward arrow",
+              "alt_answers": [],
+              "explanation": "Aren't you? uses falling intonation."
             },
             {
-              "label": "Demir (1)",
-              "answer": "(↑)"
+              "label": "2",
+              "answer": "upward arrow",
+              "alt_answers": [],
+              "explanation": "Are we both in... uses rising intonation."
             },
             {
-              "label": "Aden (2)",
-              "answer": "(↘)"
+              "label": "3",
+              "answer": "downward arrow",
+              "alt_answers": [],
+              "explanation": "Isn't it? uses falling intonation here."
             },
             {
-              "label": "Demir (2)",
-              "answer": "(↓)"
+              "label": "4",
+              "answer": "downward arrow",
+              "alt_answers": [],
+              "explanation": "Statement ends with falling intonation."
             },
             {
-              "label": "Aden (3)",
-              "answer": "(↓)"
+              "label": "5",
+              "answer": "downward arrow",
+              "alt_answers": [],
+              "explanation": "WH-question ends with falling intonation."
             },
             {
-              "label": "Demir (3)",
-              "answer": "(↑)"
+              "label": "6",
+              "answer": "upward arrow",
+              "alt_answers": [],
+              "explanation": "Are you coming? uses rising intonation."
             },
             {
-              "label": "Aden (4)",
-              "answer": "(↑)"
+              "label": "7",
+              "answer": "downward arrow",
+              "alt_answers": [],
+              "explanation": "Short answer statement uses falling intonation."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -198,166 +265,232 @@
       "pdf_page": 11,
       "activities": [
         {
-          "title": "f Complete the passage, using the correct form of the verbs in parentheses.",
+          "title": "f",
           "type": "fill_blank",
           "items": [
             {
               "label": "1",
-              "answer": "are worrying"
+              "answer": "are worrying",
+              "alt_answers": [],
+              "explanation": "Present continuous tense for temporary state."
             },
             {
               "label": "2",
-              "answer": "am sitting"
+              "answer": "am sitting",
+              "alt_answers": [],
+              "explanation": "Right now implies present continuous."
             },
             {
               "label": "3",
-              "answer": "am trying"
+              "answer": "am trying",
+              "alt_answers": [],
+              "explanation": " Simultaneous present continuous action."
             },
             {
               "label": "4",
-              "answer": "are going"
+              "answer": "are going",
+              "alt_answers": [],
+              "explanation": "Plural subject thoughts with present continuous."
             },
             {
               "label": "5",
-              "answer": "is beating"
+              "answer": "is beating",
+              "alt_answers": [],
+              "explanation": "Singular subject heart beating right now."
             },
             {
               "label": "6",
-              "answer": "is coming"
+              "answer": "is coming",
+              "alt_answers": [],
+              "explanation": "Present continuous for near future event."
             },
             {
               "label": "7",
-              "answer": "go"
+              "answer": "go",
+              "alt_answers": [],
+              "explanation": "Present simple for habitual routine action."
             },
             {
               "label": "8",
-              "answer": "calls"
+              "answer": "calls",
+              "alt_answers": [],
+              "explanation": "Present simple habitual action."
             },
             {
               "label": "9",
-              "answer": "feel"
+              "answer": "feel",
+              "alt_answers": [],
+              "explanation": "Present simple time clause."
             },
             {
               "label": "10",
-              "answer": "says"
+              "answer": "says",
+              "alt_answers": [],
+              "explanation": "Present simple third-person singular."
             },
             {
               "label": "11",
-              "answer": "is studying"
+              "answer": "is studying",
+              "alt_answers": [],
+              "explanation": "Action happening at the moment of speaking."
             },
             {
               "label": "12",
-              "answer": "isn't answering"
+              "answer": "is not answering",
+              "alt_answers": [],
+              "explanation": "Present continuous negative form."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "g Match the questions below to their answers. One is extra.",
+          "title": "g",
           "type": "matching",
           "items": [
             {
               "label": "1",
-              "answer": "d"
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Ayşe from 10-A leads the volunteering club."
             },
             {
               "label": "2",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Counsellor's office location is next to the library."
             },
             {
               "label": "3",
-              "answer": "e"
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Next presentation is on Wednesday at 3 p.m."
             },
             {
               "label": "4",
-              "answer": "c"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "New headmaster is supportive and caring."
             },
             {
               "label": "5",
-              "answer": "b"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The Photography club meets on Fridays."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "h Read the sentences below and complete them with the correct question tags.",
+          "title": "h",
           "type": "fill_blank",
           "items": [
             {
               "label": "1",
-              "answer": "doesn't it"
+              "answer": "doesn't it",
+              "alt_answers": [],
+              "explanation": "Present simple affirmative main clause takes negative auxiliary."
             },
             {
               "label": "2",
-              "answer": "don't you"
+              "answer": "don't you",
+              "alt_answers": [],
+              "explanation": "You sleep uses auxiliary don't."
             },
             {
               "label": "3",
-              "answer": "aren't they"
+              "answer": "aren't they",
+              "alt_answers": [],
+              "explanation": "They are preparing takes aren't they."
             },
             {
               "label": "4",
-              "answer": "is he"
+              "answer": "is he",
+              "alt_answers": [],
+              "explanation": "Negative main clause isn't taking affirmative tag."
             },
             {
               "label": "5",
-              "answer": "can't we"
+              "answer": "can't we",
+              "alt_answers": [],
+              "explanation": "Modal verb can takes can't in the tag."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "i Choose the correct option for each question.",
+          "title": "i",
           "type": "multiple_choice",
           "items": [
             {
               "label": "1",
-              "answer": "a (something)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Affirmative sentence requires something."
             },
             {
               "label": "2",
-              "answer": "b (am working)"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Right now requires present continuous am working."
             },
             {
               "label": "3",
-              "answer": "c (is doing)"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Elif is doing nothing at all right now."
             },
             {
               "label": "4",
-              "answer": "a (is)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Elif's bag is singular, so is."
             },
             {
               "label": "5",
-              "answer": "b (can't)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Logical deduction uses must."
             },
             {
               "label": "6",
-              "answer": "b (anything)"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Questions take anything."
             },
             {
               "label": "7",
-              "answer": "c (everything)"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Everything we need for the project."
             },
             {
               "label": "8",
-              "answer": "a (us)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Object pronoun for Elif and me is us."
             },
             {
               "label": "9",
-              "answer": "a (must)"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Logical deduction for exam stress reason."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -462,128 +595,179 @@
       "pdf_page": 13,
       "activities": [
         {
-          "title": "l Read the text carefully and write True (T), or False (F), for the statements below.",
-          "type": "true_false",
+          "title": "l) Read the text carefully and write True (T), or False (F), for the statements below.",
+          "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "T"
+              "label": "1.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "F"
+              "label": "2.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "T"
+              "label": "3.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "T"
+              "label": "4.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "F"
+              "label": "5.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "m Match the highlighted words and phrases in the text to the definitions below. One is extra.",
-          "type": "qa",
+          "title": "m) Match the highlighted words and phrases in the text to the definitions below. One is extra.",
+          "type": "matching",
           "items": [
             {
-              "label": "1",
-              "answer": "pre-school"
+              "label": "1.",
+              "answer": "pre-school",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "extracurricular activities"
+              "label": "2.",
+              "answer": "extracurricular activities",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "secondary education"
+              "label": "3.",
+              "answer": "secondary education",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "boarding schools"
+              "label": "4.",
+              "answer": "boarding schools",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "educational system"
+              "label": "5.",
+              "answer": "educational system",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "n Answer the questions and find the words in the word search puzzle.",
+          "title": "n) Answer the questions and find the words in the word search puzzle.",
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "staff room"
+              "label": "1.",
+              "answer": "Staffroom",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "dormitory"
+              "label": "2.",
+              "answer": "Dormitory",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "playground"
+              "label": "3.",
+              "answer": "Playground",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "stressed"
+              "label": "4.",
+              "answer": "Anxious",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "chess"
+              "label": "5.",
+              "answer": "Chess",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6",
-              "answer": "badminton"
+              "label": "6.",
+              "answer": "Badminton",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "7",
-              "answer": "volleyball"
+              "label": "7.",
+              "answer": "Volleyball",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "8",
-              "answer": "art club"
+              "label": "8.",
+              "answer": "Art club",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "9",
-              "answer": "IT club"
+              "label": "9.",
+              "answer": "IT club",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "10",
-              "answer": "locker room"
+              "label": "10.",
+              "answer": "Cloakroom",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "11",
-              "answer": "kitchen"
+              "label": "11.",
+              "answer": "Kitchen",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "12",
-              "answer": "diploma"
+              "label": "12.",
+              "answer": "Diploma",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "13",
-              "answer": "prayer room"
+              "label": "13.",
+              "answer": "Prayer room",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "14",
-              "answer": "classwork"
+              "label": "14.",
+              "answer": "Classwork",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1352,42 +1536,57 @@
       "pdf_page": 20,
       "activities": [
         {
-          "title": "o. Complete the dialogue with the sentences given below. One is extra.",
+          "title": "o) Complete the dialogue with the sentences given below. One is extra.",
           "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "c"
+              "label": "1.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "d"
+              "label": "2.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "b"
+              "label": "3.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "a"
+              "label": "4.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "p. Imagine your class has a social media account. Write a short post about how you learn in your classroom.",
+          "title": "p) Imagine your class has a social media account. Write a short post about how you learn in your classroom.",
           "type": "qa",
           "items": [
             {
-              "label": "Post Example",
-              "answer": "Today in our classroom, we did role-play activities and worked in groups to share our ideas. I am a visual learner, so I used mind maps and tablets during the lesson. Next week, we are going to prepare a digital presentation about environmental issues. #LearningActivities #MindMapping"
+              "label": "Post",
+              "answer": "Today in class, we did a role-play activity to practise speaking. As a visual learner, creating mind maps helps me understand better. We also used smartboards and tablets to research our topics. Next week, we are going to present our group projects. #LearningActivities #MindMapping",
+              "alt_answers": [
+                "We practiced speaking through role-play today. I learn best visually, so making mind maps really helps. We used tablets for research, and next week we are going to start a new science project. #LearningActivities #MindMapping",
+                "Our class enjoyed role-playing today. I am a visual learner who loves mind mapping. We integrated tablets into our lesson, and next week we are going to build a class website. #LearningActivities #MindMapping"
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1399,59 +1598,76 @@
       "activities": [
         {
           "title": "a",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "a",
-              "answer": "2 (Digital detox and outdoor activities)"
+              "label": "Answer",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Digital detox and outdoor activities"
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "b",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "b",
-              "answer": "2 (Two people discuss health, activities, and feeling better.)"
+              "label": "Answer",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Two people discuss health, activities, and feeling better."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "c",
-          "type": "qa",
+          "type": "fill_blank",
           "items": [
             {
-              "label": "1.",
-              "answer": "Pam / She has a headache because of working long hours on the computer."
+              "label": "1",
+              "answer": "Pam / she works on her computer for too long",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2.",
-              "answer": "Peter / He feels calm after jogging in the fresh air."
+              "label": "2",
+              "answer": "Peter / jogging in the park",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3.",
-              "answer": "Pam / She is cycling on the coast."
+              "label": "3",
+              "answer": "Pam / Sunday mornings",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4.",
-              "answer": "Pam / She leaves her phone at home for the weekend / on Saturday."
+              "label": "4",
+              "answer": "Pam / Saturday",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5.",
-              "answer": "Peter / He is going to the coast on Sunday."
+              "label": "5",
+              "answer": "Peter / Sunday",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1460,24 +1676,45 @@
           "type": "qa",
           "items": [
             {
-              "label": "1.",
-              "answer": "She wants to have a digital detox and stay away from work stress."
+              "label": "1",
+              "answer": "Because she wants to do a digital detox and enjoy the weekend without notifications.",
+              "alt_answers": [
+                "She leaves her phone to avoid screen time and relax.",
+                "To stay away from digital devices on Saturday."
+              ],
+              "explanation": ""
             },
             {
-              "label": "2.",
-              "answer": "Jogging makes Peter feel refreshed, energetic, and calm."
+              "label": "2",
+              "answer": "Jogging makes him feel energetic and refreshed.",
+              "alt_answers": [
+                "It helps him clear his mind and feel great.",
+                "He feels relaxed and active after jogging."
+              ],
+              "explanation": ""
             },
             {
-              "label": "3.",
-              "answer": "She meets her cycling group near the park."
+              "label": "3",
+              "answer": "She meets her cycling group near the central park.",
+              "alt_answers": [
+                "At the meeting point by the lake.",
+                "In front of the local community center."
+              ],
+              "explanation": ""
             },
             {
-              "label": "4.",
-              "answer": "It reduces stress, clears the mind, and improves overall well-being."
+              "label": "4",
+              "answer": "It reduces stress and helps people feel calm and happy.",
+              "alt_answers": [
+                "Fresh air and green places improve mental well-being.",
+                "Being in nature relaxes the mind and body."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1486,12 +1723,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "e",
-              "answer": "Reading practice activity (completed by student aloud)."
+              "label": "Reading",
+              "answer": "The text is read aloud to practice pronunciation of bold words.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1500,39 +1740,40 @@
           "type": "table",
           "items": [],
           "table_headers": [
-            "Sound Category",
-            "Words in bold"
+            "Sound Categories",
+            "Words from Text"
           ],
           "table_rows": [
             [
               "bed",
-              "health, pleasant, heavy, ready, breakfast"
+              "health, healthy, green, every, pleasant"
             ],
             [
               "me",
-              "green, feel, meeting"
+              "feel, people, green, meet"
             ],
             [
               "fed",
-              "well, fresh, exercise"
+              "well, fresh, everyday"
             ],
             [
               "leg",
-              "well, health"
+              "help, pleasant, head"
             ],
             [
               "hen",
-              "pen, spend"
+              "when, tension"
             ],
             [
               "gem",
-              "age, energy"
+              "general, gentle"
             ],
             [
               "around",
-              "about, around, together"
+              "about, around, banana"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1547,116 +1788,163 @@
           "type": "fill_blank",
           "items": [
             {
-              "label": "1",
-              "answer": "opens"
+              "label": "1.",
+              "answer": "opens",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "starts"
+              "label": "2.",
+              "answer": "starts",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "have"
+              "label": "3.",
+              "answer": "are having",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "arrive"
+              "label": "4.",
+              "answer": "are arriving",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "am meeting"
+              "label": "5.",
+              "answer": "am meeting",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6",
-              "answer": "am helping"
+              "label": "6.",
+              "answer": "am helping",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "7",
-              "answer": "have"
+              "label": "7.",
+              "answer": "are having",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "8",
-              "answer": "finish"
+              "label": "8.",
+              "answer": "finish",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "9",
-              "answer": "leaves"
+              "label": "9.",
+              "answer": "leaves",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "10",
-              "answer": "finish"
+              "label": "10.",
+              "answer": "finish",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "11",
-              "answer": "is travelling"
+              "label": "11.",
+              "answer": "is travelling",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "h",
-          "type": "matching",
+          "type": "qa",
           "items": [
             {
-              "label": "1",
-              "answer": "1 - a (You should practise speaking Spanish as much as possible.)"
+              "label": "1.",
+              "answer": "a / should",
+              "alt_answers": [],
+              "explanation": "Bob wants to improve his Spanish speaking skills, so he should practise speaking Spanish as much as possible."
             },
             {
-              "label": "2",
-              "answer": "2 - b (You shouldn't make so many phone calls. You can text your friends instead.)"
+              "label": "2.",
+              "answer": "b / shouldn't",
+              "alt_answers": [],
+              "explanation": "Helen spends too much money on her phone, so she shouldn't make so many phone calls."
             },
             {
-              "label": "3",
-              "answer": "3 - d (You shouldn't eat heavy food late in the evening.)"
+              "label": "3.",
+              "answer": "d / shouldn't",
+              "alt_answers": [],
+              "explanation": "Thomas usually feels ill at night, so he shouldn't eat heavy food late in the evening."
             },
             {
-              "label": "4",
-              "answer": "4 - c (You should talk to your manager about your problems.)"
+              "label": "4.",
+              "answer": "c / should",
+              "alt_answers": [],
+              "explanation": "Kate is unhappy at work, so she should talk to her manager about her problems."
             },
             {
-              "label": "5",
-              "answer": "5 - e (You shouldn't go out all the time. You need to spend more time at home.)"
+              "label": "5.",
+              "answer": "e / shouldn't",
+              "alt_answers": [],
+              "explanation": "Jason's flat is messy because he is rarely at home, so he shouldn't go out all the time."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "i",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
-              "label": "1",
-              "answer": "boring"
+              "label": "1.",
+              "answer": "boring",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "amazed"
+              "label": "2.",
+              "answer": "amazed",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "exhausting"
+              "label": "3.",
+              "answer": "exhausting",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "stressed"
+              "label": "4.",
+              "answer": "stressed",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "relaxed"
+              "label": "5.",
+              "answer": "relaxed",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "6",
-              "answer": "exciting"
+              "label": "6.",
+              "answer": "exciting",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1665,28 +1953,39 @@
           "type": "fill_blank",
           "items": [
             {
-              "label": "1",
-              "answer": "as ... as"
+              "label": "1.",
+              "answer": "as / as",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "2",
-              "answer": "like"
+              "label": "2.",
+              "answer": "like",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "3",
-              "answer": "alike"
+              "label": "3.",
+              "answer": "alike",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "4",
-              "answer": "the same ... as"
+              "label": "4.",
+              "answer": "the same / as",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
-              "label": "5",
-              "answer": "alike"
+              "label": "5.",
+              "answer": "alike",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -2698,12 +2997,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "Answer",
-              "answer": "The audio is about community life, neighbourhood services, and social facilities."
+              "label": "a",
+              "answer": "The audio is about living in a modern neighbourhood with various social spaces, services, and sports facilities.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2713,15 +3015,20 @@
           "items": [
             {
               "label": "1",
-              "answer": "Cost of living in the neighbourhood"
+              "answer": "1 (Cost of living in the neighbourhood)",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4",
-              "answer": "Rules for residents in shared spaces"
+              "answer": "4 (Rules for residents in shared spaces)",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2731,49 +3038,67 @@
           "items": [
             {
               "label": "Social Spaces",
-              "answer": "gym, cinema, main square, open market area"
+              "answer": "Cafe, cinema, gym, park",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "Services",
-              "answer": "health care, daily services, local transport options"
+              "answer": "Pharmacy, hospital, market, underground station",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "Activities",
-              "answer": "sports, fitness facilities, social events"
+              "answer": "Walking, exercising, shopping, meeting friends",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
           "title": "d",
-          "type": "qa",
+          "type": "multiple_choice",
           "items": [
             {
               "label": "1",
-              "answer": "A"
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2",
-              "answer": "C"
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3",
-              "answer": "A"
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4",
-              "answer": "C"
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5",
-              "answer": "D"
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2782,12 +3107,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "Note",
-              "answer": "Listening practice focusing on pronunciation of target sounds."
+              "label": "1-3",
+              "answer": "Pronunciation practice focusing on specific sounds in tongue twisters.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -2796,12 +3124,15 @@
           "type": "qa",
           "items": [
             {
-              "label": "Sample",
-              "answer": "Peter picked a peck of pickled peppers in the public park."
+              "label": "f",
+              "answer": "Peter pepper picked a peck of pickled peppers in the park.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -4150,27 +4481,38 @@
           "items": [
             {
               "label": "1.",
-              "answer": "Global warming"
+              "answer": "Global warming",
+              "alt_answers": [],
+              "explanation": "Audio context on beekeeping and climate change."
             },
             {
               "label": "2.",
-              "answer": "Deforestation"
+              "answer": "Deforestation",
+              "alt_answers": [],
+              "explanation": "Mentioned as causes of habitat damage alongside industrialisation."
             },
             {
               "label": "3.",
-              "answer": "hunger"
+              "answer": "food shortage",
+              "alt_answers": [],
+              "explanation": "Result of reduced crop quantities due to poor pollination."
             },
             {
               "label": "4.",
-              "answer": "responsible"
+              "answer": "more responsible",
+              "alt_answers": [],
+              "explanation": "Call to action for people regarding nature."
             },
             {
               "label": "5.",
-              "answer": "speak up"
+              "answer": "raise awareness",
+              "alt_answers": [],
+              "explanation": "Expressing gratitude to the podcast host."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -4180,27 +4522,48 @@
           "items": [
             {
               "label": "1.",
-              "answer": "True"
+              "answer": "True",
+              "alt_answers": [
+                "T"
+              ],
+              "explanation": "Bees struggle to pollinate effectively when their habitats and food sources are harmed."
             },
             {
               "label": "2.",
-              "answer": "False"
+              "answer": "False",
+              "alt_answers": [
+                "F"
+              ],
+              "explanation": "Future food security is under threat if current environmental destruction continues."
             },
             {
               "label": "3.",
-              "answer": "True"
+              "answer": "Not Mentioned",
+              "alt_answers": [
+                "NM"
+              ],
+              "explanation": "The audio focuses specifically on bees and agriculture rather than a general call for renewable resources."
             },
             {
               "label": "4.",
-              "answer": "False"
+              "answer": "False",
+              "alt_answers": [
+                "F"
+              ],
+              "explanation": "The host strongly connects human survival and actions to the wellbeing of bees."
             },
             {
               "label": "5.",
-              "answer": "True"
+              "answer": "True",
+              "alt_answers": [
+                "T"
+              ],
+              "explanation": "The beekeeper emphasizes responsible human behavior toward natural ecosystems."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -4210,19 +4573,43 @@
           "items": [
             {
               "label": "1.",
-              "answer": "B"
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "When bee populations drop, pollination decreases accordingly."
             },
             {
               "label": "2.",
-              "answer": "D"
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "The slogan highlights the vital and indispensable role bees play in human food supply and basic needs."
             },
             {
               "label": "3.",
-              "answer": "C"
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "The podcast's overarching message is that negative human impacts on nature eventually harm humans."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.-4.",
+              "answer": "Listening and pronunciation practice activity for /w/ and /v/ sounds.",
+              "alt_answers": [],
+              "explanation": "Focuses on minimal pairs and phonetic contrast in connected speech."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -4231,12 +4618,18 @@
           "type": "qa",
           "items": [
             {
-              "label": "Answer",
-              "answer": "Wise wild woods witness warm wonderful water."
+              "label": "1.",
+              "answer": "Wild wind blows white water over wide wooden walls.",
+              "alt_answers": [
+                "Willing workers watch wonderful wild wolves wander.",
+                "Valuable visitors view various vibrant village views."
+              ],
+              "explanation": "Student creates a custom tongue twister focusing on practiced sounds like /w/ and /v/."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -4248,23 +4641,30 @@
       "activities": [
         {
           "title": "f",
-          "type": "matching",
+          "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "b"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "d"
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -4274,39 +4674,56 @@
           "items": [
             {
               "label": "1.",
-              "answer": "We face a severe energy crisis, so we use renewable resources."
+              "answer": "We face a serious energy crisis, so we use renewable resources.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "They have a big carbon footprint, so their car uses a lot of fuel."
+              "answer": "They have a big carbon footprint, so their car uses a lot of fuel.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "The soil on the farm is healthy, so the vegetables grow very well."
+              "answer": "The vegetables grow very well, so the soil on the farm is healthy.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4.",
-              "answer": "Freshwater is limited / We need to save groundwater, so we must have shorter showers."
+              "answer": "We need to save groundwater, so we must have shorter showers.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5.",
-              "answer": "The region has lost its forests, so there are more landslides."
+              "answer": "There are more landslides, so the region has lost its forests.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "6.",
-              "answer": "We want to limit waste, so we reuse glass jars and paper."
+              "answer": "We reuse glass jars and paper, so we want to limit waste.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "7.",
-              "answer": "Global warming is getting worse, so ice at the poles is disappearing."
+              "answer": "Global warming is getting worse, so ice at the poles is disappearing.",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "8.",
-              "answer": "People cut down too many trees, so animals lose their habitats."
+              "answer": "People cut down too many trees, so animals lose their habitats.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -4316,55 +4733,80 @@
           "items": [
             {
               "label": "1.",
-              "answer": "who / that"
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "which / that"
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "who / that"
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4.",
-              "answer": "who / that"
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "5.",
-              "answer": "who"
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "6.",
-              "answer": "which / that"
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "7.",
-              "answer": "who"
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "8.",
-              "answer": "which / that"
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "9.",
-              "answer": "which / that"
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "10.",
-              "answer": "which / that"
+              "answer": "which / that",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "11.",
-              "answer": "who"
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "12.",
-              "answer": "who / that"
+              "answer": "who",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -4591,23 +5033,32 @@
           "items": [
             {
               "label": "1.",
-              "answer": "c"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "2.",
-              "answer": "e"
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "3.",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
             },
             {
               "label": "4.",
-              "answer": "d"
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -4616,12 +5067,18 @@
           "type": "qa",
           "items": [
             {
-              "label": "Writing Paragraph",
-              "answer": "Solar energy comes from the sun and wind energy comes from natural air currents. Both need specific weather conditions like sunny days for solar panels and windy areas for wind turbines. They help the environment by producing clean energy and significantly reducing the carbon footprint compared to fossil fuels."
+              "label": "Paragraph",
+              "answer": "Solar energy comes from the sun and wind energy comes from natural wind currents. Both need specific weather conditions, such as sunny days for solar panels and steady winds for turbines. They help the environment by producing clean energy without greenhouse gases, significantly reducing our carbon footprint compared to fossil fuels.",
+              "alt_answers": [
+                "Solar and wind power are both excellent renewable sources. While solar relies on sunlight to generate electricity, wind uses moving air currents. Neither produces harmful emissions, making them crucial for lowering carbon footprints and protecting natural ecosystems.",
+                "Solar energy is harvested from sunlight using photovoltaic panels, whereas wind energy utilizes massive turbines driven by air movement. Both require appropriate weather conditions and play a major role in cutting down carbon emissions and preserving the environment."
+              ],
+              "explanation": ""
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -5035,23 +5492,32 @@
           "items": [
             {
               "label": "1.",
-              "answer": "a"
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "George is responding to the widespread attention and popularity with enthusiasm, matching 'a star is born!'."
             },
             {
               "label": "2.",
-              "answer": "e"
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Describing the feeling of being on the alien surface relates to 'it felt like being a man on the moon!'."
             },
             {
               "label": "3.",
-              "answer": "d"
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Reflecting on how everything known has changed means 'this is a whole new world!'."
             },
             {
               "label": "4.",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Realising how small the Earth is from space corresponds to 'it's a small world!'."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -5061,23 +5527,44 @@
           "items": [
             {
               "label": "1.",
-              "answer": "b"
+              "answer": "b",
+              "alt_answers": [
+                "she is definitely not from this planet!",
+                "she's so strange, she must be an alien!"
+              ],
+              "explanation": "Relates to sentence b ('she’s so strange; she is definitely not from this planet!')."
             },
             {
               "label": "2.",
-              "answer": "d"
+              "answer": "d",
+              "alt_answers": [
+                "this is a whole new world!",
+                "everything here is completely different and new!"
+              ],
+              "explanation": "Relates to sentence d ('this is a whole new world!')."
             },
             {
               "label": "3.",
-              "answer": "a"
+              "answer": "a",
+              "alt_answers": [
+                "it's a small world!",
+                "what a coincidence to meet you here!"
+              ],
+              "explanation": "Relates to sentence a ('it’s a small world!')."
             },
             {
               "label": "4.",
-              "answer": "c"
+              "answer": "c",
+              "alt_answers": [
+                "a star is born!",
+                "she is a brilliant performer!"
+              ],
+              "explanation": "Relates to sentence c ('a star is born!')."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -5086,12 +5573,18 @@
           "type": "qa",
           "items": [
             {
-              "label": "Sample Answer",
-              "answer": "I stayed in a modular base camp on the planet's surface. When I landed, it felt like being a man on the moon! Everything was silent and endless. I discovered new crystal formations that glow in the dark. If I get a chance, I will definitely travel there again because this is a whole new world!"
+              "label": "Writing",
+              "answer": "I stayed in a modular base camp on the surface. When I landed, it felt like being a man on the moon! Everything was silent and unfamiliar. I discovered new crystal formations and unknown mineral deposits. If I get a chance, I will definitely travel there again.",
+              "alt_answers": [
+                "I lived in a space habitat during my mission. Landing there felt like being a man on the moon! I found some unique alien plants and rocks. I would love to travel there again if I get the opportunity.",
+                "My accommodation was a scientific rover unit. Touching down made me feel like being a man on the moon! I explored strange new landscapes and discovered unusual structures. I'd certainly go back if given the chance."
+              ],
+              "explanation": "An open-ended creative writing task answering the prompted questions using expressions from exercise o."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }

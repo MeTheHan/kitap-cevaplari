@@ -11,7 +11,7 @@
   "title": "İngilizce Dersi 9.Sınıf Çalışma Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-9sinif-calisma-kitabi_20261001_175917_443.pdf",
   "pdf_hash": "cf5d892f0532f0eb5d9ee0e3f1bfbed69d6a79a965fab5648416e36e3693332a",
-  "updated_at": "2026-12-29T15:08:14.952127+00:00",
+  "updated_at": "2026-12-29T23:26:51.571579+00:00",
   "pages": {
     "10": {
       "page": 10,
@@ -5235,6 +5235,2247 @@
             },
             {
               "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1",
+              "answer": "False (F)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "True (T)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "True (T)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "False (F)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Karamanoğlu Mehmet Bey declared Turkish the only official language in 1277.",
+              "alt_answers": [
+                "In 1277, Karamanoğlu Mehmet Bey made Turkish the sole official language.",
+                "The official language status was declared by Karamanoğlu Mehmet Bey in 1277."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "Schools organise debates, poetry recitals, essay contests, and drama performances to encourage students.",
+              "alt_answers": [
+                "They engage students through poetry, debates, drama, and poster exhibitions.",
+                "Activities like essay contests and poetry recitals help students think about language and culture."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Because it also shows Türkiye's role in a multilingual and diverse world and celebrates a shared heritage.",
+              "alt_answers": [
+                "It represents international cooperation and participation in a diverse linguistic world.",
+                "It highlights global linguistic diversity and shared Turkic heritage beyond national borders."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "1",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "carefully",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "honestly",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "deeply",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "read every line slowly to understand the meaning",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "speak clearly so everyone can understand me",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "think about the words carefully and ask for help",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "feel relaxed and happy",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Vlog",
+              "answer": "Hi everyone, welcome to my vlog! Today I am sharing my thoughts on poetry in literature class. I truly enjoy reading poems because they express deep emotions and connect with my soul. When I read a poem, the words touch me deeply and influence my mood. I always try to share my ideas clearly during discussions. Tomorrow we are analysing a brand new poem, and I am already looking forward to it.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "1 Read the text quickly to tick what is mentioned in it.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "exploring well-being cultures, daily habits",
+              "alt_answers": [],
+              "explanation": "The text discusses two specific cultural well-being concepts (Ikigai and Hygge) and mentions everyday habits related to them."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Read the text again to choose the correct option.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Ikigai means a reason to live or something that makes your day worth starting."
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Hygge focuses on creating a warm, cosy feeling and comfort in daily life."
+            },
+            {
+              "label": "3.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Both concepts help people feel calmer, happier, and more balanced."
+            },
+            {
+              "label": "4.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Ikigai can be found in simple daily actions like watering plants or writing in a journal."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 Match the sentences to their closest meaning. One is extra.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "a",
+              "alt_answers": [
+                "Hygge helps people slow down.",
+                "Hygge lets people relax and feel calmer."
+              ],
+              "explanation": "Hygge is about slowing down, resting, and enjoying the moment to feel calm."
+            },
+            {
+              "label": "2",
+              "answer": "d",
+              "alt_answers": [
+                "Ikigai makes people feel connected.",
+                "Ikigai helps people feel closer to themselves."
+              ],
+              "explanation": "Following ikigai makes people feel more focused, motivated, and connected to themselves."
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [
+                "These ideas reduce stress.",
+                "It reminds people to take life more gently."
+              ],
+              "explanation": "Both cultural traditions encourage simple habits that reduce stress and bring balance."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 Imagine creating a small ikigai or hygge corner in your home like a cosy spot.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "E.g.",
+              "answer": "I created a small hygge corner with soft pillows and warm lighting. It helps me read quietly and feel relaxed after a long school day.",
+              "alt_answers": [
+                "I set up a quiet reading corner in my room. Drinking warm herbal tea there helps me unwind and forget my worries.",
+                "I made a cozy spot with my journal and favorite plants. Spending time there every evening makes me feel peaceful and connected."
+              ],
+              "explanation": "Student's personal response describing their relaxing home corner."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "1 Read the podcast and fill in the blanks choosing the correct word from the box.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "instantly",
+              "alt_answers": [],
+              "explanation": "Kefir made the speaker feel awake right away."
+            },
+            {
+              "label": "2",
+              "answer": "adequately",
+              "alt_answers": [],
+              "explanation": "Eating properly with vegetables and fruits means eating adequately."
+            },
+            {
+              "label": "3",
+              "answer": "accidentally",
+              "alt_answers": [],
+              "explanation": "Missing the snack without meaning to means doing it accidentally."
+            },
+            {
+              "label": "4",
+              "answer": "strictly",
+              "alt_answers": [],
+              "explanation": "Following a rule closely and firmly means following it strictly."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Complete the sentences with your own ideas using one of the adverbs in exercise 1.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "feel instantly energized and ready for the day.",
+              "alt_answers": [
+                "feel instantly awake and refreshed.",
+                "wake up instantly and start my lessons."
+              ],
+              "explanation": "Personal completion using an adverb from exercise 1."
+            },
+            {
+              "label": "2",
+              "answer": "eat some fruit or drink water adequately to recover my energy.",
+              "alt_answers": [
+                "eat a healthy snack instantly.",
+                "take a short break strictly for resting."
+              ],
+              "explanation": "Personal completion based on low energy situations."
+            },
+            {
+              "label": "3",
+              "answer": "try to get back on track strictly.",
+              "alt_answers": [
+                "feel terribly stressed until I organize my schedule.",
+                "accidentally forget all my planned tasks."
+              ],
+              "explanation": "Personal completion regarding daily routines."
+            },
+            {
+              "label": "4",
+              "answer": "feel instantly happier and more productive.",
+              "alt_answers": [
+                "keep my mind balanced adequately.",
+                "follow my healthy habits strictly."
+              ],
+              "explanation": "Personal completion about following a balanced routine."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 Write 7-8 sentences as if you are recording your own Balanced Day Podcast.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Podcast",
+              "answer": "Hi everyone, welcome to my daily wellness podcast. Today, I focused on keeping a healthy routine because it helps me stay focused and calm. In the morning, I had a bowl of oatmeal with fresh blueberries. That healthy choice instantly boosted my energy levels. Later in the afternoon, I accidentally skipped my water break, which made me feel a bit tired. However, I followed my evening stretching rule strictly to relax my muscles. Overall, taking care of my body makes me feel proud and balanced.",
+              "alt_answers": [
+                "Hello listeners, welcome back to my health podcast. Eating a balanced diet is important for me because it keeps my mood stable. Today, I had a glass of fresh orange juice for breakfast, which made me feel awake instantly. One challenge I faced was craving sweets after lunch, but I managed to eat a piece of fruit instead. I also followed my rule of avoiding junk food strictly. I feel great about my healthy choices today.",
+                "Hi friends, welcome to today's episode. A balanced diet is essential for me to avoid feeling terribly tired during school. This morning, I enjoyed some whole-grain toast and avocado. That meal gave me enough energy to study adequately. I struggled slightly when I accidentally ate my dinner too late, but I still maintained a healthy menu. I am happy with my progress today."
+              ],
+              "explanation": "Sample podcast entry incorporating greetings, healthy choices, mood effects, challenges, and adverbs."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "1 Read the briefing announcement. Circle the correct option.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "are going to",
+              "alt_answers": [],
+              "explanation": "Decisions or plans already made use 'be going to'."
+            },
+            {
+              "label": "2",
+              "answer": "will",
+              "alt_answers": [],
+              "explanation": "General predictions over a long period use 'will'."
+            },
+            {
+              "label": "3",
+              "answer": "are going to",
+              "alt_answers": [],
+              "explanation": "Plans and preparations already in progress use 'be going to'."
+            },
+            {
+              "label": "4",
+              "answer": "will",
+              "alt_answers": [],
+              "explanation": "Spontaneous decisions (offering help on the spot) use 'will'."
+            },
+            {
+              "label": "5",
+              "answer": "is going to",
+              "alt_answers": [],
+              "explanation": "Officially set dates and fixed future arrangements use 'be going to'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Complete the dialogues using the correct future form.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "is / going to start",
+              "alt_answers": [],
+              "explanation": "Arranged project schedule uses 'is going to start'."
+            },
+            {
+              "label": "2",
+              "answer": "will prefer",
+              "alt_answers": [],
+              "explanation": "Personal opinion about the future uses 'will'."
+            },
+            {
+              "label": "3",
+              "answer": "are going to organise / will join",
+              "alt_answers": [],
+              "explanation": "Planned organisation uses 'are going to organise'; spontaneous acceptance uses 'will'."
+            },
+            {
+              "label": "4",
+              "answer": "is not going to allow / will become",
+              "alt_answers": [],
+              "explanation": "Official policy/rule uses 'is not going to allow'; prediction uses 'will become'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 Tick (✓) the correct explanation for each sentence.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Restoring an old bridge is a planned action ('be going to')."
+            },
+            {
+              "label": "2",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Talking to the mayor is an instant decision ('will')."
+            },
+            {
+              "label": "3",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Building an estate is a pre-planned project ('be going to')."
+            },
+            {
+              "label": "4",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "A personal prediction about the distant future uses 'will'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 Complete the sentences with the correct word.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "in contrast",
+              "alt_answers": [],
+              "explanation": "Shows contrast between two independent clauses."
+            },
+            {
+              "label": "2",
+              "answer": "because",
+              "alt_answers": [],
+              "explanation": "Gives the reason for using public transport."
+            },
+            {
+              "label": "3",
+              "answer": "Although",
+              "alt_answers": [],
+              "explanation": "Expresses unexpected concession."
+            },
+            {
+              "label": "4",
+              "answer": "whereas",
+              "alt_answers": [],
+              "explanation": "Compares two contrasting locations directly."
+            },
+            {
+              "label": "5",
+              "answer": "Despite",
+              "alt_answers": [],
+              "explanation": "Followed by a noun phrase ('the heavy traffic')."
+            },
+            {
+              "label": "6",
+              "answer": "so",
+              "alt_answers": [],
+              "explanation": "Shows the result of the square being lively."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "5 Join the sentences using the words in brackets.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Although the district is noisy, people enjoy living there.",
+              "alt_answers": [
+                "People enjoy living there although the district is noisy.",
+                "Although it is noisy, people enjoy living in the district."
+              ],
+              "explanation": "Connecting contrasting clauses with 'although'."
+            },
+            {
+              "label": "2",
+              "answer": "Even though many residents are worried about privacy, they support smart neighbourhood projects.",
+              "alt_answers": [
+                "Many residents support smart neighbourhood projects even though they are worried about privacy.",
+                "Even though they have privacy concerns, many residents support smart neighbourhood projects."
+              ],
+              "explanation": "Concession using 'even though'."
+            },
+            {
+              "label": "3",
+              "answer": "Rural areas are tranquil, whereas they have fewer services.",
+              "alt_answers": [
+                "Whereas rural areas are tranquil, they have fewer services.",
+                "Rural areas have fewer services, whereas they are tranquil."
+              ],
+              "explanation": "Direct contrast using 'whereas'."
+            },
+            {
+              "label": "4",
+              "answer": "The streets are cleaner because the city has added more separate waste boxes.",
+              "alt_answers": [
+                "Because the city has added more separate waste boxes, the streets are cleaner.",
+                "The city has added more separate waste boxes, so the streets are cleaner."
+              ],
+              "explanation": "Cause and effect using 'because'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6 Read the story and complete it with the correct time linker.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "before",
+              "alt_answers": [],
+              "explanation": "Action happening prior to another in the past."
+            },
+            {
+              "label": "2",
+              "answer": "While",
+              "alt_answers": [],
+              "explanation": "Simultaneous action in progress."
+            },
+            {
+              "label": "3",
+              "answer": "when",
+              "alt_answers": [],
+              "explanation": "Specific point in time."
+            },
+            {
+              "label": "4",
+              "answer": "until",
+              "alt_answers": [],
+              "explanation": "Continuing up to a certain event."
+            },
+            {
+              "label": "5",
+              "answer": "as long as",
+              "alt_answers": [],
+              "explanation": "Conditional time clause (provided that)."
+            },
+            {
+              "label": "6",
+              "answer": "By the time",
+              "alt_answers": [],
+              "explanation": "Action completed before another past event."
+            },
+            {
+              "label": "7",
+              "answer": "as soon as",
+              "alt_answers": [],
+              "explanation": "Immediate sequence in time (adapted from context 'as long as/when')."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7 Read the story again and put the events (1-6) in the correct order.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The bus app froze while waiting."
+            },
+            {
+              "label": "b",
+              "answer": "5",
+              "alt_answers": [],
+              "explanation": "I rushed to the metro instead."
+            },
+            {
+              "label": "c",
+              "answer": "6",
+              "alt_answers": [],
+              "explanation": "I arrived at the council meeting late."
+            },
+            {
+              "label": "d",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "I hurried to the bus stop first."
+            },
+            {
+              "label": "e",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": "I saw that the main road was closed."
+            },
+            {
+              "label": "f",
+              "answer": "7",
+              "alt_answers": [],
+              "explanation": "I apologised and began the meeting."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8 Match the sentence halves. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Bike lanes added because people prefer cycling."
+            },
+            {
+              "label": "2",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Meeting delayed so the decision couldn't be announced."
+            },
+            {
+              "label": "3",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Neighbourhood quieter because traffic will be reduced."
+            },
+            {
+              "label": "4",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "People prefer public transport so the city plans to improve options."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "1 a Look at the photos",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "bike lane",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "home renovation",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "street festival",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "council building",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "construction site",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1 b Write each adjective next to its meaning",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "vibrant",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "accessible",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "conventional",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d",
+              "answer": "sustainable",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "e",
+              "answer": "urban",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Complete the sentences with the correct words",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "calculate",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "construct",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "distribute",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "strengthen",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "accommodate",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "anticipate",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3 Complete each dialogue with the correct verb",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "restore",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "transform",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "renovate",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4 Write each word under the correct heading",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "City Challenges",
+            "Future Solutions"
+          ],
+          "table_rows": [
+            [
+              "immigration",
+              "sustainability"
+            ],
+            [
+              "overpopulation",
+              "accessibility"
+            ],
+            [
+              "privacy",
+              "energy-efficient"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "5 Rewrite the sentences with the same meaning",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "must be Turkish.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "must be baked in a stone oven.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "can't be",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "might be",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6 Choose the correct option",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "a (must)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "c (must)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "a (might)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7 Read the post and answer the questions",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "They might be journalists or event reporters.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "They might be conducting interviews for a project.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "They must be team members of the international event.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8 Read the problems and write solutions",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "He must step back and must not block the track.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "He should ask the organizers and must register if possible.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "She must look carefully and should ask someone to help find it.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "They must stay with the group and must not wander off.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "She should take deep breaths and must believe in herself.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "1. Read the text about the Global Fusion Festival and complete it with the correct words below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "portion",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "nutritious",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "represent",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "parade",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "heritage",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "opponents",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "volunteer",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "affordable",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Circle the correct word in each sentence.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "spectators",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "flavours",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "widespread",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "sponsorship",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "myths",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "identity",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Complete the sentences with the verbs below.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "inherited",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "adapt",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "chop",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "distinguish",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "swallow",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "participate",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Read the mini dialogues and circle the correct option.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "portion",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "spectators",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "heritage",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "represent",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "event",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "1. Look at the title and tick (✓) what you think the text will focus on.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "global culture in daily routines",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Read the text and choose the correct option.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Match the words to their meanings. One is extra.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Write a short comment in your notebook about one global influence in your life...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "E.g.",
+              "answer": "I listen to foreign music online. This helps me discover different artistic cultures, but I also protect my local musical traditions.",
+              "alt_answers": [
+                "I eat global foods regularly. This lets me experience world cuisines, but I also balance my diet with traditional local meals.",
+                "I use global technology every day. This improves my learning skills, but I also manage my daily screen time carefully."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "avalanche",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "flood",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "volcanic eruption",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "erosion",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "matching",
+          "items": [
+            {
+              "label": "a",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b",
+              "answer": "5",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "e",
+              "answer": "6",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "homeless",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "severe",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "tragic",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "miserable",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "anxious",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "desperate",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "widespread",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "wildlife",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "species",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "hunger",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "shortages",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "inevitable",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "urgent",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "harm",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "rescue",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "obtain",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "overcome",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "forecast",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "anticipate",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "strengthen",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "cope",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "LISTENING 1",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Part",
+            "a short interview",
+            "a news report"
+          ],
+          "table_rows": [
+            [
+              "Part A",
+              "",
+              "X"
+            ],
+            [
+              "Part B",
+              "",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "LISTENING 2",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "LISTENING 3",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "T",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "PRONUNCIATION 1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "volunteers",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "wander",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "vibration",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "exit",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "exploration",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "year",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "system",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "zoom",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "PRONUNCIATION 2",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "1",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "culture",
+              "alt_answers": [],
+              "explanation": "Hungarian culture is well known..."
+            },
+            {
+              "label": "2",
+              "answer": "traditions",
+              "alt_answers": [],
+              "explanation": "...for its rich traditions, folk music..."
+            },
+            {
+              "label": "3",
+              "answer": "spices",
+              "alt_answers": [],
+              "explanation": "Traditional dishes often include spices like paprika..."
+            },
+            {
+              "label": "4",
+              "answer": "balanced",
+              "alt_answers": [],
+              "explanation": "...but the flavours are usually balanced and comforting."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Hungarian culture",
+              "alt_answers": [
+                "The culture of Hungary is presented.",
+                "Hungarian culture is introduced in the text."
+              ],
+              "explanation": "The text states: 'Welcome to our Culture Booth about Hungary'."
+            },
+            {
+              "label": "2",
+              "answer": "food, music, festivals",
+              "alt_answers": [],
+              "explanation": "The text mentions food, folk music, and music festivals."
+            },
+            {
+              "label": "3",
+              "answer": "Traditional dishes often include spices like paprika, but the flavours are usually balanced and comforting.",
+              "alt_answers": [
+                "This popular food, lángos, is part of everyday life..."
+              ],
+              "explanation": "Opinion sentences express personal thoughts or subjective descriptions."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "might",
+              "alt_answers": [],
+              "explanation": "'Might' is used to express possibility."
+            },
+            {
+              "label": "2",
+              "answer": "but",
+              "alt_answers": [],
+              "explanation": "'But' introduces a contrasting idea about the flavours."
+            },
+            {
+              "label": "3",
+              "answer": "through",
+              "alt_answers": [],
+              "explanation": "'Through' shows the means or method by which culture is shared."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "centuries of local history.",
+              "alt_answers": [
+                "ancient Hungarian customs."
+              ],
+              "explanation": "Student's own ideas completing the sentence with a modal."
+            },
+            {
+              "label": "2",
+              "answer": "it unites people around the world.",
+              "alt_answers": [
+                "it has unique artistic and culinary value."
+              ],
+              "explanation": "Student's own ideas expressing importance."
+            },
+            {
+              "label": "3",
+              "answer": "international festivals and digital platforms.",
+              "alt_answers": [
+                "global tourism and food sharing."
+              ],
+              "explanation": "Student's own ideas showing how globalisation helps learning."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Example Text",
+              "answer": "Welcome to our Culture Booth about Japan! Japanese culture is famous for its rich traditions, beautiful art, and delicious food like sushi. Traditional dishes often include fresh ingredients, and the flavours are delicate. Japanese culture can be experienced all around the world through anime, martial arts, and international festivals.",
+              "alt_answers": [],
+              "explanation": "Example culture booth text following the given steps (country, food/music/tradition, modal, linking word)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "LISTENING - 1",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The dialogue focuses on natural disasters like floods and volcanic eruptions and their impacts."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "LISTENING - 2",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "LISTENING - 3",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "PRONUNCIATION - 1",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
               "answer": "a",
               "alt_answers": [],
               "explanation": ""

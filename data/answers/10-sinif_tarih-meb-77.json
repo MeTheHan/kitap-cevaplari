@@ -11,7 +11,7 @@
   "title": "Tarih 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-10sinif-ders-kitabi_20261013_153142_277.pdf",
   "pdf_hash": "153da42644c9ae772a4fa85a722c2e970eff7e04c00b9807256cb1697e09a439",
-  "updated_at": "2026-12-29T14:53:04.366402+00:00",
+  "updated_at": "2026-12-29T23:24:36.153948+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -9151,6 +9151,97 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "1. Uygulama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görüş Geliştirme",
+              "answer": "Türklerin devlet ve ordu teşkilatlarında meydana gelen değişimlerde dinî unsurların yanı sıra coğrafi konum, ekonomik faaliyetler, komşu medeniyetler ve yerleşik hayata geçiş süreci de etkili olmuştur.",
+              "alt_answers": [
+                "Değişimin temel belirleyicisi tek başına din değil, yeni coğrafyaların şartları ve etkileşimde bulunulan medeniyetlerdir.",
+                "İslamiyet'in kabulü kurumları etkilemekle birlikte, Türklerin eski gelenekleri ile coğrafi şartlar da değişimde önemli rol oynamıştır."
+              ],
+              "explanation": "Türk devlet geleneğindeki süreklilik ve değişimler tek bir nedene indirgenemez; sosyokültürel ve jeopolitik pek çok faktörün ortak sonucudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Uygulama",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Öğrenci Adı",
+            "Verilen Özellikler",
+            "Doğru Cevap (Devlet Görevlisi)"
+          ],
+          "table_rows": [
+            [
+              "Mete",
+              "Saray, devlet, kut",
+              "Sultan"
+            ],
+            [
+              "Esra",
+              "Şehzade, hanedan mensubu, eyalet yöneticisi",
+              "Melik"
+            ],
+            [
+              "Nuray",
+              "Melik, eyalet, eğitim",
+              "Atabey"
+            ],
+            [
+              "Fatih",
+              "Adalet, şeri yargı, mahkeme",
+              "Kâdılkudât"
+            ],
+            [
+              "Özlem",
+              "Saray, hâcib, halk",
+              "Hâcibü'l-hüccâb"
+            ],
+            [
+              "Mehmet",
+              "Ordu, donanma, deniz",
+              "Melikü's-sevahil"
+            ],
+            [
+              "Aynur",
+              "Vezir, Karahanlı Devleti, merkezî yönetim",
+              "Yuğruş"
+            ],
+            [
+              "Furkan",
+              "Sultan, vekil, Türkiye Selçuklu",
+              "Naib"
+            ],
+            [
+              "Zeynep",
+              "Ordu, beylerbeyi, Türkiye Selçuklu",
+              "Emîrü'l-ümerâ"
+            ],
+            [
+              "Deniz",
+              "Kayıt defteri, menşur ve beratlar, Türkiye Selçuklu",
+              "Pervane"
+            ]
+          ],
           "chart": null,
           "svg_diagram": "",
           "note": ""

@@ -11,7 +11,7 @@
   "title": "Coğrafya Dersi 9.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi-9sinif-ders-kitabi_20260907_201524_569.pdf",
   "pdf_hash": "3ca6f37b45c5178be4ccdbbd2122329e30c49337e2f09981bdecf9acc06cb30b",
-  "updated_at": "2026-12-29T14:53:21.068593+00:00",
+  "updated_at": "2026-12-29T23:24:42.235133+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -7194,6 +7194,129 @@
           "table_rows": [],
           "chart": null,
           "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect x=\"20\" y=\"20\" width=\"250\" height=\"125\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"145\" y=\"45\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Tanımı</text><text x=\"35\" y=\"70\" font-size=\"12\" fill=\"#334155\">Doğal ve beşerî olayları</text><text x=\"35\" y=\"90\" font-size=\"12\" fill=\"#334155\">mekânsal dağılım ve</text><text x=\"35\" y=\"110\" font-size=\"12\" fill=\"#334155\">etkileşimle inceleyen bilim.</text><rect x=\"290\" y=\"20\" width=\"250\" height=\"125\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"415\" y=\"45\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Bölümleri</text><text x=\"305\" y=\"80\" font-size=\"12\" fill=\"#334155\">- Fiziki Coğrafya</text><text x=\"305\" y=\"105\" font-size=\"12\" fill=\"#334155\">- Beşerî Coğrafya</text><rect x=\"20\" y=\"175\" width=\"250\" height=\"125\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"145\" y=\"200\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Kapsamına Giren Konular</text><text x=\"35\" y=\"225\" font-size=\"12\" fill=\"#334155\">İklim, yer şekilleri, nüfus,</text><text x=\"35\" y=\"245\" font-size=\"12\" fill=\"#334155\">yerleşme, ekonomik faaliyetler</text><rect x=\"290\" y=\"175\" width=\"250\" height=\"125\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"415\" y=\"200\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Etkileşim İçinde Olduğu Bilimler</text><text x=\"305\" y=\"225\" font-size=\"12\" fill=\"#334155\">Tarih, Biyoloji, Jeoloji,</text><text x=\"305\" y=\"245\" font-size=\"12\" fill=\"#334155\">Sosyoloji, İstatistik vb.</text><ellipse cx=\"280\" cy=\"160\" rx=\"60\" ry=\"30\" fill=\"#4f46e5\"/><text x=\"280\" y=\"155\" font-size=\"13\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">Coğrafya</text><text x=\"280\" y=\"172\" font-size=\"13\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">Bilimi</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "185": {
+      "page": 185,
+      "pdf_page": 185,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Kenya Ekvator'a yakın ve yıl boyu sıcaklık ortalamaları yüksek bir ülkeyken Türkiye orta kuşaktadır; ancak her iki ülkede de çay tarımının yapılabilmesi yağış rejiminin (düzenli yağış) ortak olmasından kaynaklanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Dünyada en fazla çay üreten ülkeler hangileridir?, Türkiye’de çay tarımı en fazla nerelerde yapılmaktadır?, Dünyada çayın yetişmesini etkileyen coğrafi faktörler nelerdir?, Çay üretiminin her yerde yapılamamasının nedenleri nelerdir?",
+              "alt_answers": [
+                "Metin ve haritadan çay üreticisi ülkeler, Türkiye'de çay alanları, yetişme şartları ve sınırlayıcı faktörler öğrenilebilir.",
+                "Üretim bölgeleri, coğrafi istekler ve dağılış ile ilgili sorular metin ve harita aracılığıyla yanıtlanabilir."
+              ],
+              "explanation": "Metin ve harita içeriğinde çayın coğrafi dağılışı, yetişme koşulları ve üretim yapılan başlıca alanlar doğrudan yer almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Her iki ülkede de çay tarımının yaygın olmasını sağlayan temel doğal faktörler yıl boyunca bol ve düzenli yağış alan nemli iklim koşulları ile uygun toprak özellikleridir.",
+              "alt_answers": [
+                "Yıl boyunca yeterli ve düzenli yağış ile sıcaklık dengesi çay üretimini destekleyen ortak doğal koşullardır.",
+                "Nemli iklim şartları ve bol yağış rejimi bu bölgelerde çay tarımının başarısını artıran en önemli etkenlerdir."
+              ],
+              "explanation": "Çay bitkisi yüksek nem, bulutlu gün sayısı fazla olan iklimler ve bol yağış ister."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Çay hasadı makineleşmeden ziyade insan gücüne (el işçiliğine) dayandığı için tarım döneminde bölgeye yoğun mevsimsel göç çekmiş ve kırsal nüfus hareketliliğini artırmıştır.",
+              "alt_answers": [
+                "Yoğun iş gücü ihtiyacı üretim alanlarında nüfusun artmasına ve mevsimlik işçi hareketliliğine yol açmıştır.",
+                "El işçiliği gerektiren hasat süreci bölgedeki nüfus yoğunluğunu ve demografik yapıyı doğrudan etkilemiştir."
+              ],
+              "explanation": "Çay yapraklarının üst kısımlarından özenle toplanması gerektiğinden tarımda iş gücüne duyulan ihtiyaç oldukça fazladır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Çayın her yerde yetişmemesinin temel nedeni özel iklim istekleridir; bitki yıl boyunca yüksek nem, yıkanmış asidik topraklar ve düzenli yağış ister.",
+              "alt_answers": [
+                "Çayın yetişmesi için gereken özel sıcaklık, nem ve yağış rejimi şartları her coğrafi bölgede bulunmaz.",
+                "Sınırlı iklim toleransı nedeniyle çay tarımı yalnızca belirli nemli ve yağışlı bölgelerde yapılabilmektedir."
+              ],
+              "explanation": "Çay bitkisi kuraklığa dayanıklı değildir ve don olaylarından olumsuz etkilenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Modern tarım tekniklerinin kullanımı yaygınlaştırılabilir, kaliteli fide üretimi desteklenebilir, gübreleme ve budama bilinçli şekilde yapılarak verim artırılabilir.",
+              "alt_answers": [
+                "Üretimde bilinçli gübreleme, bakım ve budama teknikleri uygulanarak ürün kalitesi ve miktarı yükseltilebilir.",
+                "Zirai araştırmalar artırılıp modern sulama ve bakım yöntemleri entegre edilerek üretim artırılabilir."
+              ],
+              "explanation": "Doğu Karadeniz'de çay üretiminde verimliliği artırmak için hem tarımsal eğitim hem de altyapı iyileştirmeleri önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
           "note": ""
         }
       ]

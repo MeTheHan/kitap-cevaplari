@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T15:17:40.701755+00:00",
-  "total_pages": 5357,
-  "clean_pages": 4937,
-  "flagged_pages_count": 420,
+  "generated_at": "2026-12-29T23:47:52.868650+00:00",
+  "total_pages": 6144,
+  "clean_pages": 5669,
+  "flagged_pages_count": 475,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.2,
+  "quality_score_pct": 92.3,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -177,7 +177,7 @@
       "page_key": "164",
       "pdf_page": 164,
       "issues": [
-        "[9. Soru] Tablo hücrelerinin çoğu boş bırakılmış."
+        "[9. Soru Tablosu] Tablo hücrelerinin çoğu boş bırakılmış."
       ]
     },
     {
@@ -187,6 +187,115 @@
       "pdf_page": 165,
       "issues": [
         "[10. Soru] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_din-kulturu-ve-ahlak-bilgisi-meb-35",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 10.Sınıf Ders Kitabı",
+      "page_key": "38",
+      "pdf_page": 38,
+      "issues": [
+        "[3-7. Ayetler ve Allah-Âlem İlişkisi] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_din-kulturu-ve-ahlak-bilgisi-meb-35",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 10.Sınıf Ders Kitabı",
+      "page_key": "62",
+      "pdf_page": 62,
+      "issues": [
+        "[Etkinlik-7 Düşün ve İlişkilendir] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_din-kulturu-ve-ahlak-bilgisi-meb-35",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 10.Sınıf Ders Kitabı",
+      "page_key": "139",
+      "pdf_page": 139,
+      "issues": [
+        "[2-8. Sorular] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_din-kulturu-ve-ahlak-bilgisi-meb-35",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 10.Sınıf Ders Kitabı",
+      "page_key": "166",
+      "pdf_page": 166,
+      "issues": [
+        "[Anlam Çözümleme Tablosu] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "26",
+      "pdf_page": 26,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "66",
+      "pdf_page": 66,
+      "issues": [
+        "[2. Argüman] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Argüman] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "98",
+      "pdf_page": 98,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "116",
+      "pdf_page": 116,
+      "issues": [
+        "[3. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "122",
+      "pdf_page": 122,
+      "issues": [
+        "[Filozoflar ve Düşünce-Argümanlar Tablosu] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "124",
+      "pdf_page": 124,
+      "issues": [
+        "[Metne göre baskı altındaki insanların yaptıklarından sorumlu tutulmalarını ahlaki bakımdan değerlendiriniz.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "140",
+      "pdf_page": 140,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_felsefe-meb-73",
+      "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "142",
+      "pdf_page": 142,
+      "issues": [
+        "[3. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -421,10 +530,37 @@
     {
       "book_id": "10-sinif_ingilizce-meb-412",
       "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "74",
+      "pdf_page": 74,
+      "issues": [
+        "[b Read the text quickly and circle the best title.] '1.' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
       "page_key": "78",
       "pdf_page": 78,
       "issues": [
         "[a Read the text quickly and circle the best title.] 'a' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "79",
+      "pdf_page": 79,
+      "issues": [
+        "[b] 'Topic' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "88",
+      "pdf_page": 88,
+      "issues": [
+        "[Language Awareness - b] 'b' test şıkkı belirsiz: '3'."
       ]
     },
     {
@@ -475,10 +611,28 @@
     {
       "book_id": "10-sinif_ingilizce-meb-412",
       "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "106",
+      "pdf_page": 106,
+      "issues": [
+        "[b Read the text quickly and circle the values that are not mentioned.] 1 ile 4 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
       "page_key": "120",
       "pdf_page": 120,
       "issues": [
         "[a Read the text quickly and circle the best title.] 'Answer' test şıkkı belirsiz: '3'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-412",
+      "title": "İngilizce Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "134",
+      "pdf_page": 134,
+      "issues": [
+        "[b Read the text quickly and circle the best title.] '1.' test şıkkı belirsiz: '3'."
       ]
     },
     {
@@ -497,6 +651,25 @@
       "pdf_page": 18,
       "issues": [
         "[i Read the text quickly and circle the best topic.] 'Answer' test şıkkı belirsiz: '3'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "22",
+      "pdf_page": 22,
+      "issues": [
+        "[a] 'Answer' test şıkkı belirsiz: '2'.",
+        "[b] 'Answer' test şıkkı belirsiz: '2'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_ingilizce-meb-414",
+      "title": "İngilizce Dersi 10.Sınıf Çalışma Kitabı",
+      "page_key": "23",
+      "pdf_page": 23,
+      "issues": [
+        "[i] '1.' test şıkkı belirsiz: 'boring'."
       ]
     },
     {
@@ -1549,306 +1722,131 @@
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "32",
-      "pdf_page": 32,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "26",
+      "pdf_page": 26,
       "issues": [
-        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Değerlendirme 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[4. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
+        "[4. Etkinlik] 2 ile 5 arasındaki soru(lar) atlanmış olabilir."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "71",
-      "pdf_page": 71,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "29",
+      "pdf_page": 29,
       "issues": [
-        "[9, 10, 11, 13, 14, 15, 17, 18, 19. Sorular] 11 ile 15 arasındaki soru(lar) atlanmış olabilir."
+        "[6. Etkinlik] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "77",
-      "pdf_page": 77,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "37",
+      "pdf_page": 37,
       "issues": [
-        "[28. Alıştırma] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "[Boşluk Doldurma] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "86",
-      "pdf_page": 86,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "97",
+      "pdf_page": 97,
       "issues": [
-        "[8. Etkinlik - Limit Hız] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[6. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "101",
-      "pdf_page": 101,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "103",
+      "pdf_page": 103,
       "issues": [
-        "[10. Etkinlik - Düzgün Çembersel Hareketin Değişkenleri] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[9. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "108",
-      "pdf_page": 108,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "140",
+      "pdf_page": 140,
       "issues": [
-        "[40. Alıştırma (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "[7. Etkinlik: Kur’an-ı Kerim’i Öğrenmenin İlkeleri] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "166",
-      "pdf_page": 166,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "144",
+      "pdf_page": 144,
       "issues": [
-        "[2. Etkinlik: Elektriksel Alan] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
+        "[Ölçme ve Değerlendirme Soruları - 2, 3, 4, 5] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "180",
-      "pdf_page": 180,
+      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
+      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
+      "page_key": "162",
+      "pdf_page": 162,
       "issues": [
-        "[Öz Değerlendirme Formu] Tablo hücrelerinin çoğu boş bırakılmış."
+        "[4. Etkinlik] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "198",
-      "pdf_page": 198,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "201",
-      "pdf_page": 201,
-      "issues": [
-        "[Öz Değerlendirme Formu] Tablo hücrelerinin çoğu boş bırakılmış."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "255",
-      "pdf_page": 255,
-      "issues": [
-        "[6. Soru b, c, ç Şıkları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "313",
-      "pdf_page": 313,
-      "issues": [
-        "[Öz Değerlendirme Formu] Tablo hücrelerinin çoğu boş bırakılmış."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "336",
-      "pdf_page": 336,
-      "issues": [
-        "[3. Değerlendirme] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "354",
-      "pdf_page": 354,
-      "issues": [
-        "[6. Etkinlik - Görünür Derinlik] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "356",
-      "pdf_page": 356,
-      "issues": [
-        "[Değerlendirme 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Değerlendirme 3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "368",
-      "pdf_page": 368,
-      "issues": [
-        "[8. Etkinlik - Prizmalar (Çalışma Yaprağı)] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir).",
-        "[8. Etkinlik - Prizmalar (Çalışma Yaprağı)] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "374",
-      "pdf_page": 374,
-      "issues": [
-        "[9. Etkinlik - Yakınsak ve Iraksak Mercekler] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "384",
-      "pdf_page": 384,
-      "issues": [
-        "[Değerlendirme - 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_fizik-meb-404",
-      "title": "Fizik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "394",
-      "pdf_page": 394,
-      "issues": [
-        "[7. Soru - b ve c Şıkları] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "18",
-      "pdf_page": 18,
-      "issues": [
-        "[Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
+      "book_id": "11-sinif_felsefe-meb-403",
+      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
       "page_key": "24",
       "pdf_page": 24,
       "issues": [
-        "[1. Etkinlik (Devam)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "[Çevreye Duyarlı Yapılar] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "41",
-      "pdf_page": 41,
+      "book_id": "11-sinif_felsefe-meb-403",
+      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "54",
+      "pdf_page": 54,
       "issues": [
-        "[ETKİLEŞİM b) ve c)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+        "[2.2. UYGULAMA - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[2.2. UYGULAMA - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "44",
-      "pdf_page": 44,
+      "book_id": "11-sinif_felsefe-meb-403",
+      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "67",
+      "pdf_page": 67,
       "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Metin Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "45",
-      "pdf_page": 45,
+      "book_id": "11-sinif_felsefe-meb-403",
+      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "71",
+      "pdf_page": 71,
       "issues": [
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Metin Sonu Soru] 'Doğru Şık' test şıkkı belirsiz: 'Dolayısıyla teknolojinin değer'."
       ]
     },
     {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "73",
-      "pdf_page": 73,
+      "book_id": "11-sinif_felsefe-meb-403",
+      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "94",
+      "pdf_page": 94,
       "issues": [
-        "[Değerlendirme] 3 ile 7 arasındaki soru(lar) atlanmış olabilir."
+        "[Görüşleri İlgili Kişilere İşaretleme Etkinliği] Tablo hücrelerinin çoğu boş bırakılmış."
       ]
     },
     {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "74",
-      "pdf_page": 74,
+      "book_id": "11-sinif_felsefe-meb-403",
+      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "103",
+      "pdf_page": 103,
       "issues": [
-        "[1.13. Etkinlik - Hipotez Oluşturma] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "75",
-      "pdf_page": 75,
-      "issues": [
-        "[1.13. Etkinlik - Değişkenlerin Belirlenmesi ve Deney Planı] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "76",
-      "pdf_page": 76,
-      "issues": [
-        "[1.14. Etkinlik - Tepkime Hızına Derişimin Etkisi] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "79",
-      "pdf_page": 79,
-      "issues": [
-        "[1.15. Etkinlik - Tepkime Hızına Sıcaklığın Etkisi] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
-        "[1.15. Etkinlik - Tepkime Hızına Sıcaklığın Etkisi] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "82",
-      "pdf_page": 82,
-      "issues": [
-        "[1.16. Etkinlik - Hipotez ve Planlama] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "85",
-      "pdf_page": 85,
-      "issues": [
-        "[1.17. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
-        "[1.17. Etkinlik] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "101",
-      "pdf_page": 101,
-      "issues": [
-        "[Boşluk Doldurma Soruları (2-16)] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_kimya-meb-416",
-      "title": "Kimya 11.Sınıf Ders Kitabı",
-      "page_key": "122",
-      "pdf_page": 122,
-      "issues": [
-        "[Alıştırmalar] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+        "[Senaryo Çalışması] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
       ]
     }
   ]

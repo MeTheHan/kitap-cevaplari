@@ -11541,7 +11541,3108 @@
           "note": ""
         }
       ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "a",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "2. an upcoming school event",
+              "alt_answers": [],
+              "explanation": "The listening track focuses on students talking about preparations for an upcoming school event."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Elif says 'I have to set the stage and decorate the background with Lisa.'"
+            },
+            {
+              "label": "2.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Elif reminds Ali: 'Don't forget your script. You need to practise your lines.'"
+            },
+            {
+              "label": "3.",
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": "Ali asks: 'Can we also present our environmental project during the event, Ms Miller?'"
+            },
+            {
+              "label": "4.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Ms Miller states: 'Students must care for the environment, mustn't they?'"
+            },
+            {
+              "label": "5.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Ali answers: 'We collected data through a survey.'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "They are performing a short musical play.",
+              "alt_answers": [
+                "A short musical play is what they are performing.",
+                "They are acting in a short musical play for the event."
+              ],
+              "explanation": "Based on Ali's line: 'We're performing a short musical play.'"
+            },
+            {
+              "label": "2.",
+              "answer": "Elif has to set the stage.",
+              "alt_answers": [
+                "Elif is responsible for setting the stage.",
+                "Setting the stage is Elif's task."
+              ],
+              "explanation": "Elif says 'I have to set the stage and decorate the background with Lisa.'"
+            },
+            {
+              "label": "3.",
+              "answer": "He wants to present their environmental project during the event.",
+              "alt_answers": [
+                "He asks to present their environmental project.",
+                "He would like to present their project about the environment."
+              ],
+              "explanation": "Ali asks: 'Can we also present our environmental project during the event?'"
+            },
+            {
+              "label": "4.",
+              "answer": "They prepared a diagram and a short lecture about how to protect nature, collected data through a survey, and planted trees.",
+              "alt_answers": [
+                "They did a lot of research, prepared a diagram, gave a lecture on protecting nature, and planted trees.",
+                "They conducted a survey, prepared a diagram, and planted trees."
+              ],
+              "explanation": "The dialogue mentions preparing a diagram, a short lecture, doing research, and planting trees."
+            },
+            {
+              "label": "5.",
+              "answer": "Planting some trees was part of their science assignment.",
+              "alt_answers": [
+                "Their science assignment included planting trees last week.",
+                "Planting trees was a part of their science assignment."
+              ],
+              "explanation": "Elif states: 'We also planted some trees last week. It was part of our science assignment.'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Blog Post",
+              "answer": "Natural disasters like wildfires, severe thunderstorms, and floods cause massive destruction to natural habitats. Animals lose their homes, food sources, and lives. We must take urgent action to protect nature and wildlife before it is too late.",
+              "alt_answers": [
+                "Wildfires, storms, and floods severely damage ecosystems and wildlife. Protecting our environment is crucial to prevent further disasters.",
+                "Natural disasters devastate forests, animals, and natural resources. Everyone has a responsibility to care for nature."
+              ],
+              "explanation": "Sample student blog post addressing natural disasters and their impact on animals and nature."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "Getting Ready",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "They are talking about their school lives, countries, and daily routines. They feel excited, happy, and energetic.",
+              "alt_answers": [
+                "Students are discussing their school experiences and cultural backgrounds, and they seem very enthusiastic.",
+                "They are sharing feelings about school life and appear quite joyful and friendly."
+              ],
+              "explanation": "Students usually talk about their background and daily school environment when meeting new friends."
+            },
+            {
+              "label": "2.",
+              "answer": "Hello, I am a new student. My name is [Your Name], and I am from [Your Country].",
+              "alt_answers": [
+                "Hi everyone, let me introduce myself. I am [Your Name] from [Your Country].",
+                "Hi there! I am new here. My name is [Your Name]."
+              ],
+              "explanation": "Standard self-introduction involves stating your name, nationality, and origin."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "a",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "COUNTRY CHARACTERISTICS"
+          ],
+          "table_rows": [
+            [
+              "Geographical features (mountains, rivers, lakes)"
+            ],
+            [
+              "Climate and weather conditions"
+            ],
+            [
+              "Capital city and major tourist attractions"
+            ],
+            [
+              "Culture, traditions, and language"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Title",
+              "answer": "Discovering Chile: The Land of Contrasts",
+              "alt_answers": [
+                "Chile: A Unique Country to Visit",
+                "Exploring the Beauty of Chile"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Topic Sentence",
+              "answer": "Chile is a unique country located in South America with diverse landscapes and rich culture.",
+              "alt_answers": [
+                "Chile offers amazing geographical variety and distinct cultural features for travelers.",
+                "Located in South America, Chile stands out with its incredible natural wonders."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Support the topic sentence",
+              "answer": "It has lakes, rivers, forests, glaciers, and experiences different climatic conditions from north to south.",
+              "alt_answers": [
+                "The country features breathtaking landscapes ranging from dry deserts to huge glaciers.",
+                "Visitors can explore various natural wonders like forests, mountains, and rivers all in one country."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Conclusion",
+              "answer": "In short, Chile is an extraordinary destination that offers unforgettable experiences for every traveler.",
+              "alt_answers": [
+                "To sum up, Chile's rich diversity makes it a must-visit destination.",
+                "Overall, traveling to Chile provides unique opportunities to experience diverse climates and cultures."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Text",
+              "answer": "Italy is a wonderful European country known for its rich history, art, and delicious cuisine. Rome, the capital city, attracts millions of tourists every year. Visitors can explore ancient historical sites, beautiful coasts, and enjoy traditional Italian food.",
+              "alt_answers": [
+                "Japan is an amazing country where ancient traditions meet modern technology. Tokyo, the capital, is famous for its vibrant culture, temples, and delicious sushi.",
+                "Canada is a stunning country with vast natural beauty, including majestic mountains, clear lakes, and friendly cities like Ottawa and Toronto."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "If you like exploring diverse landscapes",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "it offers both stunning natural beauties and a rich cultural heritage",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "From north to south",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "people can ski and surf",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "The population consists of people from different backgrounds",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Because it extends across a very long area from north to south, creating different climate zones.",
+              "alt_answers": [
+                "Its long and narrow geography causes significant climatic differences across regions.",
+                "The geographical length of the country leads to major weather variations."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "It creates varied landscapes ranging from dry deserts in the north to icy glaciers in the south.",
+              "alt_answers": [
+                "Different climates shape unique ecosystems like forests, deserts, and glaciers.",
+                "Weather conditions directly form diverse geographical features across the regions."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "There are opportunities for mountain climbing, skiing, water sports, and sightseeing.",
+              "alt_answers": [
+                "Tourists can enjoy outdoor activities such as skiing, surfing, and exploring nature.",
+                "Visitors find great chances for adventure sports and cultural tours."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Because the country is narrow, allowing quick travel between snowy mountains and coastal areas.",
+              "alt_answers": [
+                "The geographical proximity of the mountains to the ocean makes it possible.",
+                "You can reach both ski resorts and ocean beaches in a very short time."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "They are usually of European and indigenous descent.",
+              "alt_answers": [
+                "The ancestry of Chileans mostly comes from European immigrants and native populations.",
+                "Local inhabitants and people with European roots form the population."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Example Q&A",
+              "answer": "- What do you like most about Chile? Give at least two reasons. / - I love its geographic diversity and amazing tourist spots like glaciers and mountains.",
+              "alt_answers": [
+                "- What do you think is the most interesting thing about Chile? / - The fact that you can experience completely different climates and even ski and surf on the same day."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "Writing a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Pet #1",
+              "answer": "A golden retriever named Max: energetic, friendly, loves playing fetch outdoors, has long golden fur.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Pet #2",
+              "answer": "A Persian cat named Luna: calm, independent, sleeps all day indoors, has soft white fur and blue eyes.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Writing b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "Max and Luna are two pets with completely opposite personalities and physical features. Max is a golden retriever with long golden fur. He is very energetic, friendly, and loves playing fetch outdoors. On the other hand, Luna is a Persian cat with soft white fur and blue eyes. She is calm, independent, and prefers sleeping all day indoors. In conclusion, although their lifestyles are very different, both pets bring great joy to their owners.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Writing c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Check",
+              "answer": "Checked using Rubric 12.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fluffy and Bella are similar because they are both sister cats, have friendly natures, and live in the same house with Derek.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Rex looks very serious because he is big and strong with dark skin and brown, straight fur, but his personality is actually very friendly and funny.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise f",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Fluffy loves to sleep here and there all day."
+            },
+            {
+              "label": "2.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "He looks serious because he is a big, strong dog with dark skin and straight fur."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "They all eat, play, and sleep together."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fluffy gets angry because Rex barks very loudly, which startles or disturbs her quiet mood.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Rex is careful because he knows he is much bigger and stronger than the cats, so he does not want to hurt them.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Derek chose to adopt from a shelter to save stray animals and give them a happy, safe home.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Pronunciation a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Audio 4.1",
+              "answer": "Read the passage aloud paying attention to bold letters.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Audio 4.2",
+              "answer": "Read the sentences aloud paying attention to bold letters.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation c",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Target Word",
+            "Similar Word in Text"
+          ],
+          "table_rows": [
+            [
+              "marketer",
+              "digital marketer"
+            ],
+            [
+              "accountant",
+              "accountant"
+            ],
+            [
+              "building",
+              "buildings"
+            ],
+            [
+              "publish",
+              "publish"
+            ],
+            [
+              "software",
+              "software"
+            ],
+            [
+              "organise",
+              "organises"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Example",
+              "answer": "My mother works as a digital marketer and helps businesses publish online.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Assessment",
+              "answer": "Assessed using Rubric 2 on Page 161.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation f",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Photographer / Videographer: takes photos and videos, travels outdoors, sets up cameras.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Software Developer / Programmer: writes code, analyzes data, works in an office with computers.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Scientist / Researcher: conducts experiments, analyzes samples in a lab.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Lawyer / Judge: deals with legal documents, works in an office, advises clients.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Discussion",
+              "answer": "Family members' jobs and routines discussed based on the prompts.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Role-play",
+              "answer": "Talked about dream job routines and daily activities.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Pronunciation i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Assessment",
+              "answer": "Assessed using Rubric 8 on Page 167.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "The text is about the importance of cybersecurity education in vocational schools in Türkiye to protect digital systems and data.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Not Mentioned",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Not Mentioned",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "It is important because people can do many tasks quickly and easily, such as paying bills, ordering groceries, working from home, and studying online, which saves time.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "The risks include cyberattacks and data theft, where hackers can steal personal information, use it for harmful purposes, and damage computer systems.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "It is good because students get real experience and learn more by working with professionals in research and business centres.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "e",
+              "answer": "Students discuss their online tasks and cybersecurity protection methods in class.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Students talk about the photos showing different cultural landmarks and student projects.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Character",
+            "Country",
+            "Capital",
+            "Famous Landmark(s)"
+          ],
+          "table_rows": [
+            [
+              "Luke",
+              "Norway",
+              "Oslo",
+              "Fjords and Northern Lights"
+            ],
+            [
+              "Jemma",
+              "Ukraine",
+              "Kyiv",
+              "Saint Sophia Cathedral"
+            ],
+            [
+              "Fredrik",
+              "Thailand",
+              "Bangkok",
+              "Grand Palace and floating markets"
+            ],
+            [
+              "Olena",
+              "South Africa",
+              "Pretoria",
+              "National botanical gardens"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Table completed based on the listening track content."
+        },
+        {
+          "title": "d",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "go skiing and see the majestic fjords",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "explore historical buildings and enjoy traditional Ukrainian food",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "visit magnificent temples and try street food",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "see the national botanical gardens and enjoy wildlife",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "e",
+              "answer": "Groups prepare and share a short cultural exchange presentation about a selected country.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "a Read the text quickly to match the paragraphs to the photos.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b Read the text again to find what the words below refer to.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "People",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Keyla",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Joyce",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Keyla and her family",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "The children",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Work in pairs. Ask and answer questions about the text, using possessive adjectives as in the example.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "What is Keyla's profession? / Her profession is an artist.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Where is her house located? / Its location is in Manhattan, New York.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "How many bedrooms are there in their house? / Their house has two spacious bedrooms.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "What is her husband doing in the text? / Her husband is preparing the table for dinner.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d Work in pairs. Think of the answers to the questions. Ask and answer them.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "She is an artist.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "She lives in an 80-square-metre penthouse in a five-storey building.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "It reflects spiritual, cultural, and family unity values.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Comfort, high ceilings, minimalist furniture, and quality time with loved ones are important for a house.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g Watch Digital Story 5 and take notes of the sentences similar to those in Exercises e and f.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "They are moving into a new flat today.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "He is cleaning the windows right now.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "We are decorating our living room at the moment.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "She is painting the walls of her bedroom.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "Let's Discover - Circle the correct option below.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "We use the Present Progressive Tense to talk about actions happening right now or ongoing/progressive actions."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Let's Discover - Circle the sentences that include The Present Progressive Tense.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "We are having lunch now.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "I am loading the dishwasher.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j Complete the sentences with the correct form of The Present Progressive Tense and the words in parentheses.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "is she doing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "is cooking",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "is helping",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "am doing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "'m not studying",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Are you playing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "'m passing",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 91,
+      "activities": [
+        {
+          "title": "a Read the text quickly and circle the best title.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text focuses on zero-energy buildings as a smart and eco-friendly solution for the future."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b Read the text quickly and circle the topics that are mentioned.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "1, 2, 4, 5",
+              "alt_answers": [],
+              "explanation": "Climate change, solar panels, smart windows, and renewable sources are mentioned in the text."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Read the text carefully and answer the questions.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Because people spend most of their time inside buildings for living, working, studying, shopping, and socialising, which requires a lot of energy for heating, cooling, lighting, and electronic devices.",
+              "alt_answers": [
+                "Indoor activities like heating, cooling, and lighting consume a large amount of energy.",
+                "People use substantial energy indoors for daily activities such as heating and working."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "They produce their own power from clean sources such as sunlight and wind, often using solar panels on the roof and smart windows.",
+              "alt_answers": [
+                "They generate their electricity using renewable energy systems like solar panels and wind power.",
+                "Clean energy sources like sunlight and wind help these buildings create their own power."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "To use energy more wisely, protect the environment, save natural resources, and help fight climate change.",
+              "alt_answers": [
+                "The main goal is to protect natural resources and support environmental sustainability.",
+                "To promote wise energy use and reduce environmental harm for future generations."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d Tick (✓) the sentences that you can infer from the text.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "Using less energy helps reduce high energy costs over time."
+            },
+            {
+              "label": "3.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "Zero-energy buildings support climate goals and protect the environment."
+            },
+            {
+              "label": "4.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "102": {
+      "page": 102,
+      "pdf_page": 103,
+      "activities": [
+        {
+          "title": "b Read the text quickly to circle the title of the text.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Answer",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text discusses Eid al-Fitr (Ramadan Feast) and its celebration traditions in Türkiye."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c Read the text quickly again to find and write at least three words or phrases for each category below.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Category",
+            "Examples"
+          ],
+          "table_rows": [
+            [
+              "1 Festival-Related Words",
+              "Eid al-Fitr, celebration, feast"
+            ],
+            [
+              "2 Festive Preparations",
+              "cleaning homes, shopping for new clothes, buying chocolates"
+            ],
+            [
+              "3 Traditional Foods",
+              "baklava, sütlaç, Turkish delight"
+            ],
+            [
+              "4 Customs",
+              "kissing elders' hands, giving pocket money, visiting relatives"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "103": {
+      "page": 103,
+      "pdf_page": 104,
+      "activities": [
+        {
+          "title": "Writing - Exercise a",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Festival Name",
+            "Details"
+          ],
+          "table_rows": [
+            [
+              "Festival Name",
+              "Republic Day Festival"
+            ],
+            [
+              "Date and Duration",
+              "October 29, 1 day"
+            ],
+            [
+              "Traditions and Practices",
+              "Parades, concerts, and fireworks"
+            ],
+            [
+              "Food Specialties",
+              "Traditional Turkish pastry and local dishes"
+            ],
+            [
+              "Activities",
+              "Folklore dances, school shows, and exhibitions"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise e",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "The text states that the lunar calendar follows a cycle where festivals fall on different dates each year."
+            },
+            {
+              "label": "2.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": "People celebrate Eid al-Fitr with relatives, neighbours, and visitors, not only with immediate family members."
+            },
+            {
+              "label": "3.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "Meals and family gatherings bring people together and strengthen bonds."
+            },
+            {
+              "label": "4.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "Younger family members kiss their elders' hands as a sign of respect."
+            },
+            {
+              "label": "5.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": "Families prepare and serve meat-based dishes like beef stew during large family dinners."
+            },
+            {
+              "label": "6.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "The holiday encourages people to share, forgive, and strengthen relationships."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise f",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "It lasts for three days.",
+              "alt_answers": [
+                "Eid al-Fitr continues for three days.",
+                "The celebration takes three days."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "They receive pocket money or small gifts.",
+              "alt_answers": [
+                "Elders give them pocket money and gifts in return.",
+                "They get pocket money or gifts from older family members."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Because meals bring people together and celebrate joyful times.",
+              "alt_answers": [
+                "It is an important part of the celebration as sharing food unites family and friends."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "They serve Turkish delight and chocolates, often with cologne.",
+              "alt_answers": [
+                "Families offer Turkish delight, chocolates, and cologne as a welcoming gesture."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "To greet their neighbours and receive candies.",
+              "alt_answers": [
+                "They visit neighbours' doors to greet them and collect candies."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "Exercise a",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "Main Topic",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text discusses cultural festivals in Türkiye in general and focuses on GastroAntep in Gaziantep."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "In 2021.",
+              "alt_answers": [
+                "It started in 2021 in İstanbul.",
+                "The festival began in the year 2021."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "20 cities.",
+              "alt_answers": [
+                "It runs across 20 cities.",
+                "Twenty cities host the festival."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "September.",
+              "alt_answers": [
+                "It takes place every September.",
+                "The festival is held in September."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise c",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "The text mentions that the festival helps more people learn about local traditions."
+            },
+            {
+              "label": "2.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": "Different cities host various events like concerts, shows, and local culinary highlights."
+            },
+            {
+              "label": "3.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "Growing from İstanbul in 2021 to 20 cities indicates increasing popularity."
+            },
+            {
+              "label": "4.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "Visitors can watch live cooking shows, join workshops, and learn new techniques."
+            },
+            {
+              "label": "5.",
+              "answer": "True",
+              "alt_answers": [],
+              "explanation": "The streets come alive with colour, music, and festive atmosphere."
+            },
+            {
+              "label": "6.",
+              "answer": "False",
+              "alt_answers": [],
+              "explanation": "While healthy food is explored, the main focus is celebrating rich food culture and local traditions."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Plan",
+              "answer": "Morning: Traditional breakfast and folk music concert in the city square. Afternoon: Cooking workshop at the local cultural centre. Evening: Light show and exhibition walk.",
+              "alt_answers": [
+                "Morning historical tour, afternoon tasting workshop, evening concert."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Listening audio order corresponds to photo 2."
+            },
+            {
+              "label": "2.",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": "Listening audio order corresponds to photo 4."
+            },
+            {
+              "label": "3.",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "Listening audio order corresponds to photo 1."
+            },
+            {
+              "label": "4.",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Listening audio order corresponds to photo 3."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "False",
+              "alt_answers": [
+                "F",
+                "Not True"
+              ],
+              "explanation": "The dialogue shows Joon prefers savoury dishes."
+            },
+            {
+              "label": "2.",
+              "answer": "True",
+              "alt_answers": [
+                "T"
+              ],
+              "explanation": "Duri suggests celebrating their anniversary at a food festival."
+            },
+            {
+              "label": "3.",
+              "answer": "Not Mentioned",
+              "alt_answers": [
+                "NM"
+              ],
+              "explanation": "The audio does not specify the exact taste profile of the Noodles Festival."
+            },
+            {
+              "label": "4.",
+              "answer": "True",
+              "alt_answers": [
+                "T"
+              ],
+              "explanation": "The Tacos and Salsa Festival takes place in June."
+            },
+            {
+              "label": "5.",
+              "answer": "Not Mentioned",
+              "alt_answers": [
+                "NM"
+              ],
+              "explanation": "Previous festival visits are not mentioned in the audio."
+            },
+            {
+              "label": "6.",
+              "answer": "True",
+              "alt_answers": [
+                "T"
+              ],
+              "explanation": "They choose the Falafel Festival because it is affordable."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bell peppers, courgette, and aubergine.",
+              "alt_answers": [
+                "She is slicing bell peppers, courgette, and aubergine."
+              ],
+              "explanation": "Based on Duri's statement in the audio."
+            },
+            {
+              "label": "2.",
+              "answer": "The Vegan Street Food Festival.",
+              "alt_answers": [
+                "Vegan Street Food Festival has vegetarian options."
+              ],
+              "explanation": "Mentioned as a festival option with plant-based choices."
+            },
+            {
+              "label": "3.",
+              "answer": "Chicken and beef.",
+              "alt_answers": [
+                "They use chicken and beef fillings."
+              ],
+              "explanation": "Standard fillings mentioned for tacos."
+            },
+            {
+              "label": "4.",
+              "answer": "Falafel.",
+              "alt_answers": [
+                "They serve falafel with fresh bread and salad."
+              ],
+              "explanation": "Falafel is served with fresh bread and salad."
+            },
+            {
+              "label": "5.",
+              "answer": "Joon.",
+              "alt_answers": [
+                "Joon books the plane tickets."
+              ],
+              "explanation": "Joon takes responsibility for booking plane tickets."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Example Dialogue",
+              "answer": "- Let's go to the International Food Festival. - That sounds great! We can try spicy noodles. - Perfect, I will book the tickets.",
+              "alt_answers": [
+                "- How about visiting the Street Food Festival? - I'd love to try tacos there. - I'll check the hotel details."
+              ],
+              "explanation": "Open-ended speaking activity for pair work."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "113": {
+      "page": 113,
+      "pdf_page": 114,
+      "activities": [
+        {
+          "title": "f",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Target Word / Phrase",
+            "Contextual Clue"
+          ],
+          "table_rows": [
+            [
+              "overhunting",
+              "kill, animals, illegally"
+            ],
+            [
+              "habitat loss",
+              "destroy, forest, home"
+            ],
+            [
+              "endangered",
+              "danger, extinction, vanish"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Wildlife-Related Nouns/Phrases",
+            "Wildlife-Related Verbs"
+          ],
+          "table_rows": [
+            [
+              "habitat",
+              "protect"
+            ],
+            [
+              "extinction",
+              "endanger"
+            ],
+            [
+              "poacher",
+              "hunt"
+            ],
+            [
+              "shelter",
+              "survive"
+            ],
+            [
+              "species",
+              "pollute"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Campaign Example",
+              "answer": "Deforestation is a huge threat to pandas, so we should protect their natural habitats and plant more bamboo.",
+              "alt_answers": [
+                "Climate change harms polar bears, so we must reduce carbon emissions to save them."
+              ],
+              "explanation": "Sample campaign sentence using target vocabulary."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "114": {
+      "page": 114,
+      "pdf_page": 115,
+      "activities": [
+        {
+          "title": "Exercise b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Checked (Its appearance)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Not checked",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Checked (Where and how it lived in the past)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Checked (Where and how it lives today)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Checked (Ways to protect it)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Checked (The reason why it became extinct)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Name:",
+              "answer": "Bald Ibis (Geronticus eremita)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Appearance:",
+              "answer": "Large bird with shiny black feathers, an unfeathered red face, a bald head, and a long, curved beak.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Habitat:",
+              "answer": "North Africa, the Middle East, Türkiye (Şanlıurfa)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "How to Save:",
+              "answer": "Conservation projects, reintroduction programmes, strict laws to stop hunting, protecting natural habitats.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Because people destroyed their habitats, there was not an enough food source, and people hunted them.",
+              "alt_answers": [
+                "Human destruction of habitats, lack of food, and overhunting made them endangered.",
+                "They are endangered due to habitat loss, food scarcity, and hunting."
+              ],
+              "explanation": "The text states that people destroyed their habitats, food sources decreased, and they were hunted."
+            },
+            {
+              "label": "2.",
+              "answer": "They aim to help these birds survive in their natural habitats.",
+              "alt_answers": [
+                "Reintroduction programmes help the birds survive in nature.",
+                "Their purpose is to ensure the survival of bald ibises in the wild."
+              ],
+              "explanation": "Reintroduction programmes are designed to support species survival in their original ecosystems."
+            },
+            {
+              "label": "3.",
+              "answer": "Because they are an important part of our world and help maintain the balance of the ecosystem.",
+              "alt_answers": [
+                "They maintain ecological balance as a vital part of the world.",
+                "Protecting them is crucial for ecosystem balance."
+              ],
+              "explanation": "All endangered species play a role in keeping ecosystems balanced."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "115": {
+      "page": 115,
+      "pdf_page": 116,
+      "activities": [
+        {
+          "title": "Let's Discover (Part 1)",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Verbs to be in the past",
+              "answer": "was, were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Negative forms of to be in the past",
+              "answer": "was not (wasn't), were not (weren't)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "1. Sentence",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Sentence",
+              "answer": "Were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Sentence",
+              "answer": "Was",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Let's Discover (Part 2)",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Advice",
+              "answer": "should",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Recommendations",
+              "answer": "should",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Obligations and expectations",
+              "answer": "should / must",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "1. Sentence",
+              "answer": "should",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Sentence",
+              "answer": "should not",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise j",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "was not (wasn't)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "were not (weren't)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "should do",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "should save",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "should not allow",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "128": {
+      "page": 128,
+      "pdf_page": 129,
+      "activities": [
+        {
+          "title": "Language Awareness - a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "3 (Film-Making Tomorrow: How Tech Is Changing Cinema)",
+              "alt_answers": [],
+              "explanation": "The text focuses on how technological advancements are reshaping future film production and watching habits."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Language Awareness - b",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Paragraph C",
+              "alt_answers": [],
+              "explanation": "Paragraph C specifically discusses artificial intelligence in cinema."
+            },
+            {
+              "label": "2",
+              "answer": "Paragraph A",
+              "alt_answers": [],
+              "explanation": "Paragraph A introduces the writer's personal thoughts and reflections on films."
+            },
+            {
+              "label": "3",
+              "answer": "Paragraph D",
+              "alt_answers": [],
+              "explanation": "Paragraph D explains streaming platforms and changing habits of watching films."
+            },
+            {
+              "label": "4",
+              "answer": "Paragraph B",
+              "alt_answers": [],
+              "explanation": "Paragraph B covers green screens, LED walls, and film production processes."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Language Awareness - c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "They use LED walls to build realistic digital environments.",
+              "alt_answers": [
+                "Film-makers use LED walls instead of green screens.",
+                "LED walls are used by studios in place of green screens."
+              ],
+              "explanation": "Found in paragraph B: 'Many studios no longer use only green screens; they also use LED walls...'"
+            },
+            {
+              "label": "2",
+              "answer": "AI can assist with screenwriting, animation, and creating digital actors.",
+              "alt_answers": [
+                "It helps with animation, digital actors, and screenwriting.",
+                "Screenwriting, animation, and digital actor creation."
+              ],
+              "explanation": "Found in paragraph C: 'It will help with screenwriting, animation, and even creating digital actors.'"
+            },
+            {
+              "label": "3",
+              "answer": "They fear AI will take over certain creative tasks.",
+              "alt_answers": [
+                "Because they are worried AI might take over creative work.",
+                "They are afraid that AI will replace human creativity in certain tasks."
+              ],
+              "explanation": "Found in paragraph C: 'others fear it will take over certain creative tasks.'"
+            },
+            {
+              "label": "4",
+              "answer": "It is when films appear in cinemas and online at once.",
+              "alt_answers": [
+                "Films released in cinemas and online simultaneously.",
+                "A release where films are available both online and in theaters at the same time."
+              ],
+              "explanation": "Found in paragraph D: '...hybrid releases will become more common and films will appear in cinemas and online at once.'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "129": {
+      "page": 129,
+      "pdf_page": 130,
+      "activities": [
+        {
+          "title": "Let's Discover",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "will",
+              "alt_answers": [],
+              "explanation": "We use 'will' to talk about future predictions, beliefs, and expectations."
+            },
+            {
+              "label": "2",
+              "answer": "not",
+              "alt_answers": [],
+              "explanation": "In negative sentences, 'not' is added after 'will' (forming will not or won't)."
+            },
+            {
+              "label": "3",
+              "answer": "will",
+              "alt_answers": [],
+              "explanation": "The word 'not' follows the modal verb 'will'."
+            },
+            {
+              "label": "4",
+              "answer": "Will",
+              "alt_answers": [],
+              "explanation": "In questions, 'Will' comes at the beginning, before the subject."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "will go",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense affirmative prediction."
+            },
+            {
+              "label": "2",
+              "answer": "will use",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense affirmative plan/prediction."
+            },
+            {
+              "label": "3",
+              "answer": "will they stop",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense question form."
+            },
+            {
+              "label": "4",
+              "answer": "will not give",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense negative form (won't give)."
+            },
+            {
+              "label": "5",
+              "answer": "will turn to",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense affirmative form."
+            },
+            {
+              "label": "6",
+              "answer": "will they be",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense question form."
+            },
+            {
+              "label": "7",
+              "answer": "will make",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense affirmative form."
+            },
+            {
+              "label": "8",
+              "answer": "will save",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense affirmative form."
+            },
+            {
+              "label": "9",
+              "answer": "will look",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense question form (Do you think films will look...)."
+            },
+            {
+              "label": "10",
+              "answer": "will not notice",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense negative form (won't notice)."
+            },
+            {
+              "label": "11",
+              "answer": "will not switch",
+              "alt_answers": [],
+              "explanation": "Simple Future Tense negative form (won't switch)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "132": {
+      "page": 132,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "b",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "The text discusses Türkiye's National Space Programme, the Turkish Space Agency, sending spacecraft to the Moon, and future space exploration goals."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "It plans and organises space-related projects, helps develop space technology, trains space scientists, and takes part in international space missions.",
+              "alt_answers": [
+                "The agency organizes space projects and helps Türkiye develop space technology and train scientists.",
+                "It manages national space projects, trains scientists, and participates in international space missions."
+              ],
+              "explanation": "Based on paragraph 1 of the reading text."
+            },
+            {
+              "label": "2",
+              "answer": "There are ten goals.",
+              "alt_answers": [
+                "It includes ten goals for the next ten years.",
+                "10 goals."
+              ],
+              "explanation": "Mentioned in the second paragraph: '...which includes ten goals for the next ten years.'"
+            },
+            {
+              "label": "3",
+              "answer": "They inspire young people, represent Türkiye in international space missions, and contribute to future space research.",
+              "alt_answers": [
+                "They act as pioneers in space exploration and encourage younger generations in science.",
+                "They take part in international space crews and help advance national space capabilities."
+              ],
+              "explanation": "Astronauts like Alper Gezeravcı and Tuva Cihangir Atasever inspire youth and gain crucial experience for the country."
+            },
+            {
+              "label": "4",
+              "answer": "They are crucial for communication, weather forecasting, and Earth observation.",
+              "alt_answers": [
+                "Building satellites helps countries improve communication systems, weather forecasts, and geographical observation.",
+                "Satellites provide vital data for weather forecasting and communication."
+              ],
+              "explanation": "Mentioned in the text regarding satellites like TÜRKSAT 6A and GÖKTÜRK-2."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 134,
+      "activities": [
+        {
+          "title": "b",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "The speakers discuss various film genres such as science fiction, action, and detective films and their impacts on audiences."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Drama",
+              "alt_answers": [],
+              "explanation": "Emotional films often bring people together."
+            },
+            {
+              "label": "2",
+              "answer": "Action / Adventure",
+              "alt_answers": [],
+              "explanation": "Challenges and survival moments are key elements of action or adventure films."
+            },
+            {
+              "label": "3",
+              "answer": "Science Fiction",
+              "alt_answers": [],
+              "explanation": "Robots and alien invasions are classic themes of science fiction."
+            },
+            {
+              "label": "4",
+              "answer": "Mystery / Detective / Science Fiction",
+              "alt_answers": [],
+              "explanation": "Discoveries that change the world often appear in mystery or sci-fi films."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "matching",
+          "items": [
+            {
+              "label": "a",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Bora shares his favorite film types after the introduction."
+            },
+            {
+              "label": "b",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "Farah starts the show by welcoming the audience."
+            },
+            {
+              "label": "c",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Farah asks about technology and time travel early in the conversation."
+            },
+            {
+              "label": "d",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": "Farah thanks Bora at the end of the show."
+            },
+            {
+              "label": "e",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Bora mentions his favorite genres during the middle discussion."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "145": {
+      "page": 145,
+      "pdf_page": 146,
+      "activities": [
+        {
+          "title": "10 PARTICIPATION AND ENGAGEMENT IN DRAMA WORK",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Criteria",
+            "Fair",
+            "Good",
+            "Great",
+            "Comments and Suggestions"
+          ],
+          "table_rows": [
+            [
+              "Language Use:\nThe target grammar/vocabulary presented is clear and easy to understand.",
+              "Uses target language with occasional gaps in clarity; understandable with some effort.",
+              "Uses target grammar and vocabulary correctly most of the time with minor errors.",
+              "Consistently uses a wide range of target vocabulary and grammar accurately and appropriately.",
+              "Good effort; ensure more accurate structure usage during the performance."
+            ],
+            [
+              "Facial Expressions:\nThe student uses facial expressions well to communicate.",
+              "Uses facial expressions occasionally, but they sometimes lack connection to the emotions.",
+              "Uses facial expressions well to convey the intended emotions and message most of the time.",
+              "Consistently uses expressive and powerful facial expressions that enhance communication.",
+              "Great job showing emotions; try to maintain them throughout the role."
+            ],
+            [
+              "Body Language:\nThe student uses body language well to communicate.",
+              "Body language is limited; movements are sometimes stiff or unrelated to the role.",
+              "Uses body language effectively to support communication and character portrayal.",
+              "Exemplary use of body language, enhancing the performance and conveying clear meaning.",
+              "Very natural movements; keep using the space effectively."
+            ],
+            [
+              "Coordination of Actions:\nThe student coordinates actions well with the story's flow.",
+              "Actions are occasionally out of sync with the story's progression or other characters.",
+              "Coordinates actions well with the story's flow and responds appropriately to peers.",
+              "Seamlessly coordinates actions with the story's flow, showing great timing and awareness.",
+              "Good synchronization with group members."
+            ],
+            [
+              "Creativity:\nThe student is highly creative.",
+              "Shows basic effort; relies on standard ideas without much original interpretation.",
+              "Demonstrates good creativity in portraying the character or situation.",
+              "Highly creative and original approach to the drama task, adding unique touches.",
+              "Very imaginative interpretation of the character."
+            ],
+            [
+              "Engagement:\nThe student is fully engaged and shows enthusiasm.",
+              "Participates intermittently; sometimes appears distracted or hesitant.",
+              "Engaged in the activity and shows enthusiasm throughout most of the task.",
+              "Fully engaged, enthusiastic, and highly energetic from the beginning to the end.",
+              "High energy levels observed during the entire activity."
+            ],
+            [
+              "Rapport with the Audience:\nThe student has the ability to communicate with the audience.",
+              "Minimal connection with the audience; speaks quietly or avoids eye contact.",
+              "Maintains good eye contact and communicates effectively with the audience.",
+              "Exceptional ability to connect, engage, and communicate powerfully with the audience.",
+              "Strong voice projection and eye contact."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "a",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The word 'attractive' is mentioned in Digital Story 3."
+            },
+            {
+              "label": "2.",
+              "answer": "Unchecked",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The word 'handsome' is mentioned in Digital Story 3."
+            },
+            {
+              "label": "4.",
+              "answer": "Unchecked",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The word 'wavy' is mentioned in Digital Story 3."
+            },
+            {
+              "label": "6.",
+              "answer": "Unchecked",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The word 'serious' is mentioned in Digital Story 3."
+            },
+            {
+              "label": "8.",
+              "answer": "Unchecked",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "Checked",
+              "alt_answers": [],
+              "explanation": "The word 'curly' is mentioned in Digital Story 3."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Physical Features",
+            "Personal Traits"
+          ],
+          "table_rows": [
+            [
+              "Physical Appearance: attractive, handsome",
+              "friendly, outgoing"
+            ],
+            [
+              "Body Weight/Height: slim, tall",
+              "generous, helpful"
+            ],
+            [
+              "Skin Colour: fair skin, tan skinned",
+              "shy, calm"
+            ],
+            [
+              "Hair Colour/Shape: wavy, curly, dark hair",
+              "creative, curious"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "The friends enter the vintage shop and look around with excitement."
+            },
+            {
+              "label": "2.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "The shopkeeper directs them to the costume section."
+            },
+            {
+              "label": "3.",
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": "The friends check the rails to find interesting costumes to try on."
+            },
+            {
+              "label": "4.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "The group share reactions to each other's costumes."
+            },
+            {
+              "label": "5.",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "The group gather in front of a large mirror."
+            },
+            {
+              "label": "6.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "They laugh, pose and have fun in their new outfits."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "They visit a vintage shop.",
+              "alt_answers": [
+                "The friends go to a second-hand vintage store.",
+                "A vintage clothing shop is the place they visit."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "She wants to find a scientist costume.",
+              "alt_answers": [
+                "Irmak looks for a lab coat and goggles to look like a scientist.",
+                "She wants a costume suitable for a scientist."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Because it makes him look brave, adventurous, and confident like a pirate.",
+              "alt_answers": [
+                "She thinks the red jacket matches his adventurous and confident personality.",
+                "It gives him a bold and pirate-like appearance."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Because she feels a bit shy and does not want to draw too much attention.",
+              "alt_answers": [
+                "She is unsure because she is shy and fears standing out too much.",
+                "The fairy outfit makes her feel a bit uneasy about attention."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "He thinks it looks cool and suits him well.",
+              "alt_answers": [
+                "Adrian likes the cowboy jacket and thinks it is a great choice.",
+                "He finds the cowboy jacket very attractive on his friend."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "She is cheerful, outgoing, and friendly.",
+              "alt_answers": [
+                "Lucy has an energetic and sociable personality.",
+                "She is a warm, talkative, and positive person."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Irmak wears a lab coat and goggles because she wants to look like a scientist."
+            },
+            {
+              "label": "2.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Wearing a red jacket and posing like a pirate shows that Leo is brave, enjoys adventure, and feels confident."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Photo 2",
+              "alt_answers": [],
+              "explanation": "Photo 2 shows a twin brother and sister who have different appearances (one girl with curly brown hair and one boy with dark hair and tan skin), reflecting Sophie and Sam."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": "The title 'The Opposite Twins: Sophie and Sam' best reflects the text since they are twin siblings with very different appearances and personalities."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "She is a medium-height, slim girl with long, curly brown hair, fair skin, and a cheerful smile. She is confident, outgoing, careless, and generous.",
+              "alt_answers": [
+                "Sophie is friendly, brave, outgoing, and somewhat careless, with curly brown hair and fair skin.",
+                "She has a cheerful and confident personality, and she is physically slim with long curly hair."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Because he does sports outdoors.",
+              "alt_answers": [
+                "His skin is tanned from playing sports outside.",
+                "Outdoor sports activities caused his tan skin."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Because she is confident and outgoing.",
+              "alt_answers": [
+                "She easily meets new people due to her outgoing and confident nature.",
+                "Her friendly smile and sociable character help her make friends easily."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "They differ in appearance (hair, height, skin color) and personality (Sophie is outgoing and careless, while Sam is shy, smart, and moody).",
+              "alt_answers": [
+                "Sophie is slim and outgoing, whereas Sam is tall, well-built, and shy.",
+                "They have different physical features and contrasting personality traits like being outgoing versus being shy."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "They share a close bond, trust each other, and always help one another.",
+              "alt_answers": [
+                "They have a strong relationship built on trust and mutual support.",
+                "They make a great team and always support each other."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "No, twins do not always look alike because fraternal twins can have different genetic traits.",
+              "alt_answers": [
+                "Not all twins look identical; many twins have distinct physical differences.",
+                "No, only identical twins look alike, while fraternal twins can look completely different."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "Read and examined the grammar structures with 'too + adjective + to do' and 'adjective + enough + to do'.",
+              "alt_answers": [],
+              "explanation": "Students review how 'too' and 'enough' are used with adjectives in sentences."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sophie can sometimes be too careless and often forgets where she leaves her things.",
+              "alt_answers": [
+                "She is brave enough to try new things.",
+                "She is also generous enough to share her lunch."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Sam is too shy to start conversations.",
+              "alt_answers": [
+                "He is smart enough to solve difficult puzzles.",
+                "He is too moody and prefers to stay alone."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "They trust each other enough to share their secrets.",
+              "alt_answers": [],
+              "explanation": "Sentences containing 'too' and 'enough' from the text are underlined as requested."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-29T14:58:28.508267+00:00"
+  "updated_at": "2026-12-29T23:25:29.403792+00:00"
 }

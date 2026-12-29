@@ -1,0 +1,1834 @@
+{
+  "grade": 12,
+  "grade_slug": "12-sinif",
+  "grade_label": "12. Sınıf",
+  "subject_slug": "din-kulturu-ve-ahlak-bilgisi",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "din-kulturu-ve-ahlak-bilgisi-meb-520",
+  "book_id": "12-sinif_din-kulturu-ve-ahlak-bilgisi-meb-520",
+  "title": "Din Kültürü Ve Ahlak Bilgisi 12.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/din-kulturu-ve-ahlak-bilgisi-12sinif-ders-kitabi_20261003_190757_270.pdf",
+  "pdf_hash": "70e3ade6e2caca716d877fd4eb795c935567728af1e4cc6ae647cabec4248ff9",
+  "updated_at": "2026-12-29T23:46:25.676947+00:00",
+  "pages": {
+    "11": {
+      "page": 11,
+      "pdf_page": 11,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İslam dini ilim öğrenmeye büyük önem vermiştir; ilk indirilen ayet 'Oku!' emriyle başlamış, Kur'an ve hadislerde bilginin değeri vurgulanmıştır.",
+              "alt_answers": [
+                "İslam, beşikten mezara kadar ilim öğrenmeyi tavsiye eder ve bilenlerle bilmeyenlerin bir olmayacağını belirtir.",
+                "Hz. Muhammed ilim öğrenmenin her Müslümana farz olduğunu bildirmiş, alimleri peygamberlerin varisleri olarak nitelendirmiştir."
+              ],
+              "explanation": "İslam'ın ilk emrinin 'Oku' olması ve bilgiye teşvik eden pek çok ayet ve hadis bulunmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bölgemizde geçmişte medreseler, sıbyan mektepleri, imaretler ve kütüphaneler eğitim kurumu olarak hizmet vermiştir.",
+              "alt_answers": [
+                "Geçmiş dönemlerde camilerin yanında yer alan medrese ve darülkurralar eğitim faaliyetlerinin merkezini oluşturmuştur.",
+                "Tarihî süreçte bölgedeki medrese ve darüşşifalar hem ilim tahsil edilen hem de sanat icra edilen önemli yapılardı."
+              ],
+              "explanation": "Öğrenci yaşadığı bölgedeki tarihi medrese, cami külliyesi veya sibyan mekteplerini örnek vermelidir."
+            },
+            {
+              "label": "3.",
+              "answer": "İbn Sina, İbn Rüşd, Harezmi, El-Biruni ve Farabi gibi pek çok Müslüman bilim insanı tanınmaktadır.",
+              "alt_answers": [
+                "Tıp alanında İbn Sina, matematik ve astronomide Harezmi ve El-Biruni önemli Müslüman bilginlerdir.",
+                "Cebir biliminin kurucusu Harezmi ile İslam felsefesinin öncülerinden Farabi dünyaca tanınan isimlerdir."
+              ],
+              "explanation": "İslam medeniyetine katkı sunmuş tıp, matematik, astronomi ve felsefe alanındaki alimler hatırlatılmaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "Avrupa'da skolastik düşüncenin baskısı ve bilimin kısıtlanması 'Karanlık Çağ'a yol açarken, İslam dünyasında özgür düşünce ve ilmi çalışmalar 'Altın Çağ'ı sağlamıştır.",
+              "alt_answers": [
+                "Avrupa'da kilisenin bilimsel gelişmelere karşı durması dönemi karanlık kılarken, İslam dünyasında bilgiye verilen değer bilimde zirveye ulaştırmıştır.",
+                "Müslümanların akıl ve nakil dengesini kurarak tercüme faaliyetleri ve özgün keşifler yapması İslam dünyasında altın çağın yaşanmasını sağlamıştır."
+              ],
+              "explanation": "Orta Çağ'da Batı'daki dogmatik yapı ile İslam dünyasındaki bilimsel ilerleme ve hoşgörü ortamı kıyaslanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "Metin İçi Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Müslüman bilginler; evrendeki kusursuz düzeni inceleyerek Allah'ın kudretini anlamak, ayetlerde göklerin ve yerin yaratılışı üzerinde düşünmeye teşvik edilmeleri, ibadet vakitleri ile kıble yönünü doğru tespit etmek gibi dinî ve ilmî ihtiyaçlar dolayısıyla astronomiyle ilgilenmişlerdir.",
+              "alt_answers": [
+                "Müslümanlar, kâinattaki ilahi yasaları (sünnetullah) keşfetmek ve dinî görevleri yerine getirmede astronomiden yararlanmak amacıyla bu alana yönelmişlerdir.",
+                "Kur'an'daki düşünmeye ve araştırmaya teşvik eden ayetler, Müslümanların gök cisimlerini inceleyerek astronomi bilmini geliştirmelerinde temel motivasyon olmuştur."
+              ],
+              "explanation": "İslam medeniyetinde bilim, kâinatı okuma ve Allah'ın sanatını delilleriyle kavrama çabası olarak görülmüştür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Göbeklitepe örneği, geçmişte bilinen avcı-toplayıcı toplumların yaşam tarzı ve mimari yetenekleri hakkındaki teorilerin yeni arkeolojik bulgularla nasıl kökten değişebileceğini göstermesi bakımından bilimsel bilginin mutlak olmayıp yeni keşiflerle güncellenebileceğini kanıtlamaktadır.",
+              "alt_answers": [
+                "Bilimsel veriler ve arkeolojik kazılar ilerledikçe, geçmiş dönemlere ait tarihî ve kuramsal kabuller de elde edilen yeni kanıtlar doğrultusunda yeniden şekillenmektedir.",
+                "Göbeklitepe'nin keşfi, bilimsel bilgilerin kesin ve değiştirilemez olmadığını, aksine yeni kanıtlar bulundukça eski teorilerin gözden geçirilebildiğini açıkça ortaya koymaktadır."
+              ],
+              "explanation": "Bilim insan zihninin ve teknolojinin ilerlemesiyle sürekli gelişen, yenilenen ve eski bilgileri gözden geçiren dinamik bir süreçtir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "8": {
+      "page": 8,
+      "pdf_page": 8,
+      "activities": [
+        {
+          "title": "A. Açık Uçlu Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İcma, bir devirde müctehidlerin bir dinî mesele üzerindeki fikir birliğidir; içtihat ise İslam âlimlerinin dinî konularda delillere dayanarak hüküm çıkarma çabasıdır.",
+              "alt_answers": [
+                "İcma İslam bilginlerinin ortak görüşü, içtihat ise ayet ve hadislerden hüküm çıkarma çabasıdır.",
+                "Müctehidlerin ittifakına icma, delillerden yeni hükümler çıkarma faaliyetine de içtihat denir."
+              ],
+              "explanation": "İcma ve içtihat, fıkıh usulünde asli veya feri deliller arasında yer alan temel hüküm çıkarma yöntemleridir."
+            },
+            {
+              "label": "2.",
+              "answer": "İslam'da helal ve haram kılma yetkisi yalnızca Allah'a ve Hz. Muhammed'e aittir; temel ölçütler insan onurunu, akla, cana, mala, nesne ve dine zarar vermemek, kamu yararını gözetmektir.",
+              "alt_answers": [
+                "Zararlı olmayan ve temiz olan şeyler helal, insana ve topluma zarar veren unsurlar ise haram kabul edilmiştir.",
+                "Hükümlerin belirlenmesinde adaletin sağlanması, zararların def edilmesi ve toplumsal huzur esas alınır."
+              ],
+              "explanation": "İslam hukukunda asıl olan eşyada mürahat (helallik) olup, yasaklar ancak nasslarla veya genel zaruret ilkeleriyle konulmuştur."
+            },
+            {
+              "label": "3.",
+              "answer": "Zekât, sadaka ve infak gibi mali ibadetleri farz kılmış; faiz, hırsızlık ve israfı yasaklamış; sosyal yardımlaşma ve devlet destekli sosyal güvenlik mekanizmaları öngörmüştür.",
+              "alt_answers": [
+                "Toplumsal dengesizliği önlemek için zekât ve sadaka gibi yardımlaşma yolları getirilmiş, haksız kazanç yasaklanmıştır.",
+                "Zenginlerden alınan zekâtın yoksullara verilmesini emretmiş ve üretim odaklı adil bir paylaşım modeli kurmuştur."
+              ],
+              "explanation": "İslam, servetin sadece zenginler arasında dolaşan bir güç olmasını engellemek için ekonomik tedbirler almıştır."
+            },
+            {
+              "label": "4.",
+              "answer": "İşçinin hakları; zamanında ve adil ücret, insani çalışma koşulları, güvenli ortam ve dinlenme hakkıdır. Görevleri ise işini özenle yapması, dürüst olması ve iş güvenliği kurallarına uymasıdır.",
+              "alt_answers": [
+                "Alın teri kurumadan hakkını almak temel hak iken, işi en iyi şekilde ve zamanında yapmak temel görevdir.",
+                "Emeğin karşılığının eksiksiz verilmesi hak, verilen görevin sadakatle yerine getirilmesi ise sorumluluktur."
+              ],
+              "explanation": "İslam işçi-işveren ilişkilerinde karşılıklı hakkaniyet, adalet ve sözleşmelere bağlılık ilkelerini esas alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Çoktan Seçmeli Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Soru metninde hayat hakkının korunması ve güven ortamından bahsedilmektedir. B seçeneğindeki İsra suresi 31. ayet cana kıymanın (çocukların öldürülmesinin) haram kılınmasıyla doğrudan hayat hakkını destekler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Tartışalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bilimin amacı, insanlığın yararına hizmet etmek, evrendeki ilahi düzeni keşfederek insanı Allah'a yaklaştırmak olmalıdır.",
+              "alt_answers": [
+                "Bilimsel çalışmalar yıkıcı amaçlarla değil, her zaman evrenin yaratılış hikmetini anlamak ve topluma fayda sağlamak için yapılmalıdır.",
+                "İslam'a göre ilim ve teknoloji insanlığın refahı, barışı ve hakikate ulaşması için kullanılmalıdır."
+              ],
+              "explanation": "Sayfa metninde yer alan Hiroşima ve Nagasaki örnekleri ile Hz. Muhammed'in faydasız ilimden sığınma duası, bilimin ahlaki ve insani bir amaç taşıması gerektiğini vurgulamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Şüphesiz göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde, insanlara yarar sağlayacak şeylerle denizde seyreden gemilerde, Allah'ın gökyüzünden indirip kendisiyle ölmüş toprağı dirilttiği yağmurda, yeryüzünde her çeşit canlıyı yaymasında, rüzgârları ve gökle yer arasındaki emre amade bulutları evirip çevirmesinde elbette düşünen bir topluluk için deliller vardır. (Bakara suresi, 164. ayet)",
+              "alt_answers": [
+                "De ki: Hiç bilenlerle bilmeyenler bir olur mu? Şüphesiz, ancak akıl sahipleri bunu hakkıyla düşünür. (Zümer suresi, 9. ayet)",
+                "Rabbinin yoluna hikmetle ve güzel öğütle çağır... (Nahl suresi, 125. ayet)"
+              ],
+              "explanation": "Kur'an-ı Kerim'de akletme, düşünme ve ibret alma konularına vurgu yapan pek çok ayet bulunmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Kim ilim için yola çıkarsa Allah ona cennete giden yolu kolaylaştırır... Âlimler peygamberlerin vârisleridir. (Tirmizi, İlim, 19)",
+              "alt_answers": [
+                "İnsan ölünce üç şey dışında ameli kesilir: Sadakayıcariye, kendisinden faydalanılan ilim ve kendisine dua eden hayırlı evlat. (Müslim, Vasiyye, 14)",
+                "İlim öğrenmek her Müslümana kadındır. (İbn Mace, Mukaddime, 17)"
+              ],
+              "explanation": "Hz. Muhammed (sav) ilim öğrenmeyi, araştırmayı ve bilgiyi paylaşmayı pek çok hadisinde teşvik etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bir medeniyeti oluşturan unsurlar; siyasal, sosyal ve ekonomik faaliyetler, kurumlar, değerler ve kavramlardır.",
+              "alt_answers": [
+                "Medeniyet; insanların bir nesilden diğerine aktardıkları siyasal, sosyal, ekonomik faaliyetler ile kurum, değer ve kavramlar bütünüdür.",
+                "Siyasi kurumlar, sosyal yapılar, ekonomik faaliyetler ve ortak değerler sistemi medeniyeti oluşturan temel unsurlardır."
+              ],
+              "explanation": "Metne göre medeniyet en genel anlamda toplumların tarih boyunca oluşturduğu maddi ve manevi birikimlerin tamamıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "DERS DIŞI ETKİNLİK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Etkinlik",
+              "answer": "Yaşanılan şehirdeki tarihî bir caminin mimari özellikleri, tarihi ve medeniyetimizdeki yeri ile ilgili araştırma yapılarak sınıfta sunulmak üzere bir sunum hazırlanır.",
+              "alt_answers": [
+                "Bulunulan çevredeki tarihi bir cami seçilerek özellikleri hakkında bir sunum materyali oluşturulur.",
+                "Şehirdeki köklü bir caminin tarihi önemi ve mimari yapısı araştırılarak sunum haline getirilir."
+              ],
+              "explanation": "Bu etkinlik öğrencilerin yaşadıkları çevredeki İslam medeniyeti izlerini ve cami mimarisini yerinde veya kaynaklar aracılığıyla incelemelerini amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Bilgi Kutusu Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kütüphane adı",
+            "Cilt sayısı"
+          ],
+          "table_rows": [
+            [
+              "Bağdat'ta Beytülhikme Kütüphanesi",
+              "100 bin"
+            ],
+            [
+              "Bağdat'ta Sahur Kütüphanesi",
+              "10 bin"
+            ],
+            [
+              "Kurtuba'da Hakem'in Kütüphanesi",
+              "400 bin"
+            ],
+            [
+              "Kahire Saray Kütüphaneleri",
+              "1 milyon"
+            ],
+            [
+              "Kahire'de Darülhikme Kütüphanesi",
+              "100 bin"
+            ],
+            [
+              "Trablusşam Kütüphanesi",
+              "3 milyon"
+            ],
+            [
+              "Maraga Kütüphanesi",
+              "400 bin"
+            ],
+            [
+              "Millî Kütüphane",
+              "1 milyon 443 bin"
+            ],
+            [
+              "Millet Kütüphanesi",
+              "4 milyon"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Müslüman bilim insanlarından kimleri tanıyorsunuz?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İbn Sina, İbn Rüşd, Harezmi, Biruni, Farabi ve İbn Heysem gibi pek çok önemli Müslüman bilim insanını tanıyorum.",
+              "alt_answers": [
+                "Tıp, matematik, astronomi ve felsefe alanlarında çığır açmış İbn Sina, Harezmi ve Biruni gibi isimleri bilmekteyim.",
+                "İslam medeniyetinde adını duyurmuş İbn Sina ve Harezmi gibi âlimleri ve bilginleri tanıyorum."
+              ],
+              "explanation": "Öğrencinin kendi bilgi birikimine göre geçmişte Türk-İslam dünyasında yetişmiş bilim insanlarını ifade etmesi beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "Ders Dışı Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Müslüman bilim insanlarının (İbn Sina, Harezmi, El-Cezeri, Biruni vb.) tıp, matematik, astronomi ve mühendislik alanındaki çalışmalarını ve dünya bilimine katkılarını içeren bir PowerPoint sunumu hazırlanır.",
+              "alt_answers": [
+                "Müslüman âlimlerin bilimin gelişimine sağladığı katkıları özetleyen dijital bir sunum oluşturulur.",
+                "İslam medeniyetinin bilim tarihine bıraktığı mirası anlatan slaytlar hazırlanır."
+              ],
+              "explanation": "Öğrencinin araştırma yaparak İslam bilim tarihi hakkında dijital sunum hazırlama becerisini geliştirmesini amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "C. Aşağıdaki soruları metne göre cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dinî ilimlerin yanı sıra fen ve sosyal bilimlerin de öğretilmesini sağlayarak birçok ilim insanı yetiştirmiş ve kalıcı eserler ortaya konulmasına öncülük etmiştir.",
+              "alt_answers": [
+                "Medreseler, dinî ve fen bilimlerinin birlikte okutulduğu merkezler olarak İslam medeniyetinin gelişimine büyük katkı sağlamıştır.",
+                "Pek çok alanda uzman yetişmesine zemin hazırlayarak bilimsel bilginin sistemli bir şekilde aktarılmasında önemli rol oynamıştır."
+              ],
+              "explanation": "Metinde medreselerin hem dinî hem de sosyal ve fen bilimlerinin öğretildiği, bu sayede pek çok ilim insanı yetiştirdiği vurgulanmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Tefsir, hadis, tıp, astronomi, matematik, felsefe",
+              "alt_answers": [
+                "Kelam, İslam hukuku, fizik, kimya, mantık, tarih",
+                "Tasarruf, siyer, edebiyat, tıp, astronomi, mantık"
+              ],
+              "explanation": "Metinde geçen dinî ilimler ile fen ve sosyal bilimler arasından altı tanesi örnek olarak verilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Günümüzdeki üniversiteler, yükseköğretim kurumları ve fakülteler medreselerin karşılığı olarak değerlendirilebilir.",
+              "alt_answers": [
+                "Üniversiteler ve yüksekokullar, geçmişteki medreselerin üstlendiği eğitim ve bilim üretme görevini günümüzde sürdürmektedir.",
+                "Bugünkü akademik eğitim kurumları, fakülte ve enstitüler medreselerin modern dünyadaki karşılığıdır."
+              ],
+              "explanation": "Medreseler tarihte yükseköğretim kurumu işlevi gördüğü için günümüzde bu rolü üniversiteler üstlenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ç. Aşağıda verilenleri uygun şekilde eşleştiriniz.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B (Medrese)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "A (Akşemseddin)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "D (Şifahane)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "E (Darülhadis)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "C (Rasathane)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Türklerin İslamiyet'i benimsemesinde İslam'daki tek tanrı inancı (tevhid) ile eski Türk inancındaki Gök Tanrı inancının benzer olması, ahiret inancı, adalet, eşitlik ve cihan hakimiyeti düşüncesi etkili olmuştur.",
+              "alt_answers": [
+                "İslam inancının Türklerin geleneksel değerleriyle uyuşması ve adalet anlayışı bu süreci hızlandırmıştır.",
+                "Müslüman tüccar ve dervişlerin ahlaki tutumları ile İslam'ın ahlak esasları Türklerin ilgisini çekmiştir."
+              ],
+              "explanation": "Türklerin İslamiyet'i kabulü ani olmamış, kültürel ve inançsal benzerlikler sayesinde zamanla gerçekleşmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Ribat, sınır boylarında askerî ve dini amaçlı yapılan konaklama yeridir; fütüvvet cömertlik ve yardımseverlik temelli ahlaki bir teşkilattır; ahi ise bu teşkilata mensup esnaf ve sanatkâr demektir.",
+              "alt_answers": [
+                "Ribat savunma amaçlı karakol, fütüvvet erdemli insan olma yolu, ahi ise fütüvvet ilkelerini uygulayan esnaf birliğidir."
+              ],
+              "explanation": "Bu kavramlar Türk-İslam medeniyetinin ve Anadolu'nun Türkleşme sürecinin temel kurum ve ilkelerini oluşturur."
+            },
+            {
+              "label": "3.",
+              "answer": "Ahilik teşkilatı, Ahi Evran tarafından kurulmuş; mesleki eğitim verirken aynı zamanda ahlaki ve dini değerleri esas alan, ticaret ve toplumsal düzeni sağlayan bir esnaf teşkilatıdır.",
+              "alt_answers": [
+                "Ahilik, sanatkârları hem mesleki hem de ahlaki yönden yetiştiren bir esnaf birliğidir."
+              ],
+              "explanation": "Ahilik, Osmanlı'daki lonca sisteminin temelini oluşturmuş ve Anadolu'da birlik ve beraberliği pekiştirmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Yaşadığımız bölgede camiler, medreseler, türbeler yaptıran veya tasavvufi düşüncesiyle halkı irşat eden erenler, alimler ve hayırsever şahsiyetler kültürümüze büyük katkı sağlamıştır.",
+              "alt_answers": [
+                "Bölgemizin manevi mimarları olan din alimleri ve tasavvuf büyükleri halkın değerlerini şekillendirmiştir."
+              ],
+              "explanation": "Her bölge, o coğrafyayı İslamlaştırıp türkleştiren manevi önderlerin izlerini taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Göklerin ve yerin yaratılmasında, gece ile gündüzün birbiri ardınca gelmesinde akıl sahipleri için elbette deliller vardır. (Âl-i İmrân suresi, 190. ayet)",
+              "alt_answers": [
+                "O, gökleri ve yeri hak olarak yarattı. Sizi şekillendirdi ve şekillerinizi güzel kıldı. Dönüş ancak O'nadır. (Teğâbün suresi, 3. ayet)",
+                "Şüphesiz Rabbiniz, gökleri ve yeri altı günde yaratan, sonra arşa istivâ eden... Allah'tır. (A'râf suresi, 54. ayet)"
+              ],
+              "explanation": "Evrenin ve canlıların yaratılışına dikkat çeken Kur'an ayetlerinden örneklerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "Ünitemizi Değerlendirelim - A. Açık Uçlu Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "...Allah, aklını kullanmayanları pisliğe (bereketsizliğe ve cehalete) mahkûm eder. (Yûnus suresi, 100. ayet)",
+              "alt_answers": [
+                "Hiç bilenlerle bilmeyenler bir olur mu? Doğrusu ancak akıl sahipleri bunları hakkıyla düşünür. (Zümer suresi, 9. ayet)",
+                "Şüphesiz biz onu, aklınızı kullanasınız diye Arapça bir Kur'an yaptık. (Yûsuf suresi, 2. ayet)"
+              ],
+              "explanation": "Kur'an-ı Kerim'de akıl yürütme, düşünme ve akletme eylemi pek çok ayette övülmüştür."
+            },
+            {
+              "label": "2.",
+              "answer": "Beytülhikme; tercüme faaliyetleri sayesinde Yunanca, Sanskritçe ve Farsça eserlerin Arapçaya kazandırılmasını sağlamış, astronomi, tıp ve matematik gibi alanlarda bilimsel çalışmaların merkezi olmuştur.",
+              "alt_answers": [
+                "İslam medeniyetinde bilimsel bilginin toplanmasında ve geliştirilmesinde tercüme bürosu ve akademi işlevi görerek önemli bir köprü olmuştur.",
+                "Farklı medeniyetlere ait bilimsel mirasın İslam dünyasında özümsenmesine ve yeni keşiflerin yapılmasına zemin hazırlamıştır."
+              ],
+              "explanation": "Abbasi döneminde kurulan Beytülhikme, bilimsel eserlerin tercüme edildiği ve telif çalışmalarının yapıldığı büyük bir akademiydi."
+            },
+            {
+              "label": "3.",
+              "answer": "İlim öğrenmek her Müslüman erkek ve kadına farzdır. (İbn Mâce, Sünnet, 17)",
+              "alt_answers": [
+                "Kim ilim tahsil etmek amacıyla bir yola girerse, Allah o kişiye cennetin yolunu kolaylaştırır. (Müslim, Zikir, 39)",
+                "Beşikten mezara kadar ilim arayınız."
+              ],
+              "explanation": "Hz. Muhammed (s.a.v.) ilim öğrenmeyi, araştırmayı ve bilgiyi paylaşmayı teşvik etmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Harezmi sıfır rakamını ve cebir bilimini geliştirmiş, Ömer Hayyam üçüncü dereceden denklemlerin çözüm yöntemlerini bulmuştur.",
+              "alt_answers": [
+                "Müslüman matematikçiler ondalık kesirleri ve algoritmaları geliştirerek modern matematiğin temelini atmışlardır.",
+                "Sabit bin Kurra ve Nasireddin Tusi geometri ve trigonometri alanında önemli teoremler ortaya koymuşlardır."
+              ],
+              "explanation": "İslam altın çağında matematikçiler aritmetik, cebir ve geometri alanlarında çığır açan eserler vermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ünitemizi Değerlendirelim - B. Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "A, B, C ve D seçeneklerindeki ayetler doğrudan ilim öğrenmeyi, âlimlerin derecesini veya ilim artırılmasını konu alırken; E seçeneğindeki ayet Hz. İsa ile ilgili kıssayı ve tevhidi anlatmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İslamiyet'teki ahiret inancı ve cihat anlayışının Türklerin alplık ülküsüyle örtüşmesi",
+              "alt_answers": [
+                "İslam inancının Türklerin karakterine ve düşünce yapısına uygun olması",
+                "Ahiret inancı ve cihat kavramının Türklerin alp kültürüyle uyuşması"
+              ],
+              "explanation": "Türklerin eski savaşçı kültürü ile İslam'daki şehitlik ve gazilik kavramlarının benzerlik göstermesi en önemli etkendir."
+            },
+            {
+              "label": "2.",
+              "answer": "Müslümanlarla kurulan sosyal ve ticari ilişkilerdeki dürüstlük ve güzel ahlak",
+              "alt_answers": [
+                "Tüccarların ve Müslümanların ahlaki tutumlarının Türkleri etkilemesi",
+                "Ticaret ilişkileri sayesinde İslam ahlakının yakından tanınması"
+              ],
+              "explanation": "Müslüman tüccarların dürüst ve güvenilir ticaret anlayışı Türkler üzerinde olumlu intiba bırakmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Derviş, veli ve erenlerin insan sevgisi ile sabır vurgulu tebliğ faaliyetleri",
+              "alt_answers": [
+                "Horasan erenlerinin şiir ve ilahilerle İslam'ı sevdirmesi",
+                "Alperenlerin ve dervişlerin manevi dünyamıza seslenmesi"
+              ],
+              "explanation": "Göçebe Türk obalarının tasavvuf erbabının hoşgörülü yaklaşımlarından etkilenmesidir."
+            },
+            {
+              "label": "4.",
+              "answer": "Ömer bin Abdülaziz dönemindeki adaletli ve eşitlikçi yönetim anlayışı",
+              "alt_answers": [
+                "Emevilerin mevali politikasından vazgeçilerek adalet ortamı sağlanması",
+                "İslam'ın tüm insanlığa ait olduğunun vurgulandığı barış dönemi"
+              ],
+              "explanation": "Emevilerin ilk dönemindeki ırkçı yaklaşımın aksine bu dönemde eşitlik ilkesi benimsenmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "Türklerin tek tanrı inancına (Gök Tanrı) sahip olmalarının getirdiği inanç yatkınlığı",
+              "alt_answers": [
+                "İslam'daki inanç esaslarının Türklerin eski inançlarıyla bağdaşması",
+                "Tek ilah inancının benimsenmeyi kolaylaştırması"
+              ],
+              "explanation": "Gök Tanrı inancı ile İslam'daki Allah inancının tek ilah temelli olması geçişi hızlandırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "Düşünelim / Tartışalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Milletimizin İslam anlayışının oluşmasında etkili olan âlimler mozaiği; Ebu Hanife, İmam Maturidi, Ahmet Yesevi, Hacı Bektaş Veli, Mevlana Celaleddin-i Rumi, Yunus Emre, Hacı Bayram Veli gibi itikadi, fıkhi ve tasavvufi alanda önderlik yapmış pek çok kıymetli şahsiyetten oluşur.",
+              "alt_answers": [
+                "Bu mozaik; fıkıh, hadis, tefsir gibi zahiri ilimlerde öncü olan âlimler ile tasavvuf ve gönül dünyamızı şekillendiren erenlerin birleşiminden meydana gelir.",
+                "Türk İslam düşüncesinin temelini atan İmam-ı Azam gibi fıkıh önderleri ile Yesevi ve Mevlana gibi tasavvuf büyükleri bu mozaiğin temel taşlarıdır."
+              ],
+              "explanation": "Bu soru öğrencilerin Türk-İslam coğrafyasındaki ilim ve tasavvuf önderlerinin ortak mirasını fark etmelerini amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "YORUMLAYALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hacı Bektaş Veli bu sözüyle bilginin ve eğitimin hayatımızdaki rehber niteliğine vurgu yapmış, ilimden mahrum hareket edenlerin yanılgıya ve çıkmaza düşeceğini belirtmiştir.",
+              "alt_answers": [
+                "İlim ve aydınlanma olmadan atılan adımların insanı karanlığa ve başarısızlığa götüreceğini ifade etmiştir.",
+                "Hayatta doğru yolu bulabilmek ve karanlıktan kurtulmak için mutlaka ilme ve akla değer verilmesi gerektiğini vurgulamıştır."
+              ],
+              "explanation": "Tasavvuf düşüncesinde cehaletin en büyük düşman olduğu, ilmin ise hem dünya hem de ahiret mutluluğunun anahtarı kabul edildiği vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Şahsiyet",
+            "Etki Alanı"
+          ],
+          "table_rows": [
+            [
+              "Ebu Hanife",
+              "İslam hukuk kuralları (Fıkıh)"
+            ],
+            [
+              "Cafer Sadık",
+              "İslam ilimleri, fıkıh ve tasavvuf"
+            ],
+            [
+              "Matüridi",
+              "İslam inanç esasları (Kelam)"
+            ],
+            [
+              "Şafii",
+              "İslam hukuk kuralları (Fıkıh mezhebi)"
+            ],
+            [
+              "Eşari",
+              "İslam inanç esasları (Kelam mezhebi)"
+            ],
+            [
+              "Ahmed Yesevi",
+              "Anadolu ve Balkanlar'da tasavvufun ve Türk İslam kültürünün yayılması"
+            ],
+            [
+              "Mevlana Celaleddin Rumi",
+              "Tasavvuf, sevgi, hoşgörü ve ahlak anlayışı"
+            ],
+            [
+              "Ahi Evran",
+              "Ahilik teşkilatı, esnaf teşkilatlanması ve iktisadi hayat"
+            ],
+            [
+              "Hacı Bektaş Veli",
+              "Anadolu'nun Türkleşmesi ve İslamlaşması, ahlak ve tasavvuf"
+            ],
+            [
+              "Yunus Emre",
+              "Türkçe tasavvuf şiiri, ilahi aşk ve insan sevgisi"
+            ],
+            [
+              "Sarı Saltuk",
+              "Balkanlar'da İslam'ın yayılması ve alp-eren kültürü"
+            ],
+            [
+              "Hacı Bayram Veli",
+              "Anadolu'nun sosyal, kültürel ve iktisadi gelişimi, tasavvuf"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "Ünitemizi Değerlendirelim - Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Hoca Ahmed Yesevi'nin müritlerinden olan, Osmanlı'nın kuruluşunda ve Yeniçeri Ordusunun manevi piri olarak benimsenen şahsiyet Hacı Bektaş Veli'dir."
+            },
+            {
+              "label": "4.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Metne göre alperen ve dervişler hoşgörülü, adaletli tavırları ve üretim faaliyetleriyle bölge halkının saygı ve güvenini kazanmışlardır."
+            },
+            {
+              "label": "5.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Matüridilik mezhebinin kurucusu İkâm Matüridi'nin kelam alanındaki en önemli eserlerinden biri Kitabü't-Tevhid'dir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "C. Metne Göre Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Türklerdeki alplık ideali yiğitlik, cesaret ve kahramanlığa dayanırken, İslamiyet'teki cihat düşüncesi Allah'ın adını yüceltmek ve İslam'ı yaymak için yapılan kutsal mücadeledir; İslamiyet bu ideale manevi ve ahlaki bir boyut kazandırmıştır.",
+              "alt_answers": [
+                "Alplık kahramanlık ve cesareti merkeze alırken cihat kavramı bunu ilahi bir rıza ve hakikat davası ile birleştirmiştir.",
+                "Türklerdeki alp tipi, İslam'ın cihat anlayışıyla birleşerek gazi dervişlere dönüşmüştür."
+              ],
+              "explanation": "Alplık kültürü İslam'ın cihat ruhuyla harmanlanarak Anadolu ve Balkanların fethinde ve İslamlaşmasında etkili olmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "İyilik, yardımseverlik, cömertlik, dürüstlük, kardeşlik, adalete bağlılık ve nefis terbiyesi temel ilkeleridir.",
+              "alt_answers": [
+                "Ahilik ve fütüvvet mensupları hakka bağlılık, ahlaki olgunluk ve toplumsal yardımlaşmayı ilke edinmişlerdir.",
+                "Derviş ve erenler insan sevgisi, başkalarının hakkına saygı ve dürüst ticaret gibi değerleri benimsemiştir."
+              ],
+              "explanation": "Bu teşkilatlar hem mesleki eğitim hem de ahlaki ve manevi formasyon kazandırmayı amaçlamıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Allah yolunda cihad eden, kötülüklerden sakınan, atının dizginini tutarak mücadele eden ve misafirini en iyi şekilde ağırlayan kimselerdir.",
+              "alt_answers": [
+                "Takva sahibi olan, Allah yolunda fedakarlık gösteren ve misafirperverliği ibadet bilen kişilerdir.",
+                "Ahlaklı yaşayan, haramlardan kaçınan ve cömertliği elden bırakmayan müminlerdir."
+              ],
+              "explanation": "Hadis-i şerifte Allah yolunda gayret eden mücahitler ile misafirperverlik gösteren kulların fazileti vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ç. Eşleştirme Sorusu",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1. Ahmed Yesevi",
+              "answer": "Ç (Divan-ı Hikmet)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Sarı Saltuk",
+              "answer": "D (Balkanlar)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Hacı Bektaş Veli",
+              "answer": "E (Makalat)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4. Ahi Evran",
+              "answer": "C (Ahilik)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5. Ebu Hanife",
+              "answer": "A (Fıkhü'l-ekber)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İtaat edilmesi gerekenler",
+              "answer": "Yüce Allah, Hz. Muhammed, yöneticiler ve anne-baba.",
+              "alt_answers": [
+                "Allah, peygamber, meşru yöneticiler ve anne baba.",
+                "İslam'ın emirleri doğrultusunda Allah, Peygamber, anne-baba ve idareciler."
+              ],
+              "explanation": "Kur'an-ı Kerim'de itaat; Allah'a, Resulüne ve yöneticilere olmak üzere kategorize edilmiş, anne-baba itaati de bu kapsama dahil edilmiştir."
+            },
+            {
+              "label": "İtaat edilmemesi gerekenler",
+              "answer": "Kâfirler, münafıklar, nefsi arzularına uyanlar ve insanları Allah yolundan uzaklaştıranlar.",
+              "alt_answers": [
+                "Hak yoldan saptıranlar, aşırı gidenler ve inkarcılar.",
+                "Allah'ın emirlerine karşı gelen ve insanları kötülüğe sevk eden kimseler."
+              ],
+              "explanation": "Ayet ve hadislerde günaha ve isyana çağran, hak yoldan saptıran kimselere itaatsizlik edilmesi emredilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ders Dışı Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Duvar Gazetesi",
+              "answer": "Öğrencinin kendi araştırması ve hazırlayacağı duvar gazetesi çalışmasıdır.",
+              "alt_answers": [],
+              "explanation": "Bu etkinlik öğrencilerin grup çalışması yaparak bilgi toplaması ve sunması amacıyla tasarlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "Ünitemizi Değerlendirelim - A. Açık Uçlu Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ahilik; esnaf ve sanatkârlar arasında birlik ve dayanışmayı sağlamış, ahlaki ve mesleki eğitim vererek toplumsal huzuru ve adaleti korumuştur.",
+              "alt_answers": [
+                "Toplumsal yardımlaşmayı artırmış, üretilen malların kalitesini denetlemiş ve insanlara güzel ahlak kazandırmıştır.",
+                "Esnafın dürüst çalışmasını sağlayarak güvenli bir sosyal yapı oluşturmuştur."
+              ],
+              "explanation": "Ahilik teşkilatı hem ekonomik hem de ahlaki yapıyı düzenleyerek toplumda güven ve dayanışma kültürü oluşturmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "Ribatlar, sınır bölgelerinde hem askeri karakol hem de dervişlerin İslam'ı yaydığı ilim ve irfan merkezleri olarak işlev görmüştür.",
+              "alt_answers": [
+                "İslam topraklarının güvenliğini korurken bölge halkına İslam'ın esaslarının öğretilmesinde köprü olmuştur.",
+                "Askeri amaçla kurulup zamanla tasavvufi ve kültürel faaliyetlerin yürütüldüğü merkezlere dönüşmüştür."
+              ],
+              "explanation": "Ribatlar stratejik konumları sayesinde hem güvenliği sağlamış hem de İslam medeniyetinin yayılmasında önemli bir misyon üstlenmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "İmam Maturidi, akıl ve nakil dengesini kurarak inanç esaslarını sistemleştirmiş, Maturidilik mezhebinin kurucusu olmuştur.",
+              "alt_answers": [
+                "Kelam ilminde akli delilleri aktif kullanarak inanç konularını açıklamış ve sistematik bir kelam ekolü oluşturmuştur.",
+                "Aklın sınırlarını ve dinin anlaşılmasındaki rolünü sistemli bir metodolojiyle ele almıştır."
+              ],
+              "explanation": "Maturidi düşünce ekolü İslam coğrafyasında inanç esaslarının akli delillerle temellendirilmesinde çığır açmıştır."
+            },
+            {
+              "label": "4.",
+              "answer": "Mesnevi, Divan-ı Kebir, Fihi Ma Fih",
+              "alt_answers": [
+                "Mesnevi, Mektubat, Mecalis-i Seb'a",
+                "Divan-ı Kebir, Fihi Ma Fih, Mecalis-i Seb'a"
+              ],
+              "explanation": "Mevlana Celaleddin Rumi'nin tasavvufi düşüncesini ve felsefesini yansıtan en önemli eserleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ünitemizi Değerlendirelim - B. Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Ahilik teşkilatı yerli halkın göç etmesini sağlamak için değil, Türklerle yerli halkın uyum içinde yaşaması ve ticaret yapması için kurulmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "İmam Şafii, İslam fıkhında dört büyük mezhep imamından biri olarak otorite kabul edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tasavvuf, İslam'ın özündeki manevî ve ahlaki boyutu ön plana çıkaran, kalbi kötülüklerden arındırarak Allah'ı sanki O'nu görüyormuşçasına bir bilinçle (ihsan) yaşamayı amaçlayan ilim ve yol olarak bilinmektedir.",
+              "alt_answers": [
+                "Tasavvuf, nefsi terbiyeye dayanan ve İslam ahlakını en güzel şekilde yaşamayı hedefleyen manevi bir disiplindir.",
+                "İslam'ın ruhuna uygun olarak kişinin iç dünyasını güzelleştirmesi ve ahlaki olgunluğa ulaşması çabasıdır."
+              ],
+              "explanation": "Tasavvuf kelimesi İslam'ın manevi ve ahlaki derinliğini ifade eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Güzel ahlak; dürüstlük, adalet, merhamet, alçakgönüllülük ve başkalarına iyilik etmek gibi erdemleri hayatın her alanında uygulamak, insanlarla ilişkilerde nezaketi ve sevgiyi esas almaktır.",
+              "alt_answers": [
+                "İnsanın söz ve davranışlarında doğruluktan ayrılmaması, çevresine karşı hoşgörülü ve adil olmasıdır.",
+                "Hz. Muhammed'in örnek ahlakını kendi yaşamımıza rehber edinerek erdemli bir birey olmaktır."
+              ],
+              "explanation": "Güzel ahlak İslam dininin tamamlayıcısı ve temel gayesidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Mevlana Celaleddin-i Rumi, Hacı Bektaş Veli, Yunus Emre, Ahmed Yesevi ve Hacı Bayram Veli gibi tasavvuf büyüklerini tanıyor ve onların hoşgörü ile sevgi temelli öğretilerini biliyoruz.",
+              "alt_answers": [
+                "Anadolu'nun İslamlaşmasında ve Türkleşmesinde büyük rol oynayan Ahmet Yesevi, Mevlana ve Yunus Emre gibi gönül erlerini tanımaktayız.",
+                "Toplumsal birlik ve beraberliğe katkı sağlamış olan Hacı Bektaş Veli ve Ahi Evran gibi önemli şahsiyetleri bilmekteyiz."
+              ],
+              "explanation": "Bu şahsiyetler Anadolu'da manevi bir iklim oluşturmuş önemli tasavvuf önderleridir."
+            },
+            {
+              "label": "4.",
+              "answer": "Musahiplik, Alevilik-Bektaşilik geleneğinde iki kişinin yol kardeşliği yaparak hayatı her anlamda paylaşmasıdır; gülbank ise dini törenlerde ve cemlerde okunan dua ve gülbenklerdir.",
+              "alt_answers": [
+                "Musahiplik toplumsal dayanışmayı artıran manevi bir ortaklık, gülbank ise Allah'a yapılan yakarış ve dualardır.",
+                "Daha önceden duyduğumuz bu kavramlar, toplumsal yardımlaşma ve dua geleneklerinin önemli birer parçasıdır."
+              ],
+              "explanation": "Bu kavramlar Alevi-Bektaşi kültüründe toplumsal aidiyet ve inanç değerlerini pekiştirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dervişliğin ve tasavvufun dış görünüşle (taç, hırka gibi kıyafetlerle) veya şekilsel unsurlarla olmayacağını, önemli olanın kalbin takva, samimiyet ve güzel ahlakla donatılması olduğunu ifade eder.",
+              "alt_answers": [
+                "Gerçek dervişlik şekilsel giysilerle değil, içsel olgunluk ve samimiyetle ölçülür.",
+                "Maddi simgeler derviş olmak için yetmez; asıl olan ahlaki ve kalbi arınmadır."
+              ],
+              "explanation": "Yunus Emre bu dizelerinde tasavvufun özüne dikkat çekmiş, şekilciliği eleştirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sufiler farzları yerine getirip haramlardan kaçındıktan sonra boş ve anlamsız işlerden uzak durur; aza kanaat eder, açlığı tokluğa tercih eder, makam ve şöhret peşinde koşmaz, yaratılanlara şefkat ve merhametle yaklaşıp tevazu sahibi olurlar.",
+              "alt_answers": [
+                "Sufiler dünya malına değer vermez, tevazu gösterir ve boş meşguliyetlerden kaçınırlar.",
+                "Onlar kanaatkâr, merhametli ve nefis terbiyesine önem veren kişilerdir."
+              ],
+              "explanation": "Metinde geçen Ebu Nasr Serrac Tusi'nin el-Lüma adlı eserinden alınan parça sufilerin başlıca ahlaki vasıflarını listelemektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "76": {
+      "page": 76,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tasavvufun sadece teorik bilgiyle kalınarak değil, yaşanarak, ahlaki davranışa ve güzel hâle dönüştürülerek anlaşılabileceğini ifade eder.",
+              "alt_answers": [
+                "Tasavvuf ilminin sadece sözde kalmayıp bizzat yaşantıya ve güzel ahlaka aktarılması gerektiğini belirtir.",
+                "Bilginin eyleme ve yaşama dönüşmesinin tasavvufun özünü oluşturduğunu vurgular."
+              ],
+              "explanation": "Tasavvufta teorik bilginin tek başına yetersiz olduğu, önemli olanın ahlaklı ve erdemli bir yaşam tarzı benimsemek olduğu vurgulanmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Manevi yolculukta kulun samimiyet, tevazu, sabır, takva, cömertlik ve Allah sevgisi gibi ahlaki değerlere sahip olması gerekir.",
+              "alt_answers": [
+                "Seyrüsüluk sürecinde kişinin alçakgönüllü, dürüst, merhametli ve takva sahibi olması esastır.",
+                "Bu yolda ilerleyen bir kişinin her şeyden önce güzel ahlak, sabır ve nefs terbiyesiyle donanması icap eder."
+              ],
+              "explanation": "Tasavvufi eğitim ve manevi olgunlaşma süreci ancak yüksek ahlaki erdemlerin benimsenmesiyle tamamlanabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "81": {
+      "page": 81,
+      "pdf_page": 81,
+      "activities": [
+        {
+          "title": "PAYLAŞALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanın topluluk içinde yaşarken bile kalbiyle ve zihniyle sürekli Allah'ı hatırlaması, günlük işleriyle meşgul olurken manevi bağını koparmaması anlamına gelir.",
+              "alt_answers": [
+                "Dünyevi işlerler uğraşırken dahi iç dünyada Hakk' ile beraber olmayı ifade eder.",
+                "Toplumdan soyutlanmadan, sosyal hayatın içerisinde dürüst ve Allah bilinciyle yaşamaktır."
+              ],
+              "explanation": "Halvet der encümen, Nakşibendiliğin temel prensiplerindendir ve halkla iç içe iken bile kalbin Allah ile olması gerektiğini vurgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yalan söylememek, gıybet etmemek, kimseye kin ve kibir tutmamak, eline, diline ve beline sahip olmak.",
+              "alt_answers": [
+                "Kul hakkına riayet etmek, başkalarının malına el uzatmamak ve her daim Hakk'ı özünde bilmek.",
+                "Haset ve düşmanlıktan uzak durup doğruluktan ayrılmamak."
+              ],
+              "explanation": "Metinde geçen musahiplik öğütlerinden hareketle bireylerin ahlaki ve toplumsal sorumlulukları vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "Hz. Ali'nin Sözü Üzerine",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tüm insanların ya inanç birliğiyle din kardeşimiz ya da insan olması bakımından yaratılışta eşitimiz olduğunu, dolayısıyla herkese sevgi ve hoşgörüyle yaklaşmamız gerektiğini ifade eder.",
+              "alt_answers": [
+                "Dinimiz bir olmasa bile insan olmamız hasebiyle herkesle ortak bir değerimiz bulunduğunu ve ayrım yapmaksızın tüm insanlığa değer vermemiz gerektiğini vurgular.",
+                "İnsanlar arasında inanç bağı kurulmasa dahi ortak insanlık paydasında herkesin eşit ve saygıya değer olduğunu belirtir."
+              ],
+              "explanation": "Hz. Ali bu sözüyle evrensel kardeşlik ve insan sevgisi ilkesini vurgulamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "92": {
+      "page": 92,
+      "pdf_page": 92,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Birbirine haset etmemek ve kardeş olmak",
+              "alt_answers": [
+                "Müslümanların birbirine haset etmeden kardeşçe yaşaması",
+                "Hasetten kaçınıp kardeşlik bilinciyle hareket etmek"
+              ],
+              "explanation": "Hadisi şerifte Müslümanlar arasında hasedin yer almaması ve kardeş olunması gerektiği açıkça belirtilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Müslüman'a zulmetmemek ve onu düşmana teslim etmemek",
+              "alt_answers": [
+                "Haksızlık yapmayarak kardeşini korumak",
+                "Zulümden kaçınıp kardeşini yalnız bırakmamak"
+              ],
+              "explanation": "Kardeşlik hukuku, müminin mümini korumasını ve ona zarar vermemesini gerektirir."
+            },
+            {
+              "label": "3.",
+              "answer": "Müslüman kardeşini küçük görmemek",
+              "alt_answers": [
+                "Kimseyi hakir görmemek ve aşağılamamak",
+                "Kardeşini küçümser tavırlardan kaçınmak"
+              ],
+              "explanation": "Peygamberimiz kişinin kardeşini küçük görmesinin kötülük olarak kendisine yeteceğini ifade etmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Müslüman'ın kanını, malını ve ırzını korumak ve haram kılmak",
+              "alt_answers": [
+                "Diğer Müslümanların canına, malına ve onuruna zarar vermemek",
+                "Kardeşinin haklarına ve kutsallarına saygı duymak"
+              ],
+              "explanation": "İslam kardeşliği her bir bireyin dokunulmazlık haklarını teminat altına alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "93": {
+      "page": 93,
+      "pdf_page": 93,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Diğerkâmlık ve İsar (Özveri) Bilinci",
+              "alt_answers": [
+                "Can Pahasına Kardeş Sevgisi",
+                "Sahabenin Eşsiz Fedakârlığı"
+              ],
+              "explanation": "Olay, sahabenin ölüm döşeğinde bile suyu kendisi içmeyip din kardeşine ikram etmesindeki benzersiz fedakârlığı (isar) anlatmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "İman kardeşliğinin gereği olan isar (diğerkâmlık) ahlakına sahip olmaları ve ahiret yurdunu dünyaya tercih etmeleri",
+              "alt_answers": [
+                "İslam'ın öğrettiği kardeşlik ve fedakârlık şuurunu en üst düzeyde yaşamaları",
+                "Kardeşinin hayatını kendi hayatından üstün tutacak kadar güçlü bir iman bağına sahip olmaları"
+              ],
+              "explanation": "Sahabeler, Kur'an ve sünnetin öğrettiği kardeşlik hukukunu ve ahiret bilincini kendi nefislerinin önüne geçirmişlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Su içilmez.",
+              "alt_answers": [
+                "Matem günlerinde su tüketilmez.",
+                "Oruç süresince su içmek yasaktır."
+              ],
+              "explanation": "Muharrem orucunda Hz. Hüseyin'in Kerbela'da çöl susuzluğunu anmak için su içilmez."
+            },
+            {
+              "label": "2.",
+              "answer": "Tıraş olunmaz.",
+              "alt_answers": [
+                "Saç ve sakal tıraşı olunmaktan kaçınılır.",
+                "Matem süresince kişisel bakım ve tıraş yasaktır."
+              ],
+              "explanation": "Yas ve matem göstergesi olarak dış görünüşte süs ve bakımdan uzak durulur."
+            },
+            {
+              "label": "3.",
+              "answer": "Çamaşır yıkanmaz.",
+              "alt_answers": [
+                "Günlük ev işlerinden çamaşır yıkama yapılmaz.",
+                "Matem ayı boyunca çamaşır yıkanması uygun görülmez."
+              ],
+              "explanation": "Matem atmosferine uygun olarak rutin temizlik işlerine ara verilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Et, soğan, sarımsak, yumurta yenilmez; eğlence yapılmaz.",
+              "alt_answers": [
+                "Nefis terbiyesi ve matem için bazı gıdalar tüketilmez, düğün yapılmaz.",
+                "Et ve yumurta gibi gıdalardan sakınılır, eğlenceler iptal edilir."
+              ],
+              "explanation": "Yas-ı matem günlerinde lezzetli yemekler yenmez ve düğün, eğlence gibi etkinlikler yapılmaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yorum",
+              "answer": "Aşure tatlısı nasıl ki çok farklı meyve, bakliyat ve malzemenin bir araya gelmesiyle harika bir lezzet oluşturuyorsa, Türkiye'de yaşayan farklı etnik köken, mezhep ve kültürden insanlar da ülkenin kültürel zenginliğini ve millî birlikteliğini oluşturur.",
+              "alt_answers": [
+                "Farklı renk ve tatlardaki malzemelerin aşurede birleşmesi gibi, milletimizi oluşturan farklı kesimlerin uyum içinde yaşaması da toplumsal barışımızı ve kardeşliğimizi pekiştirir.",
+                "Aşure örneğinde olduğu gibi farklılıklarımız ayrışma nedeni değil, aksine hayatımıza tat katan millî birliğimizin ve zenginliğimizin teminatıdır."
+              ],
+              "explanation": "Metin, toplumsal çeşitliliğin ve hoşgörünün millî beraberliği güçlendiren en önemli unsur olduğunu aşure metaforuyla açıklamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "97": {
+      "page": 97,
+      "pdf_page": 97,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hüküm, bir şey hakkında yargıya varma, karar ve kanun anlamlarına gelir. Dinî hüküm ise dinin (İslam'ın) koyduğu kurallar, emir ve yasaklar bütünüdür.",
+              "alt_answers": [
+                "Hüküm netice veya karar demektir; dinî hüküm ise ilahi kaynaklı kuralların hayata tatbik edilmesidir.",
+                "Bir konuda varılan yargıya hüküm denir, dinî hüküm ise İslam'ın mükellefler için belirlediği ölçülerdir."
+              ],
+              "explanation": "Fıkıh usulünde ahkâm-ı şer'iyye, mükelleflerin fiillerine ilişkin dinî yönlendirmeleri ifade eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Meşru, dinen ve kanunen yasak olmayan, helal ve uygun görülen demektir. Gayrimeşru ise meşru olmayan, dinen veya yasal olarak yasaklanmış olan anlamındadır.",
+              "alt_answers": [
+                "Meşru hukuka ve dine uygun olan, gayrimeşru ise aykırı olan demektir.",
+                "İzin verilen her şey meşru, yasaklananlar ise gayrimeşrudür."
+              ],
+              "explanation": "Kelime anlamı olarak meşru 'şeriata uygun', gayrimeşru ise 'şeriata aykırı' demektir."
+            },
+            {
+              "label": "3.",
+              "answer": "Hazır gıdalarda raf ömrünü uzatmak, tat, koku ve renk vermek amacıyla koruyucular, renklendiriciler, tatlandırıcılar ve kıvam artırıcı kimyasal katkı maddeleri kullanılmaktadır.",
+              "alt_answers": [
+                "Paketlenmiş gıdaların dayanıklılığını ve cazibesini artırmak için antioksidanlar, emülgatörler ve yapay aromalar gibi katkı maddeleri eklenir.",
+                "Hazır gıdalarda kimyasal koruyucular ve boyar maddeler yaygın olarak yer alır."
+              ],
+              "explanation": "Gıda güvenliği açısından bu maddelerin sağlığa zararsız olması ve helal kaynaklardan elde edilmesi önem taşır."
+            },
+            {
+              "label": "4.",
+              "answer": "Genetiği değiştirilmiş organizmalar (GDO), modern biyoteknolojik yöntemlerle DNA'larına başka canlılardan gen aktarılarak özellikleri değiştirilmiş bitki veya hayvanlardır.",
+              "alt_answers": [
+                "GDO, doğadaki kalıtsal yapısı laboratuvar ortamında değiştirilmiş tarımsal ürünleri ifade eder.",
+                "Gen teknolojisiyle verimi artırılmak istenen ancak insan sağlığı üzerindeki etkileri tartışmalı olan organizmalardır."
+              ],
+              "explanation": "GDO'lu ürünlerin ekosisteme ve insan sağlığına potansiyel riskleri dini ve etik açıdan da ele alınmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "94": {
+      "page": 94,
+      "pdf_page": 94,
+      "activities": [
+        {
+          "title": "A. Aşağıdaki açık uçlu soruları cevaplandırınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed, yaşantısıyla, ahlakıyla, ibadetleriyle ve sözleriyle tasavvufi düşüncenin temelini oluşturan züht, takva, ihsan ve güzel ahlak gibi kavramların kaynağı ve en güzel örneği olmuştur.",
+              "alt_answers": [
+                "Hz. Peygamber'in sade hayatı, ibadete düşkünlüğü ve ahlaki tutumu tasavvufun doğuşunda temel ilham kaynağıdır.",
+                "Tasavvufun özünü oluşturan sünnete uyma ve ihsan bilinci doğrudan Hz. Muhammed'in yaşantısından alınmıştır."
+              ],
+              "explanation": "Tasavvuf ehli, ibadet ve ahlak anlayışlarını doğrudan Hz. Muhammed'in (sav) sünnetine ve yaşam tarzına dayandırır."
+            },
+            {
+              "label": "2.",
+              "answer": "Hasan-ı Basri ve İbrahim b. Ethem (veya Cüneyd-i Bağdadi, Maruf-i Kerhi)",
+              "alt_answers": [
+                "Hasan-ı Basri ve Cüneyd-i Bağdadi",
+                "İbrahim b. Ethem ve Haris el-Muhasibi"
+              ],
+              "explanation": "Züht döneminde dünyaya düşkünlükten kaçınan Hasan-ı Basri gibi zahitler öne çıkmış; tarikat döneminde ise kurumsal yapılar şekillenmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Edep, kişinin her türlü kötü söz ve davranıştan sakınması, güzel ahlak kurallarına uyması, büyüklere saygı ve küçüklere sevgi göstermesidir.",
+              "alt_answers": [
+                "Tasavvufta edep, güzel ahlaklı olmak ve toplumsal ilişkilerde ölçülü ve nezaketli davranmaktır.",
+                "Nefsi terbiyede sınırları bilmek, her durumda incelik ve nezahetle hareket etmektir."
+              ],
+              "explanation": "Tasavvufta \"Tasavvuf baştan başa edeptir\" düsturuyla edep, manevi yolculuğun en temel şartı kabul edilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Mevlevilik, Yesevilik, Kadirilik, Nakşibendilik",
+              "alt_answers": [
+                "Kadirilik, Nakşibendilik, Bektaşilik, Mevlevilik",
+                "Rifailik, Halvetilik, Yesevilik, Mevlevilik"
+              ],
+              "explanation": "Türk-İslam kültürünün yayılmasında ve şekillenmesinde bu tasavvufi ekoller (tarikatlar) derin izler bırakmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Aşağıdaki çoktan seçmeli soruları cevaplandırınız.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Tasavvufta amaç dünya nimetlerinden tamamen vazgeçmek değil, kalbi dünya sevgisinden (masiva) arındırmak ve dünya imkanlarını Allah rızası için hayırlı işlerde kullanmaktır."
+            },
+            {
+              "label": "2.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Hakikate ulaşmak için bir mürşit eşliğinde kat edilen manevi ve ruhi eğitime 'seyrüsüluk' denir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "95": {
+      "page": 95,
+      "pdf_page": 95,
+      "activities": [
+        {
+          "title": "C. Aşağıdaki boşluklara uygun kelimeleri yerleştiriniz.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "kardeş",
+              "alt_answers": [],
+              "explanation": "Hucurât suresi 10. ayette \"Müminler ancak kardeştirler\" buyrulmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Mevlana",
+              "alt_answers": [],
+              "explanation": "Tasavvuf edebiyatının en büyük eserlerinden biri olan Mesnevi, Mevlana Celaleddin-i Rumi'ye aittir."
+            },
+            {
+              "label": "3.",
+              "answer": "musahip",
+              "alt_answers": [],
+              "explanation": "Alevilik-Bektaşilik kültüründe ensar-muhacir kardeşliğinin günümüzdeki yansıması musahipliktir."
+            },
+            {
+              "label": "4.",
+              "answer": "Ahmed Yesevi",
+              "alt_answers": [],
+              "explanation": "Divan-ı Hikmet eseriyle Türkistan coğrafyasında İslamiyet'in yayılmasında kilit rol oynamıştır."
+            },
+            {
+              "label": "5.",
+              "answer": "gülbank",
+              "alt_answers": [],
+              "explanation": "Alevilik-Bektaşilik geleneklerinde dua ve niyazlar gülbank adı verilen özel dualarla yapılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ç. Aşağıdaki soruları metne göre cevaplandırınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed'in son derece sade bir hayat yaşaması, gösterişten ve şatafattan uzak durması, kanaatkar olması ve elindekileri ihtiyaç sahipleriyle paylaşması vurgulanmaktadır.",
+              "alt_answers": [
+                "Peygamberimizin mütevazı yaşam tarzı, sadeliği ve infak bilinci ön plana çıkarılmıştır.",
+                "Devlet başkanı olmasına rağmen oldukça sade bir yaşam sürmesi ve cömertliği vurgulanmıştır."
+              ],
+              "explanation": "Metinde Hz. Peygamber'in makamı ne olursa olsun dünyevi lükse düşkünlük göstermediği anlatılmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Metne göre doğrudan alışveriş kriterleri yer almamakla birlikte, Hz. Peygamber'in ihtiyaçtan fazlasını tasadduk etmesi (bağışlaması) gerekliliği vurgulanmıştır.",
+              "alt_answers": [
+                "Metinde alışverişten ziyade ihtiyaç kadarıyla yetinmek ve fazlasını paylaşmak gerektiği belirtilir.",
+                "Müslümanlar israftan kaçınmalı ve ellerindeki imkanları başkalarıyla paylaşmalıdır."
+              ],
+              "explanation": "Metin alışveriş hukuku üzerine değil, züht ve infak kültürü üzerine odaklanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "D. Aşağıda verilenleri uygun şekilde eşleştiriniz",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1. Abdulkadir Geylani",
+              "answer": "C (Kadirilik)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Mevlana",
+              "answer": "B (Mevlevilik)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Bahaeddin Nakşibend",
+              "answer": "A (Nakşibendilik)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4. Ahmed Yesevi",
+              "answer": "E (Yesevilik)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5. Ahmed Rıfai",
+              "answer": "Ç (Rifailik)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "101": {
+      "page": 101,
+      "pdf_page": 101,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Maddiyata aşırı düşkünlük kişiyi ahireti unutturarak dünya hayatına bağlar, cimriliğe ve israfa yöneltir, helal-haram sınırlarının ihlal edilmesine ve ibadetlerin aksatılmasına neden olur.",
+              "alt_answers": [
+                "İnsanın hırslı bir şekilde sadece servet peşinde koşması ibadetlere yeterince vakit ayıramamasına ve ahlaki değerlerin zayıflamasına yol açar.",
+                "Dünya malına aşırı bağlanmak kulun Allah ile olan bağını zayıflatır, başkalarının haklarına saygı duymasını engeller ve toplumsal adaletsizliklere zemin hazırlar."
+              ],
+              "explanation": "İslam dini dünya ile ahiret dengesinin gözetilmesini ister; maddiyatın amaç değil, sadece araç olarak görülmesi gerektiğini vurgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "102": {
+      "page": 102,
+      "pdf_page": 102,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ayetlerde canın, namusun ve neslin korunması (can ve nesil emniyeti), malların helal yoldan kazanılması ve haksız yere tüketilmemesi (mal emniyeti), verilen sözlerin tutulması, ölçü ve tartıda adaletli olunması, haksız yere başkalarının hakkına girilmemesi ve kibirden uzak durulması gerektiği vurgulanmıştır.",
+              "alt_answers": [
+                "Verilen ayetlerde can, mal ve nesil emniyetinin korunması ile dürüstlük, adalet ve tevazu gibi temel ahlaki ilkeler emredilmiştir.",
+                "İsra suresindeki bu ayetlerde dinin temel gayeleri olan canın, malın, aklın ve neslin korunmasına yönelik ilahi hükümler yer almaktadır."
+              ],
+              "explanation": "Zarurat-ı diniye; dinin korunmasını temel amaç edindiği beş esası (can, mal, akıl, din ve nesil emniyeti) ifade eder. Ayetlerde bu temel değerlerin korunmasına yönelik emir ve yasaklar sıralanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "TARTIŞALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İslam, zenginliği bir amaç değil, Allah'ın rızasını kazanmada ve toplumsal yardımlaşmada kullanılan bir emanet olarak görür. Servetin belirli ellerde toplanmasını engellemek için zekât, infak ve sadaka gibi yollarla paylaşımı teşvik eder.",
+              "alt_answers": [
+                "İslam'a göre zenginlik, kişiye verilen bir emanettir ve bu malın hak sahipleriyle paylaşılması esastır.",
+                "Zenginlik, insanı şımartmamalı; aksine Allah yolunda harcanarak toplumsal adaletin sağlanmasında bir araç olmalıdır."
+              ],
+              "explanation": "Muhammed suresi 38. ayet ve Gazali'nin sözü bağlamında, malın cimrilik yapılarak tutulmaması, ihtiyaç sahipleriyle paylaşılması ve gerçek fakirliğin temel ihtiyaçların karşılanamaması olduğu vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

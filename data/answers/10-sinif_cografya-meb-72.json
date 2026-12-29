@@ -11,7 +11,7 @@
   "title": "Coğrafya Dersi 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi-10sinif-ders-kitabi_20261004_200628_795.pdf",
   "pdf_hash": "e476155872d082c0189ee38e38585541ad50dbd074c3db1ce4e64c24050a03f4",
-  "updated_at": "2026-12-29T14:53:46.272289+00:00",
+  "updated_at": "2026-12-29T23:24:50.474361+00:00",
   "pages": {
     "16": {
       "page": 16,
@@ -941,31 +941,44 @@
           "items": [
             {
               "label": "Yerleşmeler",
-              "answer": "1. Harita ve 2. Harita"
+              "answer": "1. Harita ve 2. Harita",
+              "alt_answers": [],
+              "explanation": "Her iki haritada da Dinar ve çevresindeki yerleşme noktaları gösterilmektedir."
             },
             {
               "label": "Yerleşmelerin nüfus miktarları",
-              "answer": "1. Harita"
+              "answer": "1. Harita",
+              "alt_answers": [],
+              "explanation": "1. Harita doğrudan nüfus miktarlarına göre renklendirilmiştir."
             },
             {
               "label": "Kara yolu ulaşım hatları",
-              "answer": "2. Harita"
+              "answer": "2. Harita",
+              "alt_answers": [],
+              "explanation": "2. Harita kara yolu hatlarını ve güzergâhlarını gösterir."
             },
             {
               "label": "Demir yolu ulaşım hattı",
-              "answer": "2. Harita"
+              "answer": "2. Harita",
+              "alt_answers": [],
+              "explanation": "Demir yolu hatları sadece 2. Harita'da yer alır."
             },
             {
               "label": "Yerleşme alanı sınırları",
-              "answer": "1. Harita ve 2. Harita"
+              "answer": "1. Harita",
+              "alt_answers": [],
+              "explanation": "Mücavir alan ve mahalle sınırları 1. Harita'da detaylıca gösterilmiştir."
             },
             {
               "label": "Demir yolu istasyonu",
-              "answer": "2. Harita"
+              "answer": "2. Harita",
+              "alt_answers": [],
+              "explanation": "Demir yolu istasyonu yerleri 2. Harita üzerinde belirtilmiştir."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1026,7 +1039,7 @@
               "X",
               "",
               "",
-              "X"
+              ""
             ],
             [
               "Demir yolu istasyonu",
@@ -1038,6 +1051,7 @@
               ""
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1047,11 +1061,17 @@
           "items": [
             {
               "label": "6.",
-              "answer": "Haritaların kullanım amaçlarının farklı olması (birinin nüfus ve yerleşim diğeri ulaşım odaklı hazırlanması), farklı mekânsal verilerin tematik olarak haritalandırılmasını gerektirmiştir."
+              "answer": "Haritaların hazırlanış amaçları farklı olduğu için kullanılan mekânsal veriler de farklılık gösterir. Nüfus dağılımını incelemek ile ulaşım hatlarını planlamak farklı türde ve temada verilerin kullanılmasını gerektirir.",
+              "alt_answers": [
+                "Her haritanın kendine özgü bir tema ve amacı bulunduğundan, haritada öne çıkarılmak istenen coğrafi unsurlar değişmektedir.",
+                "Haritaların kullanım alanlarına göre (nüfus veya ulaşım gibi) haritaya aktarılan veriler ve bu verilerin türleri çeşitlilik gösterir."
+              ],
+              "explanation": "Tematik haritalar, ele aldıkları konunun özelliğine göre farklı veri setleri kullanılarak tasarlanır."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
@@ -1061,15 +1081,26 @@
           "items": [
             {
               "label": "1. Harita",
-              "answer": "Nüfus planlaması, idari yapılanma, hizmet dağıtımı ve demografik analizler için kullanılır."
+              "answer": "Nüfus planlaması, idari yapıların yönetimi, yerleşim yeri dağılımının analizi ve bölgesel hizmetlerin dağıtılması amacıyla kullanılır.",
+              "alt_answers": [
+                "Bölgedeki nüfus yoğunluğunu ve yerleşim alanlarının büyüklüğünü görerek demografik planlamalar yapmak için kullanılır.",
+                "Yerleşim yerlerinin idari sınırlarını ve nüfus miktarlarını gözlemlemek amacıyla başvurulur."
+              ],
+              "explanation": "Nüfus haritaları idari ve demografik çalışmalarda temel oluşturur."
             },
             {
               "label": "2. Harita",
-              "answer": "Ulaşım planlaması, seyahat rotası belirleme, lojistik ve demir yolu taşımacılığı takibi için kullanılır."
+              "answer": "Ulaşım planlaması, yolculuk güzergâhı belirleme, lojistik faaliyetler ve seyahat sürelerini hesaplama amacıyla kullanılır.",
+              "alt_answers": [
+                "Bölgedeki kara ve demir yolu ağlarını inceleyerek ulaşım imkânlarını değerlendirmek için kullanılır.",
+                "Şehirler arası ve bölge içi ulaşım yollarını takip etmek ve rota planlamak amacıyla başvurulur."
+              ],
+              "explanation": "Ulaşım haritaları seyahat ve altyapı planlamasında rehberlik eder."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -1232,24 +1263,40 @@
       "pdf_page": 48,
       "activities": [
         {
-          "title": "BAŞLARKEN",
+          "title": "Başlarken Soruları",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "Deprem dalgalarının yayılma hızları, volkanik patlamalarla yeryüzüne çıkan kayaçlar, sıcaklık ve yoğunluk değişimleri gibi dolaylı yollardan yararlanmışlardır."
+              "answer": "Deprem dalgalarının (sismik dalgalar) yayılma hızları, volkanik faaliyetler sonucu yeryüzüne çıkan magmatik kayaçlar, yer altı sıcaklık ölçümleri ve manyetik alan ölçümleri gibi dolaylı bulgulardan yararlanılmıştır.",
+              "alt_answers": [
+                "Bilim insanları doğrudan gözlem yapamadıkları için sismik dalgaların davranışları ve yeryüzüne taşınan kayaç örnekleri gibi dolaylı verilere başvurmuşlardır.",
+                "Dünya'nın iç yapısını anlamak için deprem dalgalarının katmanlardan geçiş hızları ve yer altından gelen materyaller analiz edilmiştir."
+              ],
+              "explanation": "Dünya'nın derinliklerine inmek imkânsız olduğundan sismoloji bilimi ve jeofizik veriler en büyük kaynaktır."
             },
             {
               "label": "2.",
-              "answer": "Katmanlar; yoğunluk, sıcaklık, kalınlık, fiziksel hâl (katı, eriyik vb.) ve içerdikleri maddelerin kimyasal özellikleri (Sial, Sima vb.) bakımından birbirinden ayrılır."
+              "answer": "Katmanlar sıcaklık, derinlik, yoğunluk, fiziksel hâl (katı, eriyik vb.) ve kimyasal bileşim özellikleriyle birbirinden ayrılır.",
+              "alt_answers": [
+                "Dünya'yı oluşturan katmanlar yoğunluklarının, sıcaklıklarının ve maddesel yapılarına göre katı ya da eriyik olmalarına göre farklılaşır.",
+                "Derinlik arttıkça değişen sıcaklık, yoğunluk değerleri ve maddelerin fiziksel özellikleri katmanların sınırlarını belirler."
+              ],
+              "explanation": "Yerin merkezine doğru gidildikçe sıcaklık ve yoğunluk düzenli bir artış gösterir."
             },
             {
               "label": "3.",
-              "answer": "Mantonun alt kısımlarındaki konveksiyonel akıntılar, üst kısımdaki astenosferde hareketliliğe neden olur ve bunun üzerinde yer alan yer kabuğu parçalarının (levhaların) zamanla yer değiştirmesini sağlar."
+              "answer": "Manto katmanındaki astenosferde meydana gelen konveksiyonel akıntılar, üzerinde yer alan yer kabuğu parçalarının (kitaların) yavaşça hareket etmesini sağlar.",
+              "alt_answers": [
+                "Manto içerisindeki sıcak akıntı hareketleri, kıtaların kaymasına ve levhaların yer değiştirmesine zemin hazırlar.",
+                "Yerkürenin iç kısmındaki eriyik manto tabakasında oluşan magma hareketleri, kıtaların birbirine yaklaşmasına veya uzaklaşmasına neden olur."
+              ],
+              "explanation": "Mantonun alt kısımlarından yükselen sıcak ve hafif eriyik malzeme, konveksiyon akımları yaratarak levha hareketlerini tetikler."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }
@@ -6410,16 +6457,22 @@
           "items": [
             {
               "label": "8.",
-              "answer": "Yürütülen ekonomik faaliyetin özelliği"
+              "answer": "Yürütülen ekonomik faaliyetin özelliği",
+              "alt_answers": [
+                "Ekonomik faaliyetlerin sınıflandırılmasında temel ölçüt faaliyetin niteliği ve özelliğidir.",
+                "Faaliyetin doğadan elde edilme, işlenme ya da hizmet sunma gibi temel özellikleri dikkate alınır."
+              ],
+              "explanation": "Ekonomik faaliyetler birincil, ikincil, üçcüncül vb. olarak ayrılırken temel ölçüt yapılan işin niteliği yani özelliğidir."
             }
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         },
         {
-          "title": "9. Soru",
+          "title": "9. Soru Tablosu",
           "type": "table",
           "items": [],
           "table_headers": [
@@ -6528,6 +6581,7 @@
               "X"
             ]
           ],
+          "chart": null,
           "svg_diagram": "",
           "note": ""
         }

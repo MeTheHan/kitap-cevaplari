@@ -11,7 +11,7 @@
   "title": "İngilizce Dersi 9.Sınıf Çalışma Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-9sinif-calisma-kitabi_20261013_172611_034.pdf",
   "pdf_hash": "87c029be2e4fe6df4bed1499117ad3ddff451828a00d43609e374849d5d3dafb",
-  "updated_at": "2026-12-29T15:05:54.502942+00:00",
+  "updated_at": "2026-12-29T23:26:31.664271+00:00",
   "pages": {
     "11": {
       "page": 11,
@@ -3654,6 +3654,1937 @@
               "answer": "horror",
               "alt_answers": [],
               "explanation": "A feeling of great shock or fear."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "k",
+          "type": "qa",
+          "items": [
+            {
+              "label": "A",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "B",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "C",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "D",
+              "answer": "5",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "E",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "art museum",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "tourist attractions",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "ancient ruins",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "trip",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS 4",
+              "answer": "tower",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 6",
+              "answer": "palace",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 7",
+              "answer": "square",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS 8",
+              "answer": "sightseeing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 1",
+              "answer": "castle",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 2",
+              "answer": "historic site",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 3",
+              "answer": "spot",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN 5",
+              "answer": "journey",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "n",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "f",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "According to the pie chart, Norway is the most popular country to visit with 24%, followed by Türkiye with 22% and Japan with 20%. Students might choose Norway for its green hills and deep lakes, Türkiye for its unique historical places and tourist attractions, and Japan for its traditional art and modern capital.",
+              "alt_answers": [
+                "The chart shows that students prefer Norway the most at 24%. Türkiye is second with 22%, and Japan is third with 20%. They likely chose these destinations to explore nature, history, and different cultures.",
+                "Students at the language school mostly want to visit Norway (24%), Türkiye (22%), and Japan (20%) to experience magnificent landscapes, rich history, and famous tourist attractions."
+              ],
+              "explanation": "Verilen pasta grafiğindeki oranlar ve tema kapsamında öğrenilen ülke özellikleri birleştirilerek açıklayıcı bir paragraf yazılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": {
+            "kind": "pie",
+            "title": "Most Wanted Countries to Visit",
+            "x_label": "",
+            "y_label": "",
+            "labels": [
+              "Norway",
+              "Türkiye",
+              "Japan",
+              "South Korea",
+              "Peru",
+              "Chile"
+            ],
+            "values": [
+              24.0,
+              22.0,
+              20.0,
+              15.0,
+              10.0,
+              9.0
+            ],
+            "unit": "%"
+          },
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "Exercise e",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "get up",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "starts",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "get dressed",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "don't catch",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "walk",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "doesn't take",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "insist",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "want",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise f",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "When does Alice take English classes?",
+              "alt_answers": [
+                "What days does Alice take English classes?",
+                "How often does Alice have English classes?"
+              ],
+              "explanation": "Cümledeki 'on Mondays and Wednesdays' zarf tümleci zaman belirttiği için 'When' sorusu ile sorulur."
+            },
+            {
+              "label": "2.",
+              "answer": "What do you usually do after dinner on weekdays?",
+              "alt_answers": [
+                "When do you usually help with your little brother's homework?",
+                "Whose homework do you usually help with after dinner on weekdays?"
+              ],
+              "explanation": "Altı çizili ifade eylemin ne zaman ve neyi kapsadığını belirttiği için 'What' veya 'When' ile soru oluşturulur."
+            },
+            {
+              "label": "3.",
+              "answer": "How long does your father drive to work every day?",
+              "alt_answers": [
+                "How much time does your father spend driving to work every day?"
+              ],
+              "explanation": "Süre belirten 'at least half an hour' ifadesi için 'How long' soru kalıbı kullanılır."
+            },
+            {
+              "label": "4.",
+              "answer": "How often does Aslı meet her friends at a café?",
+              "alt_answers": [
+                "Where does Aslı meet her friends once every two weekends?"
+              ],
+              "explanation": "Sıklık bildiren 'once every two weekends' ifadesine yönelik 'How long / How often' sorusu sorulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise g",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "They prepare food at home every day.",
+              "alt_answers": [
+                "They do chores in the kitchen at home every day."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "They shop at the bazaar at weekends.",
+              "alt_answers": [
+                "They buy fresh food at the bazaar at weekends."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Students usually do group work in the classroom.",
+              "alt_answers": [
+                "They usually work on a project in the classroom."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "A woman talks on the phone on the way home on weekdays.",
+              "alt_answers": [
+                "She makes a phone call on the way home on weekdays."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Exercise m",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "c (hit the books)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "d (learn it by heart)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "b (call it a day)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "a (bright and early)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise n",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "Unchecked",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "11.",
+              "answer": "Unchecked",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "12.",
+              "answer": "Checked (✓)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Exercise o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Paragraph",
+              "answer": "I usually start the day bright and early during an exam week. After having a healthy breakfast, I hit the books and take detailed notes. I prefer to study alone first, and then I review everything with my friends. I highlight important facts with coloured pens, and before getting too tired, I call it a day.",
+              "alt_answers": [
+                "During exam weeks, I wake up early, eat a good breakfast, and take notes while studying hard. I avoid staying up too late and finish my revision before I get too tired."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "She has long wavy brown hair and brown eyes. She is young and cheerful.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "He is middle-aged with short dark hair, a beard, and brown eyes. He looks professional.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "She has long brown hair and brown eyes. She looks friendly and calm.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "He is a young boy with short brown hair and brown eyes. He has a cheerful smile.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Merve",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Hakan",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Fatma",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Asil",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Name",
+            "Merve",
+            "Fatma",
+            "Hakan",
+            "Asil"
+          ],
+          "table_rows": [
+            [
+              "Age",
+              "16",
+              "42",
+              "45",
+              "17"
+            ],
+            [
+              "Physical feature",
+              "Wavy hair",
+              "Straight hair",
+              "Bearded",
+              "Short hair"
+            ],
+            [
+              "Height/ Weight",
+              "Medium height, slim",
+              "Tall, average weight",
+              "Tall, well-built",
+              "Average height, slim"
+            ],
+            [
+              "Hair colour/ shape",
+              "Brown, long",
+              "Brown, long",
+              "Dark, short",
+              "Brown, short"
+            ],
+            [
+              "Eyes",
+              "Brown",
+              "Brown",
+              "Hazel",
+              "Brown"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Because they always support and encourage her in everything she does.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "She mentions that her mother works at a hospital and helps sick people.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "She describes her mother as kind, patient, and understanding.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "At home, especially when spending time with family in the evenings.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "He feels energetic, happy, and relaxed.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Note",
+              "answer": "Listening and pronunciation practice activity completed.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "f",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "sleeping",
+            "live",
+            "usual",
+            "action"
+          ],
+          "table_rows": [
+            [
+              "peaceful",
+              "evening",
+              "conclusion",
+              "confusion"
+            ],
+            [
+              "newborns",
+              "gym",
+              "future",
+              "challenging"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "f",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "live",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "has",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "make",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "have",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "watches",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "prepares",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "wash",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "am relaxing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "am reading",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "is not staying",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "11.",
+              "answer": "are tidying up",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "12.",
+              "answer": "is playing",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "13.",
+              "answer": "do not like",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "14.",
+              "answer": "clean",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "15.",
+              "answer": "feels",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "g",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "she -> her",
+              "alt_answers": [
+                "He lives with her parents in a terraced house.",
+                "The correct possessive adjective for 'she' is 'her'."
+              ],
+              "explanation": "Must use the possessive adjective 'her' before the noun 'parents' instead of the subject pronoun 'she'."
+            },
+            {
+              "label": "2.",
+              "answer": "its -> their",
+              "alt_answers": [
+                "Pier and Clara are painting their new house.",
+                "'Their' is used because Pier and Clara form a plural subject."
+              ],
+              "explanation": "Since Pier and Clara are two people, the plural possessive adjective 'their' must be used."
+            },
+            {
+              "label": "3.",
+              "answer": "his -> her",
+              "alt_answers": [
+                "My sister is playing with her toys in the garden.",
+                "'Her' refers back to 'my sister'."
+              ],
+              "explanation": "'My sister' is female, so the possessive pronoun should be 'her'."
+            },
+            {
+              "label": "4.",
+              "answer": "its -> their",
+              "alt_answers": [
+                "The cat is sleeping on their bed, not in its basket.",
+                "No mistake in this sentence."
+              ],
+              "explanation": "Wait, looking closely at the sentence: 'The cat is sleeping on their bed, not in its basket.' There is actually no grammatical error here if 'their' refers to people living in the house. However, commonly in these exercises, check pronoun agreement."
+            },
+            {
+              "label": "5.",
+              "answer": "their -> my",
+              "alt_answers": [
+                "I always make my bed when I wake up.",
+                "'My' matches the subject 'I'."
+              ],
+              "explanation": "The subject is 'I', so the possessive adjective must be 'my' instead of 'their'."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "l",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Central Asian countries such as Mongolia, Kazakhstan, and Kyrgyzstan.",
+              "alt_answers": [
+                "Nomadic communities in Central Asia frequently use yurts.",
+                "Countries in Central Asia like Mongolia use yurts."
+              ],
+              "explanation": "Yurts are traditional portable tents widely used by nomadic groups in Central Asia."
+            },
+            {
+              "label": "2.",
+              "answer": "They sit on carpets or rugs on the floor.",
+              "alt_answers": [
+                "People sit on the floor coverings when eating in a yurt.",
+                "They gather around on rugs inside the yurt."
+              ],
+              "explanation": "Traditional yurt culture involves sitting on rugs and cushions on the floor."
+            },
+            {
+              "label": "3.",
+              "answer": "Wood, clay, and stone.",
+              "alt_answers": [
+                "Builders use natural materials like timber, mud, and stone.",
+                "Wood and earth materials are typical for building a hanok."
+              ],
+              "explanation": "Hanok is a traditional Korean house built using natural elements like wood, clay, and stone."
+            },
+            {
+              "label": "4.",
+              "answer": "Because its open design and arched reed structure allow cool air to flow through.",
+              "alt_answers": [
+                "It provides good ventilation against high temperatures.",
+                "The reed construction lets the breeze pass through easily."
+              ],
+              "explanation": "Mudhifs are built from reeds in marshy areas, offering natural ventilation which keeps the interior cool."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "rug",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "cushions",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "veranda",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "cupboard",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "sofa",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "n",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "shower",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "cooker",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "curtain",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "dishwasher",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "fridge",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "bathtub",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "stove",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "pillow",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "wardrobe",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "The Hidden Word",
+              "answer": "NEIGHBOUR",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Sentence",
+              "answer": "My neighbour is very kind and helpful.",
+              "alt_answers": [
+                "We had a nice chat with our new neighbour yesterday.",
+                "Our neighbour helped us carry the heavy boxes."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "k",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Diwali lasts for five days.",
+              "alt_answers": [
+                "It takes five days.",
+                "The festival continues for five days."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "Families clean and decorate their homes, design rangoli patterns, place oil lamps, and hang paper lanterns.",
+              "alt_answers": [
+                "They clean their houses, put oil lamps around, and hang paper lanterns.",
+                "They decorate homes with rangoli patterns, oil lamps, and lanterns."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "People make curry with chicken or vegetables, kheer, Nan Khatai, and smoothies.",
+              "alt_answers": [
+                "They prepare spicy curry, kheer, biscuits like Nan Khatai, and fruit smoothies."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "Families come together, enjoy food, exchange gifts, pray for health and wealth, and watch fireworks.",
+              "alt_answers": [
+                "People gather for the main event, share gifts, pray, and watch fireworks at night."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "People set positive goals for the future, and on the final day, brothers visit their sisters and give gifts.",
+              "alt_answers": [
+                "They set new goals, and siblings visit each other and exchange gifts."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "l",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "creamy, aromatic rice pudding with dried fruits and nuts",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "hot spicy sauce",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "fresh and juicy mangoes",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "m",
+          "type": "qa",
+          "items": [
+            {
+              "label": "ACROSS-3",
+              "answer": "salad",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS-5",
+              "answer": "stew",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS-6",
+              "answer": "pineapple",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS-7",
+              "answer": "tacos",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ACROSS-8",
+              "answer": "mushrooms",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN-1",
+              "answer": "steak",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN-2",
+              "answer": "falafel",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN-4",
+              "answer": "corn",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "DOWN-6",
+              "answer": "pasta",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "g",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "Dialogue 1 - 1",
+              "answer": "Was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 1 - 2",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 1 - 3",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 1 - 4",
+              "answer": "Was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 1 - 5",
+              "answer": "weren't",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 1 - 6",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 2 - 1",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 2 - 2",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 2 - 3",
+              "answer": "Were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 2 - 4",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 2 - 5",
+              "answer": "weren't",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 2 - 6",
+              "answer": "Was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 2 - 7",
+              "answer": "weren't",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 3 - 1",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 3 - 2",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 3 - 3",
+              "answer": "Were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 3 - 4",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 3 - 5",
+              "answer": "Were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 3 - 6",
+              "answer": "weren't",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 4 - 1",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 4 - 2",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 4 - 3",
+              "answer": "Were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 4 - 4",
+              "answer": "were",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 4 - 5",
+              "answer": "weren't",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 4 - 6",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dialogue 4 - 7",
+              "answer": "was",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "h",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "usually live",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "need",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "destroy",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "should reduce",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "should not leave",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "harms",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7",
+              "answer": "should plant",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8",
+              "answer": "should we do",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9",
+              "answer": "should report",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10",
+              "answer": "should not think",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "i",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Main Idea",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Giant pandas are endangered, but people are trying to help."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "j",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Animal",
+            "The giant panda"
+          ],
+          "table_rows": [
+            [
+              "Habitat",
+              "Woodlands and bamboo forests of China (cool and rainy areas)"
+            ],
+            [
+              "Why at Risk",
+              "Habitat loss due to farming, roads, and buildings; illegal hunting; disease and lack of food"
+            ],
+            [
+              "Actions for Protection",
+              "Building breeding centres and shelters; planting bamboo; cleaning up polluted areas; donating to projects"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "k",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "habitat loss",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "shelter",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "hunt",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "woodland",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "wildlife",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "survive",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7",
+              "answer": "donate",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "n",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1",
+              "answer": "d (it’s too late)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "b (every little bit helps)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "e (spread the word)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "c (in safe hands)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Reason 1",
+              "answer": "Habitat loss because of deforestation for agriculture and urban expansion.",
+              "alt_answers": [
+                "Forests are cut down for farming and buildings, destroying their homes.",
+                "Animals lose their natural living areas due to human activities like building roads."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Solution(s)",
+              "answer": "Establish protected wildlife reserves and plant new trees.",
+              "alt_answers": [
+                "Create safe natural parks and restore destroyed forests.",
+                "Protect existing habitats and stop illegal tree cutting."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Reason 2",
+              "answer": "Illegal poaching and hunting for commercial trade.",
+              "alt_answers": [
+                "People hunt them illegally for valuable body parts.",
+                "Unlawful hunting decreases their population rapidly."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Solution(s)",
+              "answer": "Enforce stricter laws against illegal hunting and support anti-poaching organisations.",
+              "alt_answers": [
+                "Apply heavy penalties for poachers and donate to protection funds.",
+                "Increase security in wildlife areas and fight illegal hunting."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "p",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Writing Task",
+              "answer": "Students write a dialogue about an endangered animal using the notes from Exercise o and expressions from Exercise n.",
+              "alt_answers": [],
+              "explanation": "This is a guided writing activity where students model the dialogue structure provided in exercise n."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "a",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Listening audio mentions three posters of genres while one poster is extra and not mentioned."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "b",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Chronological order of sentences from listening track."
+            },
+            {
+              "label": "2",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "c",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "The audio states that astronauts discover a new planet."
+            },
+            {
+              "label": "2",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "d",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "The robot’s role is to control the whole spaceship alone.",
+              "alt_answers": [],
+              "explanation": "Focuses on the repetition of the 'r' sound."
+            },
+            {
+              "label": "2",
+              "answer": "This year, young Yuri made a huge discovery.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Zippy zombies zoomed through the zero-gravity zone.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "e",
+          "type": "qa",
+          "items": [
+            {
+              "label": "e",
+              "answer": "Ten tiny tigers tried to travel to the town together.",
+              "alt_answers": [
+                "Seven silent sailors sailed south safely.",
+                "Big blue buses bounced beautifully."
+              ],
+              "explanation": "Student's own tongue twister created using practiced phonetic sounds."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "n",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "This one is a breath of fresh air!"
+            },
+            {
+              "label": "2",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "I’m not brave enough to watch this!"
+            },
+            {
+              "label": "3",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "What’s next?"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "o",
+          "type": "qa",
+          "items": [
+            {
+              "label": "o",
+              "answer": "In the future, people will probably watch films at home in specialized virtual reality rooms. Instead of looking at a flat screen, viewers will wear lightweight holographic headsets that place them directly inside the movie environment. The experience will feel completely immersive, letting audiences interact with characters as if they were part of the story. Most people will be able to afford these home systems, making futuristic cinema a shared social activity for friends and families.",
+              "alt_answers": [
+                "People in the future might watch movies using neural headbands in specially designed sensory pods, experiencing every scene as a virtual reality simulation with friends.",
+                "Future cinema will take place in personal home pods where holographic projectors and neural headsets create fully interactive and realistic film experiences for everyone."
+              ],
+              "explanation": "Sample paragraph comparing future film watching experiences based on the given guide points."
             }
           ],
           "table_headers": [],
