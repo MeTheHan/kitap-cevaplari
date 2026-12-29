@@ -11,7 +11,7 @@
   "title": "Tarih 9.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-9sinif-ders-kitabi_20261006_121514_240.pdf",
   "pdf_hash": "a7bd70d3ddf7ead61f201b10a35079a2d0f87088f5e61bab830cc33a515335fe",
-  "updated_at": "2026-12-28T16:27:34.110021+00:00",
+  "updated_at": "2026-12-29T01:45:26.249452+00:00",
   "pages": {
     "12": {
       "page": 12,
@@ -7609,6 +7609,1948 @@
                 "Eski eserleri incelediğinden arkeologların ve sanat tarihçilerinin çalışmalarından yararlanmıştır."
               ],
               "explanation": "MÖ IV. ve VI. yüzyıla ait maddi kültür kalıntıları (heykel, oyuncak) arkeolojik kazılar ve nesne incelemeleri sonucu elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarihçiler geçmişi doğrudan gözlemleyemez ve yaşananları birebir yaşandığı gibi yeniden kuramazlar; yalnızca ellerindeki eksik kalıntı, belge ve buluntulara dayanarak geçmişi akıl yürütme yoluyla yorumlayıp yeniden canlandırırlar.",
+              "alt_answers": [
+                "Geçmiş bir daha yaşatılamayacağı için tarihçinin yaptığı iş, kalan izleri yorumlayarak geçmişin mantıklı bir kurgusunu yapmaktır.",
+                "Zaman tek yönlü akıp gittiğinden geçmişin birebir kopyasını üretmek imkânsızdır, ancak kalıntılar üzerinden bir yeniden inşa süreci yürütülür."
+              ],
+              "explanation": "Tarih biliminin doğası gereği deney ve gözlem yapılamaz; elde edilen bulgular dönemin şartları çerçevesinde zihinsel olarak yeniden kurgulanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Keşfedelim",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarih bir yapboza benzer. Çünkü her parça tek başına anlam ifade etmez, ancak bir araya geldiklerinde büyük resmi gösterir.",
+              "alt_answers": [
+                "Tarih karanlık bir odada iz sürmeye benzer. Çünkü geçmişin gizemleri ancak dikkatli ipucu takibiyle aydınlatılabilir.",
+                "Tarih bir nehre benzer. Çünkü sürekli akarak yeni kaynaklar ve birikimlerle zenginleşir."
+              ],
+              "explanation": "Metafor ve analojiler soyut tarih kavramlarının somutlaştırılması ve daha kalıcı anlaşılması için kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "Aynı tarihsel olayların farklı dönemlerde yeniden ele alınmasının nedenleri neler olabilir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Zamanla yeni belgelerin, arkeolojik bulguların ortaya çıkması ve değişen toplumsal ihtiyaçlar ile yeni bakış açılarının kazanılması geçmişin yeniden yorumlanmasını zorunlu kılar.",
+              "alt_answers": [
+                "Her nesil kendi dönemsel soruları ve birikimiyle geçmişe baktığı için eski anlatımlar yetersiz kalabilir ve olaylar yeniden değerlendirilir.",
+                "Yeni keşfedilen kaynaklar ve bilimsel yöntemlerdeki ilerlemeler tarihsel olayların farklı yönlerini aydınlatır."
+              ],
+              "explanation": "Tarihsel bilgi durağan değildir; yeni kanıtlar ve sorular ışığında sürekli güncellenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Yeni belge ve bulgulardan edilen farklı bilgilerin tarih alanı üzerindeki etkileri neler olabilir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Mevcut ezberlerin bozulmasına, tarihsel dönüm noktalarının ve medeniyetlerin yeniden tanımlanmasına, ayrıca geçmişe dair önyargıların değişerek daha geniş bir perspektif kazanılmasına yol açar.",
+              "alt_answers": [
+                "Eski teorilerin sorgulanmasını sağlayarak tarih bilimine dinamizm kazandırır ve bilgilerin güncellenmesine imkân tanır.",
+                "İnsanlık tarihinin kökenine dair bilinenleri kökten değiştiren yepyeni kavramların ve sınıflandırmaların doğmasını sağlar."
+              ],
+              "explanation": "Örneğin Göbeklitepe'nin keşfi neolitik döneme bakış açısını tamamen değiştirmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tarihsel Bilginin Özellikleri Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kaynak",
+            "Ele Alınan Özellik",
+            "Gerekçeniz"
+          ],
+          "table_rows": [
+            [
+              "C",
+              "Değişebilirlik / Öznel ve Nesnel Yönü",
+              "Yeni belgelerin bulunmasıyla tarihsel bilgilerin güncellenebileceğini gösterir."
+            ],
+            [
+              "D",
+              "Belgelere Dayalılık",
+              "Tarihsel gerçeğe ulaşmada birinci elden kaynakların önemini vurgular."
+            ],
+            [
+              "E",
+              "Yoruma Dayalılık",
+              "Aynı olayın farklı tarihçiler tarafından farklı açılardan ele alınabileceğini belirtir."
+            ],
+            [
+              "F",
+              "Süreç Odaklı Olma",
+              "Tarihin tek bir anda bitmediğini, araştırmalarla sürekli geliştiğini gösterir."
+            ],
+            [
+              "Ğ",
+              "Sorgulayıcılık",
+              "Tarihsel bilginin mutlak olmadığını, yeni sorularla yeniden incelendiğini açıklar."
+            ],
+            [
+              "I",
+              "Dinamizm ve Yenilenme",
+              "Yeni kazı ve bulguların eski teorileri yıkıp yeni kavramlar üretebildiğini kanıtlar."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "Tarihsel bilginin üretim sürecine ilişkin tespitleriniz",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yazar, öncelikle konuyla ilgili daha önce yazılmış yerli ve yabancı eserleri taramış, bu eserlerin eksikliklerini ve hatalı/çarpıtılmış yönlerini tespit etmiş; ardından belgelere dayalı, özgün ve bilimsel bir çalışma ortaya koymuştur.",
+              "alt_answers": [
+                "Önce literatür taraması yaparak mevcut yanlış ve eksik eserleri incelemiş, ardından orijinal belgelere dayanan bilimsel bir metodoloji izlemiştir.",
+                "Mevcut kaynaklardaki bilgi yanlışlarını ve taraflı yaklaşımları eleştirerek doğrudan belgelere dayalı özgün bir araştırma yöntemi benimsemiştir."
+              ],
+              "explanation": "Tarih araştırmalarında ilk adım olan kaynak taraması ve mevcut literatürün eleştirel gözle incelenmesi aşamalarını gösterir."
+            },
+            {
+              "label": "2.",
+              "answer": "Kaynak M (mektup) birinci elden kişisel bir tanıklık ve birinci ağızdan bilgi sunarken; Kaynak N (fotoğraf) dönemin mekânsal ve fiziki yapısını somut bir görsel kanıt olarak sunarak araştırmanın güvenilirliğini ve nesnelliğini artırır.",
+              "alt_answers": [
+                "Mektup dönemin ruhunu ve kişisel düşünceleri yansıtarak birinci elden kaynak oluştururken, fotoğraf ise olay yerini görsel olarak belgelendirir.",
+                "Araştırmacının döneme birinci elden tanıklık eden mektup ve fotoğraf gibi orijinal bulgulara ulaşmasını sağlayarak çalışmanın bilimselliğini güçlendirir."
+              ],
+              "explanation": "Birinci elden kaynaklar (mektup ve fotoğraf) tarihî olayların ve kişilerin doğrudan anlaşılmasında en önemli kanıtlardır."
+            },
+            {
+              "label": "3.",
+              "answer": "Evet, yardımcı olabilir. Ancak Gertrude Bell hem dönemin siyasi aktörlerinden biri hem de casusluk faaliyetlerinde bulunduğundan, mektupları öznel ve kendi bakış açısını yansıtıcı unsurlar içerebilir; bu nedenle diğer kaynaklarla karşılaştırılarak eleştirel bir süzgeçten geçirilmelidir.",
+              "alt_answers": [
+                "Yardımcı olur ancak bu kaynaklar kişisel belgeler olduğundan yazarın öznel yargılarını içerebileceği için eleştirel tarih incelemesine tabi tutulmalıdır.",
+                "Kesin bilgilere ulaşmada önemli ipuçları verse de, üreten kişinin niyetine ve konumuna bağlı olarak taraflılık barındırabileceği için diğer bulgularla desteklenmelidir."
+              ],
+              "explanation": "Tarihî metin ve belgelerin tahlilinde eleştiri yöntemi kullanılarak yazarın öznelliği ve taraflılığı hesaba katılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Tarım Devrimi Afiş Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Afiş Çalışması",
+              "answer": "Öncesinde göçebe yaşam, avcılık-toplayıcılık ve geçici barınaklar görülürken; sonrasında yerleşik hayata geçiş, tarımsal üretim, kalıcı köy ve kasabaların kurulması, iş bölümü ile özel mülkiyetin ortaya çıkışı betimlenmelidir.",
+              "alt_answers": [
+                "Afişte avcı-toplayıcı göçebe yaşam tarzından tarım ve yerleşik hayata geçiş süreci sosyal ve ekonomik yönleriyle karşılaştırmalı olarak çizilmelidir.",
+                "Tarım Devrimi öncesi doğaya bağımlı göçebe yaşam, sonrasında ise köy yerleşmeleri ve tarımsal üretim afişte görselleştirilmelidir."
+              ],
+              "explanation": "Bu etkinlikte öğrencilerden Tarım Devrimi'nin insanlık tarihini nasıl kökten değiştirdiğini görsel unsurlar kullanarak afiş formatında özetlemeleri beklenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "Düşünelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Askerlerin mızraklarıyla mızraklı bir duvar (falkanks düzenine benzer sıkı ve disiplinli formasyon) oluşturduğu, aynı başlıkları ve kıyafetleri giydiği görülmektedir; bu durum düzenli, organize ve disiplinli bir ordu yapısının varlığını gösterir.",
+              "alt_answers": [
+                "Stelde askerlerin toplu halde, aynı tip silah ve donanımla hareket etmesi Sümerlerde merkezi otoriteye bağlı profesyonel bir askeri sistemin olduğunu gösterir.",
+                "Askerlerin uyumlu ve düzenli dizilişi, o dönemde disiplinli ve kolektif hareket edebilen askeri birliklerin kurulduğunu kanıtlar."
+              ],
+              "explanation": "Akbabalar Steli, Sümer şehir devletlerinde askeri disiplinin ve düzenli ordu yapılanmasının erken dönem örneklerini gözler önüne serer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Keşfedelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Efes, Milet, Pergamon (Bergama), Truva, Hattuşa, Çatalhöyük ve Göbeklitepe.",
+              "alt_answers": [
+                "Anadolu'da yer alan Efes Antik Kenti, Truva, Hattuşa ve Bergama gibi önemli antik yerleşimler örnek verilebilir.",
+                "Hattuşa, Çatalhöyük, Efes ve Milet Anadolu'nun bilinen köklü antik yerleşim yerlerindendir."
+              ],
+              "explanation": "Anadolu, coğrafi konumu ve elverişli iklimi sayesinde Eski Çağ'da birçok farklı medeniyete ev sahipliği yapmış ve zengin bir antik yerleşim ağına sahip olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "Dijitalleştirme Çalışmalarının Analizi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Güçlü Yönleri",
+            "Zayıf Yönleri"
+          ],
+          "table_rows": [
+            [
+              "Arşiv belgelerine çok hızlı ve mekandan bağımsız erişim sağlanması",
+              "Dijitalleşmemiş bazı fiziksel belgelerin veya nadir eserlerin gözden kaçabilmesi"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Fırsatlar ve Tehditler",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Fırsatlar",
+            "Tehditler"
+          ],
+          "table_rows": [
+            [
+              "Uluslararası tarih araştırmacılarıyla ortak veri tabanı ve iş birliği imkanı",
+              "Bilgi kirliliği, manipülasyon ve siber saldırı riskleri nedeniyle veri güvenliği sorunları"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Performans Görevi - Ağ Günlüğü",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Blog Yazısı",
+              "answer": "Dijitalleşme, tarih araştırmalarında kaynaklara ulaşımı hızlandırırken bilgilerin doğruluğunun teyit edilmesini ve dijital arşivlerin korunmasını zorunlu kılmaktadır.",
+              "alt_answers": [
+                "Tarih araştırmalarında dijital teknolojiler zamandan tasarruf sağlarken bilgi güvenliği ve manipülasyon risklerini de beraberinde getirmektedir.",
+                "Dijital çağda tarih yazımı, geniş kitlelere ulaşma fırsatı sunarken aynı zamanda nesnellik ve veri güvenliği açısından yeni sorumluluklar yüklemektedir."
+              ],
+              "explanation": "Performans görevinde dijitalleşmenin tarih bilimine etkileri olumlu ve olumsuz yönleriyle ele alınmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı - 1-3. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Görsellerde yer alan olaylar ve olgular siyasi, askerî, ekonomik ve toplumsal alanları kapsayarak tarihin geniş konu yelpazesini oluşturur.",
+              "alt_answers": [
+                "Tarihin kapsamı yalnızca savaşları değil, ekonomik bunalımları, sanayileşmeyi ve arkeolojik buluntuları da içerir.",
+                "Verilen görseller tarihin siyasi, sosyal ve ekonomik pek çok farklı alanı incelediğini gösterir."
+              ],
+              "explanation": "Tarih sadece savaşlardan ibaret olmayıp insanlığın siyasi, sosyal, kültürel ve ekonomik tüm faaliyetlerini kapsar."
+            },
+            {
+              "label": "2.",
+              "answer": "Savaşlar, antlaşmalar ve askerî denetimler siyasi tarihe; Sanayi Devrimi ve ekonomik krizler iktisadi tarihe; Çatalhöyük gibi yerleşmeler ise arkeoloji ve kültürel tarihe girer.",
+              "alt_answers": [
+                "Askerî olaylar siyasi tarih içinde incelenirken, ekonomik krizler ekonomik tarih kapsamına girer.",
+                "Farklı görseller tarihin alt disiplinleri olan siyasi, ekonomik, askerî ve sosyal tarih konularını yansıtır."
+              ],
+              "explanation": "Tarih araştırmaları konularına göre siyasi, ekonomik, sosyal ve askerî gibi alt dallara ayrılır."
+            },
+            {
+              "label": "3.",
+              "answer": "Tarihçiler geçmişi aydınlatırken yazılı belgelerin yanı sıra fotoğraflardan, illüstrasyonlardan, tablolardan, arkeolojik kalıntılardan ve nesnelerden birinci veya ikinci elden kanıt olarak yararlanırlar.",
+              "alt_answers": [
+                "Geçmişin incelenmesinde yazılı metinlerin yanında görsel malzemeler ve maddi kalıntılar da önemli birer kanıttır.",
+                "Tarih bilimi yazılı belgelerle birlikte maddi kültür kalıntılarını da kaynak olarak kullanır."
+              ],
+              "explanation": "Tarihsel bilgi oluşturulurken her türlü kalıntı, belge ve görsel malzeme kaynak olarak değerlendirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Metin Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tarihçiler kaynaklardaki ifadeleri, kronolojik verileri, hükümdar tahta çıkış tarihlerini, saray methiyelerini ve dönemin diğer olaylarını bir araya getirerek mantıksal bir bağ kurmuş ve eleştirel bir süzgeçten geçirerek çıkarımlara ulaşmıştır.",
+              "alt_answers": [
+                "Verilen metinlerde tarihçiler kronolojiyi, yazılı kayıtları ve dönem tanıklıklarını karşılaştırarak sonuç çıkarmıştır.",
+                "Tarihsel çıkarım yaparken belgedeki kişi adları, tarihler ve olaylar arasındaki neden-sonuç ilişkileri incelenmiştir."
+              ],
+              "explanation": "Tarihsel araştırma sürecinde mevcut veriler ve kronolojik uyum dikkatle incelenerek olaylar arası bağ kurulur."
+            },
+            {
+              "label": "2.",
+              "answer": "Kaynakların incelenmesi, doğrudan tarihleme yapmanın mümkün olmadığı durumlarda mozaikteki kişilerin yaşam tarihlerini ve dönemin siyasi olaylarını referans alarak olayın gerçekleştiği tarih aralığını daraltmaya ve netleştirmeye katkı sağlamıştır.",
+              "alt_answers": [
+                "Belgeler sayesinde mozaik gibi kesin tarihi bilinmeyen eserlerin yapım dönemi mantıklı bir zaman aralığına oturtulmuştur.",
+                "Kaynaklardaki kronolojik veriler eserin tarihlendirilmesindeki belirsizliği ortadan kaldırmıştır."
+              ],
+              "explanation": "Farklı kaynakların birbirini doğrulaması tarihsel olayların kronolojisinin doğru kurulmasını sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Yazarın 'bana, bir ölçüde Manuel’in bu barışı satın almış olduğunu söylemek de, pekâlâ mümkün görünmektedir' ve 'bizim bu konuda ileri sürdüğümüz görüşü (...) doğrulamaktadır diyebiliriz' ifadeleri kendi yorumunu ve bakış açısını yansıtır.",
+              "alt_answers": [
+                "Yazarın olayları yorumlarken kullandığı kişisel kanaat belirten cümleler öznel bakış açısını ortaya koymaktadır.",
+                "Metindeki çıkarım cümleleri ve yazarın kendi tezini savunduğu kısımlar yorum içermektedir."
+              ],
+              "explanation": "Tarih yazımında yazarlar kaynakları aktarırken kendi analizlerini ve bakış açılarından süzdükleri yorumları da katabilirler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "Harita Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dilsiz harita ile Eski Çağ medeniyet havzaları haritası karşılaştırıldığında; nehir havzaları ve dağlık alanların konumları genel hatlarıyla benzerlik gösterirken, medeniyetlerin sınırları ve yayılım alanları dilsiz haritada boş bırakıldığı için detaylı farklılıklar içermektedir.",
+              "alt_answers": [
+                "Dilsiz harita üzerinde yapılan yer belirleme çalışmaları ile gerçek harita karşılaştırıldığında coğrafi konumların uyumlu olduğu, ancak medeniyet sınırlarının harita üzerinde yeniden çizilmesi gerektiği görülmüştür.",
+                "Benzer yönleri coğrafi şekillerin aynı kalmasıdır; farklı yönü ise dilsiz haritada medeniyet merkezlerine ait sınır çizgilerinin yer almamasıdır."
+              ],
+              "explanation": "Öğrencilerden dilsiz harita üzerinde Avrupa, Anadolu, Mezopotamya, Mısır ve Türkistan medeniyet havzalarını konumlandırıp karekodlu haritayla kıyaslamaları istenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "110": {
+      "page": 110,
+      "pdf_page": 110,
+      "activities": [
+        {
+          "title": "Eski Çağ Medeniyetlerinin Hukuk Sistemleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Eski Çağ hukuk kuralları; mülkiyet, miras, aile ve cezalandırma gibi temel alanlarda günümüz hukuk sistemine zemin hazırlamış, hak ve adaletin yazılı kurallarla korunması geleneğini başlatmıştır.",
+              "alt_answers": [
+                "Geçmişteki kanunlar, toplumsal düzeni sağlama ve hakları koruma anlayışıyla günümüz hukuk sistemlerinin gelişimine öncülük etmiştir.",
+                "Eski Çağ'daki kurallar, modern hukukun temelini oluşturan hak, sorumluluk ve adalet kavramlarının evrilmesini sağlamıştır."
+              ],
+              "explanation": "Eski çağlardaki yazılı kanunlar ve töreler, insanların toplumsal yaşamdaki hak ve sorumluluklarını belirleyerek modern hukuk devletinin temellerini atmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Benzer yönleri toplumsal düzeni, aile kurumunu ve mülkiyeti korumalarıdır; farklı yönleri ise ceza yöntemlerinin (kısas, para cezası, idam) coğrafyaya ve inanca göre değişmesidir. Benzer çözümlere ulaşmalarında insan doğasının ve temel ihtiyaçların ortak olması etkilidir.",
+              "alt_answers": [
+                "Hukuk sistemleri genel olarak can ve mal güvenliğini sağlama amacı güderken, uygulanan cezalar toplumların ekonomik yapısına ve inançlarına göre farklılık göstermiştir.",
+                "Tüm medeniyetlerde adalet sağlama ve toplumsal huzuru koruma ortak hedef olduğundan benzer hukuki tedbirler alınmıştır."
+              ],
+              "explanation": "Farklı coğrafyalardaki topluluklar tarım, ticaret ve aile gibi ortak insanî faaliyetlerde benzer sorunlarla karşılaştıkları için benzer çözüm yolları üretmişlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "Yargılama Usulleri Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Zanlı, nehre (ırmağa) atılmalı veya atlamaya zorlanmalı; suçsuzluğun kanıtlanabilmesi için suyun üzerinde kalmalı veya su altında uzun bir mesafe yüzerek sağ salim çıkmalıdır.",
+              "alt_answers": [
+                "Suçunu kanıtlamak isteyen kişi nehir sınavından geçmek zorundaydı; suda batmamak veya yüzerek karşıya geçmek suçsuzluk delili sayılardı.",
+                "Mezopotamya'daki bu inanca göre zanlı nehre atılır, suyun üstünde kalırsa veya testi başarıyla tamamlarsa suçsuz kabul edilirdi."
+              ],
+              "explanation": "Eski Çağ'da ilahi adalet anlayışı gereği suyun suçluyu ve suçsuzu ayırt edeceğine inanılan nehir tanrısı sınavı (nevi bir yargılama usulü) uygulanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Adalet sağlanmamıştır; çünkü soyluların veya zenginlerin kendi elleri yerine başkalarını (nedime, anne, yaşlı adam) nehre atması, karar sürecinin adil ve hakkaniyetli işlemediğini gösterir.",
+              "alt_answers": [
+                "Sistemin fiziksel sınava dayanması ve zenginlerin kendi yerlerine başkalarını sokabilmesi tam anlamıyla adalet sağlandığını göstermez.",
+                "Masumiyetin bu tür tehlikeli ve eşitsiz sınavlarla aranması hakkaniyetten uzaktır."
+              ],
+              "explanation": "Zanlının yerine başka birinin sınava sokulması ve sınavda hayatını kaybedenler olması, hukuki açıdan güvenilir ve adil bir yargılama olmadığını açıkça ortaya koymaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "92": {
+      "page": 92,
+      "pdf_page": 92,
+      "activities": [
+        {
+          "title": "Eski Çağ Medeniyet Havzaları Haritası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Avrupa Medeniyet Havzası",
+              "answer": "Romalılar ve Makedonlar gibi güçlü devletlerin kurulduğu, Roma İmparatorluğu ile Akdeniz havzasına hakim olan ve hukuk, mimari, yol yapım tekniklerinde gelişen medeniyet merkezidir.",
+              "alt_answers": [
+                "Roma ve Makedonya merkezli, hukuki düzenlemeler ve geniş yol ağlarıyla öne çıkan Avrupa medeniyetleri bölgesidir.",
+                "Akdeniz havzasını kontrol eden, Roma ve Yunan kültürünün harmanlandığı Avrupa medeniyet sahasıdır."
+              ],
+              "explanation": "Haritada üst sol köşede yer alan pembe alan Avrupa medeniyet havzasını ifade eder."
+            },
+            {
+              "label": "Anadolu Medeniyet Havzası",
+              "answer": "Hititler, Urartular, Frigler, Lidyalılar ve İyonyalılar gibi pek çok medeniyete ev sahipliği yapmış; tarım, ticaret, madencilik ve çivi yazısının Anadolu'ya taşınmasında köprü olmuştur.",
+              "alt_answers": [
+                "Hitit, Frig ve Lidya gibi özgün uygarlıkların doğduğu, kıtalar arası geçiş yolları üzerinde yer alan Anadolu medeniyetler bölgesidir.",
+                "Farklı kültürlerin buluştuğu, zengin maden yataklarına ve verimli tarım topraklarına sahip Anadolu havzasıdır."
+              ],
+              "explanation": "Haritada orta üst kısımdaki mor renkli alan Anadolu Medeniyet Havzası'nı göstermektedir."
+            },
+            {
+              "label": "Türkistan Medeniyet Havzası",
+              "answer": "Orta Asya'da İskitler ve Asya Hunları gibi konargöçer Türk topluluklarının yaşadığı; atın evcilleştirildiği, tunç ve demir işçiliğinde ilerlenen geniş bozkır bölgesidir.",
+              "alt_answers": [
+                "Orta Asya bozkırlarında kurulan, süvari birlikleriyle ve güçlü askeri teşkilatıyla tanınan Türkistan medeniyet sahasıdır.",
+                "İskit ve Hun gibi Türk topluluklarının varlık gösterdiği, hayvancılığın ve bozkır kültürünün geliştiği bölgedir."
+              ],
+              "explanation": "Haritanın sağ tarafındaki sarı renkli geniş coğrafya Türkistan Medeniyet Havzası'dır."
+            },
+            {
+              "label": "Mezopotamya Medeniyet Havzası",
+              "answer": "Fırat ve Dicle nehirleri arasında kalan, Sümer, Akad ve Asur gibi devletlerin kurulduğu; yazının, tekerleğin ve ilk yazılı kanunların ortaya çıktığı medeniyet beşiğidir.",
+              "alt_answers": [
+                "İki nehir arası anlamına gelen, Sümer ve Akad gibi ilk şehir devletlerinin ve yazının doğduğu verimli havzadır.",
+                "Fırat ile Dicle nehirleri arasında tarımın ve ilk gelişmiş hukuk sistemlerinin temellerinin atıldığı bölgedir."
+              ],
+              "explanation": "Haritada güneydoğu yönünde Fırat-Dicle nehir havzasını kapsayan kahverengi alandır."
+            },
+            {
+              "label": "Mısır Medeniyet Havzası",
+              "answer": "Nil Nehri etrafında kurulan, etrafı çöllerle çevrili olduğu için dış dünyaya kapalı ancak özgün ve dayanıklı bir medeniyet geliştiren; hiyeroglif yazısı ve piramitleriyle tanınan bölgedir.",
+              "alt_answers": [
+                "Nil nehrinin sularıyla hayat bulan, tıp, astronomi ve mimaride (piramitler) çığır açan Mısır medeniyet merkezidir.",
+                "Coğrafi konumu sayesinde dış tehlikelerden korunmuş, kendine has inanç ve yönetim sistemi kurmuş Nil havzasıdır."
+              ],
+              "explanation": "Haritanın güneyinde Nil nehri boyunca uzanan yeşil renkli alandır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "Eski Çağ Medeniyetlerinin Ordu Yapıları",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Devletler",
+            "Teşkilat (Askerî Yapı)",
+            "Teçhizat (Savaş Araç Gereçleri)"
+          ],
+          "table_rows": [
+            [
+              "Sümerler",
+              "Şehir devletleri (site) şeklinde örgütlenmişlerdi. 'Ensi' veya 'lugal' adı verilen kralların komutasında, zorunlu askerlik sistemine dayanan yaya ve savaş arabalı birlikler bulunur.",
+              "Bronz mızraklar, baltalar, miğferler, deri kalkanlar ve dört tekerlekli savaş arabaları."
+            ],
+            [
+              "Mısırlılar",
+              "Firavun'a bağlı daimi merkezî ordu bulunurdu. Piyade ve süvari birliklerinin yanı sıra yabancı paralı askerler de orduda görev alırdı.",
+              "Bronz ve bakır uçlu mızraklar, ok, yay, gürz, hafif savaş arabaları ve keten zırhlar."
+            ],
+            [
+              "Akadlar",
+              "Tarihteki ilk düzenli ve daimi (profesyonel) orduyu kurmuşlardır. Kral Sargon önderliğinde merkeziyetçi ve disiplinli bir askeri yapı oluşturmuşlardır.",
+              "Kompozit yaylar, mızraklar, kısa kılıçlar ve standartlaştırılmış tunç silahlar."
+            ],
+            [
+              "Hititler",
+              "Kralın başkomutanlığında, soylulardan oluşan savaş araba birlikleri ve piyadelerden meydana gelen feodal karakterli bir ordu sistemi vardı.",
+              "İki tekerlekli hızlı savaş arabaları, tunç kılıçlar, baltalar ve gelişmiş metal savunma teçhizatları."
+            ],
+            [
+              "Romalılar",
+              "Disiplinli lejyonlardan oluşan profesyonel ve daimi ordu sistemi vardı. Askerler uzun yıllar hizmet eder, vatandaşlık hakkı veya toprakla ödüllendirilirdi.",
+              "Gladius (kısa kılıç), pilum (mızrak), scutum (dikdörtgen büyük kalkan), zırh ve miğferler."
+            ],
+            [
+              "Asya Hunları",
+              "Mete Han tarafından kurulan onluk sistemle teşkilatlandırılmış, daimi ve tamamen süvarilerden oluşan dünyanın ilk disiplinli Türk ordusudur.",
+              "Manevra kabiliyeti yüksek hızlı atlar, ok, yay (özellikle ıslıklı ok), kılıç ve zırhlar."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Tablo kitaptaki tüm Eski Çağ devletlerinin ordu ve teçhizat yapısını eksiksiz doldurur."
+        },
+        {
+          "title": "Değerlendirelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yönetim ve Ordu Karşılaştırma Metni",
+              "answer": "Eski Çağ'da Sümerler ve Mısırlılar gibi ilk devletler teokratik yönetim anlayışına ve dönemsel ordu sistemlerine sahipken, Akadlar ve Romalılar profesyonel daimi ordularla merkeziyetçi imparatorluklar kurmuşlardır. Hititler feodal askeri yapılarıyla öne çıkarken, Asya Hunları Mete Han'ın getirdiği onluk sistem ve tamamen süvarilerden oluşan ordusuyla bozkır taktiklerinde üstünlük sağlamıştır. Yerleşik medeniyetler sur içi savunma ve ağır savaş arabalarına ağırlık verirken, Türkler hızlı manevra kabiliyeti ve okçulukta avantaj elde etmiştir.",
+              "alt_answers": [
+                "Eski Çağ medeniyetleri yönetimde teokratik ve mutlakiyetçi anlayışları benimsemiş, ordularını ise coğrafi koşullarına göre şekillendirmiştir. Mezopotamya ve Mısır yaya ve araba ağırlıklı ordular kurarken, Roma profesyonel lejyonlar, Asya Hunları ise onluk süvari teşkilatıyla askeri tarihe yön vermiştir.",
+                "Eski Çağ'da devletlerin yönetim biçimleri ordu yapılarını doğrudan etkilemiştir. Merkezi otoritelerini güçlü tutmak isteyen Romalılar ve Akadlar daimi ordular kurmuş, Asya Hunları ise bozkır şartlarına uygun onluk süvari sistemiyle güçlü bir savunma ve taarruz gücü elde etmiştir."
+              ],
+              "explanation": "Öğrencinin Sümer, Mısır, Akad, Hitit, Roma ve Asya Hun devletlerinin yönetim ile ordu sistemlerini karşılaştırarak güçlü ve zayıf yönlerini sentezlemesi beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "135": {
+      "page": 135,
+      "pdf_page": 135,
+      "activities": [
+        {
+          "title": "Urartularla İlgili Olgu ve Görüşler Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Olgular",
+            "Görüşler"
+          ],
+          "table_rows": [
+            [
+              "Urartular, Van (Tuşpa) merkezli olarak Doğu Anadolu bölgesinde kurulmuş bir devletçiktir.",
+              "Urartu mimarisi ve taş işçiliği, bölgenin zorlu coğrafi koşullarına mükemmel şekilde uyarlanmıştır."
+            ],
+            [
+              "Şamran (Menua) Kanalı tarımsal sulama amacıyla yapılmış olup günümüzde de kullanılmaktadır.",
+              "Urartu kaya mezarları ve kaleleri, kralların gücünü ve ölümden sonraki hayata inancı simgelemektedir."
+            ],
+            [
+              "Urartular çivi yazısı ve resim yazısını (hieroglif) kullanmışlardır.",
+              "Urartu metal işçiliği, madenlerin işlenmesinde Dönemine göre oldukça ileri bir düzeyde olunduğunu gösterir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "İnanç, Bilim ve Sanat Sınıflandırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İnanç",
+            "Bilim",
+            "Sanat"
+          ],
+          "table_rows": [
+            [
+              "Haldi başta olmak üzere çok tanrılı bir din anlayışına sahiptiler; ölen krallar için kaya mezarları ve hutbeler (steller) yaptırmışlardır.",
+              "Şamran Kanalı gibi gelişmiş mühendislik projeleri gerçekleştirmişler, madencilikte ve çivi yazısı ile hesap tutmada ilerlemişlerdir.",
+              "Tunçtan heykelcikler, kabartmalar, kemer ve kalkan gibi madeni eşyalar üzerinde zengin süsleme sanatları uygulamışlardır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Van Müzesi Sanat Eseri İncelemesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Dikkatinizi çeken eser hangisidir?",
+              "answer": "Urartu tunç iğnesi ve üzerindeki mitolojik figür işlemeleri.",
+              "alt_answers": [
+                "Van müzesinde sergilenen Urartu kemer kalıntısı ve üzerindeki kabartmalar.",
+                "Urartu dönemi tunç kalkan ve üzerindeki hayat ağacı motifi."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "İncelediğiniz sanat eserinde neler görüyorsunuz? Açıklayınız.",
+              "answer": "Eserde geometrik motifler, dağ keçisi figürleri ve kutsal hayat ağacı sembolleri yer almaktadır.",
+              "alt_answers": [
+                "Mitolojik hayvan figürleri ile dönemin inanç dünyasını yansıtan kabartma motifler görülmektedir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Sizce eserde renkler uyumlu mu? Sizce eser özgün mü?",
+              "answer": "Eser metal (tunç) renginde olup zamanla oluşan pas tonlarıyla uyumludur; kendine has ikonografisiyle oldukça özgündür.",
+              "alt_answers": [
+                "Renkler doğal maden tonlarındadır ve dönemin sanat anlayışını yansıtan özgün bir tasarıma sahiptir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "İncelediğiniz sanat eseri ile sanatçı ne/neler anlatmış olabilir? Medeniyetin özellikleri ile ilgili hangi çıkarımlarda bulunursunuz? Açıklayınız.",
+              "answer": "Sanatçı, doğanın bereketini ve tanrılara olan bağlılığı anlatmıştır; Urartuların maden işçiliğinde çok ileri olduğunu gösterir.",
+              "alt_answers": [
+                "Eser, Urartuların dini inançlarını ve estetik anlayışlarını gelecek nesillere aktarmak amacıyla yapılmıştır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "İncelediğiniz sanat eserini beğendiniz mi? Bu eseri siz yapsaydınız nasıl yapardınız?",
+              "answer": "Evet, detaycılığı etkileyici. Ben yapsaydım modern çizgilerle geleneksel motifleri harmanlardım.",
+              "alt_answers": [
+                "Oldukça estetik buldum. Bu eseri ben yapsaydım farklı metal alaşımları ve renkler kullanabilirdim."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "117": {
+      "page": 117,
+      "pdf_page": 117,
+      "activities": [
+        {
+          "title": "Sayfa Sonu Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Eski Çağ medeniyetlerinde aile devletin ve toplumun temel yapı taşı olarak görülmüştür. Medeniyetten medeniyete değişmekle birlikte genel olarak aile yapısı ataerkil özellikler taşımıştır. Örneğin Roma'da aile reisi olan erkek en üstün söz sahibiyken, Türklerde kadın konargöçer yaşam tarzının da etkisiyle erkeğe eşit bir şekilde ailenin ve toplumun merkezinde yer almıştır.",
+              "alt_answers": [
+                "Toplumların düzenini sağlamak ve devam ettirmek için aile kurumuna büyük önem verilmiş, kadınların ve erkeklerin hakları medeniyetlerin yasaları ya da töreleriyle düzenlenmiştir.",
+                "Eski Çağ toplumlarında aile yapısı genellikle babaya dayalı olsa da Türklerde ve bazı medeniyetlerde kadınlar sosyal hayatta ve aile içinde önemli konumlara sahip olmuştur."
+              ],
+              "explanation": "Metinde Roma, Türk ve İskit gibi farklı Eski Çağ toplumlarında aile içi yetkiler, kadının statüsü ve evlilik hukuku karşılaştırmalı olarak ele alınmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "119": {
+      "page": 119,
+      "pdf_page": 119,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görüyorum",
+              "answer": "Türklerde kadının ve erkeğin konargöçer yaşam şartları gereği sosyal hayatta ve aile içinde eşit haklara sahip olduğunu, savaşçı özellikleriyle ön plana çıktığını görüyorum.",
+              "alt_answers": [
+                "Eski Türk toplumlarında ailenin devletin temeli sayıldığını ve babanın yetkilerinin sınırsız olmayıp çocuklarını yetiştirmekle yükümlü olduğunu görüyorum."
+              ],
+              "explanation": "Görsellerde ve metinde İskit kadın ve erkek savaşçıların yan yana mücadele etmesi ve aile yapısının özellikleri incelenmiştir."
+            },
+            {
+              "label": "Düşünüyorum",
+              "answer": "Türklerde kadının toplumdaki değerinin diğer pek çok Eski Çağ medeniyetine kıyasla çok daha yüksek ve merkezi bir konumda olduğunu düşünüyorum.",
+              "alt_answers": [
+                "Ataerkil yapıya rağmen törenin kadını koruyan ve erkeğin haklarını sınırlayan dengeli bir yapıya sahip olduğunu düşünüyorum."
+              ],
+              "explanation": "Türk aile yapısındaki töre kurallarının ve konargöçer yaşamın kadınlara sağladığı haklar analiz edilmiştir."
+            },
+            {
+              "label": "Merak Ediyorum",
+              "answer": "Türk kadınının devlet yönetiminde ve kurultayda hakanın yanında yer alıp almadığını merak ediyorum.",
+              "alt_answers": [
+                "Eski Türklerde kadınların askerî eğitim alıp almadıklarını ve ordu içinde komutanlık yapıp yapmadıklarını merak ediyorum."
+              ],
+              "explanation": "Öğrencinin konuyu derinleştirmek için üretebileceği merak unsurlarına yer verilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Benim Düşüncem",
+              "answer": "Eski Türk toplumunda yaşamak isterdim; çünkü bu medeniyette kadınlar eve kapatılmamış, hayatın her alanında erkekle eşit konumda yer almış ve aile bireylerine değer verilmiştir.",
+              "alt_answers": [
+                "Özgür ve adil bir yaşam sürebilmek için kadınlara sosyal ve ekonomik hakların tanındığı Eski Türk kültürünü tercih ederdim."
+              ],
+              "explanation": "Seçilen medeniyetin sunduğu haklar ile günümüz değerleri ilişkilendirilerek gerekçelendirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "143": {
+      "page": 143,
+      "pdf_page": 143,
+      "activities": [
+        {
+          "title": "Grup Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Hiçbir Zaman",
+            "Ara Sıra",
+            "Çoğu Zaman",
+            "Her Zaman",
+            "Görüşler"
+          ],
+          "table_rows": [
+            [
+              "1. Grup üyeleri pano hazırlama sürecinde araç gereç ve kaynak kullanımı bakımından birbirleriyle yardımlaştı.",
+              "",
+              "",
+              "",
+              "X",
+              "Uyumlu bir çalışma yürüttük."
+            ],
+            [
+              "2. Grup üyeleri panoyu hazırlarken birbirlerinin görüşlerini dikkatle dinledi.",
+              "",
+              "",
+              "",
+              "X",
+              "Fikir alışverişine önem verdik."
+            ],
+            [
+              "3. Gruptaki tüm öğrenciler pano hazırlama sürecine katıldı ve üzerine düşen sorumlulukları yerine getirdi.",
+              "",
+              "",
+              "",
+              "X",
+              "Herkes görevini eksiksiz yaptı."
+            ],
+            [
+              "4. Grup üyeleri çalışmanın her aşamasında birbirleriyle görüş alışverişi yaptı.",
+              "",
+              "",
+              "",
+              "X",
+              "Kararları ortak aldık."
+            ],
+            [
+              "5. Grup üyeleri çalışmanın her aşamasında birbirlerine saygılı davrandı.",
+              "",
+              "",
+              "",
+              "X",
+              "Karşılıklı anlayış hakimdi."
+            ],
+            [
+              "6. Grup üyeleri çalışmanın her aşamasında ulaştıkları çıkarımları birbirleriyle paylaştı.",
+              "",
+              "",
+              "",
+              "X",
+              "Bilgileri sürekli aktardık."
+            ],
+            [
+              "7. Grup üyeleri pano hazırlama etkinliği boyunca zamanı verimli kullandı.",
+              "",
+              "",
+              "",
+              "X",
+              "Planlanan sürede bitirdik."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Performans Görevi Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Grubumuzun güçlü yanları, üyeler arasındaki güçlü iletişim, iş bölümüne sadık kalınması ve araştırmaların güvenilir kaynaklardan yapılmasıdır.",
+              "alt_answers": [
+                "Görev dağılımını adil yapmamız ve yardımlaşma ruhumuz en güçlü yanımızdı.",
+                "Zamanı iyi yönetmemiz ve farklı kaynaklardan bilgi bulmamız başarımızı artırdı."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Grup olarak görsel materyal bulma aşamasında ve sanal pano uygulamalarının kullanımında bazı teknik zorluklar yaşadık.",
+              "alt_answers": [
+                "Bilgileri kısa ve öz özetlerken ve tasarım yaparken biraz zorlandık.",
+                "Zaman zaman kaynak taramasında farklı görüşleri birleştirmede tereddüt ettik."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Daha nitelikli çalışmalar için dijital araçları daha aktif kullanmayı, önceden detaylı bir zaman çizelgesi hazırlamayı öneririz.",
+              "alt_answers": [
+                "Araştırma aşamasını daha erken başlatabilir ve uzman görüşlerine daha çok başvurabiliriz.",
+                "Grup içi toplantı sıklığını artırarak taslak kontrollerini daha sık yapabiliriz."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "148": {
+      "page": 148,
+      "pdf_page": 148,
+      "activities": [
+        {
+          "title": "Konargöçer Yaşamın Farklı Boyutları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kimmerler, İskitler (Sakalar), Sarmatlar ve Hun Türkleri.",
+              "alt_answers": [
+                "Türkistan'da MÖ dönemlerde yaşamış Kimmer, İskit, Sarmat ve Hun topluluklarıdır.",
+                "Tarihi kaynaklara göre İskitler, Kimmerler, Sarmatlar ve Hunlar konargöçer Türk topluluklarıdır."
+              ],
+              "explanation": "Metinde geçen kronolojik sıraya göre MÖ 1200'lerden itibaren bölgede varlık gösteren topluluklar yazılmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Konargöçer yaşamda temel geçim kaynağı hayvancılık olmuş; ayrıca dokumacılık, demircilik ve ticaret de ekonomik hayatı desteklemiştir.",
+              "alt_answers": [
+                "Ekonomi büyük ölçüde hayvancılığa dayanırken, elde edilen ürünler komşu medeniyetlerle ticarette kullanılmıştır.",
+                "At, koyun ve sığır yetiştiriciliğinin yanı sıra demir işçiliği ve dokumacılık önemli ekonomik faaliyetlerdendir."
+              ],
+              "explanation": "Hayvancılık temel geçim kaynağıyken yün, keçe, halı üretimi ve demir eşyalar ticaretin temelini oluşturmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "169": {
+      "page": 169,
+      "pdf_page": 169,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Türk toplulukları konargöçer bir yaşam tarzına sahip olup hayvancılıkla geçinmiş, sürüleri için otlak arayışında olmuşlardır. Savaşçı, disiplinli ve cihan hakimiyeti ülküsüne sahip toplumlardır. Germen kavimleri ise ormanlık ve bataklık bölgelerde yaşamış, savaşmayı seven, hızlı nüfus artışına sahip, savaşçı ve siyasi mücadeleler içinde olan bir topluluktur.",
+              "alt_answers": [
+                "Türkler hayvancılığa dayalı bozkır kültürü sürerken, Germenler zorlu iklim koşullarında yaşayan ve savaşçılığı öne çıkaran kavimlerdir.",
+                "Her iki topluluk da savaşçı özellikler taşımakla birlikte, Türkler konargöçer hayvancılıkla, Germenler ise coğrafi zorluklar içindeki bölgelerde yaşamıştır."
+              ],
+              "explanation": "Metinlerdeki Kaynak A, B, C ve D incelendiğinde Türklerin otlak ve hayvan odaklı bozkır yaşamı, Germenlerin ise zorlu coğrafya ve savaşçı yapıları açıkça görülmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Sosyal",
+              "answer": "Nüfus artışı, boylar arası mücadeleler, iç çekişmeler ve yaşam tarzından kaynaklı sosyal etkenler.",
+              "alt_answers": [
+                "Hızlı nüfus artışı ve toplumsal yapının getirdiği mücadeleler.",
+                "Toplumların savaşçı karakteri ve sosyal huzursuzluklar."
+              ],
+              "explanation": "Sosyal nedenler arasında nüfus kalabalığı ve boylar arası rekabet yer alır."
+            },
+            {
+              "label": "Siyasi",
+              "answer": "Siyasi güç mücadeleleri, baskılar, fetih arzuları ve devletlerin yıkılması veya zayıflaması.",
+              "alt_answers": [
+                "Devletlerin baskısı ve siyasi otorite boşlukları.",
+                "Cihan hakimiyeti ülküsü ve siyasi çekişmeler."
+              ],
+              "explanation": "Siyasi nedenler dış baskılar ve egemenlik kurma isteğiyle ilgilidir."
+            },
+            {
+              "label": "İktisadi",
+              "answer": "Kuraklık, otlak darlığı, geçim sıkıntısı, tarım alanlarının yetersizliği ve kıtlık.",
+              "alt_answers": [
+                "Ekonomik yetersizlikler ve hayvanlar için otlak bulma zorunluluğu.",
+                "İklimsel kuraklığın ekonomik yaşamı olumsuz etkilemesi."
+              ],
+              "explanation": "İktisadi nedenlerin temelinde geçim kaynaklarının daralması yatar."
+            },
+            {
+              "label": "Coğrafi",
+              "answer": "İklim değişiklikleri, sert kış şartları, ormanlık ve bataklık coğrafya ile su baskınları.",
+              "alt_answers": [
+                "Olumsuz iklim koşulları ve coğrafi engeller.",
+                "Yağışsızlık, kuraklık ve coğrafi şartların yaşamı zorlaştırması."
+              ],
+              "explanation": "Coğrafi nedenler bölgenin iklimi ve fiziki özellikleriyle doğrudan ilişkilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><path d='M440 160 L320 80 M440 160 L320 240 M320 80 L180 80 M320 240 L180 240' stroke='#2563eb' stroke-width='3' fill='none'/><circle cx='440' cy='160' r='35' fill='#dc2626'/><text x='440' y='155' fill='#ffffff' font-size='11' text-anchor='middle' font-weight='bold'>Göçlerin</text><text x='440' y='170' fill='#ffffff' font-size='11' text-anchor='middle' font-weight='bold'>Nedenleri</text><circle cx='320' cy='80' r='22' fill='#1e293b'/><text x='320' y='84' fill='#ffffff' font-size='11' text-anchor='middle'>Siyasi</text><circle cx='320' cy='240' r='22' fill='#1e293b'/><text x='320' y='244' fill='#ffffff' font-size='11' text-anchor='middle'>Coğrafi</text><circle cx='180' cy='80' r='22' fill='#16a34a'/><text x='180' y='84' fill='#ffffff' font-size='11' text-anchor='middle'>Sosyal</text><circle cx='180' cy='240' r='22' fill='#d97706'/><text x='180' y='244' fill='#ffffff' font-size='11' text-anchor='middle'>İktisadi</text><text x='180' y='55' fill='#1e293b' font-size='11' text-anchor='middle'>Nüfus ve Boy Mücadelesi</text><text x='180' y='275' fill='#1e293b' font-size='11' text-anchor='middle'>Kuraklık ve Otlak Darlığı</text><text x='320' y='55' fill='#1e293b' font-size='11' text-anchor='middle'>Siyasi Baskı ve Fetih</text><text x='320' y='275' fill='#1e293b' font-size='11' text-anchor='middle'>İklim ve Coğrafi Şartlar</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "173": {
+      "page": 173,
+      "pdf_page": 173,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Görseldeki insanlar avcılık, besicilik ve göçebe yaşam tarzı sürdürdükleri için korunma, barınma, avlanma ve savaş amaçlı kesici/delici silahlara, binek hayvanlarına, koruyucu giysilere ve çadırlara ihtiyaç duymuşlardır.",
+              "alt_answers": [
+                "Yaşadıkları zorlu iklim ve göçebe yaşam koşulları nedeniyle güvenlik, beslenme ve barınma ihtiyaçlarını karşılayacak teçhizata gereksinim duydukları söylenebilir.",
+                "Sürekli göç halinde olmaları ve askerî mücadeleler vermeleri, silah, at ve dayanıklı kıyafetler kullanmalarını zorunlu kılmıştır."
+              ],
+              "explanation": "Görselde Germen kabilelerinin göç hareketleri ve savaşçı özellikleri yansıtılmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Nüfus artışı, kuraklık, verimsiz topraklar, otlak yetersizliği, iç siyasi kavgalar ve Hunların baskısı gibi nedenlerle göç etmişlerdir.",
+              "alt_answers": [
+                "Ekonomik sıkıntılar, iklim şartlarının elverişsizleşmesi ve Asya'dan gelen Hun baskısı göçün temel sebebidir.",
+                "Yaşanılan coğrafi zorluklar ve dış baskılar Germen kabilelerini yeni vatan aramaya yöneltmiştir."
+              ],
+              "explanation": "Metinde ve kaynaklarda Germenlerin ekonomik zorluklar ve dış tehditler nedeniyle göç ettiği belirtilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Roma İmparatorluğu parçalanmış, merkezi otorite zayıflamış ve Avrupa'da küçük Germen krallıkları ile feodalite rejimi ortaya çıkmıştır.",
+              "alt_answers": [
+                "Roma'nın yıkılmasıyla siyasi birlik bozulmuş, kıtada krallıklar ve derebeylikler kurulmuştur.",
+                "Avrupa'nın siyasi yapısı değişerek çok sayıda küçük ve bağımsız yönetim birimine bölünmüştür."
+              ],
+              "explanation": "Kavimler Göçü, Roma İmparatorluğu'nun siyasi bütünlüğünü sarsarak Orta Çağ Avrupa'sının yeni siyasi haritasını oluşturmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "174": {
+      "page": 174,
+      "pdf_page": 174,
+      "activities": [
+        {
+          "title": "Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Batı Roma İmparatorluğu 476 yılında yıkılmış, merkezi otorite kaybolmuş ve Avrupa'da Karanlık Çağ ile feodalizm dönemi başlamıştır.",
+              "alt_answers": [
+                "İmparatorluğun çöküşüyle birlikte Avrupa'da uzun sürecek bir iktidar boşluğu ve otoritesizlik dönemi yaşanmıştır.",
+                "Roma'nın yıkılışı kıtada siyasi parçalanmaya ve feodal düzenin egemen olmasına yol açmıştır."
+              ],
+              "explanation": "Metinde Batı Roma'nın çöküş süreci ve sonrasındaki feodal yapılanma detaylıca açıklanmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Vandalların Roma'yı yağmalayıp kültürel anıtları yıkması, günümüzdeki kültür ve sanat varlıklarına zarar verme davranışı olan 'Vandalizm' kavramına adını vermiştir.",
+              "alt_answers": [
+                "Tarihî eserlerin tahrip edilmesi geleneği, Vandalların Roma istilasındaki yıkıcı eylemleriyle özdeşleşerek Vandalizm terimini doğurmuştur.",
+                "Vandalların yıkıcı yağmaları, günümüzde tarihî değerleri kasıtlı olarak yok etme anlamında kullanılan Vandalizm kelimesinin kökenini oluşturmuştur."
+              ],
+              "explanation": "Vandalların Roma'ya girdiklerinde yaptıkları tahribat tarihsel bir terimin doğuşuna kaynaklık etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "187": {
+      "page": 187,
+      "pdf_page": 187,
+      "activities": [
+        {
+          "title": "Bilgi Görselini İnceleyerek Soruları Cevaplayınız",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hristiyanlık, İslamiyet, Zerdüştlük ve Budizm gibi dinlerin geniş coğrafyalara yayıldığı görülmektedir.",
+              "alt_answers": [
+                "Haritaya bakıldığında Hristiyanlık ve İslamiyet gibi ilahi dinlerin yanı sıra Budizm ve Zerdüştlük gibi inançların da geniş bölgelerde etkili olduğu söylenebilir.",
+                "Doğum döneminde Hristiyanlık Avrupa ve Orta Doğu'da, İslamiyet Arap Yarımadası'nda, diğer inançlar ise Asya'nın farklı bölgelerinde yayılım göstermiştir."
+              ],
+              "explanation": "Haritadaki imparatorlukların resmi inançları ve coğrafi dağılımları incelenerek bu sonuca ulaşılmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Siyasi birlik olmayıp kabileler arası mücadeleler yaşanmış, sosyal hayatta kabilecilik ve sınıf ayrımı görülmüş, ekonomik yaşam ticarete dayanmış, kültürel olarak ise panayırlarda şiir yarışmaları düzenlenmiştir.",
+              "alt_answers": [
+                "Arap Yarımadası'nda siyasi otorite yoktu, kabileler halinde yaşanıyor, ekonomi ticarete dayanıyordu ve putperestlik yaygındı.",
+                "Kabile çatışmalarının yaygın olduğu, sosyal sınıfların bulunduğu ve kültürel faaliyet olarak şiirin ön planda olduğu bir yapı mevcuttu."
+              ],
+              "explanation": "Önceki sayfadaki metin ve harita açıklamalarında Arap Yarımadası'nın toplumsal ve siyasi yapısı detaylıca verilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "610 yılında Hira Mağarası'nda ilk vahyin gelmesi, 622 yılında Medine'ye hicret edilerek İslam devletinin temellerinin atılması ve 632 yılında Veda Hutbesi ile vefat etmesi.",
+              "alt_answers": [
+                "Peygamberlik görevinin başlaması, Medine'ye hicret ve Veda Haccı ile Veda Hutbesi Hz. Muhammed'in hayatındaki en önemli dönüm noktalarıdır.",
+                "İlk vahiy ile irşat faaliyetlerinin başlaması, Hicret ile devletleşme sürecine geçilmesi ve vefatı süreçteki ana aşamalardır."
+              ],
+              "explanation": "Hz. Muhammed'in hayatındaki ana milatlar kronolojik olarak İslam tarihi temel alınarak sıralanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "189": {
+      "page": 189,
+      "pdf_page": 189,
+      "activities": [
+        {
+          "title": "Çin İmparatorluğu'ndaki siyasi ve askerî gelişmeleri gösteren tarih şeridi",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Tarih Şeridi",
+              "answer": "MÖ 221 yılında Qin Hanedanlığı ile siyasi birlik sağlanmış, MS 220'ye kadar hanedanlıklar dönemi sürmüş, 580'de Sui Hanedanlığı tekrar birleştirmiş, 618-906 yılları arasında Tang Hanedanlığı dönemi yaşanmış ve 751 Talas Savaşı ile Çin Türkistan'daki nüfuzunu kaybetmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><line x1=\"40\" y1=\"160\" x2=\"520\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"80\" cy=\"160\" r=\"6\" fill=\"#2563eb\"/><text x=\"80\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\" font-weight=\"bold\">MÖ 221</text><text x=\"80\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" fill=\"#475569\">Qin Siyasi Birlik</text><circle cx=\"200\" cy=\"160\" r=\"6\" fill=\"#2563eb\"/><text x=\"200\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\" font-weight=\"bold\">MS 220</text><text x=\"200\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" fill=\"#475569\">Merkezi Otorite Kaybı</text><circle cx=\"320\" cy=\"160\" r=\"6\" fill=\"#2563eb\"/><text x=\"320\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\" font-weight=\"bold\">618 - 906</text><text x=\"320\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" fill=\"#475569\">Tang Hanedanlığı</text><circle cx=\"440\" cy=\"160\" r=\"6\" fill=\"#dc2626\"/><text x=\"440\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\" font-weight=\"bold\">751</text><text x=\"440\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" fill=\"#475569\">Talas Savaşı</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "156": {
+      "page": 156,
+      "pdf_page": 156,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Tarım Devrimi ile birlikte insanlar göçebe hayattan yerleşik hayata geçmiştir; ekonomi ise avcılık ve toplayıcılıktan tarım ve hayvancılığa dayalı üretici ekonomiye dönüşmüştür. Benzerlik olarak her iki dönemde de temel amaç beslenme ve barınma ihtiyacının karşılanmasıdır.",
+              "alt_answers": [
+                "Yerleşme ve ekonomi arasında doğrudan bir bağ vardır; kalıcı köylerin kurulması tarımsal üretimi zorunlu kılmış, bu da üretim ekonomisini doğurmuştur.",
+                "Göçebelikten yerleşikliğe geçiş, üretim faaliyetlerinin başlamasıyla birlikte toplulukların yaşam tarzını tamamen dönüştürmüştür."
+              ],
+              "explanation": "Tarım devriminin yerleşik hayata ve üretime etkisi gerekçeleriyle açıklanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Tarım Devrimi insanlık tarihinin en önemli dönüm noktalarından biridir. Köylerin kurulması, hayvanların evcilleştirilmesi, çanak çömlek yapımı ve artan üretim toplumsal iş bölümünü ve medeniyetin gelişimini hızlandırmıştır.",
+              "alt_answers": [
+                "İnsanlığın doğaya bağımlılığını azaltan ve kalıcı yerleşimlerin önünü açan devrim niteliğinde bir süreçtir.",
+                "Üretici yaşama geçiş, günümüz medeniyetinin temel taşlarını atmış ve insanlık tarihinde köklü değişimlere yol açmıştır."
+              ],
+              "explanation": "Tarım devriminin insanlık tarihindeki yapısal etkileri değerlendirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4-6. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "1, 4, 5, 9, 14, 15",
+              "alt_answers": [],
+              "explanation": "Hunların yönetim ve ordu sistemleri: Onlu sistem, Kut, Süvari, Islık çalan ok, İmparatorluk, Turan taktiği."
+            },
+            {
+              "label": "5.",
+              "answer": "3, 6, 11, 14, 16",
+              "alt_answers": [],
+              "explanation": "İmparatorluk Dönemi Roma Devleti: Senato, Lejyon, Cumhuriyet, İmparatorluk, Kaplumbağa dizilişi."
+            },
+            {
+              "label": "6.",
+              "answer": "2, 7, 8, 10, 12, 13, 14",
+              "alt_answers": [],
+              "explanation": "Mezopotamya ve Anadolu medeniyetleri: Monarşi, Başrahip, Tanrı kral, Kale, Piramit, Kent devleti, İmparatorluk."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "190": {
+      "page": 190,
+      "pdf_page": 190,
+      "activities": [
+        {
+          "title": "Çin İmparatorluğu Yönetim ve Ordu Yapısı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Alan",
+            "Özellikleri"
+          ],
+          "table_rows": [
+            [
+              "Yönetim Yapısının Özellikleri",
+              "Hükümdar Gök dinine göre göğün yeryüzündeki temsilcisidir ve 'Gök'ün oğlu' unvanını taşır. Hükümdarlık baba oğula geçer. Devletin başında başbakan ve üç sekreterlik bulunur. Sınır bölgelerinde 'duhu zhidu' adı verilen valilik sistemleri kurulmuştur."
+            ],
+            [
+              "Ordu Yapısının Özellikleri",
+              "Ordu genellikle piyadeler ve özel olarak seçilmiş hafif süvari birliklerinden oluşmaktadır. Çinli subaylar savaşlarda kılıç, miğfer ve zırh kullanmıştır. Tarım bölgelerinde 'tuntian' adı verilen askeri tarım toplulukları sistemi kurulmuştur."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "192": {
+      "page": 192,
+      "pdf_page": 192,
+      "activities": [
+        {
+          "title": "Sâsânî İmparatorluğu Metin İncelemesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sâsânî İmparatorluğu yönetiminde hükümdarlar 'şahanşah' unvanı kullanmış, kararlar divan kurullarında ve danışma meclisinde görüşülerek alınmıştır. Ordu ise onluk sisteme göre teşkilatlanmış, ağırlıklı olarak hafif ve ağır süvariler ile savaş fillerinden oluşmuştur.",
+              "alt_answers": [
+                "Sâsânîlerde merkeziyetçi bir yönetim anlayışı hâkim olup devlet işleri divanlarca yürütülmüştür. Ordu yapısında ise süvariler ve savaş filleri en önemli vurucu gücü oluşturmuştur.",
+                "Hükümdarların yetkilerinin kanun ve geleneklerle sınırlandığı Sâsânîlerde, ordu onluk sistemle organize edilmiş ve temel askeri sınıf süvarilerden meydana gelmiştir."
+              ],
+              "explanation": "Kaynaklarda geçen bilgiler doğrultusunda Sâsânîlerin idari mekanizması ve askeri gücü özetlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "175": {
+      "page": 175,
+      "pdf_page": 175,
+      "activities": [
+        {
+          "title": "Avrupa Hun Devleti ile İlgili Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Siyasi birlik bozulmuş, feodalite ortaya çıkmıştır. Sosyal hayatta eşitsizlik artmış, soylular ve ruhbanlar güçlenirken halk yoksullaşmıştır. Kültürel ve ekonomik üretim en aza inmiştir.",
+              "alt_answers": [
+                "Merkezi otoritelerin yıkılmasıyla küçük krallıklar ve derebeylikler kurulmuş, ekonomik ve kültürel hayat gerilemiştir.",
+                "Avrupa'da siyasi parça-parçalanma yaşanmış, halk yoksullaşarak güvenlik odaklı feodal düzene geçilmiştir."
+              ],
+              "explanation": "Batı Roma'nın yıkılması krallıkları ortadan kaldırmış, koruma ihtiyacı feodaliteyi doğurmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "Medeniyetin beşiği olan Roma'nın barbar kavimler tarafından yağmalanması, sanat eserlerinin ve binlerce masum insanın kurban edilmesi büyük bir insanlık dramı ve kültürel felaket olarak duyurulurdu.",
+              "alt_answers": [
+                "Roma'nın barbarlarca talan edilmesi, antik dünyanın en büyük kültürel yıkımı ve trajedi olarak manşetlere taşınırdı.",
+                "Tarihin en ihtişamlı şehrinin vandallarca yıkılması, sanat ve medeniyetin sonu olarak haberleştirilirdi."
+              ],
+              "explanation": "Vandalların Roma'yı yağmalaması tarihte kültür varlıklarının yok edilmesiyle eş anlamlıdır."
+            },
+            {
+              "label": "3.",
+              "answer": "Tarihî eserlere, kamu mallarına, parklara, doğaya veya başkalarına ait eşyalara bilerek ve kasıtlı olarak zarar verme eylemleri için vandallık ifadesi kullanılır.",
+              "alt_answers": [
+                "Kamusal alanlara, sanat eserlerine veya çevreye kasıtlı olarak zarar verilmesi durumuna vandallık denilmektedir.",
+                "Kültürel mirası veya ortak kullanım alanlarını acımasızca tahrip etme eylemleri bu kapsamdadır."
+              ],
+              "explanation": "Kelime kökenini Vandalların Roma'yı yıkıp yakmasından almaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "Merkezi krallıkların yıkılması, güvenlik sorunlarının artması, dış göçler ve saldırılar sonucunda halkın korunmak için yerel güçlü kişilere (derebeylerine) sığınması etkili olmuştur.",
+              "alt_answers": [
+                "Merkezi otoritelerin zayıflaması ve can güvenliğinin kalmaması, halkı toprak sahiplerinin himayesine girmeye yöneltmiştir.",
+                "İmparatorlukların çöküşüyle oluşan otorite boşluğu ve sürekli savaş ortamı feodalizmi doğurmuştur."
+              ],
+              "explanation": "Güvenlik ve toprak koruma ihtiyacı feodal sistemin temelini oluşturur."
+            },
+            {
+              "label": "5.",
+              "answer": "Katılıyorum; çünkü bu göç antik çağın sonunu getirmiş, Roma'yı yıkmış ve Avrupa'da bin yıl sürecek karanlık, içine kapanık feodal bir dönemin başlamasına yol açmıştır.",
+              "alt_answers": [
+                "Kavimler Göçü, Avrupa'nın etnik ve siyasi yapısını kökten değiştirdiği için tarihçilerin 'karanlık çağ' nitelemesi haklıdır.",
+                "Medeniyetin gerilemesi ve eski kültürün yok olması açısından dönemin felaket olarak nitelendirilmesi uygundur."
+              ],
+              "explanation": "Göçler sonucunda üretim düşmüş, ticaret durmuş ve bilimsel gerileme yaşanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "176": {
+      "page": 176,
+      "pdf_page": 176,
+      "activities": [
+        {
+          "title": "Asya'da Değişim ve Hunlar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hunlar, batıya doğru yaptıkları göçler ve seferlerle Batı Asya'daki siyasi yapıyı değiştirmiş, bölgeye Türk boylarını yerleştirerek ilk defa Batı Asya'nın Türkleşmesini sağlamıştır.",
+              "alt_answers": [
+                "Türkistan'dan batıya göç eden Hunlar, askeri üstünlükleriyle bölgeyi egemenlikleri altına alarak Türkleşme sürecini başlatmıştır.",
+                "Bölgedeki yerli kavimleri dağıtan Hunlar, kalabalık kitleler halinde Batı Asya'ya yerleşerek bu coğrafyanın Türkleşmesine öncülük etmiştir."
+              ],
+              "explanation": "Hunların MS 4. yüzyıl sonundaki batı göçü bölgedeki demografik yapıyı Türkler lehine değiştirmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Doğu Roma'nın entrikalarını engellemek ve vergiye bağlamak için baskı politikası izlenmiş; Batı Roma topraklarına saldıran ortak düşman kavimlerle mücadele etmek için ise Batı Roma ile dostane ilişkiler kurulmuştur.",
+              "alt_answers": [
+                "Doğu Roma ekonomik ve siyasi baskı altında tutulurken, Batı Roma ile ortak tehlikelere (diğer barbar kavimler) karşı iş birliği amaçlanmıştır.",
+                "Stratejik çıkarlar gereği Doğu Roma üzerine seferler düzenlenip vergi alınmış, Batı Roma'ya karşı ise uzlaşmacı ve dostane bir hat izlenmiştir."
+              ],
+              "explanation": "Uldız döneminden itibaren belirlenen dış politika, iki Roma imparatorluğuna karşı farklı güç dengeleri üzerine kurulmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "199": {
+      "page": 199,
+      "pdf_page": 199,
+      "activities": [
+        {
+          "title": "İ-II. Göktürk ve Uygur Devletlerinin Yönetim ve Ordu Yapıları",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yönetim ve Ordu Yapıları",
+            "I-II. Göktürk Devleti",
+            "Uygur Devleti"
+          ],
+          "table_rows": [
+            [
+              "Yönetim Yapılarının Özellikleri",
+              "Ülke kut anlayışıyla yönetilir; kağan, tahta Tanrı tarafından getirildiğine inanılan yetkiyle otururdu. Kurultay (toy) meclisi bulunur, ayuk (hükümet) işleri yürütürdü. Töre adı verilen yazılı olmayan kanunlar geçerliydi.",
+              "Kut anlayışı ve hanedan ortak malı sistemi devam etmiştir. Devlet merkezli ve teşkilatlı bir şehir yapısı kurulmuş, Maniheizm'in etkisiyle yönetim anlayışında değişimler yaşanmıştır."
+            ],
+            [
+              "Ordu Yapılarının Özellikleri",
+              "Ordu-millet anlayışı hakimdir; daimi ve ücretli olmayan atlı birliklerden oluşur. En büyük askeri birlik olan tümenler ve tümen başıları bulunur. Savaşlarda ok, yay, kılıç, kalkan kullanılır.",
+              "Göktürk ordu gelenekleri ve savaş taktikleri büyük ölçüde sürdürülmüştür. Yerleşik hayata geçilmesiyle birlikte askeri yapıda ve savunma sistemlerinde bazı değişimler ortaya çıkmıştır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "157": {
+      "page": 157,
+      "pdf_page": 157,
+      "activities": [
+        {
+          "title": "7-9. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Alper'in çıkarımını daha doğru buluyorum çünkü Türklerin atlı, hareketli ve ok gibi menzilli silahlara sahip olmaları, ayrıca Turan taktiği gibi yanıltıcı taktikler uygulamaları Roma'nın ağır piyade düzenine karşı açık alanda büyük avantaj sağlar.",
+              "alt_answers": [
+                "Alper haklıdır, çünkü Türk süvarilerinin hızı ve esnekliği Roma lejyonlarının sıkı düzenini bozmak için elverişlidir.",
+                "Her iki öğrencinin de kısmen haklı yönleri vardır ancak Türklerin mobil savaş taktikleri zafer şansını artırır."
+              ],
+              "explanation": "Turan taktiği sahte geri çekilme ile düşmanı çembere alma üzerine kuruludur ve piyade ağırlıklı ordulara karşı etkilidir."
+            },
+            {
+              "label": "8.",
+              "answer": "Türklerin at, ok ve yay gibi hafif ve hızlı teçhizatları savaşta hız ve menzil avantajı sağlarken; Romalıların zırh, miğfer, kısa kılıç (gladius) ve büyük kalkanları yakın dövüşte ve savunmada yüksek koruma sağlamıştır.",
+              "alt_answers": [
+                "Türk teçhizatı manevra kabiliyetini artırırken, Roma teçhizatı göğüs göğüse muharebelerde dayanıklılığı artırmıştır.",
+                "Kullanılan araç gereçler her iki ordunun savaş tarzını doğrudan şekillendirmiştir."
+              ],
+              "explanation": "Hafif süvari teçhizatı taarruzda üstünlük sağlarken, ağır piyade teçhizatı savunma ve hat tutmada üstündür."
+            },
+            {
+              "label": "9.",
+              "answer": "Türkler hızlı taarruzlarda ve açık alan savaşlarında manevra avantajına sahipken toplu savunmalarda dezavantaj yaşayabilir; Romalılar ise kaplumbağa dizilişi gibi düzenlerle savunmada çok avantajlı iken açık alanda ve hızlı kuşatmalarda dezavantajlı duruma düşebilir.",
+              "alt_answers": [
+                "Türk ordusu taarruzda ve vurdu-kaç taktiğinde, Roma ordusu ise disiplinli savunmada ve kalıcı muharebelerde üstündür.",
+                "Süvari birlikleri taarruzda, piyade birlikleri ise savunma savaşlarında daha etkindir."
+              ],
+              "explanation": "Atlı göçebe ordular hız ve esneklik, yerleşik imparatorluk orduları ise disiplin ve tahkimat üzerine kuruludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "219": {
+      "page": 219,
+      "pdf_page": 219,
+      "activities": [
+        {
+          "title": "Kaynak ve görselleri inceleyerek soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "O dönemde ipeğin üretim teknolojisinin (ipek böceği yetiştiriciliği) sadece Çin'in tekelinde olması, estetik ve dayanıklı yapısıyla lüks tüketim aracı olarak yüksek değer taşıması ve Roma başta olmak üzere batı dünyasında büyük talep görmesi.",
+              "alt_answers": [
+                "İpeğin eşsiz kalitesi, üretiminin zorluğu ve yalnızca Çin'de üretilebilmesi nedeniyle batılı tüccarlar ve yöneticiler için en değerli statü sembolü olması.",
+                "Çin dışındaki bölgelerde ipek üretim sırrının bilinmemesi ve bu kumaşın hafifliği, zarafeti ve dayanıklılığı sayesinde ticaretin en karlı ürünü olması."
+              ],
+              "explanation": "İpek Yolu'na adını veren ipek, Çin'in sıkıca koruduğu bir sır olarak üretilmiş ve Roma İmparatorluğu'nda saray çevresinin vazgeçilmez lüks kumaşı olmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "Çin'den ipek, porselen, mürekkep, kâğıt, barut, tarçın ve el işçiliği ürünler; Hindistan'dan ise baharat, fildişi, değerli taşlar, kürkler, kaşmir yünü ve parfümler ihraç edilmiştir.",
+              "alt_answers": [
+                "Çin'den porselen, ipek ve kâğıt gibi teknolojik ve sanatsal ürünler; Hindistan'dan ise baharat, değerli taşlar ve egzotik ürünler dünyaya yayılmıştır.",
+                "Çin kaynaklı ipek ve porselen eşyalar ile Hindistan kökenli baharat ve kıymetli taşlar temel ticaret malları olmuştur."
+              ],
+              "explanation": "Metindeki verilere göre Çin ve Hindistan Doğu ticaretinin iki büyük üretim merkezi konumundadır."
+            },
+            {
+              "label": "3.",
+              "answer": "Horasan'ın elverişli iklim koşullarına, uygun toprak yapısına ve gelişmiş tarımsal sulama imkânlarına sahip olduğunun kanıtıdır.",
+              "alt_answers": [
+                "Bu bölgenin tarım teknolojisi ve iklimsel açıdan pamuk tarımına son derece elverişli bir coğrafi konuma sahip olduğunu gösterir.",
+                "Horasan'ın tarımsal üretimde uzmanlaşmış ekonomik bir merkez olduğunun göstergesidir."
+              ],
+              "explanation": "Pamuk üretimi yüksek su ve elverişli sıcaklık ister; Horasan'ın bu alanda ileri olması bölgesel tarım potansiyelini gösterir."
+            },
+            {
+              "label": "4.",
+              "answer": "Samur, vaşak, kunduz, tilki, sincap ve sansar gibi çeşitli hayvanların değerli kürkleri ticarete konu olmuştur.",
+              "alt_answers": [
+                "Kuzey Yolu üzerinden batı ülkelerine taşınan samur, tilki, kunduz ve vaşak kürkleri satılmıştır.",
+                "Soğuk iklim hayvanlarının kürkleri Kürk Yolu'nun ana ticaret maddesini oluşturmuştur."
+              ],
+              "explanation": "İskit ülkesi üzerinden geçen Kuzey Yolu, soğuk iklim kuşağındaki kürk ticaretiyle ünlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "220": {
+      "page": 220,
+      "pdf_page": 220,
+      "activities": [
+        {
+          "title": "Kaynakları inceleyerek soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Develi kervanların ve tüccarların günde yürüme kapasitesi (ortalama 30-40 km) göz önünde bulundurularak hava kararmadan güvenli bir konaklama noktasına ulaşmaları amaçlanmıştır.",
+              "alt_answers": [
+                "Kervanların yorulmadan güvenle seyahat edebileceği günlük yürüme mesafesi dikkate alınarak bu aralıklar belirlenmiştir.",
+                "Yolcuların ve hayvanların geceyi güvenle geçirebileceği ideal mesafe hesaplanarak kervansaraylar bu aralıklarla inşa edilmiştir."
+              ],
+              "explanation": "Tarihi kervan yollarında istasyonlar, kervanların ortalama günlük seyahat menzilene göre planlanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Ticaret yollarının güvenliğini sağlayarak devletin ekonomik gelirini (vergi) artırmak, tüccarların ülkeyi güvenli bir güzergâh olarak görmesini sağlamak ve merkezi otoriteyi korumak için.",
+              "alt_answers": [
+                "Ülke içindeki ticareti canlı tutmak, yabancı tüccarların can ve mal güvenliğini garanti altına alarak ticari istikrarı sağlamak amacıyla.",
+                "Eşkiya saldırılarını önlemek ve tüccarların güven içinde seyahat etmesini sağlayarak ekonomik refahı artırmak için."
+              ],
+              "explanation": "Güvenli ticaret yolları devletlere hem vergi geliri hem de siyasi nüfuz kazandırmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Merkezinde açık avlu, zemin katında depo ve ahır, birinci katında tüccar odaları bulunan, taç kapılı ve sur duvarlarıyla korunan kervansaray modeli.",
+              "alt_answers": [
+                "Girişte anıtsal taç kapı, ortada kervanların toplandığı avlu, çevresinde odalar ve ahırlar içeren klasik Selçuklu kervansarayı planı.",
+                "Deve ve yüklerin indirildiği avlu etrafında odalar, mescit ve revir barındıran müstahkem konaklama yapısı."
+              ],
+              "explanation": "Kervansaraylar hem ticari işlevleri hem de güvenlik amacıyla dışa kapalı, kalın duvarlı kaletaşından yapılmış yapılardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect x='80' y='40' width='400' height='240' rx='10' fill='none' stroke='#1e293b' stroke-width='3'/><rect x='120' y='70' width='320' height='180' fill='none' stroke='#94a3b8' stroke-width='2' stroke-dasharray='5,5'/><text x='280' y='160' text-anchor='middle' fill='#2563eb' font-size='15' font-weight='bold'>İç Avlu (Deve ve Yükleme Alanı)</text><path d='M80 160 L120 160' stroke='#1e293b' stroke-width='3'/><text x='280' y='30' text-anchor='middle' fill='#1e293b' font-size='16' font-weight='bold'>Kervansaray Planı (Kuşbakışı)</text><text x='100' y='210' fill='#dc2626' font-size='12'>Zemin Kat: Ahır/Depo</text><text x='370' y='210' fill='#16a34a' font-size='12'>Üst Kat: Odalar/Mescit</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "230": {
+      "page": 230,
+      "pdf_page": 230,
+      "activities": [
+        {
+          "title": "Kontrol Listesi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Evet",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Araştırma konusu belirlenmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Grup üyeleri arasında görev dağılımı yapılmıştır.",
+              "X",
+              ""
+            ],
+            [
+              "Zaman çizelgesi oluşturulmuştur.",
+              "X",
+              ""
+            ],
+            [
+              "Çalışma planı hazırlanmıştır.",
+              "X",
+              ""
+            ],
+            [
+              "Araştırmaya ilişkin ne tür bilgilere ihtiyaç duyulduğu belirlenmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Araştırma konusuna ilişkin hangi kaynaklardan bilgi toplanacağı belirlenmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Bilgi toplama yöntemleri (kütüphane, arşiv araştırması, müze, saha, genel ağ vb.) ayrıntılı bir şekilde belirlenmiş ve uygulanmıştır.",
+              "X",
+              ""
+            ],
+            [
+              "Kaynakların türü, yazarı, tarihi, dijital kimliği, genel ağdaki uzantısı gibi temel unsurları belirlenmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Kaynakların ön yargı, çelişki veya tutarsızlık içerip içermediği incelenmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Kaynaklarda yer alan olgu ve görüşler ayırt edilmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Kaynaktaki bilgilerin güncelliği incelenmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Kullanılan kaynaklar güvenilirlik açısından eleştirel bir bakış açısıyla incelenmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Kaynaklardan toplanan bilgilerin yeterli olup olmadığı araştırmanın amacına göre değerlendirilmiştir.",
+              "X",
+              ""
+            ],
+            [
+              "Tarihsel Kaynak Analiz Formu eksiksiz doldurulmuştur.",
+              "X",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "236": {
+      "page": 236,
+      "pdf_page": 236,
+      "activities": [
+        {
+          "title": "Tarihsel Kaynak Analiz Formu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İncelediğimiz kaynaklar hem birincil (döneme ait orijinal eserler, arkeolojik kalıntılar, el yazması metinler) hem de ikincil kaynaklardan (araştırma eserler, ansiklopediler, makaleler) oluşmaktadır. Bu durum, araştırmamızın hem doğrudan dönemin izlerini taşıyan verilerle desteklenmesini hem de modern tarihçilerin yorumlarıyla zenginleştirilmesini sağlamıştır.",
+              "alt_answers": [
+                "Araştırma sürecinde dönemin ana kaynaklarına (birincil) ve bu kaynakları inceleyen günümüz akademik yayınlarına (ikincil) birlikte başvurulmuştur.",
+                "Kullandığımız materyaller arasında hem dönemin birinci elden tanıkları olan orijinal kalıntılar hem de bunlardan yararlanılarak yazılmış inceleme eserler yer almaktadır."
+              ],
+              "explanation": "Tarihsel araştırmalarda güvenilirliği artırmak için birincil ve ikincil kaynaklar birlikte analiz edilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Araştırmada kullanılan kaynaklar yazılı (kitaplar, makaleler, fermanlar, kronikler), görsel (minyatürler, haritalar, mimari eser fotoğrafları) ve sözel/dijital (genel ağ kaynakları, belgeseller) türdedir.",
+              "alt_answers": [
+                "Kaynaklarımız temel olarak yazılı metinler, döneme ait görsel sanat eserleri ve dijital ansiklopedik verilerden oluşmaktadır.",
+                "İncelediğimiz materyaller tarihsel metinler, haritalar ve mimari görsel dokümanlardır."
+              ],
+              "explanation": "Orta Çağ medeniyetleri araştırmasında çok yönlü bilgi edinmek için farklı türdeki kaynaklar bir arada kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "221": {
+      "page": 221,
+      "pdf_page": 221,
+      "activities": [
+        {
+          "title": "Metni inceleyerek soruları cevaplayınız",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Modern İpek Yolu: Dünyayı Birleştiren Dev Proje",
+              "alt_answers": [
+                "Tek Kuşak Tek Yol Projesi Dünya Gündeminde",
+                "Tarihî İpek Yolu Modern Çağda Yeniden Canlanıyor"
+              ],
+              "explanation": "Haber metninin ana fikri ve Çin'in başlattığı 'Tek Kuşak, Tek Yol' girişimine odaklanılmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Tarihî İpek Yolu hayvan sırtında ve kervanlarla yapılırken günümüzdeki Modern İpek Yolu hızlı trenler, otoyollar, dev limanlar ve boru hatları gibi modern ve yüksek kapasiteli ulaşım teknolojileriyle gerçekleştirilmektedir.",
+              "alt_answers": [
+                "Eski yollar kervanlara dayalı yavaş bir ticaret sunarken, yeni proje demir yolu, deniz yolu ve hava kargolarıyla küresel entegrasyonu hızlandırmaktadır.",
+                "Tarihî İpek Yolu dönemin imkânlarıyla sınırlıyken, modern proje milyarlarca dolarlık altyapı yatırımlarını ve çok uluslu boru hatlarını kapsamaktadır."
+              ],
+              "explanation": "Teknolojik altyapı, taşıma hızı ve hacim açısından geçmiş ile bugün kıyaslanmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Küresel ticaret yollarında söz sahibi olmak, ekonomik pazarlara daha hızlı ve düşük maliyetle ulaşmak ve jeopolitik konumlarını güçlendirmek.",
+              "alt_answers": [
+                "Çin'in ekonomik gücünden faydalanmak, bölgesel yatırımlardan pay almak ve Asya-Avrupa ticaret koridorlarında aktif rol oynamak.",
+                "Küresel entegrasyona ayak uydurmak ve enerji nakil hatlarının güvenliğini ve kontrolünü elinde tutmak."
+              ],
+              "explanation": "Devletlerin ekonomik çıkarlar, ticaret yolları ve jeopolitik üstünlük elde etme istekleri temel nedendir."
+            },
+            {
+              "label": "4.",
+              "answer": "Türkiye'yi Asya ile Avrupa arasında kritik bir lojistik ve ticaret üssü hâline getirerek ihracatı artırır, istihdama katkı sunar ve ekonomik gelirleri yükseltir.",
+              "alt_answers": [
+                "Orta Koridor projesinin merkezi olan ülkemiz, uluslararası taşımacılıktan daha fazla pay alarak ekonomik ve stratejik önemini katlar.",
+                "Lojistik, enerji ve turizm gibi pek çok sektörde canlanma yaşanmasını sağlar."
+              ],
+              "explanation": "Türkiye'nin 'Orta Koridor' girişimiyle projenin uyumlu olması ülkemize ekonomik ve jeopolitik avantajlar sunacaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "222": {
+      "page": 222,
+      "pdf_page": 222,
+      "activities": [
+        {
+          "title": "Uygulayalım",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><text x=\"280\" y=\"30\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Ticaret Yolları Haritası Gösterimi</text><path d=\"M50 160 Q 150 80 280 120 T 510 140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M50 200 Q 200 240 350 180 T 510 220\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M180 80 Q 250 40 320 70 T 450 60\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"160\" r=\"6\" fill=\"#2563eb\"/><text x=\"50\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2563eb\">İpek Yolu Başlangıç (Çin)</text><circle cx=\"510\" cy=\"140\" r=\"6\" fill=\"#2563eb\"/><text x=\"510\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2563eb\">İpek Yolu Bitiş (Avrupa)</text><circle cx=\"50\" cy=\"200\" r=\"6\" fill=\"#dc2626\"/><text x=\"50\" y=\"225\" font-size=\"12\" text-anchor=\"middle\" fill=\"#dc2626\">Baharat Yolu Başlangıç (Hindistan)</text><rect x=\"40\" y=\"255\" width=\"480\" height=\"45\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"280\" y=\"275\" font-size=\"12\" text-anchor=\"middle\" fill=\"#475569\">Harita üzerinde İpek, Baharat ve Kürk yolları farklı renklerle çizilmiş</text><text x=\"280\" y=\"292\" font-size=\"12\" text-anchor=\"middle\" fill=\"#475569\">ve şehirlerin günümüzdeki ülke adları parantez içinde eklenmiştir.</text></svg>",
+          "note": "Harita üzerinde öğrenci tarafından İpek, Baharat ve Kürk yolları çizilerek günümüz ülke adları parantez içinde belirtilir."
+        }
+      ]
+    },
+    "242": {
+      "page": 242,
+      "pdf_page": 242,
+      "activities": [
+        {
+          "title": "Analitik Dereceli Puanlama Anahtarı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ölçütler",
+            "1 (Geliştirilmeli)",
+            "2 (Kabul Edilebilir)",
+            "3 (Oldukça İyi)",
+            "Başarı Puanı"
+          ],
+          "table_rows": [
+            [
+              "Çalışma Planı Hazırlama (%5)",
+              "Çalışma planı hazırlanmamış veya araştırma süreciyle uyumlu değildir.",
+              "Araştırma süreci için genel bir çalışma planı hazırlanmıştır. Plan, süreç bileşenlerini kapsıyor ancak bazı detaylar eksik veya zaman çizelgesi iyileştirilebilir.",
+              "Araştırma süreci için detaylı ve uygulanabilir bir çalışma planı hazırlanmıştır. Plan, tüm süreç bileşenlerini kapsıyor. Zaman çizelgesi uygulanabilir ve gerçekçidir.",
+              "Öğrencinin performansına göre 1-3 arası puan verilir."
+            ],
+            [
+              "Bilgi Toplama (%30)",
+              "Konuyla ilgili sınırlı sayıda kaynaktan yararlanılmış, kaynakların güvenilirliği ve uygunluğu yeterince sorgulanmamıştır.",
+              "Konuyla ilgili çeşitli kaynaklar kullanılmış ancak kaynakların seçimi ve kullanımı geliştirebilir. Kaynakların çeşitliliği ve güvenilirliği konusunda daha fazla özen gösterilebilir.",
+              "Konuyla ilgili özgün ve farklı kaynaklar kullanılmış, kaynakların seçimi ve kullanımı araştırmanın derinliğini ve özgünlüğünü artırmıştır. Kaynaklar eleştirel bir gözle incelenmiştir.",
+              "Öğrencinin performansına göre 1-3 arası puan verilir."
+            ],
+            [
+              "Kaynakları Yorumlama (%40)",
+              "Seçtiği Orta Çağ medeniyetinin bilim, kültür ve sanata etkileri yüzeysel olarak analiz edilmiş ve yorumlanmıştır. Yorumlar, genelgeçer ifadelerle sınırlı kalmış, derinlemesine düşünme ve eleştirel yaklaşım içermemektedir.",
+              "Seçtiği Orta Çağ medeniyetinin bilim, kültür ve sanata etkilerine ilişkin çeşitli analizler ve yorumlar yapılmıştır. Bu analizler farklı bakış açılarından değerlendirilmiş ancak yorumlar daha derinleştirilebilir ve zenginleştirilebilir.",
+              "Seçtiği Orta Çağ medeniyetinin bilim, kültür ve sanata etkileri kendi cümleleriyle derinlemesine ve özgün bir şekilde yorumlanmıştır. Kaynaklardaki bilgiler arasında bağlantılar kurulmuştur.",
+              "Öğrencinin performansına göre 1-3 arası puan verilir."
+            ],
+            [
+              "Görsel Materyal Kullanımı (%10)",
+              "Araştırmada görsel materyal kullanılmamış veya görsellerin araştırma konusuyla ilgisi yoktur.",
+              "Araştırmada bazı görseller kullanılmış ancak görseller metni kısmen desteklemektedir. Daha fazla çeşitlilik sağlanabilir.",
+              "Araştırmaya uygun, açıklayıcı ve ilgi çekici görseller (resimler, haritalar, grafikler vb.) kullanılmıştır. Görseller, metni desteklemekte ve zenginleştirmektedir.",
+              "Öğrencinin performansına göre 1-3 arası puan verilir."
+            ],
+            [
+              "Yazım ve Noktalama (%5)",
+              "Araştırma raporunda yazım ve noktalama kurallarına neredeyse hiç uyulmamış, yazının her bölümünde çok hata yapılmıştır.",
+              "Araştırma raporunda yazım ve noktalama kurallarına kısmen uyulmuş, yazının birkaç bölümünde hata yapılmıştır.",
+              "Araştırma raporunda yazım ve noktalama kurallarına tamamen uyulmamıştır, hata yapılmamıştır. Sözcükler doğru yazılmıştır.",
+              "Öğrencinin performansına göre 1-3 arası puan verilir."
+            ],
+            [
+              "Sunum (%10)",
+              "Çalışma, karmaşık bir anlatımla sunulmuş ve çok az anlaşılmıştır. Az ilgi çekmiştir.",
+              "Çalışma, kısmen yalın ve düzgün bir anlatımla sunulmuştur. Bazı yerleri anlaşılmış ve kısmen ilgi çekmiştir.",
+              "Çalışmanın tamamı yalın ve düzgün bir anlatımla sunulmuş, tümü anlaşılmış ve çok ilgi çekmiştir.",
+              "Öğrencinin performansına göre 1-3 arası puan verilir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "Keşfedelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bulutta yer alan kelimelerden tarımla ve tarımın etkisiyle doğrudan ilişkili olanlar: tarla, çapa, saban, ekin, beslenme, sulama, toplayıcılık, alet, evcilleştirme, iş bölümü, yerleşik hayat, üretim, maden, tahıl ve ticaret.",
+              "alt_answers": [
+                "Tarımsal faaliyetler ve yerleşik yaşamla doğrudan bağlantılı kavramlar tarla, çapa, saban, sulama ve toplayıcılıktır.",
+                "Üretime geçiş süreciyle ilgili kelimeler arasında beslenme, ekin, alet, evcilleştirme ve iş bölümü yer alır."
+              ],
+              "explanation": "Tarım Devrimi; insan hayatında yerleşik yaşama geçişi, alet yapımını, besin üretimini, iş bölümünü ve toplumsal yapının dönüşmesini zorunlu kılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "77": {
+      "page": 77,
+      "pdf_page": 77,
+      "activities": [
+        {
+          "title": "Kaynak K Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kaynak K",
+              "answer": "Eski Mısırlılar tarımı, coğrafi yakınlık ve komşuluk ilişkileri nedeniyle ilk Tarım Devrimi merkezlerinden biri olan Mezopotamya'dan öğrenmiş olabilirler.",
+              "alt_answers": [
+                "Mısır medeniyeti tarımsal bilgiyi komşu havza olan Mezopotamya bölgesindeki etkileşimler sonucunda edinmiştir.",
+                "Coğrafi konumu sebebiyle eski Mısırlılar tarım kültürünü en yakın tarım bölgesi olan Mezopotamya'dan almışlardır."
+              ],
+              "explanation": "Mezopotamya ile Mısır arasında coğrafi olarak yakınlık bulunması ve göç yolları üzerinde yer almaları tarım bilgisinin yayılmasını kolaylaştırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Araştırma ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yerleşim yerlerinin isimlendirilmesinde coğrafi konum (dağ eteği) ve bölgede yapılan ekonomik faaliyetler / yetiştirilen ürünler (pirinç tarımı) etkili olmuştur.",
+              "alt_answers": [
+                "Şehir adlarının verilmesinde arazi yapısı ve o bölgede öne çıkan tarımsal ürünler belirleyici rol oynamıştır.",
+                "Yer adları coğrafi özellikler ile bölgede yapılan tarımsal üretim gibi unsurlara göre şekillenmiştir."
+              ],
+              "explanation": "Rize örneğinde olduğu gibi kelime kökenleri coğrafi yer şekillerini ve o bölgede geçmişte yapılan ekonomik faaliyetleri yansıtır."
+            },
+            {
+              "label": "2.",
+              "answer": "Mezopotamya'nın Fırat ve Dicle nehirleri gibi zengin su kaynaklarına sahip olması, ikliminin elverişliliği ve topraklarının tarıma çok uygun olması bu durumu açıklamaktadır.",
+              "alt_answers": [
+                "Bölgenin akarsu ağlarıyla çevrili olması, elverişli iklimi ve verimli hilal olarak adlandırılan toprak yapısı etkili olmuştur.",
+                "Su kaynaklarının bolluğu ve toprakların tarım yapmaya elverişli yapısı Mezopotamya'yı ön plana çıkarmıştır."
+              ],
+              "explanation": "Mezopotamya iki nehir arası anlamına gelir ve bu nehirler tarımsal sulama için ideal koşullar sunmuştur."
+            },
+            {
+              "label": "3.",
+              "answer": "İlk tarım bölgeleri arasında doğrudan karasal ve kültürel etkileşimler zamanla gelişmiştir; ancak bazı bölgeler (Orta Amerika ve Çin gibi) tamamen kendi coğrafi koşullarıyla bağımsız olarak da tarıma geçmiştir.",
+              "alt_answers": [
+                "Kimi bölgeler birbirinden tamamen bağımsız tarımüretimine geçerken, bazı bölgeler ise ticaret ve göçler yoluyla etkileşimde bulunmuştur.",
+                "Tarım devrimi hem bağımsız keşifler hem de bölgeler arası bilgi alışverişi yoluyla yayılmıştır."
+              ],
+              "explanation": "Tarihsel veriler bazı bölgelerin kendi bitki örtüsünü yerlileştirerek bağımsız tarım başlattığını, bazılarının ise komşularından öğrendiğini göstermektedir."
             }
           ],
           "table_headers": [],

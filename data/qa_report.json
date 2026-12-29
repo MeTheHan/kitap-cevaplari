@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T16:47:27.262913+00:00",
-  "total_pages": 4585,
-  "clean_pages": 4251,
-  "flagged_pages_count": 334,
+  "generated_at": "2026-12-29T02:13:52.148287+00:00",
+  "total_pages": 5100,
+  "clean_pages": 4737,
+  "flagged_pages_count": 363,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.7,
+  "quality_score_pct": 92.9,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -160,6 +160,15 @@
       "pdf_page": 43,
       "issues": [
         "[5. Soru] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_cografya-meb-72",
+      "title": "Coğrafya Dersi 10.Sınıf Ders Kitabı",
+      "page_key": "144",
+      "pdf_page": 144,
+      "issues": [
+        "[Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -959,6 +968,24 @@
     {
       "book_id": "10-sinif_tarih-meb-77",
       "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "161",
+      "pdf_page": 161,
+      "issues": [
+        "[Soru] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "200",
+      "pdf_page": 200,
+      "issues": [
+        "[4. Soru] 'C' test şıkkı belirsiz: 'Yıldırım Bayezid Dönemi’nde Ba'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
       "page_key": "234",
       "pdf_page": 234,
       "issues": [
@@ -977,10 +1004,37 @@
     {
       "book_id": "10-sinif_tarih-meb-77",
       "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "249",
+      "pdf_page": 249,
+      "issues": [
+        "[XVI. yüzyıl sonlarında yeni bir hükümdar modelinin ortaya çıkması sadece Osmanlı Devleti'nde gerçekleşmiş bir dönüşüm olabilir mi?] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "264",
+      "pdf_page": 264,
+      "issues": [
+        "[Belgesel Sonrası Soru] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
       "page_key": "287",
       "pdf_page": 287,
       "issues": [
         "[Itri Soruları ve Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_tarih-meb-77",
+      "title": "Tarih 10.Sınıf Ders Kitabı",
+      "page_key": "297",
+      "pdf_page": 297,
+      "issues": [
+        "[Tarihsel Kaynak Analiz Formu] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -1255,6 +1309,88 @@
       "pdf_page": 217,
       "issues": [
         "[Kontrol Noktası - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "22",
+      "pdf_page": 22,
+      "issues": [
+        "[3. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "71",
+      "pdf_page": 71,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3. Adım ve 4. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "116",
+      "pdf_page": 116,
+      "issues": [
+        "[Araştırma ve Düzenleme Çalışması] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "117",
+      "pdf_page": 117,
+      "issues": [
+        "[2. Adım - Sonuçların Yazılması] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "151",
+      "pdf_page": 151,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "162",
+      "pdf_page": 162,
+      "issues": [
+        "[3. Adım ve Değerlendirme] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "207",
+      "pdf_page": 207,
+      "issues": [
+        "[2. Etkinlik - 3. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "245",
+      "pdf_page": 245,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "11-sinif_cografya-meb-401",
+      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
+      "page_key": "249",
+      "pdf_page": 249,
+      "issues": [
+        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -1715,146 +1851,6 @@
       "pdf_page": 79,
       "issues": [
         "[2. Uygulama - Dörtgenlerde Açı Özellikleri] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "85",
-      "pdf_page": 85,
-      "issues": [
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "107",
-      "pdf_page": 107,
-      "issues": [
-        "[8. Uygulama: Dörtgende Alan Özellikleri-1] 2 ile 4 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "114",
-      "pdf_page": 114,
-      "issues": [
-        "[Sıra Sizde 9 - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "117",
-      "pdf_page": 117,
-      "issues": [
-        "[Alıştırmalar 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Alıştırmalar 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "140",
-      "pdf_page": 140,
-      "issues": [
-        "[15. Uygulama - Soru 2] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
-        "[15. Uygulama - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "151",
-      "pdf_page": 151,
-      "issues": [
-        "[Alıştırmalar 2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[Alıştırmalar 3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "174",
-      "pdf_page": 174,
-      "issues": [
-        "[Ön Değerlendirme 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "186",
-      "pdf_page": 186,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "250",
-      "pdf_page": 250,
-      "issues": [
-        "[4. Soru ve Devamı] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "276",
-      "pdf_page": 276,
-      "issues": [
-        "[Araştırma Ödevi] '3.' için kaçamak cevap ('Tablodaki verilerden yararlanarak fonksiyonun cebirsel ...')."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "324",
-      "pdf_page": 324,
-      "issues": [
-        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "325",
-      "pdf_page": 325,
-      "issues": [
-        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "327",
-      "pdf_page": 327,
-      "issues": [
-        "[2. Konuya Başlarken] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_matematik-meb-418",
-      "title": "Matematik Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "331",
-      "pdf_page": 331,
-      "issues": [
-        "[5. Soru] 'ç)' için kaçamak cevap ('Grafik 1'de r(x) = x + 1 doğrusu ([0, ∞) aralığında y e...').",
-        "[5. Soru] 'e)' için kaçamak cevap ('Grafik 3'te h(x) = √x fonksiyonunun grafiği, Grafik 4't...')."
-      ]
-    },
-    {
-      "book_id": "11-sinif_tarih-meb-428",
-      "title": "Tarih 11.Sınıf Ders Kitabı",
-      "page_key": "21",
-      "pdf_page": 21,
-      "issues": [
-        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
       ]
     }
   ]
