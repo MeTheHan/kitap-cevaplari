@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T14:33:47.149306+00:00",
-  "total_pages": 6592,
-  "clean_pages": 6058,
-  "flagged_pages_count": 534,
+  "generated_at": "2026-12-30T23:51:59.140638+00:00",
+  "total_pages": 7207,
+  "clean_pages": 6620,
+  "flagged_pages_count": 587,
   "qa_verified_pages": 0,
   "quality_score_pct": 91.9,
   "flagged": [
@@ -103,6 +103,15 @@
       "pdf_page": 154,
       "issues": [
         "[1. Etkinlik] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "164",
+      "pdf_page": 164,
+      "issues": [
+        "[16. Etkinlik] '7:30' test şıkkı belirsiz: 'السَّابِعَةُ وَالنِّصْفُ'."
       ]
     },
     {
@@ -1053,6 +1062,15 @@
     {
       "book_id": "10-sinif_kur-an-i-kerim-meb-526",
       "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "67",
+      "pdf_page": 67,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
       "page_key": "68",
       "pdf_page": 68,
       "issues": [
@@ -1064,6 +1082,69 @@
       "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
       "page_key": "69",
       "pdf_page": 69,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "70",
+      "pdf_page": 70,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "71",
+      "pdf_page": 71,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "76",
+      "pdf_page": 76,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "78",
+      "pdf_page": 78,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "80",
+      "pdf_page": 80,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "85",
+      "pdf_page": 85,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "90",
+      "pdf_page": 90,
       "issues": [
         "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
       ]
@@ -1102,6 +1183,15 @@
       "pdf_page": 138,
       "issues": [
         "[4. Etkinlik Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "143",
+      "pdf_page": 143,
+      "issues": [
+        "[6. Etkinlik - Uygulama Adımları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
       ]
     },
     {
@@ -1458,6 +1548,15 @@
     {
       "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
       "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "64",
+      "pdf_page": 64,
+      "issues": [
+        "[Etkinlik-5 Yazı Çalışması] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
       "page_key": "67",
       "pdf_page": 67,
       "issues": [
@@ -1746,105 +1845,6 @@
       "pdf_page": 279,
       "issues": [
         "[Değerlendirme Ölçeği (Hürriyet Kasîdesi)] Tablo hücrelerinin çoğu boş bırakılmış."
-      ]
-    },
-    {
-      "book_id": "10-sinif_turk-dili-ve-edebiyati-meb-78",
-      "title": "Türk Dili Ve Edebiyatı 10.Sınıf Ders Kitabı",
-      "page_key": "285",
-      "pdf_page": 285,
-      "issues": [
-        "[Metin İnceleme Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "43",
-      "pdf_page": 43,
-      "issues": [
-        "[Tanılayıcı Dallanmış Ağaç] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "75",
-      "pdf_page": 75,
-      "issues": [
-        "[Sinir Sistemi Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "118",
-      "pdf_page": 118,
-      "issues": [
-        "[Metin İçi Sorular] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "149",
-      "pdf_page": 149,
-      "issues": [
-        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "158",
-      "pdf_page": 158,
-      "issues": [
-        "[3. ve 4. Soru / Diyagram Çalışması] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "162",
-      "pdf_page": 162,
-      "issues": [
-        "[Ön Değerlendirme - Tartışma Sorusu] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "190",
-      "pdf_page": 190,
-      "issues": [
-        "[Ön Değerlendirme Tartışma Sorusu] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "192",
-      "pdf_page": 192,
-      "issues": [
-        "[6. Etkinlik - Solunum Sistemi ve Homeostazi] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "207",
-      "pdf_page": 207,
-      "issues": [
-        "[8. Etkinlik - Sistemlerin Uyumu] 3 ile 5 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_biyoloji-meb-400",
-      "title": "Biyoloji Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "217",
-      "pdf_page": 217,
-      "issues": [
-        "[Kontrol Noktası - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
       ]
     }
   ]

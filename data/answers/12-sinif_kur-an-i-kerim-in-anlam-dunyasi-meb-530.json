@@ -1,0 +1,994 @@
+{
+  "grade": 12,
+  "grade_slug": "12-sinif",
+  "grade_label": "12. Sınıf",
+  "subject_slug": "kur-an-i-kerim-in-anlam-dunyasi",
+  "subject": "Kur'an-ı Kerim'in Anlam Dünyası",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "kur-an-i-kerim-in-anlam-dunyasi-meb-530",
+  "book_id": "12-sinif_kur-an-i-kerim-in-anlam-dunyasi-meb-530",
+  "title": "Kur'an-ı Kerim'in Anlam Dünyası 12.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerimin-anlam-dunyasi-12sinif-ders-kitabi_20261003_210343_255.pdf",
+  "pdf_hash": "1f84aa4ddadb08c529120fbe14e0c315d59eaeb08b8c41d991e3556ba2dbd0fe",
+  "updated_at": "2026-12-30T23:51:00.423103+00:00",
+  "pages": {
+    "9": {
+      "page": 9,
+      "pdf_page": 9,
+      "activities": [
+        {
+          "title": "ÜNİTEYE HAZIRLIK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim, Allah'ın kelamı olup son ilahi kitaptır. Evrensel mesajlar içerir, insanlığı aydınlatmayı amaçlar ve tahrif edilmeden günümüze kadar gelmiştir.",
+              "alt_answers": [
+                "Son ilahi kitap olan Kur'an, evrensel ilkeler barındırır ve insanlara rehberlik eder.",
+                "Yüce Allah'ın insanlığa gönderdiği evrensel hitap ve rehber kitaptır."
+              ],
+              "explanation": "Kur'an-ı Kerim'in temel nitelikleri onun ilahi kaynaklı oluşu ve evrenselliği ile açıklanır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bir kitabın eşsiz olması, benzerinin yazılamaması (icaz), üslup üstünlüğü, içerik derinliği ve zamana meydan okuyan niteliklere sahip bulunmasıyla anlaşılır.",
+              "alt_answers": [
+                "Eşsizlik; eserin üslup, mana ve ilmi açıdan benzersiz özellikler barındırmasını ifade eder.",
+                "Benzerinin ortaya konulamaması ve her dönem güncelliğini koruması o kitabın eşsizliğini gösterir."
+              ],
+              "explanation": "Kur'an'ın edebi ve mana yönünden insan aciz bırakan yönleri onun eşsizliğini kanıtlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Hz. Peygamber'in sünneti, Kur'an'ın hayata geçirilmesinde pratik bir rehberdir ve ayetlerin doğru anlaşılıp uygulanmasında hayati bir role sahiptir.",
+              "alt_answers": [
+                "Sünnet, ilahi mesajların yaşantıya dönüştürülmesinde en önemli örnektir.",
+                "Kur'an'ın yaşayan modeli olarak sünnet, Müslümanların ahlaki ve hukuki hayatını düzenler."
+              ],
+              "explanation": "Sünnet, Kur'an'ın teorik ilkelerinin Hz. Muhammed tarafından uygulamalı olarak açıklanmasıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "Meal, Kur'an ayetlerinin başka bir dildeki yaklaşık anlam ifadesidir; tefsir ise bu ayetlerin derinlemesine açıklanması ve yorumlanması ilmidir.",
+              "alt_answers": [
+                "Meal kelime anlamı aktarımı iken tefsir, ayetlerin bağlam ve mana derinliğini inceleyen geniş açıklamadır.",
+                "Ayetlerin başka dile çevirisine meal, detaylı ve ilmî açıklamalarına ise tefsir denir."
+              ],
+              "explanation": "Meal ve tefsir çalışmaları Kur'an'ı anlamak isteyenler için temel başvuru kaynaklarıdır."
+            },
+            {
+              "label": "5.",
+              "answer": "Kur'an'daki kıssalar, geçmiş ümmetlerin tecrübelerinden ders çıkarmak, ibret almak, ahlaki değerleri pekiştirmek ve insanları doğru yola yönlendirmek amacıyla anlatılır.",
+              "alt_answers": [
+                "Geçmişin ibretlik olaylarını aktararak insana doğru yolu göstermek için kıssalara yer verilmiştir.",
+                "Kıssalar, ilahi mesajların somut olaylar üzerinden daha iyi kavranmasını sağlar."
+              ],
+              "explanation": "Kıssalar tarih bilgisi vermek için değil, insan psikolojisine ve ahlakına hitap eden evrensel dersler sunmak için yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Soru Kutusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim'i tanımak, onun Allah kelamı olduğunu bilmeyi, ayetlerini okuyup anlamayı, hükümlerini ve hayatımıza rehberlik eden mesajlarını öğrenip uygulamayı ifade eder.",
+              "alt_answers": [
+                "Kur'an'ı tanımak, ilahi mesajın özünü kavrayarak onu hayatın her alanında rehber edinmek demektir.",
+                "Bu ifade, Kur'an'ın indiriliş amacını anlamak ve onun insanlığa sunduğu hakikatleri bilmek anlamına gelir."
+              ],
+              "explanation": "Kur'an-ı Kerim'i tanımak sadece adını ve dış özelliklerini bilmek değil, onun hayat veren ilkelerini idrak etmekle mümkündür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Nisa suresi 82. ayette 'Eğer o, Allah'tan başkası tarafından gelmiş olsaydı onda birçok tutarsızlık bulurlardı.' buyrularak Kur'an'ın kusursuzluğu ve ilahi kaynaklı olduğu vurgulanmaktadır.",
+              "alt_answers": [
+                "Ayet, Kur'an'ın içerisindeki mükemmel uyum ve çelişkisiz yapının onun yalnızca Allah katından indirildiğinin kanıtı olduğunu açıklar.",
+                "Bu ayet, beşer ürünü eserlerde hata bulunabilirken Kur'an'da hiçbir tutarsızlığın olmamasının ilahi kaynağın en büyük delili olduğunu belirtir."
+              ],
+              "explanation": "Kur'an-ı Kerim'in içindeki lafzi ve manevi uyum, onun insan kelamı olamayacağının en açık kanıtıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hadiste geçen yağmur benzetmesi, Kur'an-ı Kerim'in kalplere hayat vermesini ve hidayet kaynağı olmasını simgeler. Kur'an'dan yararlanmak için onun mesajlarını anlamaya çalışmalı, öğrenmeli, hayatımıza uygulamalı ve bu ilmi başkalarıyla paylaşmalıyız.",
+              "alt_answers": [
+                "Kur'an-ı Kerim'den azami derecede istifade edebilmek için onu sadece okumak yetmez; anlamını kavramak, hayatımıza rehber edinmek ve çevremize de aktarmak gerekir.",
+                "Toprağın suya ihtiyacı olduğu gibi kalbimizin de Kur'an'a ihtiyacı vardır; bu yüzden Kur'an'ı önyargısız bir şekilde anlamaya çalışmalı ve öğrettiklerini hayatımıza tatbik etmeliyiz."
+              ],
+              "explanation": "Hz. Peygamber'in hadisindeki toprak çeşitleri, insanların Kur'an'a ve ilme yaklaşım biçimlerini temsil eder. Faydalananlar ilmi öğrenip başkalarına öğretenler, faydalanmayanlar ise kibir sebebiyle kulak tıkayanlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Eşsiz bir kitap ifadesinden ne anlıyorsunuz?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim'in benzersiz, benzeri yazılamayan, ilahi kaynaklı ve kıyamete kadar değişmeden kalacak evrensel bir rehber olduğunu ifade eder.",
+              "alt_answers": [
+                "Eşsiz bir kitap, insan sözü olamayacak kadar kusursuz bir üsluba ve içeriğe sahip ilahi kelam anlamına gelir.",
+                "Benzerinin oluşturulması imkânsız olan, her yönüyle insanlığı âciz bırakan mucizevi kitap demektir."
+              ],
+              "explanation": "Kur'an'ın lafız ve mana bakımından benzerinin yazılamaması onun 'îcaz' (eşsizlik) yönünü gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim tedricî (aşama aşama, yavaş yavaş) olarak indirilmiştir.",
+              "alt_answers": [
+                "Yüce kitabımız Kur'an-ı Kerim toplumsal ihtiyaçlara ve olaylara göre zaman içinde parça parça gönderilmiştir.",
+                "Kur'an tek seferde değil, ihtiyaç duyuldukça ve belirli aralıklarla peyderpey indirilmiştir."
+              ],
+              "explanation": "Metinde Kur'an'ın bir bütün olarak değil, olaylara ve zamana bağlı olarak aşamalı şekilde indirildiği vurgulanmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Kur'an-ı Kerim'in iniş sebeplerini açıklayan ilim dalı esbabınüzul olarak adlandırılır.",
+              "alt_answers": [
+                "Ayetlerin hangi olaylar üzerine indiğini bildiren ilme esbabınüzul denir.",
+                "Esbabınüzul kavramı, ayetlerin indiriliş gerekçelerini ve ortamını inceleyen alanı ifade eder."
+              ],
+              "explanation": "Ayetlerin daha iyi anlaşılabilmesi için iniş sebeplerinin bilinmesi gerekir ve bu durum esbabınüzul kavramıyla açıklanır."
+            },
+            {
+              "label": "3.",
+              "answer": "Mekki ayetlerde inanç ve ahlak ilkeleri ön planda iken Medeni ayetlerde ibadetler ve sosyal hayatla ilgili hükümler yer almıştır.",
+              "alt_answers": [
+                "Mekke döneminde inanç konuları ağırlıkta olurken Medine döneminde toplumsal hayatı düzenleyen kurallar belirginleşmiştir.",
+                "Mekki ayetler daha çok iman ve ahlaka odaklanırken Medeni ayetlerde sosyal düzen ve ibadet hükümleri geniş yer bulmuştur."
+              ],
+              "explanation": "Metinde Mekke ve Medine dönemi ayetlerinin yükümlülükler ve konular açısından farklılık gösterdiği belirtilmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Kur'an-ı Kerim, insanları zorlamayan, güçlerinin yeteceği şeylerle yükümlü kılan bir hayat rehberidir.",
+              "alt_answers": [
+                "İslam dini ve Kur'an hükümleri kolaylığı öncelemiş, insanın aşamayacağı sorumluluklar yüklememiştir.",
+                "Kur'an emir ve yasaklarını insanların gücü nispetinde belirlemiş, zorluk istememiştir."
+              ],
+              "explanation": "Kur'an'daki emir ve yasakların gerekçeleriyle açıklandığı ve insanların güçlerini aşacak nitelikte olmadığı metinde yer almaktadır."
+            },
+            {
+              "label": "5.",
+              "answer": "Kur'an-ı Kerim bütüncül bir bakış açısıyla değerlendirilmeli ve bir bütün olarak anlaşılmaya çalışılmalıdır.",
+              "alt_answers": [
+                "Ayetler arasında bağ kurarak Kur'an'ı bir bütün olarak incelemek gerekir.",
+                "Kur'an'daki mesajların tam kavranabilmesi için bütüncül bir yaklaşım şarttır."
+              ],
+              "explanation": "Kur'an'ın ayetlerinin birbirleriyle ilişkili olduğu ve bütüncül değerlendirmenin önemi metinde vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim içerdiği evrensel mesajlar, kusursuz üslubu, geçmişten haber vermesi ve geleceğe ışık tutması bakımından eşsiz bir kitaptır; insan aklı onun bir benzerini oluşturmaktan acizdir.",
+              "alt_answers": [
+                "Kur'an'ın benzerinin yazılamaması ve her devre hitap etmesi onun ilahi ve eşsiz bir kelam olduğunun kanıtıdır.",
+                "Eşsiz bir üsluba sahip olan Kur'an, tüm zamanların ihtiyaçlarına cevap veren benzersiz bir rehberdir."
+              ],
+              "explanation": "Hadiste Kur'an'ın ilahi bir rehber olduğu ve ona sarılanların doğru yolu bulacağı vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ticaretle ilgili konularda yazılı belge düzenlemek ve şahit bulundurmak hak kayıplarını önler, anlaşmazlıkları çözer ve taraflar arasında güven ortamı oluşturur.",
+              "alt_answers": [
+                "Borçların yazılı hale getirilmesi hafızalardan silinme riskini ortadan kaldırır ve olası ihtilafları engeller.",
+                "Ticari ilişkilerde kayıt tutmak adaletin gerçekleşmesini ve tarafların haklarının korunmasını sağlar."
+              ],
+              "explanation": "Bakara suresi 282. ayet, toplumsal düzenin korunması ve adaletin tesisi için ekonomik işlemlerin kayıt altına alınmasını emreder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "ÜNİTEYE HAZIRLIK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim; Allah tarafından Cebrail aracılığıyla Hz. Muhammed'e indirilen, son ilahi kitap olan, insanları karanlıklardan aydınlığa çıkaran evrensel bir rehberdir.",
+              "alt_answers": [
+                "Kur'an, Allah'ın kelamı olan, tevatürle nakledilen ve insanlığa yol gösteren kutsal kitabımızdır.",
+                "Son ilahi mesaj olan Kur'an-ı Kerim, hayatın her alanında insanlara rehberlik eden eşsiz bir kitaptır."
+              ],
+              "explanation": "Kur'an-ı Kerim'in ilahi kaynaklı olması, evrenselliği ve hidayet rehberi olma özellikleri vurgulanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Eşsiz bir kitap; benzeri yazılamayan (i'caz), üslup ve mana bakımından üstün olan, tüm çağlara hitap eden ve içerdiği hakikatler asla eskimeyen niteliklere sahiptir.",
+              "alt_answers": [
+                "Bir kitabın benzersiz olması, onun hem edebî hem de içerdiği anlam derinliği bakımından insan gücünü aşan bir üstünlük sergilemesiyle mümkündür.",
+                "Eşsizlik, taklit edilemeyen bir üsluba ve evrensel hakikatlere sahip olmayı gerektirir."
+              ],
+              "explanation": "Kur'an'ın edebî mucize (tehaddi ve îcaz) yönüne dikkat çekilmektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "Hz. Peygamber'in sünneti, Kur'an ayetlerinin hayata geçirilmiş pratik halidir; ibadetlerin nasıl yapılacağını, ahlaki ilkelerin nasıl yaşanacağını gösteren yaşayan bir rehberdir.",
+              "alt_answers": [
+                "Sünnet, Kur'an'ın anlaşılmasında ve Müslümanların günlük hayatını düzenlemesinde en temel kılavuzdur.",
+                "Hz. Muhammed'in örnek tutum ve davranışları, İslam'ın yaşanabilir bir hayat tarzına dönüşmesini sağlar."
+              ],
+              "explanation": "Sünnetin Kur'an'ı açıklayıcı ve tamamlayıcı rolü belirtilmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Meal, Kur'an ayetlerinin başka bir dildeki yaklaşık anlamı iken; tefsir, ayetlerin derinlemesine incelendiği, nüzul sebeplerinin ve ahkâmın çıkarıldığı kapsamlı yorum ilmidir.",
+              "alt_answers": [
+                "Meal kısa bir çeviri sunarken tefsir, ayetlerin manasını geniş bir ilmî birikimle açıklayan detaylı bir çalışmadır.",
+                "Ayetlerin doğru anlaşılmasında meal ilk adımı oluştururken tefsir derinlemesine bir kavrayış sağlar."
+              ],
+              "explanation": "Meal ve tefsir arasındaki temel fark ve işlevler özetlenmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "Kıssalar; geçmiş milletlerin ibretlik hallerini göstererek insana ahlaki dersler vermek, peygamberlerin mücadelesini hatırlatmak ve doğru yola iletmek amacıyla anlatılır.",
+              "alt_answers": [
+                "Kur'an'daki kıssalar, yaşanan olaylar üzerinden insanlara öğüt vermeyi ve hak ile batıl mücadelesini göstermeyi hedefler.",
+                "Geçmişin tecrübelerini bugüne taşıyan kıssalar, insan iradesini eğitmeyi ve ibret alınmasını sağlar."
+              ],
+              "explanation": "Kur'an kıssalarının tarihî birer hikâye değil, eğitici ve ahlaki birer ibret vesikası olduğu vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "Paylaşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Adil davranmak, emaneti korumak, anne babaya iyi davranmak, yoksullara yardım etmek ve kimseye haksızlık etmemek Kur'an'ın temel evrensel ilkelerindendir.",
+              "alt_answers": [
+                "Kur'an-ı Kerim'in sunduğu başlıca evrensel ilkeler arasında adalet, dürüstlük, emanet bilinci ve büyüklere saygı yer alır.",
+                "Toplumsal barışı sağlayan adalet ve emaneti gözetmek Kur'an'ın temel evrensel mesajlarıdır."
+              ],
+              "explanation": "Kur'an-ı Kerim'deki ayetlerde tüm insanlığın huzuru için adil olunması ve emanetlerin korunması emredilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Şems suresi 1-4. ayetler (Güneşe, aya, geceye ve gündüze ant olsun ki), Duha suresi 1-2. ayetler (Kuşluk vaktine ve sükûna erdiğinde geceye ant olsun ki), Asr suresi 1. ayet (Asra ant olsun ki).",
+              "alt_answers": [
+                "Yemin edilen varlıklar arasında güneş, ay, gece, gündüz, kuşluk vakti ve zaman (asr) yer almaktadır.",
+                "Kur'an'da Allah, dikkat çekmek ve önem vurgulamak için zaman ve tabiat olayları üzerine yemin etmiştir."
+              ],
+              "explanation": "Kur'an-ı Kerim'de Allah (cc), bazı ayetlerin başında insanların dikkatini çekmek ve söylenen sözün önemini vurgulamak için güneşe, aya, zamana veya geceye yemin etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bakara suresi 78. ayette geçen ümmi kelimesi, kendilerine ilahi kitap verilmemiş olan Arap toplumu veya okuma yazma bilmeyen kimseler anlamında kullanılmıştır. Sözlük anlamı da zaten okuma yazma bilmeyen, yazı yazmayı ve okumayı öğrenmemiş kimse demektir.",
+              "alt_answers": [
+                "Ayetin bağlamında ümmi kelimesi, ilahi kitaptan habersiz ve kendi kuruntularına uyan kimseler anlamını taşır.",
+                "Sözlükteki okuma yazma bilmeme anlamı, ayetteki bağlamla örtüşmektedir."
+              ],
+              "explanation": "Ümmi kelimesi hem sözlükte okuma yazma bilmeyen demektir hem de terim olarak kendisine kitap gelmemiş toplumları ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "İşaretleyelim",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İlişkilidir (✔)",
+              "alt_answers": [],
+              "explanation": "Nahl suresi 44. ayet Kur'an'ın anlaşılması, açıklanması ve üzerinde düşünülmesi gerektiğini doğrudan vurgular."
+            },
+            {
+              "label": "2.",
+              "answer": "İlişkilidir (✔)",
+              "alt_answers": [],
+              "explanation": "Kur'an hükümlerini anlamak derin bir ilmi gayret ve usul gerektirir, sadece Arapça okumak yetmez."
+            },
+            {
+              "label": "3.",
+              "answer": "İlişkilidir (✔)",
+              "alt_answers": [],
+              "explanation": "Doğru bir anlama faaliyeti tefsir usulü ve birtakım ilmî kurallara bağlıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "İlişkili değildir",
+              "alt_answers": [],
+              "explanation": "Kâinatın işleyişi ile ilgili ayetler bulunur ancak bu maddede doğrudan Kur'an'ı anlamanın önemi vurgulanmamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tartışalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Duha ve İnşirah sureleri birbiriyle bütünlük arz eder. Duha suresinde Hz. Muhammed'in yaşadığı sıkıntılar ve Allah'ın ona verdiği nimetler anılırken, İnşirah suresinde ise bu manevi ferahlama ve her zorlukla beraber bir kolaylığın olduğu müjdelenir.",
+              "alt_answers": [
+                "İki sure de Hz. Peygamber'i teselli etmekte ve manevi destek sağlamaktadır.",
+                "Duha suresindeki darlık halinin yerini İnşirah suresindeki genişlik ve huzur alır."
+              ],
+              "explanation": "Kur'an ayetleri birbirini açıklar ve konu bütünlüğü oluşturur; bu iki sure nüzul sırası ve anlam bağı bakımından kardeş surelerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "İlahi kitapların peygamberler aracılığıyla gönderilmiş olmasının sebepleri neler olabilir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İlahi kitaplardaki emir ve yasakların insanlara somut bir şekilde açıklanması, örnek olunması ve ilahi mesajların doğru anlaşılması için peygamberler gönderilmiştir.",
+              "alt_answers": [
+                "İnsanların ilahi mesajları yaşayarak öğrenmesi ve rehber edinmesi amacıyla peygamberlere ihtiyaç duyulmuştur.",
+                "Allah'ın emirlerini insanlara ulaştırmak ve pratikte nasıl uygulanacağını göstermek için elçiler görevlendirilmiştir."
+              ],
+              "explanation": "Peygamberler, ilahi mesajların teorikten pratiğe geçmesini ve insanlara rehberlik edilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed'in sünnetine uymak, Allah'ın emirlerini doğru anlamak, ibadetleri eksiksiz yerine getirmek ve ahirette pişmanlık yaşamamak için zorunludur.",
+              "alt_answers": [
+                "Sünnete sarılmak, dinin doğru yaşanmasını sağlar ve insanın Allah katında mazeret sahibi olmasını engeller.",
+                "Peygamberin örnekliğine uymak, Kur'an'ın hayata geçirilmesinde temel bir kılavuzdur."
+              ],
+              "explanation": "Nisa suresi 165. ayet ve Furkan suresi 27. ayet bağlamında peygambere itaatin ve sünnete uymanın kurtuluş vesilesi olduğu vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ayetlerde ve hadiste belirtilen öfkeyi yenmek, bağışlayıcı olmak, haksız yere cana kıymamak ve Allah yolunda harcama yapmak gibi erdemler toplumda huzuru ve adaleti sağlar; atasözünde vurgulandığı gibi öfkeyle hareket etmek ise bireysel ve toplumsal çatışmalara yol açarak dünyada barışı bozar, bu nedenle barışın hâkim olması için bireylerin öfkesini kontrol etmesi ve affedici olması şarttır.",
+              "alt_answers": [
+                "Dünyada barışın korunması, insanların birbirini affetmesi, öfkesini yenmesi ve adaletli davranmasıyla mümkündür; aksi takdirde öfkeyle yapılan yanlışlar toplumsal huzuru zedeler.",
+                "İslam'ın emrettiği güzel ahlak ilkeleri ve öfke kontrolü, bireyler arası çatışmaları önleyerek küresel barışın temelini oluşturur."
+              ],
+              "explanation": "Metinde geçen ayet ve hadisler bireyin ahlaki olgunluğunu ve öfke kontrolünü vurgularken, atasözü aceleci ve öfkeli kararların zararlarını belirtmektedir; bu unsurlar toplumsal barışın hem koruyucusu hem de sürdürülebilirliğinin temelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Eşsiz edebî üslubu ve hiçbir beşerin taklit edemeyeceği ilahi belâgat mucizesine sahip olması.",
+              "alt_answers": [
+                "Kur'an-ı Kerim'in lafız ve mana bakımından insan üstü bir üstünlüğe ve kusursuzluğa sahip bulunması.",
+                "Gaybi haberler içermesi ve evrensel hakikatleri en mükemmel şekilde açıklaması."
+              ],
+              "explanation": "Kur'an-ı Kerim, Arap dilinin en zengin olduğu dönemde bile edebî açıdan meydan okumuş ve hiçbir edip onun bir benzerini (sure veya ayet düzeyinde bile) ortaya koyamamıştır; bunun temel sebebi kelamın Yaratıcı'ya ait olmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kur’an-ı Kerim ayetlerinin doğru anlaşılmasında Hz. Peygamber’in rolü",
+              "answer": "Hz. Muhammed (sav), Kur'an ayetlerini hem sözlü olarak açıklamış (tebyin) hem de bizzat kendi hayatında uygulayarak örnek olmuştur. Namazın kılınışı gibi Kur'an'da genel hatlarıyla bildirilen ibadetlerin detayları sünnet ile açıklanmıştır.",
+              "alt_answers": [
+                "Peygamberimiz, ilahi mesajların hem anlaşılmasını hem de hayata geçirilmesini sağlayan en yetkili rehberdir.",
+                "Kur'an'ın doğru anlaşılması ve hayata tatbik edilmesinde Hz. Muhammed'in sünneti ve açıklamaları temel ölçüttür."
+              ],
+              "explanation": "Hz. Peygamber'in tebyin görevi, ayetlerin maksadını ortaya koyarak yanlış anlamaların önüne geçmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yorumlayalım",
+              "answer": "Hz. Muhammed (sav), aşırı ibadet ederek sürekli oruç tutmak ve hiç uyumadan namaz kılmak isteyen sahabelere bu durumun sünnetine uygun olmadığını bildirmiştir. Dinde aşırılığa kaçılmaması gerektiğini, ibadette orta yolun (itidal) esas olduğunu göstererek tebyin görevini yerine getirmiştir.",
+              "alt_answers": [
+                "Peygamberimiz bu olayla ibadetlerde aşırı gitmek yerine dengeli ve sürekli olmanın önemini açıklayarak sünnetin rehberliğini göstermiştir.",
+                "Sahabelerin kendi arzularına göre ibadet şekli belirlemelerini düzeltmiş, ibadetlerin ölçüsünün kendi sünneti olduğunu vurgulamıştır."
+              ],
+              "explanation": "Hz. Peygamber, ibadetlerin uygulama biçimini ve sınırlarını göstererek dinin yaşanmasında örnek model olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Araştıralım Paylaşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. ayet",
+              "answer": "Ey Peygamber! Rabbinden sana indirileni tebliğ et. Eğer bunu yapmazsan O’nun verdiği peygamberlik görevini yerine getirmemiş olursun. (Maide suresi, 67. ayet)",
+              "alt_answers": [
+                "Andolsun ki içlerinden, kendilerine Allah’ın ayetlerini okuyan... bir peygamber göndermekle Allah, müminlere büyük bir lütufta bulunmuştur. (Al-i İmran suresi, 164. ayet)"
+              ],
+              "explanation": "Bu ayet peygamberlerin en temel vazifelerinden biri olan tebliğ görevini açıkça belirtmektedir."
+            },
+            {
+              "label": "2. ayet",
+              "answer": "(O peygamberleri) apaçık belgeler ve kitaplarla gönderdik. İnsanlara, kendilerine indirileni açıklaman ve onların da (üzerinde) düşünmeleri için sana bu Kur’an’ı indirdik. (Nahl suresi, 44. ayet)",
+              "alt_answers": [
+                "Peygamber size ne verdiyse onu alın, neyi de size yasak ettiyse ondan vazgeçin. (Haşr suresi, 7. ayet)"
+              ],
+              "explanation": "Nahl suresi 44. ayet, Hz. Muhammed'in tebyin (açıklama) görevini doğrudan ifade eder."
+            },
+            {
+              "label": "3. ayet",
+              "answer": "Kim Resul’e itaat ederse, muhakkak Allah’a itaat etmiş olur. (Nisa suresi, 80. ayet)",
+              "alt_answers": [
+                "De ki: Eğer Allah’ı seviyorsanız bana uyun ki Allah da sizi sevsin ve günahlarınızı bağışlasın. (Al-i İmran suresi, 31. ayet)"
+              ],
+              "explanation": "Resul'e itaatin doğrudan Allah'a itaat anlamına gelmesi, sünnetin ve Peygamber'in koyduğu ölçülerin bağlayıcılığını gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "Bilgi Kutusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Kur'an-ı Kerim'in farklı dillere çevrilmesi, Arapça bilmeyen farklı milletlerden insanların İslam'ın evrensel mesajını, emir ve yasaklarını doğru bir şekilde öğrenip yaşamalarını sağlar.",
+              "alt_answers": [
+                "Farklı coğrafyalardaki insanların Kur'an'ın hakikatlerini kendi ana dilleriyle anlamalarına ve İslam'ı benimsemelerine imkân tanır.",
+                "İlahi mesajın evrenselliğinin korunmasında ve Kur'an'ın anlamının tüm dünyaya yayılmasında köprü vazifesi görür."
+              ],
+              "explanation": "Kur'an-ı Kerim tüm insanlığa gönderilmiş evrensel bir kitap olduğu için, ilk muhatapları dışındaki milletlerin onu anlayabilmesi çeviri faaliyetlerini zorunlu kılmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Paylaşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Lokman suresi 12-19. ayetlerde Hz. Lokman'ın oğluna verdiği öğütler yer alır; bunlar şirkten sakınmak, anne babaya saygı göstermek, namazı kılmak, iyiliği emredip kötülükten sakındırmak, sabırlı olmak ve yürüyüşte/konuşmada ölçülü olmaktır.",
+              "alt_answers": [
+                "Ayetlerde Allah'a şükretmek, ibadetlerde itidalli olmak, kibirden uzak durmak ve ahlaki erdemlerle yaşamak öğütlenmektedir.",
+                "Lokman suresindeki bu ayetler bireysel ahlakın temellerini, aile içi iletişimi ve Allah ile kul arasındaki doğru bağın esaslarını açıklamaktadır."
+              ],
+              "explanation": "Lokman suresinin bu bölümü, insani ilişkilerin ve inancın pratik hayata nasıl yansıtılması gerektiğini gösteren kapsamlı ahlaki ve hukuki ilkeler içerir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hadis-i şerif, Kur’an-ı Kerim'i okumanın ve onun anlamı üzerine müzakere edip düşünmenin insan kalbine huzur verdiğini, ilahi rahmetle kuşatıldığını ve melekler tarafından çevrelendiğini vurgulayarak Kur'an'ı anlamanın önemini belirtir.",
+              "alt_answers": [
+                "Kur'an'ı anlamak ve incelemek üzere bir araya gelmenin manevi bir huzur vesilesi olduğu hadiste açıkça belirtilmiştir.",
+                "Allah'ın kitabını okumak ve üzerinde düşünmek insanı rahmet ve meleklerin kuşatmasına vesile olur."
+              ],
+              "explanation": "Kur'an'ın sadece okunması değil, anlaşılması ve üzerinde müzakere edilmesi dinî ilimlerde temel bir esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Araştıralım Paylaşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Elmalılı Muhammed Hamdi Yazır - Hak Dini Kur'an Dili (Meal ve Tefsir)",
+              "alt_answers": [
+                "Elmalılı Hamdi Yazır'ın Hak Dini Kur'an Dili eseri ülkemizde en bilinen tefsirlerdendir."
+              ],
+              "explanation": "Türkçe yazılmış en önemli ve kapsamlı tefsirler arasında yer alır."
+            },
+            {
+              "label": "2.",
+              "answer": "Celal Yıldırım - İlmin Işığında Asrın Kur'an Tefsiri",
+              "alt_answers": [
+                "Celal Yıldırım'ın Asrın Kur'an Tefsiri yaygın olarak kullanılan eserlerdendir."
+              ],
+              "explanation": "Günümüz Türkçesiyle yazılmış değerli tefsir çalışmalarındandır."
+            },
+            {
+              "label": "3.",
+              "answer": "Diyanet İşleri Başkanlığı - Kur'an-ı Kerim Meali",
+              "alt_answers": [
+                "Heyet tarafından hazırlanan Diyanet Meali en yaygın başvurulan kaynaklardandır."
+              ],
+              "explanation": "Güvenilir kurumlar tarafından hazırlanan resmi meal çalışmalarındandır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Geçmişte yaşanmış olayların Kur’an-ı Kerim’de anlatılma sebepleri neler olabilir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Geçmiş milletlerin iyi veya kötü durumlarından insanların ibret alması ve doğru yolu bulması amaçlanmıştır.",
+              "alt_answers": [
+                "Kıssalar, insanlara öğüt vermek ve geçmişteki hatalardan sakındırmak için anlatılır.",
+                "Tarihî olaylar üzerinden evrensel ahlaki ve dinî mesajlar aktarılmaktadır."
+              ],
+              "explanation": "Kur'an kıssaları tarih kitabı değil, insanlara rehberlik eden ibret öyküleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "Tartışalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim insanlara hidayet rehberi olarak Arapça indirilmiştir; ancak insanların ayetleri doğru anlaması, hükümleri kavraması ve hayatına tatbik etmesi için açıklanmaya ve açıklayıcılara ihtiyaç vardır.",
+              "alt_answers": [
+                "Ayetlerin derin manalarının anlaşılması ve hayata geçirilmesi için açıklanması zaruridir.",
+                "Kur'an'ın hikmetlerinin ve mesajlarının tam olarak kavranabilmesi tefsir ve açıklamaları gerekli kılar."
+              ],
+              "explanation": "Fussilet suresi 44. ayet üzerinden Kur'an'ın anlaşılması ve açıklanmasının önemi vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tefsir",
+              "alt_answers": [],
+              "explanation": "Tefsirde başka bir dille ifade yerine detaylı açıklama ve yorum esastır."
+            },
+            {
+              "label": "2.",
+              "answer": "Meal",
+              "alt_answers": [],
+              "explanation": "Mealde metnin sınırları belli olup sayfalarca süren izahlar yapılmaz."
+            },
+            {
+              "label": "3.",
+              "answer": "Tefsir",
+              "alt_answers": [],
+              "explanation": "Tefsir, ayetlerin mana ve hikmetlerini açıklayan bir yorumlama faaliyetidir."
+            },
+            {
+              "label": "4.",
+              "answer": "Tefsir",
+              "alt_answers": [],
+              "explanation": "Tefsir kelime anlamı olarak bir şeyi açıklığa kavuşturmak demektir."
+            },
+            {
+              "label": "5.",
+              "answer": "Meal",
+              "alt_answers": [],
+              "explanation": "Meal, kelimenin tam karşılığını değil tahmini veya yaklaşık anlamını aktarmayı hedefler."
+            },
+            {
+              "label": "6.",
+              "answer": "Meal",
+              "alt_answers": [],
+              "explanation": "Meal çalışmaları genellikle metni en anlaşılır ve kısa yoldan aktarmayı amaçlar."
+            },
+            {
+              "label": "7.",
+              "answer": "Meal",
+              "alt_answers": [],
+              "explanation": "Mealde bir dildeki kelimeyi diğer dile birebir aktarma gayesi öne çıkar."
+            },
+            {
+              "label": "8.",
+              "answer": "Tefsir",
+              "alt_answers": [],
+              "explanation": "Tefsirde ayetler geniş açıklamalarla, muhtelif kaynaklardan yararlanılarak izah edilir."
+            },
+            {
+              "label": "9.",
+              "answer": "Tefsir",
+              "alt_answers": [],
+              "explanation": "Müfessir, ayetleri yorumlarken ilmi bir metot izler ve açıklamalarında kesinlik arar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Araştıralım - Paylaşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ayet geçen 'iyilik' kelimesi sadece şekilsel ibadetleri değil; iman, ahlak, sosyal yardımlaşma, adalet ve ahiret bilinci gibi İslam'ın bütünleştirici ve erdemli davranışlarının tümünü ifade eder.",
+              "alt_answers": [
+                "İyilik kavramı ayette inancın amele dönüştüğü tüm güzel ahlak ve ibadet esaslarını kapsamaktadır.",
+                "Gerçek iyilik, hem inanç esaslarını yaşamak hem de toplumsal dayanışma ve sorumlulukları yerine getirmektir."
+              ],
+              "explanation": "Bakara suresi 177. ayette (Birr kavramı) inanç esasları ile güzel ahlak ve sosyal yardımlaşma bir arada zikredilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İman edenler",
+              "answer": "Alçak gönüllüdür, şükreder, ahirete inanır ve servetini Allah'ın rızası doğrultusunda harcar.",
+              "alt_answers": [
+                "Nimetlerin Allah'tan geldiğinin bilincindedir ve mütevazı bir yaşam sürer.",
+                "Sahip olduğu imkânlarla övünmez, paylaşmayı sever ve sabırlıdır."
+              ],
+              "explanation": "Kehf suresindeki kıssada iman eden kişinin tavırları ile inkâr eden kibirli bahçe sahibinin tutumu karşılaştırılır."
+            },
+            {
+              "label": "İnkâr edenler",
+              "answer": "Kibirlidir, nankörlük eder, servetiyle övünür ve ahireti inkâr eder.",
+              "alt_answers": [
+                "Sahip olduğu zenginliğin hiçbir zaman bitmeyeceğini sanır ve başkalarına karşı büyüklenir.",
+                "Allah'ın iradesini hesaba katmaz ve dünya hayatına aşırı bağlanır."
+              ],
+              "explanation": "Bahçe sahibi zenginliğiyle şımarıp Allah'ı unutmuş ve felaketle karşılaşmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Karşılaştığımız sıkıntılar karşısında öncelikle sabırlı olur, Allah'a yönelip dua eder ve elimizden gelen çabayı göstererek çözüm ararız.",
+              "alt_answers": [
+                "Zorluklar karşısında tevekkül edip planlarımızı 'inşallah' diyerek Allah'ın iradesine bağlarız.",
+                "Problemleri istişare ederek ve hatalardan ders çıkararak aşmaya çalışırız."
+              ],
+              "explanation": "Kalem suresindeki bahçe sahipleri kıssasından hareketle insanın her durumda Allah'a sığınması ve planlarında O'nun iradesini gözetmesi gerektiği vurgulanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

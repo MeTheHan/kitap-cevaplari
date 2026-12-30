@@ -11,7 +11,7 @@
   "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/peygamberimizin-hayati-10sinif-ders-kitabi_20261003_220034_917.pdf",
   "pdf_hash": "6ef625bad7786ec3b1bb2c168028e70c03cde62272d6ac4f9324e577a614448c",
-  "updated_at": "2026-12-30T14:32:06.244081+00:00",
+  "updated_at": "2026-12-30T23:33:03.598878+00:00",
   "pages": {
     "16": {
       "page": 16,
@@ -1809,7 +1809,7 @@
     },
     "90": {
       "page": 90,
-      "pdf_page": 90,
+      "pdf_page": 11,
       "activities": [
         {
           "title": "A. Aşağıdaki açık uçlu soruları cevaplayınız.",
@@ -1817,30 +1817,30 @@
           "items": [
             {
               "label": "1.",
-              "answer": "Müslümanların hedefi ilk başta kervanı ele geçirmek olduğundan ve seferin kısa süreceği öngörüldüğünden, mazereti olan veya sefere katılamayacak durumda bulunan bazı sahabilerin Medine'de kalmasına izin verilmiştir.",
+              "answer": "Hz. Muhammed, bazı sahabeleri Medine'nin güvenliğini sağlamak, orduyu temsil etmek, namaz kıldırmak ve sefer hakkında istihbarat toplamak amacıyla geride bırakmıştır.",
               "alt_answers": [
-                "Seferin başlangıçta ticaret kervanını durdurmaya yönelik olması ve savaşa kesin olarak gidileceğinin bilinmemesi nedeniyle bazı sahabilerin geride kalmasına müsaade edilmiştir.",
-                "Hz. Peygamber, ordunun yükünü hafifletmek ve mazereti bulunan kişileri zor durumda bırakmamak amacıyla bazı sahabilerin Medine'de kalmasını uygun görmüştür."
+                "Medine'de idari işleri yürütmek ve geride kalanlara önderlik etmek için bazı sahabeler şehirde bırakılmıştır.",
+                "Harp güvenliği ve seferin seyrini takip etmek maksadıyla bazı sahabeler Medine'de görevlendirilmiştir."
               ],
-              "explanation": "Hz. Peygamber başlangıçta orduyu büyük bir savaş için değil, Ebu Süfyan'ın kervanını karşılamak üzere hazırlamıştı."
+              "explanation": "Hz. Peygamber sefere çıkarken arkasında bir idareci ve vekil bırakma sünnetini uygulamıştır."
             },
             {
               "label": "2.",
-              "answer": "Ebu Süfyan'ın kervanının kurtulduğu haberi alınmasına rağmen Mekke müşrik ordusunun savaşa kararlı bir şekilde ilerlemesi ve geri dönmek istememesi karar sürecini etkileyen en önemli durumdur.",
+              "answer": "Müslümanların asıl amacı kervanı ele geçirmekken, Mekke ordusunun savaşa hazırlanması kararı değiştirmiş; istişarelerde hem kervan hem de savaş ihtimali değerlendirilmiştir.",
               "alt_answers": [
-                "Müşrik ordusunun kalabalık ve teçhizatlı bir şekilde Medine üzerine geliyor olması, Müslümanların savaş veya geri çekilme konusunda istişare etmesini zorunlu kılmıştır.",
-                "Kervanın kaçmasıyla birlikte savaş durumunun kaçınılmaz hâle gelmesi, Müslümanların toplanıp nasıl bir yol izleyeceklerini tartışmalarına neden olmuştur."
+                "Karar sürecinde istihbarat raporları, ordunun mevcudu ve ashabın görüşleri etkili olmuştur.",
+                "Müşriklerin ordu çıkarıp çıkarmayacağına dair gelen haberler karar mekanizmasında belirleyici rol oynamıştır."
               ],
-              "explanation": "Müslümanlar kervan için yola çıkmışken birden kendilerini büyük bir müşrik ordusunun karşısında bulmuşlardır."
+              "explanation": "İstişare, tarafların durum değerlendirmesi yapmasını ve ortak bir strateji belirlemesini sağlamıştır."
             },
             {
               "label": "3.",
-              "answer": "İstişare, ordu içindeki birlik ve beraberliği pekiştirmiş, farklı görüşlerin değerlendirilmesini sağlamış ve askerlerin alınan kararları sahiplenerek morale sahip olmasında önemli rol oynamıştır.",
+              "answer": "Asüriyet ve birlik bilincini artırmış, sahabelerin motivasyonunu yükseltmiş ve alınan kararların sahiplenilmesini sağlamıştır.",
               "alt_answers": [
-                "Hz. Peygamber'in ashabının fikirlerine değer vermesi, ortak akılla en doğru askeri stratejilerin bulunmasını ve ordunun motivasyonunun artmasını sağlamıştır.",
-                "Askerî kararların ortaklaşa alınması, ordunun komutanına olan güvenini artırmış ve savaşta alınacak tedbirlerin en verimli şekilde uygulanmasına zemin hazırlamıştır."
+                "Ortak akıl ve istişare, ordunun moralini güçlendirmiş ve sorumluluk bilinci kazandırmıştır.",
+                "Hz. Peygamber'in ashabıyla fikir alışverişinde bulunması kararlara olan bağlılığı artırmıştır."
               ],
-              "explanation": "Peygamberimiz vahye dayalı konular dışında ashabının görüşlerine her zaman büyük önem vermiştir."
+              "explanation": "İstişare kültürü İslam'da yönetimde ve strateji belirlemede temel bir esastır."
             }
           ],
           "table_headers": [],
@@ -1855,33 +1855,33 @@
           "items": [
             {
               "label": "1.",
-              "answer": "D",
+              "answer": "Y",
               "alt_answers": [],
-              "explanation": "Bedir Savaşı, İslam tarihindeki ilk büyük ve kapsamlı meydan savaşıdır."
+              "explanation": "Bedir Savaşı İslam tarihinin ilk büyük savaşıdır ancak en büyüğü denilemez; Uhud ve Hendek gibi daha büyük seferler de olmuştur."
             },
             {
               "label": "2.",
               "answer": "Y",
               "alt_answers": [],
-              "explanation": "Bedir Savaşı'nda Müslümanlar yaklaşık 305-315 kişi iken müşrikler 900-1000 civarındaydı; yani Müslümanlar sayıca azdı."
+              "explanation": "Bedir Savaşı'nda Müslümanlar sayıca müşriklerden azdı (yaklaşık 305'e karşı 950-1000 kişi)."
             },
             {
               "label": "3.",
               "answer": "D",
               "alt_answers": [],
-              "explanation": "Hz. Peygamber Hubab b. Münzir ve diğer sahabilerin savaş yerleşimi hakkındaki stratejik önerilerini dikkate almıştır."
+              "explanation": "Hz. Muhammed, özellikle Ensar ve Muhacir önde gelenleriyle istişarelerde bulunmuştur."
             },
             {
               "label": "4.",
-              "answer": "D",
+              "answer": "Y",
               "alt_answers": [],
-              "explanation": "Ebu Süfyan kervanı kurtarınca savaşın gereksiz olduğunu düşünmüş ve geri dönmek istemiştir."
+              "explanation": "Ebu Süfyan kervanı kurtardıktan sonra Mekke ordusunun geri dönmesi istenmiş ancak Ebu Cehil savaşa devam etmek istemiştir."
             },
             {
               "label": "5.",
               "answer": "Y",
               "alt_answers": [],
-              "explanation": "Müşrikler sayıca çok üstün olduğu gibi at, zırh ve silâh teçhizatı bakımından da Müslümanlardan çok daha iyi durumdaydı."
+              "explanation": "Müslümanların teçhizatı müşriklere kıyasla oldukça zayıftı ve yetersizdi."
             }
           ],
           "table_headers": [],
@@ -3035,6 +3035,588 @@
               "answer": "E",
               "alt_answers": [],
               "explanation": "Alak suresinin ilk ayetleri bilgiye ulaşmada akıl yanında vahyin de temel bir rehber olduğunu vurgular; bilginin kaynağı sadece akıl ile sınırlı değildir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Olay sınıfta öğretmen rehberliğinde Hz. Ömer ve Hz. Ebu Bekir'in sadaka verme yarışındaki fedakârlıkları canlandırılarak gerçekleştirilir.",
+              "alt_answers": [
+                "Hz. Ebu Bekir ile Hz. Ömer'in İslam yolundaki yarışını anlatan canlandırma yapılır.",
+                "Öğretmen rehberliğinde metindeki yardımlaşma sahnesi canlandırılır."
+              ],
+              "explanation": "Metinde geçen Hz. Ömer'in malının yarısını, Hz. Ebu Bekir'in ise malının tamamını bağışlaması canlandırma yoluyla canlandırılır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bir yardım kampanyasına katılmak insanda büyük bir huzur, mutluluk, dayanışma bilinci ve kardeşlik duygusu uyandırır.",
+              "alt_answers": [
+                "İhtiyaç sahiplerine el uzatmak kalpte derin bir huzur ve paylaşma sevinci meydana getirir.",
+                "Toplumsal dayanışmaya katkı sunmak insanlarda güven ve manevi tatmin duygusu oluşturur."
+              ],
+              "explanation": "Yardımlaşma ve infak bilinci, bireyler arasında sevgi ve güven bağlarını kuvvetlendirerek toplumsal huzuru artırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Hz. Ebu Bekir, Peygamberimiz'e ilk inananlardan biri olarak her türlü sıkıntıda O'nu desteklemiş, canıyla ve malıyla İslam'ın yayılmasında en büyük güven kaynağı olmuştur.",
+              "alt_answers": [
+                "Hz. Ebu Bekir tebliğ sürecinde Peygamberimiz'in en yakın destekçisi ve dava arkadaşı rolünü üstlenmiştir.",
+                "İslam'ın ilk yıllarında Hz. Ebu Bekir, Peygamberimizin en büyük yardımcısı ve sarsılmaz destekçisi olmuştur."
+              ],
+              "explanation": "Hadisi şerifte de belirtildiği üzere Hz. Ebu Bekir, Peygamberimiz'e ilk tasdik eden ve malını bu yolda feda eden ilk şahsiyettir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Ebu Bekir gizli davet döneminde Müslüman olan ilk büyük sahabelerdendir. Malını Allah yolunda harcayarak zayıf ve işkence gören köleleri satın alıp azat etmiş, Peygamberimiz'in her anında yanında olarak ona destek olmuş ve müşriklerin tebliğ faaliyetlerini engelleme girişimlerine karşı durmuştur.",
+              "alt_answers": [
+                "Gizli davet sürecinde maddi imkânlarını İslam'ın yayılması için seferber etmiş, ezilen Müslümanları korumuş ve Resulullah'ın en büyük güven kaynağı olmuştur.",
+                "Hz. Ebu Bekir bu dönemde cesareti ve fedakârlığı ile tebliğ faaliyetlerinin güvenle yürütülmesine katkı sağlamış, müşriklere karşı Peygamberimiz'i savunmuştur."
+              ],
+              "explanation": "Hz. Ebu Bekir'in İslam'ın ilk yıllarındaki fedakârlıkları, hem yeni Müslümanların üzerindeki baskıyı hafifletmiş hem de tebliğin güvenli bir şekilde sürdürülmesine zemin hazırlamıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Hz. Ebu Bekir'in bu dönemdeki samimi gayretleri ve fedakârlıkları, İslam'ın Mekke'de kökleşmesini sağlamış; onun zor zamanlarda gösterdiği kararlılık sonraki dönemlerde İslam'ın yayılmasında örnek bir liderlik modeli oluşturmuştur.",
+              "alt_answers": [
+                "Onun ilk dönemdeki sarsılmaz desteği ve sadakati, Müslümanların moralini yüksek tutmuş ve İslam davasının sonraki nesillere aktarılmasında güçlü bir temel oluşturmuştur.",
+                "Gizli davet dönemindeki özverili çalışmalar, İslam toplumunun temellerinin sağlam atılmasına ve davanın geniş kitlelere ulaşmasına zemin hazırlamıştır."
+              ],
+              "explanation": "İlk dönemdeki fedakârlıklar, İslam'ın zorlukları aşarak büyümesinde ve liderlik kadrosunun tecrübe kazanmasında kritik rol oynamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Konuya Başlarken",
+              "answer": "Hz. Ebu Bekir hicret yolculuğunda Peygamber Efendimiz'e canı pahasına eşlik etmiş, Sevr Mağarası'nda onunla birlikte kalarak büyük bir sadakat göstermiş, yolculuk için kendi develerini ve ailesinin desteğini sunmuştur.",
+              "alt_answers": [
+                "Hz. Ebu Bekir, hicret esnasında Resulullah'ın en güvenilir yol arkadaşı olmuş, tehlikeli anlarda onu korumuş ve yol hazırlıklarında ev halkıyla birlikte büyük fedakârlıkta bulunmuştur.",
+                "Hicret yolculuğunda Peygamberimizin en yakın sırdaşı ve koruyucusu olan Hz. Ebu Bekir, bu kutlu yolda her türlü zorluğu göze almıştır."
+              ],
+              "explanation": "Hicret, İslam tarihi için dönüm noktasıdır ve Hz. Ebu Bekir bu süreçte sadakatinin en büyük örneğini sevr mağarasında ve yol boyunca sergilemiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Etkinlik-4 Düşün, Tartış, Yaz",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Taifliler Mekkeli müşriklerle yaptıkları iş birliğinden istedikleri sonucu alamamış, İslam'ın yayılmasına engel olamayarak zamanla Mekke pazarındaki ticari üstünlüklerini de kaybetmişlerdir.",
+              "alt_answers": [
+                "Mekkeli müşriklerle ortak hareket eden Taifliler, İslam'ın güçlü ilerleyişini durduramamış ve ticari kayıplar yaşamışlardır.",
+                "Bu iş birliği Taiflilerin siyasi ve ekonomik çıkarlarını korumalarına yetmemiş, aksine onları zor durumda bırakmıştır."
+              ],
+              "explanation": "Taiflilerin Mekkelilerle kurduğu ittifak İslam'ın bölgedeki gücü karşısında etkisiz kalmıştır."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "Huneyn'de bozguna uğrayan Taifliler şehre kapanarak savunmaya çekilmiş, Hz. Peygamber'in kuşatması sonucunda ise uzun vadede İslam'ı kabul etme sürecine girmişlerdir.",
+              "alt_answers": [
+                "Hevazin kabilesiyle birlikte hareket edip yenilen Taifliler, askeri direncin sonuç vermeyeceğini görerek siyasi ve dini bir dönüşüm yaşamıştır.",
+                "Askeri mağlubiyetler ve kuşatmalar Taiflilerin Müslümanlarla uzlaşma yolları aramasına zemin hazırlamıştır."
+              ],
+              "explanation": "Savaşta yaşanan yenilgiler Taiflilerin direncini kırmış ve onları yeni kararlar almaya zorlamıştır."
+            },
+            {
+              "label": "3. Soru",
+              "answer": "Hz. Peygamber'in ordusuna zarar verebilecekken kuşatmayı kaldırması Taiflilerde şaşkınlık ve memnuniyet yaratmış, İslam'a ve Hz. Muhammed'e olan bakış açılarının yumuşamasını sağlamıştır.",
+              "alt_answers": [
+                "Bu merhametli ve stratejik karar Taiflilerin İslam'a karşı olan önyargılarını kırmalarında etkili olmuştur.",
+                "Taifliler bu kararı Hz. Peygamber'in uzlaşmacı ve kuşatıcı tutumunun bir göstergesi olarak değerlendirmiştir."
+              ],
+              "explanation": "Peygamberimizin zorla fethetmek yerine gönülleri kazanmayı öncelemesi karşı tarafı etkilemiştir."
+            },
+            {
+              "label": "4. Soru",
+              "answer": "Taifliler Lat putuna dokunulmaması, namaz ve zekattan muaf olunması gibi şartlar öne sürmüş; Hz. Muhammed ise dini esaslardan taviz verilemeyeceğini belirterek bu şartları reddetmiş, ancak bazı konularda geçici kolaylıklar tanımıştır.",
+              "alt_answers": [
+                "Bazı dini yükümlülüklerden muafiyet talep etmişler, Peygamberimiz ise tevhit inancından ve ibadetlerin temelinden ödün vermemiştir.",
+                "İslam'ın temel prensiplerini esnetmeden, onlara rehberlik ederek şartları reddetmiştir."
+              ],
+              "explanation": "İslam'ın ana ilkeleri pazarlık konusu yapılamaz; ancak insanların dine ısınması için bazı kolaylıklar zamanla sağlanabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Taif'in güçlü bir siyasi yapıya ve putperest dini merkeze sahip olması, İslam'ın ilk dönemlerinde tebliğ faaliyetlerini zorlaştırmış ve Hz. Peygamber'e karşı sert bir direnişle karşılaşılmasına neden olmuştur.",
+              "alt_answers": [
+                "Bölgenin ekonomik ve dini açıdan merkezi konumda bulunması, Taiflilerin İslam'a karşı daha mesafeli ve dirençli durmasına yol açmıştır.",
+                "Siyasi güçlerini ve putperest geleneklerini koruma istekleri tebliğ sürecini uzatmıştır."
+              ],
+              "explanation": "Güçlü put merkezleri ve kabile taassubu dini tebliği başlangıçta olumsuz etkilemiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "Görüşmenin olumsuz geçtiğinin Mekkeliler tarafından duyulması, müşriklerin cesaretlenmesine ve Müslümanlara karşı ellerinde psikolojik bir koz oluşmasına yol açabilirdi.",
+              "alt_answers": [
+                "Mekkeli düşmanların bu durumu fırsat bilerek İslam aleyhine propaganda yapmasını engellemek istemiştir.",
+                "Zayıf görünmemek ve İslam'ın yayılma stratejisini korumak amacıyla bu görüşmenin gizli kalmasını hedeflemiştir."
+              ],
+              "explanation": "Siyasi ve stratejik dengelerin korunması için iç görüşmelerin gizliliğine önem verilmiştir."
+            },
+            {
+              "label": "6.",
+              "answer": "Hudeybiye Antlaşması ile sağlanan barış ortamı ve ticaret yollarının güvenliği, Taiflilerin Mekkelilerle olan ekonomik ve siyasi ilişkilerini yeniden gözden geçirmelerine zemin hazırlamıştır.",
+              "alt_answers": [
+                "Antlaşma sayesinde bölgedeki güç dengeleri değişmiş, Taifliler de yeni siyasi gerçeklikle yüzleşmek zorunda kalmıştır.",
+                "Müslümanların siyasi varlığının resmen tanınması Taiflilerin tutumunu etkilemiştir."
+              ],
+              "explanation": "Hudeybiye, Arap Yarımadası'ndaki tüm kabilelerin İslam'ı ve Medine'yi yeni bir güç olarak kabul etmesini sağlamıştır."
+            },
+            {
+              "label": "7.",
+              "answer": "Hz. Peygamber, İslam'ın ana ilkelerinden ve farz ibadetlerden asla taviz vermemiş, ancak yeni Müslüman olan kabilelerin uyum sürecini kolaylaştırmak adına bazı konularda esneklik göstermiştir.",
+              "alt_answers": [
+                "Dinin temellerini korurken insan kalbini kazanmak için hikmetli ve dengeli bir yol izlemiştir.",
+                "Şartları reddetmiş fakat onların dine ısınması için yapıcı bir üslup benimsemiştir."
+              ],
+              "explanation": "İnanç esaslarında taviz verilmezken toplumsal entegrasyonda merhamet ve hikmet gözetilmiştir."
+            },
+            {
+              "label": "8.",
+              "answer": "Vefatından sonra Arap Yarımadası'nda irtidad (dinden dönme) hareketleri görülmesine rağmen Taifliler İslam'a bağlı kalmış, hatta dinden dönen diğer kabilelere karşı yapılan mücadelelerde devletin yanında yer almışlardır.",
+              "alt_answers": [
+                "Zorluklara rağmen İslam'dan ayrılmamışlar ve devletin yanında kalarak dine hizmet etmeye devam etmişlerdir.",
+                "Sakifliler imanlarında sebat göstererek İslam'ın muhafazasında aktif rol üstlenmişlerdir."
+              ],
+              "explanation": "Taifliler zamanla İslam'ı içselleştirmiş ve Hz. Ebubekir dönemindeki fitne hareketlerinde İslam devletinin yanında durmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "Etkinlik-5 Yazı Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Hz. Ebu Bekir, İslamiyet'in ilk yıllarında varlığını ve servetini İslam davası uğrunda harcamış, işkence gören köleleri azat etmiş ve Resulullah'ın en zor anlarında sadakatle yanında yer alarak tebliğ sürecinin en büyük destekçisi olmuştur.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütü",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Yönergeyi dikkatlice okudum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Hz. Ebu Bekir’in tebliğ sürecine katkılarını gözden geçirdim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Hz. Ebu Bekir’in tebliğ sürecine katkılarını not aldım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Hz. Ebu Bekir’in tebliğ sürecine katkılarını yorumlayan bir yazı yazdım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Yazımda dil ve anlatım kurallarını uyguladım.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "Performans Görevi - Drama Hazırlama",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Hazırlık",
+              "answer": "Hz. Ebu Bekir'in hicret esnasında Sevr Mağarası'ndaki tevekkülü, sadakati ve cesareti konu alınmıştır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Yazım",
+              "answer": "Dramatik örgü Sevr Mağarası'nda geçen diyaloglar üzerinden kurgulanmış, kısa ve anlaşılır cümlelerle kaleme alınmıştır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Uygulama",
+              "answer": "Roller paylaşılmış ve beş dakikalık süre sınırına uygun olarak canlandırma provası yapılmıştır.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "Bölüm Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Ahde vefa, verilen sözde durmak, anlaşmalara ve dostluklara sadık kalmak demektir. Bireysel olarak güvenilirliği artırır, toplumsal düzeyde ise huzur, barış ve güven ortamının pekişmesini sağlar.",
+              "alt_answers": [
+                "Sözünde durma erdemi olan ahde vefa, insanlar arasındaki güven bağlarını güçlendirerek toplumsal düzenin ve birlikteliğin korunmasında kritik rol oynar.",
+                "Ahde vefa ilkesi, hem bireyin ahlaki olgunlaşmasını sağlar hem de toplumda karşılıklı güven ve dayanışma duygularını geliştirir."
+              ],
+              "explanation": "Ahde vefa, İslam ahlakının temel taşlarından biridir; bireyi dürüst kılarken toplumu da çözülmekten korur."
+            },
+            {
+              "label": "7.",
+              "answer": "Ebu Cehil, Hz. Peygamber'e düzenlenecek suikastin sorumluluğunu tek bir kabilenin üzerine yıkmak istememiştir. Böylece suçu bütün kabilelere paylaştırarak Haşimoğulları'nın olası kan davası veya intikam girişimini engellemeyi amaçlamıştır.",
+              "alt_answers": [
+                "Ebu Cehil, katliamı tüm kabilelerin ortak sorumluluğu haline getirerek Haşimoğulları'nın tek bir kabileyle kan davası gütmesinin önüne geçmek istemiştir.",
+                "Suikastin tüm boy kabilelerince ortakça işlenmesi sağlanarak Hz. Muhammed'in kabilesinin tek bir hedefe intikam yöneltmesi engellenmek istenmiştir."
+              ],
+              "explanation": "Kabileler arası dengeleri gözetmek ve olası bir kabile savaşını önlemek amacıyla suikast sorumluluğu ortaklaştırılmıştır."
+            },
+            {
+              "label": "8.",
+              "answer": "Hz. Peygamber ve Hz. Ebubekir hicret yolculuğunda gizliliği sağlamak için Sevr Mağarası'nda gizlenmiş, Hz. Ali'yi yatağına yatırmış, Abdullah bin Ebu Bekir haber akışını sağlamış, Esma bint Ebu Bekir azık taşımış ve kılavuz olarak Abdullah bin Ureykıt tutulmuştur.",
+              "alt_answers": [
+                "Hicret esnasında izlerin kaybettirilmesi için rota olarak ters yöne gidilmiş, mağarada saklanılmış ve güvenilir istihbarat ile lojistik destek ağları kurulmuştur.",
+                "Yolculuk için titiz bir planlama yapılarak gizli bir güzergah seçilmiş, yatakta Hz. Ali bırakılmış ve dışarıdan güvenilir yardımcılar kullanılmıştır."
+              ],
+              "explanation": "Hicret yolculuğu, hem ilahi destek hem de kusursuz bir beşeri planlama, tedbir ve istihbarat ağıyla gerçekleştirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "C. Eşleştirme Soruları",
+          "type": "matching",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "b",
+              "alt_answers": [],
+              "explanation": "Hz. Ebubekir'e ahlakının güzelliği ve cehennemden azat edildiği müjdelenmesi nedeniyle 'atik' lakabı verilmiştir."
+            },
+            {
+              "label": "10.",
+              "answer": "a",
+              "alt_answers": [],
+              "explanation": "Hz. Ebubekir'in babasının adı İslam'dan önce Abdülkâbe idi, Müslüman olduktan sonra Abdullah adını almıştır."
+            },
+            {
+              "label": "11.",
+              "answer": "ç",
+              "alt_answers": [],
+              "explanation": "Hicret'in 9. yılında Müslümanların ilk hac amiri olarak Hz. Ebubekir görevlendirilmiştir."
+            },
+            {
+              "label": "12.",
+              "answer": "h",
+              "alt_answers": [],
+              "explanation": "Hz. Ebubekir Kureyş kabilesinin Teym koluna mensuptur."
+            },
+            {
+              "label": "13.",
+              "answer": "g",
+              "alt_answers": [],
+              "explanation": "Hz. Ebubekir'in kızı Hz. Aişe, Peygamberimizin eşi olması sebebiyle 'Ümmülmüminin' (müminlerin annesi) unvanına sahiptir."
+            },
+            {
+              "label": "14.",
+              "answer": "d",
+              "alt_answers": [],
+              "explanation": "Hz. Ebubekir Arap kabilelerinin soy kütüklerini inceleyen 'ensab' ilminde çok ileri düzeyde bilgi sahibiydi."
+            },
+            {
+              "label": "15.",
+              "answer": "e",
+              "alt_answers": [],
+              "explanation": "Yumuşak kalpli ve çok merhametli olması nedeniyle kendisine 'evvah' denilmiştir."
+            },
+            {
+              "label": "16.",
+              "answer": "c",
+              "alt_answers": [],
+              "explanation": "Hz. Ebubekir'in babasının künyesi veya adı Ebu Kuhafe olarak bilinmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "Ç. Boşluk Doldurma Soruları",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "Bilal Habeşi",
+              "alt_answers": [],
+              "explanation": "Hz. Ebu Bekir, işkence gören Bilal Habeşi başta olmak üzere birçok Müslüman köleyi satın alarak özgürlüğüne kavuşturmuştur."
+            },
+            {
+              "label": "18.",
+              "answer": "Abdullah bin Ureykıt",
+              "alt_answers": [],
+              "explanation": "Hz. Ebu Bekir, henüz Müslüman olmamış güvenilir kılavuz Abdullah bin Ureykıt ile Hicret yolu için anlaşmıştır."
+            },
+            {
+              "label": "19.",
+              "answer": "Darülerkâm",
+              "alt_answers": [],
+              "explanation": "İslamiyet'in ilk yıllarında Erkam bin Ebi'l-Erkam'ın evi tebliğ ve eğitim merkezi olarak kullanılmıştır."
+            },
+            {
+              "label": "20.",
+              "answer": "Darünnedve",
+              "alt_answers": [],
+              "explanation": "Cahiliye Dönemi'nde Mekkelilerin kabile meselelerini görüşüp karara bağladığı meclis binası Darünnedve'dir."
+            },
+            {
+              "label": "21.",
+              "answer": "Uhud",
+              "alt_answers": [],
+              "explanation": "Hz. Ebu Bekir, Uhud Savaşı'nda zor anlarda Hz. Muhammed'i korumak için büyük fedakarlık göstermiştir."
+            },
+            {
+              "label": "22.",
+              "answer": "Tebük",
+              "alt_answers": [],
+              "explanation": "Hz. Ebu Bekir, Tebük Seferi'nde büyük sancağı taşımakla görevlendirilmiştir."
+            },
+            {
+              "label": "23.",
+              "answer": "Bedir",
+              "alt_answers": [],
+              "explanation": "Hz. Ebu Bekir, Bedir Savaşı'nda esirlere yapılacak muamele konusunda Hz. Peygamber'e görüş ve öneriler sunmuştur."
+            },
+            {
+              "label": "24.",
+              "answer": "künye",
+              "alt_answers": [],
+              "explanation": "Kişileri 'Ebu...' veya 'İbn...' şeklinde çocuklarının adıyla anma geleneksel ifadesine künye denir."
+            },
+            {
+              "label": "25.",
+              "answer": "zülhilal",
+              "alt_answers": [],
+              "explanation": "Mal varlığını Allah yolunda infak etmesi dolayısıyla kendisine bu ve benzeri cömertlik unvanları verilmiştir."
+            },
+            {
+              "label": "26.",
+              "answer": "eşnak",
+              "alt_answers": [],
+              "explanation": "Cahiliye Dönemi'nde diyet ve tazminat işlerinin takibiyle ilgilenen görev alanına eşnak denir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber, olayların gelecekteki sonuçlarını öngörerek stratejik kararlar almış; böylece Medine toplumunun güvenliğini sağlamayı, olası tehditleri önceden bertaraf etmeyi ve Müslümanların birliğini korumayı amaçlamıştır.",
+              "alt_answers": [
+                "Planlı hareket etmesi, karşılaşılabilecek krizleri önceden tahmin ederek en az zararla atlatmayı sağlamıştır.",
+                "Olayların seyrini öngörerek hareket etmek, devletin otoritesini güçlendirmiş ve ani tehlikelere karşı hazırlıklı olunmasına imkân tanımıştır."
+              ],
+              "explanation": "Hz. Muhammed'in (sav) olaylara karşı öngörülü yaklaşımı, İslam devletinin temellerini sağlamlaştıran en önemli yönetim ilkelerinden biridir."
+            },
+            {
+              "label": "2.",
+              "answer": "Günlük yaşamımızda karşılaştığımız problemlerde fevri davranmayıp akılcı planlar yapmak, olası riskleri hesaplayarak tedbir almak ve hedeflerimize emin adımlarla ilerlemek konusunda bize rehberlik eder.",
+              "alt_answers": [
+                "Karar alırken sadece anı kurtarmak yerine uzun vadeli sonuçları düşünmek ve istişare ile hareket etmek günlük hayatımızda yol gösterici olur.",
+                "Zorluklar karşısında sabırlı ve planlı bir tutum sergilemek, başarıya ulaşmada en temel rehberimizdir."
+              ],
+              "explanation": "Peygamber Efendimizin sünnetinde yer alan tedbir alma ve planlı hareket etme bilinci, bireysel ve toplumsal hayatın her alanında uygulanabilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Bu ayetler, Müslümanlara uğradıkları haksızlık ve zulümlere karşı meşru müdafaa hakkı tanımış, savaşın hukuki ve dini meşruiyetini sağlayarak Bedir Savaşı'na giden süreçte Müslümanların maneviyatını ve hazırlık bilincini artırmıştır.",
+              "alt_answers": [
+                "Ayetler, savaş için ilahi izin vererek Müslümanların yıllardır maruz kaldığı baskılara karşı hukuki bir dayanak oluşturmuş ve hazırlık sürecine yön vermiştir.",
+                "Müslümanların gönlündeki haklı savunma arzusuna ilahi onay getirmiş ve onları organize bir mücadeleye hazırlamıştır."
+              ],
+              "explanation": "Bakara suresi 190. ayet ve Hac suresi 39. ayet, İslam tarihinde savaşın sınırlarını çizen ve Müslümanlara savunma hakkı veren temel metinlerdir."
             }
           ],
           "table_headers": [],

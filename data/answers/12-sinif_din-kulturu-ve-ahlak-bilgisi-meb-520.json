@@ -11,7 +11,7 @@
   "title": "Din Kültürü Ve Ahlak Bilgisi 12.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/din-kulturu-ve-ahlak-bilgisi-12sinif-ders-kitabi_20261003_190757_270.pdf",
   "pdf_hash": "70e3ade6e2caca716d877fd4eb795c935567728af1e4cc6ae647cabec4248ff9",
-  "updated_at": "2026-12-30T14:00:59.968145+00:00",
+  "updated_at": "2026-12-30T23:29:37.141313+00:00",
   "pages": {
     "11": {
       "page": 11,
@@ -2792,6 +2792,34 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "131": {
+      "page": 131,
+      "pdf_page": 131,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kutsal Kitap",
+            "Tanrı İnancı",
+            "İbadet Yeri",
+            "Din Adamı"
+          ],
+          "table_rows": [
+            [
+              "Vedalar, Mahabharata, Ramayana",
+              "Brahman (Mutlak Varlık), Brahma, Vişnu, Şiva",
+              "Tapınak (Mabet) ve evlerdeki özel odalar",
+              "Brahman"
+            ]
+          ],
           "chart": null,
           "svg_diagram": "",
           "note": ""

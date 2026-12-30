@@ -11,7 +11,7 @@
   "title": "Arapça 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/arapca-10sinif-ders-kitabi_20261003_181023_622.pdf",
   "pdf_hash": "6dac9912b4c04bcdb97b6580d990410ccf9dbe885b1ab3b72f137161ffe9d734",
-  "updated_at": "2026-12-30T14:20:03.221360+00:00",
+  "updated_at": "2026-12-30T23:31:41.353442+00:00",
   "pages": {
     "8": {
       "page": 8,
@@ -10305,6 +10305,120 @@
               "answer": "Yelkovan 8'de, akrep 2'nin üzerinde (Saat 2'ye üçte bir var)",
               "alt_answers": [],
               "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "164": {
+      "page": 164,
+      "pdf_page": 164,
+      "activities": [
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "السَّاعَةُ الْوَاحِدَةُ",
+              "alt_answers": [],
+              "explanation": "Saat tam bir."
+            },
+            {
+              "label": "2.",
+              "answer": "السَّاعَةُ الْوَاحِدَةُ وَالرُّبْعُ",
+              "alt_answers": [],
+              "explanation": "Saat biryi çeyrek geçiyor."
+            },
+            {
+              "label": "3.",
+              "answer": "السَّاعَةُ الْوَاحِدَةُ وَالثُّلُثُ",
+              "alt_answers": [],
+              "explanation": "Saat biryi üçte bir (yirmi dakika) geçiyor."
+            },
+            {
+              "label": "4.",
+              "answer": "السَّاعَةُ الْوَاحِدَةُ وَالنِّصْفُ",
+              "alt_answers": [],
+              "explanation": "Saat buçuk (biri buçuk geçiyor)."
+            },
+            {
+              "label": "5.",
+              "answer": "السَّاعَةُ الثَّانِيَةُ إِلَّا ثُلُثًا",
+              "alt_answers": [],
+              "explanation": "İkiye yirmi dakika var."
+            },
+            {
+              "label": "6.",
+              "answer": "السَّاعَةُ الثَّانِيَةُ إِلَّا رُبُعًا",
+              "alt_answers": [],
+              "explanation": "İkiye çeyrek var."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. Etkinlik",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "7:30",
+              "answer": "السَّابِعَةُ وَالنِّصْفُ",
+              "alt_answers": [],
+              "explanation": "Saat yedi buçuk."
+            },
+            {
+              "label": "9:20",
+              "answer": "التَّاسِعَةُ وَالثُّلُثُ",
+              "alt_answers": [],
+              "explanation": "Saat dokuzu yirmi geçiyor."
+            },
+            {
+              "label": "3:45",
+              "answer": "الرَّابِعَةُ إِلَّا رُبُعًا",
+              "alt_answers": [],
+              "explanation": "Dörde çeyrek var."
+            },
+            {
+              "label": "7:40",
+              "answer": "الثَّامِنَةُ إِلَّا ثُلُثًا",
+              "alt_answers": [],
+              "explanation": "Sekize yirmi var."
+            },
+            {
+              "label": "10:15",
+              "answer": "الْعَاشِرَةُ وَالرُّبْعُ",
+              "alt_answers": [],
+              "explanation": "Saat onu çeyrek geçiyor."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "17. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek Metin",
+              "answer": "سَنَقُومُ بِزِيَارَةِ مَجَاسِكِ آيَا صُوفْيَا تَارِيخِيَّةٍ مَعَ أَصْدِقَائِنَا، وَسَنَذْهَبُ هُنَاكَ فِي السَّاعَةِ الثَّامِنَةِ صَبَاحًا.",
+              "alt_answers": [
+                "نَزُورُ مَقْبَرَةَ السُّلطَانِ أَحْمَدَ مَعَ الرِّفَاقِ يَوْمَ السَّبْتِ القَادِمِ.",
+                "رَحْلَتُنَا إِلَى قَصْرِ طُوبْقَابِي سَتَبْدَأُ فِي السَّاعَةِ التَّاسِعَةِ صَبَاحًا."
+              ],
+              "explanation": "Tarihi bir esere yapılacak gezi planını ve aşamalarını anlatan örnek bir paragraf yazma etkinliğidir."
             }
           ],
           "table_headers": [],

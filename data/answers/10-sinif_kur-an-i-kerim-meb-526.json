@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-10sinif-ders-kitabi_20261003_193404_636.pdf",
   "pdf_hash": "8a088289f09147c2f1197315d0171ded49d754fcf0f4d59d36c19e77f287c599",
-  "updated_at": "2026-12-30T14:26:58.425286+00:00",
+  "updated_at": "2026-12-30T23:32:40.188378+00:00",
   "pages": {
     "84": {
       "page": 84,
@@ -116,29 +116,28 @@
     },
     "15": {
       "page": 15,
-      "pdf_page": 8,
+      "pdf_page": 15,
       "activities": [
         {
-          "title": "Temaya Başlarken",
+          "title": "Temaya Başlarken - Metin Soruları",
           "type": "qa",
           "items": [
             {
               "label": "1.",
-              "answer": "Mehmet Akif Ersoy bu dizelerde Kur'an-ı Kerim'in hayat rehberi olarak okunması ve anlaşılması yerine, sadece mezarlıklarda ölüler için okunmasını veya fal bakmak gibi bâtıl amaçlarla kullanılmasını eleştirmektedir.",
+              "answer": "Şair, Kur’an-ı Kerim’in sadece mezarlıklarda ölülerin arkasından okunmasını ve fal bakmak gibi batıl amaçlar için kullanılmasını eleştirmektedir.",
               "alt_answers": [
-                "Şair, Kur'an'ın asıl indirme gayesinden uzaklaşılıp sadece belirli mekanlarda ölü arkasından okunan bir nesne haline getirilmesini tenkit etmektedir.",
-                "Kur'an'ın yaşayanlara yön veren bir hayat kitabı olması gerekirken, yanlış geleneklerle sadece mezarlıklarda okunan bir kitaba dönüştürülmesi eleştirilmiştir."
+                "Mehmet Akif Ersoy, Kur’an'ın hayat rehberi olarak anlaşılmak yerine sadece ölüler için okunmasını ve asıl gayesinden uzaklaştırılmasını eleştirir.",
+                "Şair, Kur'an'ın anlaşılmadan sadece lafzıyla yetinilmesini ve mezarlıklarda okunma aracı haline getirilmesini tenkit etmektedir."
               ],
-              "explanation": "Safahat'tan alınan bu dizelerde Kur'an'ın anlaşılmak ve yaşanmak üzere indirildiği vurgulanmaktadır."
+              "explanation": "Mehmet Akif'in Safahat adlı eserinden alınan dizelerde Kur'an'ın hayata rehberlik etmek üzere indirildiği vurgulanmaktadır."
             },
             {
               "label": "2.",
-              "answer": "Kültürümüzde Kur'an genellikle hatim indirmek, ölülerin ruhuna hediye etmek veya güzel sesle dinlemek amacıyla okunmaktadır. Kur'an'ın kendi dilimizde mealini okuyarak hayatımıza rehber edinme alışkanlığı ise istenen düzeyde değildir.",
+              "answer": "Kur’an-ı Kerim’i sadece Arapça hatim etmekle yetinmeyip mealiyle birlikte okumaya niçin yeterince özen göstermiyoruz?",
               "alt_answers": [
-                "Toplumumuzda Kur'an tilaveti çok yaygın olmakla birlikte, ayetlerin manası üzerinde düşünerek okuma alışkanlığı geliştirilmesi gereken bir konudur.",
-                "Kur'an okuma kültürü daha çok ibadet ve hatim eksenli gelişmiş, anlamını öğrenerek yaşama yönü ise zaman zaman arka planda kalmıştır."
+                "Toplumumuzda Kur'an okuma eğitimi verilirken neden anlamını öğrenmeye yönelik çalışmalar ikinci planda kalmaktadır?"
               ],
-              "explanation": "Öğrencilerin toplumsal okuma alışkanlıkları üzerine eleştirel düşünme becerilerini geliştirmesi amaçlanmaktadır."
+              "explanation": "Öğrencinin kendi gözlem ve deneyimlerine dayalı soru hazırlaması beklenir."
             }
           ],
           "table_headers": [],
@@ -153,30 +152,46 @@
           "items": [
             {
               "label": "1.",
-              "answer": "Kavramların anlamlarını öğrenmek, ayetlerin derinliğini kavramayı, ilahi mesajın doğru anlaşılmasını ve İslam'ın temel ilkelerinin zihinde netleşmesini sağlar.",
+              "answer": "Kavramların anlamını öğrenmek, ayetlerin neyi amaçladığını, hangi hüküm ve öğütleri içerdiğini doğru anlamamızı sağlar.",
               "alt_answers": [
-                "Kavram bilgisi, Kur'an'ın ana temalarını ve Allah'ın insanlıktan beklentilerini daha sağlıklı anlamamıza zemin hazırlar.",
-                "İlahi kelamda geçen terimlerin ne anlama geldiğini bilmek, ayetlerin yanlış yorumlanmasını önler ve doğru bilgiye ulaştırır."
+                "İlahi kelamdaki ana temaların ve mesajların zihinde netleşmesine doğrudan katkı sunar."
               ],
-              "explanation": "Kur'an'daki anahtar kavramlar, ilahi mesajın kilit taşlarıdır."
+              "explanation": "Kur'an'ın terim anlamlarını bilmek ayetlerin derinliğini kavramanın ilk adımıdır."
             },
             {
               "label": "2.",
-              "answer": "Meal ve tefsirler, ayetlerin nüzul sebebini, bağlamını ve derin anlamlarını öğrenmemizi sağlayarak Kur'an'ı hayatımıza tatbik etmemizi kolaylaştırır.",
+              "answer": "Meal ve tefsir okumak, ayetlerin nazil olduğu bağlamı ve günlük hayatımıza rehberlik eden yönlerini anlamamızı kolaylaştırır.",
               "alt_answers": [
-                "Ayetlerin günlük yaşamımızla bağ kurabilmesi ve mesajın doğru kavranması için tefsir ve meal kaynaklarından yararlanmak şarttır.",
-                "Meal kelime anlamını, tefsir ise detaylı açıklamayı vererek Kur'an'ı doğru anlamamızda rehberlik eder."
+                "İlahi mesajın günümüz insanına ne söylediğini ve olaylar karşısında nasıl bir tutum takınmamız gerektiğini tefsirler sayesinde kavrarız."
               ],
-              "explanation": "Meal ve tefsir ilmi olmadan Kur'an'ın evrensel ve özel mesajlarını tam anlamıyla kavramak mümkün değildir."
+              "explanation": "Tefsir ve mealler ayetlerin doğru yorumlanmasında en temel başvurulacak kaynaklardır."
             },
             {
               "label": "3.",
-              "answer": "Kur'an'ı anlamak; adaleti gözetmek, merhametli olmak, haksızlıklara karşı durmak ve toplumsal ilişkilerde ahlaki değerleri ön planda tutmak gibi konularda bireye rehberlik eder.",
+              "answer": "Kur’an’daki ahlak, adalet ve merhamet ilkeleri sosyal ilişkilerimizi düzenlemede, haksızlıklarla mücadele etmede bize rehber olur.",
               "alt_answers": [
-                "İlahi mesajları bilen bir birey sosyal hayatta daha adil, dürüst ve duyarlı bir tutum sergiler.",
-                "Kur'an'ın ahlak ilkeleri sosyal yaşamdaki problemlere çözüm bulmada insana yol gösterir."
+                "Toplumsal huzurun sağlanmasında, bireylerin hak ve hukukuna riayet edilmesinde ilahi ilkeler yol göstericidir."
               ],
-              "explanation": "Kur'an bireysel ahlakın yanı sıra toplumsal düzenin de koruyucusudur."
+              "explanation": "Kur'an ahlakıyla ahlaklanan birey, toplumsal hayatta adalet ve erdemle hareket eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Duanın Hayata Etkisi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Dua Etkinliği",
+              "answer": "Edilen dualardan sonra insanda bir ferahlama, iç huzuru ve çalışmaya devam etme iradesi oluşur; dua insana yalnız olmadığını hissettirir.",
+              "alt_answers": [
+                "Dua, insanın Allah'a sığınarak stresini azaltmasını ve geleceğe umutla bakmasını sağlar."
+              ],
+              "explanation": "Dua, kulun Yaratıcı ile kurduğu bağ sayesinde manevi bir güç ve motivasyon kaynağıdır."
             }
           ],
           "table_headers": [],
@@ -3673,6 +3688,1754 @@
               "b"
             ]
           ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "3. Etkinlik - Listeleyelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tercümenin Ayırt Edici Özellikleri",
+              "answer": "Kur’an-ı Kerim’in bire bir tercümesi mümkün değildir. Lafzi ve manevi olarak ikiye ayrılır.",
+              "alt_answers": [
+                "Bire bir kelime çevirisi amaçlanır ancak Kur'an için lafzi tercüme mümkün değildir.",
+                "Metnin kelimeleri başka bir dile birebir aktarılmaya çalışılır."
+              ],
+              "explanation": "Tercüme, bir dilden başka bir dile kelime bazlı birebir çeviri yapma çabasıdır."
+            },
+            {
+              "label": "Mealin Ayırt Edici Özellikleri",
+              "answer": "Mana kısa ve öz verilmeye çalışılır. Arapçadan kelime kelime çevirmeksizin asıl anlatılmak istenileni ifade eder.",
+              "alt_answers": [
+                "Kur'an'ın kelime kelime çevrilmeyip manasının verilmesidir.",
+                "Anlamın en kısa ve öz şekilde başka bir dile aktarılmasıdır."
+              ],
+              "explanation": "Meal, kelime çevirisi yerine asıl manayı vermeyi amaçlayan çeviri türüdür."
+            },
+            {
+              "label": "Tefsirin Ayırt Edici Özellikleri",
+              "answer": "Açıklayıcı ek bilgiler verilebilir. Uzman kişilerce belirli metot ve kurallarla ayetler yorumlanır.",
+              "alt_answers": [
+                "Ayetlerin detaylı açıklamalarını ve hükümlerini içerir.",
+                "Ayetteki manaları ve hükümleri ortaya koyan uzmanlık çalışmasıdır."
+              ],
+              "explanation": "Tefsir, ayetlerin derinlemesine incelenip açıklanması ve yorumlanmasıdır."
+            },
+            {
+              "label": "Meal, Tefsir ve Tercümenin Benzerlikleri",
+              "answer": "Arapçaya ve Kur’an’ın bütününe hâkim olmak gerekir. Hepsi Kur'an'ı anlama ve aktarma çabasının ürünüdür ve Kur'an'ın yerini asla tutmaz.",
+              "alt_answers": [
+                "Tamamı Kur'an-ı Kerim'in daha iyi anlaşılmasına katkı sunar.",
+                "Hiçbiri aslî lafzın yerini tutmaz ve derin bir dil bilgisi gerektirir."
+              ],
+              "explanation": "Üç çalışma da Kur'an metnini hedef kitleye ulaştırmak amacıyla yapılan ilmi faaliyetlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "4. Etkinlik - Ders Dışı Görev",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Öğrenci tarafından sunum, poster veya afiş hazırlama görevi olarak tamamlanır.",
+              "alt_answers": [],
+              "explanation": "Tercüme, meal ve tefsir kavramlarının özelliklerini pekiştirmek için yapılan grup çalışmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi",
+            "Tercüme",
+            "Meal",
+            "Tefsir"
+          ],
+          "table_rows": [
+            [
+              "1. Bir dilden başka bir dile yapılan bire bir çeviriye denir.",
+              "✓",
+              "",
+              ""
+            ],
+            [
+              "2. Arapçadan kelime kelime çevirmeksizin, asıl anlatılmak istenileni ifade ederek yapılan Kur’an-ı Kerim çevirilerinin ortak adıdır.",
+              "",
+              "✓",
+              ""
+            ],
+            [
+              "3. Uzman kişilerin belirli bir metot ve kural dâhilinde Kur’an-ı Kerim ayetlerini açıklaması ve yorumlamasıdır.",
+              "",
+              "",
+              "✓"
+            ],
+            [
+              "4. Kur’an-ı Kerim’i anlama çabası olan bu çalışmalar Kur’an-ı Kerim’in yerini asla tutmaz.",
+              "✓",
+              "✓",
+              "✓"
+            ],
+            [
+              "5. Bu alanda çalışma yapacak kişilerin Arapçaya hâkim olması gerekir.",
+              "✓",
+              "✓",
+              "✓"
+            ],
+            [
+              "6. Bu alanda çalışan ve eser üreten kişiye müfessir denir.",
+              "",
+              "",
+              "✓"
+            ],
+            [
+              "7. Kur’an ayetlerinin manalarını ve işaret ettikleri hükümleri inceler.",
+              "",
+              "",
+              "✓"
+            ],
+            [
+              "8. Hazırlanan Kur’an-ı Kerim çevirilerinde anlamda eksiklik veya fazlalık olabileceğini ifade etmek için kullanılan kavramdır.",
+              "✓",
+              "✓",
+              ""
+            ],
+            [
+              "9. Lafzi ve manevi olarak ikiye ayrılır. Lafzi yöntemin Kur’an-ı Kerim için kullanılması mümkün değildir.",
+              "✓",
+              "",
+              ""
+            ],
+            [
+              "10. Namaz kılarken Kur’an-ı Kerim ayetleri yerine okunduğunda namazı bozar.",
+              "✓",
+              "✓",
+              "✓"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "1. Etkinlik: Anlayarak Okuma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "1. Kur’an-ı Kerim yalnızca okunmak için değil, anlaşılmak ve hayata tatbik edilmek için gönderilmiştir. 2. Anlayarak okumak, ayetlerin mesajlarını içselleştirmemizi sağlar. 3. Toplumsal adalet ve ahlaki değerlerin yerleşmesinde Kur'an rehberdir.",
+              "alt_answers": [
+                "1. İlahi mesajın hayata geçirilmesi ibadettir. 2. Meal ve tefsir okumak anlama sürecini hızlandırır. 3. Kur'an bütün insanlığa evrensel mesajlar sunar."
+              ],
+              "explanation": "Beyin fırtınası sonucunda grubun ortaklaşa belirlediği üç temel madde yazılır."
+            },
+            {
+              "label": "6.",
+              "answer": "Kur’an-ı Kerim, Yüce Allah’ın insanlığa gönderdiği son ilahi rehberdir; onu sadece okumak yetmez, anlamını kavrayıp yaşamak gerekir.",
+              "alt_answers": [
+                "Son ilahi kitap olan Kur'an'ı hayatımızın her alanında rehber edinmek ve anlamını öğrenmek her Müslüman'ın temel görevidir."
+              ],
+              "explanation": "Etkinlik sonunda öğrencinin konuyu özetleyen genel bir çıkarımda bulunması amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><ellipse cx=\"280\" cy=\"160\" rx=\"110\" ry=\"50\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"280\" y=\"155\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#16a34a\">Kur'an-ı Kerim</text><rect x=\"160\" y=\"30\" width=\"240\" height=\"35\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"280\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">Allah (cc) kelamıdır.</text><rect x=\"30\" y=\"90\" width=\"200\" height=\"45\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"130\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">Son peygamber Hz. Muhammed'e</text><text x=\"130\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">(sav) indirilen ilahi kitaptır.</text><rect x=\"30\" y=\"185\" width=\"200\" height=\"45\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"130\" y=\"205\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">Okunması ve emirlerinin hayata</text><text x=\"130\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">uygulanması ibadettir.</text><rect x=\"180\" y=\"260\" width=\"200\" height=\"35\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"280\" y=\"283\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">Bütün insanlığa gönderilmiştir.</text><rect x=\"330\" y=\"90\" width=\"200\" height=\"45\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"430\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">Yirmi üç yılda parça parça</text><text x=\"430\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">indirilmiştir.</text><rect x=\"330\" y=\"185\" width=\"200\" height=\"45\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"430\" y=\"205\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">Kur'an-ı Kerim insanlar için</text><text x=\"430\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">hidayet rehberidir.</text><line x1=\"280\" y1=\"65\" x2=\"280\" y2=\"110\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"135\" x2=\"200\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"185\" x2=\"200\" y2=\"170\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"260\" x2=\"280\" y2=\"210\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"430\" y1=\"135\" x2=\"360\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"430\" y1=\"185\" x2=\"360\" y2=\"170\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tabloda yer alan ayetlerin meddilazım kuralına uygun telaffuzları öğretmen rehberliğinde dinlenmiştir.",
+              "alt_answers": [
+                "Ayetlerin meddilazım kuralına göre okunması dinlenmiştir.",
+                "Meddilazımlı ayetlerin telaffuzu öğretmen tarafından dinletilmiştir."
+              ],
+              "explanation": "Etkinlik yönergesine göre ayetlerin dinleme çalışmasıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Meddilazım tecvit kuralının kelimelerdeki uzatılma ve sükün özellikleri incelenmiştir.",
+              "alt_answers": [
+                "Kuralın telaffuz özellikleri tespit edilmiştir.",
+                "Meddilazım geçiş ve duruş kurallarına odaklanılmıştır."
+              ],
+              "explanation": "Tecvit kuralının uygulanış esaslarına dikkat edilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Ayetlerde med harfinden sonra şedde veya lazımisükün gelmesiyle oluşan meddilazım yerleri belirlenmiştir.",
+              "alt_answers": [
+                "Meddilazım örnekleri ayet metinleri üzerinden tespit edilmiştir.",
+                "Şeddeli ve sükünlü med harfleri bulunmuştur."
+              ],
+              "explanation": "Med harfi sonrasındaki şedde ve cezim incelenmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Öğretmenin okuyuşu dört elif miktarı uzatma kuralına dikkat edilerek tekrarlanmıştır.",
+              "alt_answers": [
+                "Ayetler kurala uygun şekilde sesli olarak tekrar edilmiştir.",
+                "Örnek okuyuşlar sesli olarak taklit edilmiştir."
+              ],
+              "explanation": "Telaffuz pratiği yapılmıştır."
+            },
+            {
+              "label": "5.",
+              "answer": "İlgili ayet ve ifadeler meddilazım kuralı uygulanarak seslendirilmiş ve geribildirime göre düzeltilmiştir.",
+              "alt_answers": [
+                "Kurala uygun seslendirme çalışmaları yapılmıştır.",
+                "Gerekli düzeltmelerle ifadeler yeniden okunmuştur."
+              ],
+              "explanation": "Uygulama ve pekiştirme aşamasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 58,
+      "activities": [
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kureyş suresi her ayetin sonunda vakıf yapılarak dinlenmiştir.",
+              "alt_answers": [
+                "Sure ayet sonlarında durularak dinlenmiştir.",
+                "Kureyş suresinin vakıf yapılarak okunuşu takip edilmiştir."
+              ],
+              "explanation": "Sureyi doğru duruş ve geçiş kurallarıyla dinleme çalışmasıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Kureyş suresinde meddilin tecvit kuralının geçtiği kelimeler tespit edilmiştir.",
+              "alt_answers": [
+                "Ayetler içerisindeki meddilin örnekleri belirlenmiştir.",
+                "Meddilin kuralının yer aldığı ifadeler işaretlenmiştir."
+              ],
+              "explanation": "Harfi lin ve arızisükün şartları aranmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Meddilin kuralının üç elif miktarı uzatılma telaffuz özelliklerine odaklanılmıştır.",
+              "alt_answers": [
+                "Kuralın seslendirme incelikleri incelenmiştir.",
+                "Harfi lin telaffuzuna dikkat edilmiştir."
+              ],
+              "explanation": "Uzatma süreleri ve ses özellikleri incelenmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Dinlenen ayetlerdeki meddilin telaffuz özellikleri ayırt edilmiştir.",
+              "alt_answers": [
+                "Kuralın uygulamadaki ses özellikleri belirlenmiştir.",
+                "Meddilin ses tonu ve uzatması fark edilmiştir."
+              ],
+              "explanation": "İşitsel farkındalık oluşturulmuştur."
+            },
+            {
+              "label": "5.",
+              "answer": "Öğretmenin okuduğu kelimeler meddilin kuralına uygun olarak tekrarlanmıştır.",
+              "alt_answers": [
+                "Kelimeler kurala uyularak seslendirilmiştir.",
+                "Örnek okunuşlar sesli olarak yinelenmiştir."
+              ],
+              "explanation": "Doğru telaffuz taklit edilmiştir."
+            },
+            {
+              "label": "6.",
+              "answer": "Meddilin tecvit kuralı kelimeler üzerinde uygulanarak seslendirilmiş ve gerekli düzeltmeler yapılmıştır.",
+              "alt_answers": [
+                "Kural bizzat seslendirilerek pratik yapılmıştır.",
+                "Geri bildirimler doğrultusunda okuyuşlar geliştirilmiştir."
+              ],
+              "explanation": "Son uygulama ve pekiştirme adımıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "35.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Metinde Rab sıfatının yaratma, terbiye etme, rızık verme ve nizam verme yönleri vurgulanmıştır; 'bir ve tek olup eşi benzeri olmaması' İhlas suresi ve tevhid inancıyla (ilahilik sıfatıyla) ilgilidir."
+            },
+            {
+              "label": "36.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hz. Musa'nın duası, peygamberlik ve tebliğ görevini en güzel şekilde yerine getirebilmek için ilahi yardım, inşirah (göğüs genişliği) ve fasih bir lisan istemesini ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "Temaya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kelimelerin doğru ve mahreçlerine uygun telaffuz edilmesi, tecvit kurallarına uyulması, sesin tonu ve ahenkli kullanılması.",
+              "alt_answers": [
+                "Kur'an-ı Kerim'in kurallara uygun, ses tonuna dikkat edilerek ve tecvitli okunması.",
+                "Mahreçlere ve tecvit kurallarına riayet edilerek yapılan sesli okumalar."
+              ],
+              "explanation": "Kur'an'ı güzel okumak (tilavet), harflerin çıkış yerlerine (mahreç) dikkat etmek ve tecvit kurallarını uygulamakla mümkündür."
+            },
+            {
+              "label": "2.",
+              "answer": "Sakin nun ve tenvinden sonra gelen harfin mahreç ve sıfatlarına göre ihfa, izhar, iklab veya idğam kurallarının uygulanması.",
+              "alt_answers": [
+                "Kendisinden sonra gelen harflerin ses özelliklerine göre sakin nun ve tenvinin ses değişimine uğraması.",
+                "Tecvit kuralları gereği harflerin birbirine yakınlaşması veya gizlenmesi durumları."
+              ],
+              "explanation": "Sakin nun ve tenvin kuralları; izhar, idğam, iklab ve ihfa olmak üzere kendisinden sonra gelen harfe göre farklı ses değişimlerine uğrar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "Uygulayınız",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun"
+          ],
+          "table_rows": [
+            [
+              "مِنْ أَهْلِكَ",
+              "أَنْ أَزِيدَ",
+              "عَذَابًا أَلِيمًا",
+              "يَوْمَئِذٍ أَقْرَبُ",
+              "صَرْصَرٌ أَصَابَتْ"
+            ],
+            [
+              "وَانْحَرْ",
+              "مِنْ حَرَجٍ",
+              "رِزْقًا حَسَنًا",
+              "حَمْلَ حَمْلَهَا",
+              "عَلِيمٌ حَكِيمٌ"
+            ],
+            [
+              "وَالْمُنْخَنِقَةُ",
+              "مِنْ خَلْفِهِمْ",
+              "فُلَانًا خَلِيلًا",
+              "يَوْمَئِذٍ خَاشِعَةٌ",
+              "لَطِيفٌ خَبِيرٌ"
+            ],
+            [
+              "أَنْعَمْتَ",
+              "مَنْ عَاقَبَ",
+              "يَوْمًا عَبُوسًا",
+              "يَوْمَ عَقِيمٍ",
+              "لَقَضِيٌّ عَزِيزٌ"
+            ],
+            [
+              "فَسَيُنْغِضُونَ",
+              "مِنْ غَمٍّ",
+              "مَاءً غَدَقًا",
+              "عَذَابٍ غَلِيظٍ",
+              "عَفُوٌّ غَفُورٌ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "İzhar kuralı örnek tablosu"
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "11. Sınıflandırma Çizelgesi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Med Çeşidi",
+            "Kuralın Oluştuğu Harfler",
+            "İfadenin Telaffuz Özellikleri",
+            "Kelime/İfade"
+          ],
+          "table_rows": [
+            [
+              "Meddiarız",
+              "Med harflerinden sonra sükunü arız gelmesi",
+              "Med harfinden sonra gelen harf durulması sebebiyle cezın (sükun) almasıyla 3-4 elif miktarı uzatılır.",
+              "Nesta'cirun, musteqimun"
+            ],
+            [
+              "Meddilazım",
+              "Med harfinden sonra sükunü lazım gelmesi",
+              "Med harfinden sonra asli sükun veya şedde bulunması durumunda 4 elif miktarı uzatılır.",
+              "Ha mim, kullu"
+            ],
+            [
+              "Meddilin",
+              "Vav veya ye harflerinden önce üstün gelmesi",
+              "Yumuşak vav veya ye harflerinden sonra sükun gelmesi halinde 1 elif miktarı uzatılarak okunur.",
+              "Şey', sayf"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Önceki sayfadaki Sebe suresi 27-31. ayetlerine göre tecvit örnekleri"
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Uygulayınız",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Tespiti ve Açıklaması",
+            "Ayet / İfade"
+          ],
+          "table_rows": [
+            [
+              "Tenvinden sonra ha harfi geldiği için izhar tecvit kuralı oluşmuştur. İzhar tecvit kuralında tenvinde yer alan n sesi açıkça okunur.",
+              "نار حامية"
+            ],
+            [
+              "Tenvinden sonra ayn harfi geldiği için izhar tecvit kuralı oluşmuştur. İzhar kuralı gereği n sesi açıkça okunur.",
+              "ليوم عظیم"
+            ],
+            [
+              "Tenvinden sonra dal harfi geldiği için ihfa tecvit kuralı oluşmuştur. İhfa kuralı gereği n sesi genizden (tınılı) okunur.",
+              "وكأسا دهاقا"
+            ],
+            [
+              "Sakin nun harfinden sonra sin harfi geldiği için ihfa tecvit kuralı oluşmuştur. Nun sesi gizlenerek genizden okutulur.",
+              "خلق الإنسان"
+            ],
+            [
+              "Tenvinden sonra kef harfi geldiği için ihfa tecvit kuralı oluşmuştur. Tenvin gizlenerek tınılı bir şekilde okunur.",
+              "كراما كاتبين"
+            ],
+            [
+              "Sakin nun harfinden sonra mim harfi geldiği için idğam mea'l-gunne kuralı oluşmuştur. Ses mim harfine katılarak genizden okutulur.",
+              "فاما من طغی"
+            ],
+            [
+              "Tenvinden sonra ayn harfi geldiği için izhar tecvit kuralı oluşmuştur. N sesinin açıklığı korunarak okunur.",
+              "في جنة عالية"
+            ],
+            [
+              "Tenvinden sonra mim harfi geldiği için idğam mea'l-gunne oluşmuştur. Tenvin mim harfine dönüştürülerek gunne ile okunur.",
+              "مطاع ثم امين"
+            ],
+            [
+              "Sakin nun harfinden sonra ta harfi geldiği için ihfa kuralı oluşmuştur. Nun sesi saklanarak genizden seslendirilir.",
+              "فانبتنا فيها حبا"
+            ],
+            [
+              "Sakin nun harfinden sonra ze harfi geldiği için ihfa kuralı oluşmuştur. Nun sesi genizden ve hafif tınıyla okunur.",
+              "بای ذنب قتلت"
+            ],
+            [
+              "Sakin nun harfinden sonra ba harfi geldiği için iklap kuralı oluşmuştur. Sakin nun mim harfine çevrilerek gunne ile okunur.",
+              "إذ انبعث اشقيها"
+            ],
+            [
+              "Sakin nun harfinden sonra ta harfi geldiği için ihfa kuralı oluşmuştur. Nun sesi gizlenerek tınılı okunur.",
+              "ثم يطمع أن ازيد"
+            ],
+            [
+              "Sakin nun harfinden sonra he harfi geldiği için izhar tecvit kuralı oluşmuştur. Nun sesi açıkça seslendirilir.",
+              "أرايت الذي ينهی"
+            ],
+            [
+              "Sakin nun harfinden sonra ha harfi geldiği için izhar kuralı oluşmuştur. Nun sesi net ve açık bir şekilde okunur.",
+              "فصل لربك وانحر"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "Uygulayınız",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun"
+          ],
+          "table_rows": [
+            [
+              "İnd",
+              "En-tüm",
+              "Min-küm",
+              "Yanticu",
+              "Ünsa"
+            ],
+            [
+              "Enzile",
+              "İnsan",
+              "Ensar",
+              "Fan-zuru",
+              "Min zikrin"
+            ],
+            [
+              "Min kabliküm",
+              "Lemen darruhu",
+              "Min şeyin",
+              "An sebilin",
+              "İn cadaluküm"
+            ],
+            [
+              "Cennatün tecri",
+              "Halalen tayyiben",
+              "Şey'ün kadir",
+              "Şey'ün şehid",
+              "Ummeten cealna"
+            ],
+            [
+              "Ezen kesiran",
+              "Tiflen sümme",
+              "Zurriyyeten diafa",
+              "Maiyeten sabiratün",
+              "Mekanin sehiyin"
+            ],
+            [
+              "Ve liküllin derecatün",
+              "Kavmin zalemu",
+              "Rihun fiha",
+              "Nefsin zaikatü",
+              "Bi'zin zuhrufin"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Tabloda yer alan Arapça ibareler ihfa tecvit kuralı (gunne yapılarak) uygulanarak okunur."
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfade",
+            "Tecvit Kuralı ve Telaffuz Özelliği"
+          ],
+          "table_rows": [
+            [
+              "فَأَنْبَتْنَا",
+              "Sakin nundan sonra ba harfi geldiği için iklap kuralı oluşmuştur. Sakin nun \"mim\" sesine dönüştürülerek tınne ile okunur."
+            ],
+            [
+              "تَنْحِتُونَ",
+              "Sakin nundan sonra he harfi geldiği için izhar kuralı oluşmuştur. Sakin nun sesi açıklıkla ve zamt yapılmadan okunur."
+            ],
+            [
+              "فَأَنْشَرْنَا",
+              "Sakin nundan sonra şın harfi geldiği için ihfa kuralı oluşmuştur. Sakin nun tıneli ve gizlenerek okunur."
+            ],
+            [
+              "مَنْ خَفَّتْ",
+              "Sakin nundan sonra hı harfi geldiği için izhar kuralı oluşmuştur. Sakin nun açıkça okunur."
+            ],
+            [
+              "مَنْ بَخِلَ",
+              "Sakin nundan sonra ba harfi geldiği için iklap kuralı oluşmuştur. Sakin nun mim harfine kalbedilerek okunur."
+            ],
+            [
+              "إِنْ تَمْسَسْكُمْ",
+              "Sakin nundan sonra te harfi geldiği için ihfa kuralı oluşmuştur. Sakin nun tutularak ve genizden okunur."
+            ],
+            [
+              "شَيْءٍ فَعَلuhu",
+              "Tenvinden sonra fe harfi geldiği için ihfa kuralı oluşmuştur. Tenvin gizlenerek ve tutularak okunur."
+            ],
+            [
+              "أَجْرٌ عَظِيمٌ",
+              "Tenvinden sonra ayın harfi geldiği için izhar kuralı oluşmuştur. Tenvin açıkça okunur."
+            ],
+            [
+              "رَجْعٌ بَعِيدٌ",
+              "Tenvinden sonra ba harfi geldiği için iklap kuralı oluşmuştur. Tenvin mim sesine çevrilerek okunur."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "8. Etkinlik - İdgam Kurallarını Öğreniyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Zilzal suresinin okunuşu öğretmen rehberliğinde veya karekod kullanılarak dinlenmiştir.",
+              "alt_answers": [],
+              "explanation": "Sure içerisindeki tecvit kurallarını doğru kavrayabilmek için dinleme çalışması ilk adımdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Zilzal suresinde geçen tenvin, sakin nun ve şeddeli harflerin bulunduğu kelimeler tespit edilmiştir.",
+              "alt_answers": [],
+              "explanation": "Bu harfler idgam (katarak okuma) kurallarının uygulandığı temel yerlerdir."
+            },
+            {
+              "label": "3.",
+              "answer": "Harflerin bir sonraki harfe idgam edilerek (tutularak veya tutulmadan) şeddeli okunuşundaki ses farklılıkları not edilmiştir.",
+              "alt_answers": [],
+              "explanation": "İdgam mealgunne, bilagunne ve misleyn kurallarına göre ses genizde tutulmakta veya doğrudan sonraki harfe geçilmektedir."
+            },
+            {
+              "label": "4.",
+              "answer": "Yapılan tespitler ve suredeki idgam örnekleri sınıf arkadaşlarıyla paylaşılmıştır.",
+              "alt_answers": [],
+              "explanation": "Etkinliğin değerlendirme aşaması grup içi paylaşım ile tamamlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect x=\"180\" y=\"120\" width=\"200\" height=\"80\" rx=\"10\" fill=\"#f1f5f9\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"280\" y=\"155\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#1e293b\">İDGAM ÇEŞİTLERİ</text><text x=\"280\" y=\"175\" text-anchor=\"middle\" font-size=\"12\" fill=\"#64748b\">Misleyn, Mütecaniseyn, Mütekaribeyn...</text><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"80\" y1=\"160\" x2=\"180\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"380\" y1=\"160\" x2=\"480\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"280\" y1=\"200\" x2=\"280\" y2=\"280\" stroke=\"#94a3b8\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><text x=\"280\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#16a34a\">İdgam Mealgunne &amp; Bilagunne</text><text x=\"40\" y=\"155\" font-size=\"13\" font-weight=\"bold\" fill=\"#7c3aed\">İdgam Misleyn</text><text x=\"500\" y=\"155\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\">İdgam Mütekaribeyn</text><text x=\"280\" y=\"300\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#2563eb\">İdgam Mütecaniseyn</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "76": {
+      "page": 76,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "Uygulayınız",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun"
+          ],
+          "table_rows": [
+            [
+              "مَنْ يُرِيدُ",
+              "لَنْ يُخْلِفَ",
+              "مِنْ مَسَدٍ",
+              "مَنْ وَجَدَ"
+            ],
+            [
+              "مَنْ يَشَاءُ",
+              "لَنْ نُتْمَّ",
+              "مِنْ مُكْرِمٍ",
+              "عَنْ وَلَدِهِمْ"
+            ],
+            [
+              "أَلَنْ يَكْفِيَكُمْ",
+              "وَكَأَيِّنْ مِنْ",
+              "مِنْ وَرَقَةٍ",
+              "إِنْ وَهَبَتْ"
+            ],
+            [
+              "مُدْخَلًا يَرْضَوْنَهُ",
+              "ضَامِرٍ يَأْتِينَ",
+              "أَضْعَافًا مُضَاعَفَةً",
+              "شَيْئًا وَطَهُرَ"
+            ],
+            [
+              "قُلُوبٌ يَعْقِلُونَ",
+              "كِتَابٍ مُنِيرٍ",
+              "صِرَاطٍ مُسْتَقِيمٍ",
+              "اَمَنَةً نُعَاسًا"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "İdgam mealgunne tecvit kuralı uygulanarak okuma çalışması tablosudur."
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "Uygulayınız",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun"
+          ],
+          "table_rows": [
+            [
+              "أَنْ لَا",
+              "أَنْ لَيْسَ",
+              "يَكُنْ لَهُ",
+              "أَنْ رآهُ",
+              "مِنْ رَحِمٍ"
+            ],
+            [
+              "مِنْ رَبِّكُمْ",
+              "مِنْ رُسُلِهِ",
+              "مِنْ رِزْقٍ",
+              "مِنْ لَبَنٍ",
+              "لَئِنْ لَمْ"
+            ],
+            [
+              "مِنْ لِينَةٍ",
+              "مِنْ لُغُوبٍ",
+              "مِنْ لِقَاءِ",
+              "عَنْ رَبِّهِمْ",
+              "لَئِنْ رَجَعْتُ"
+            ],
+            [
+              "خَيْرًا لَهُمْ",
+              "يَوْمَئِذٍ لِلَّهِ",
+              "خَيْرٌ لِأَنْفُسِهِمْ",
+              "غَفُورٌ رَحِيمٌ",
+              "بَشَرًا رَسُولًا"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "İdgam bilagunne kurallarına uygun olarak okuma tablosudur."
+        }
+      ]
+    },
+    "80": {
+      "page": 80,
+      "pdf_page": 80,
+      "activities": [
+        {
+          "title": "Uygulayınız",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfade 1",
+            "İfade 2",
+            "İfade 3",
+            "İfade 4",
+            "İfade 5"
+          ],
+          "table_rows": [
+            [
+              "مَسَّ",
+              "بَشَّرَ",
+              "مُدَّثِّرُ",
+              "إِذْ ذَهَبَ",
+              "يُدْرِكْكُمْ"
+            ],
+            [
+              "حَقٌّ",
+              "حُجَّةٌ",
+              "فُصِّلَتْ",
+              "قَدْ دَخَلُوا",
+              "يُكْرِهْهُنَّ"
+            ],
+            [
+              "كُلٌّ",
+              "مُكَبb",
+              "مَوَدَّةٌ",
+              "فَاضْرِبْ بِهِ",
+              "يُوَجِّهْهُ"
+            ],
+            [
+              "حُبٌّ",
+              "مَكَّةَ",
+              "هَلْ لَكَ",
+              "نَتَوَفَّيْنَكَ",
+              "أَنْ نَطْمِسَ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Tabloda verilen ifadeler idgam misleyn tecvit kuralına uygun olarak okunur."
+        }
+      ]
+    },
+    "136": {
+      "page": 136,
+      "pdf_page": 136,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "Ayetlerin anlamını öğrenmek, tecvit kurallarına uymak, kelimeleri doğru telaffuz etmek ve düzenli tekrar yapmak.",
+              "alt_answers": [
+                "Sureyi ezberlerken anlam bütünlüğüne dikkat etmek ve tecvit kurallarına riayet etmek önemlidir.",
+                "Kelime ve ayet gruplarını sesli olarak tekrarlamak ezberlemeyi kolaylaştırır."
+              ],
+              "explanation": "Maun suresini ezberlerken hem lafzi doğruluğa (telaffuz ve tecvit) hem de manevi bağa dikkat edilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "2. Çalışma Yaprağı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İdgamın Nasıl Meydana Geldiği",
+            "İdgam Yapılan Harfler",
+            "İdgam Kuralının İsmi",
+            "Ayetler"
+          ],
+          "table_rows": [
+            [
+              "Sakin nundan sonra harekeli olarak r harfi gelmesiyle oluşur.",
+              "ن - ر",
+              "İdgam Bilagunne",
+              "أن رآه استغنى"
+            ],
+            [
+              "Tenkinden sonra mim harfi harekeli olarak gelmesiyle oluşur.",
+              "م - م",
+              "İdgam Mealgunne",
+              "خلق من ماء دافق"
+            ],
+            [
+              "Sakin nundan sonra lam harfi harekeli olarak gelmesiyle oluşur.",
+              "ن - ل",
+              "İdgam Bilagunne",
+              "ألم نجعل له عينين"
+            ],
+            [
+              "Tenkinden sonra vav harfi harekeli olarak gelmesiyle oluşur.",
+              "و - و",
+              "İdgam Mealgunne",
+              "وإذا البحار فجرت"
+            ],
+            [
+              "Sakin nundan sonra mim harfi harekeli olarak gelmesiyle oluşur.",
+              "ن - م",
+              "İdgam Mealgunne",
+              "أن كان ذا مال وبنين"
+            ],
+            [
+              "Sakin nundan sonra ya harfi harekeli olarak gelmesiyle oluşur.",
+              "ن - ي",
+              "İdgam Mealgunne",
+              "وناديناه أن يا إبراهيم"
+            ],
+            [
+              "Tenkinden sonra lam harfi harekeli olarak gelmesiyle oluşur.",
+              "ل - ل",
+              "İdgam Bilagunne",
+              "يقول أهلكت مالا لبدا"
+            ],
+            [
+              "Tenkinden sonra vav harfi harekeli olarak gelmesiyle oluşur.",
+              "و - و",
+              "İdgam Mealgunne",
+              "فيومئذ وقعت الواقعة"
+            ],
+            [
+              "Tenkinden sonra y harfi harekeli olarak gelmesiyle oluşur.",
+              "ي - ي",
+              "İdgam Mealgunne",
+              "فذلك يومئذ يوم عسير"
+            ],
+            [
+              "Tenkinden sonra ba harfi gelmesi idgam değil iklab kuralıdır, ancak kelime geçişinde tecvit incelemesi yapılır.",
+              "ب - ب",
+              "İklab",
+              "بينهما برزخ لا يبغيان"
+            ],
+            [
+              "Sakin mim harfinden sonra mim harfi gelmesiyle misleyn mealgunne oluşur.",
+              "م - م",
+              "İdgam Misleyn Mealgunne",
+              "فليعبدوا رب هذا البيت"
+            ],
+            [
+              "Tenkinden sonra lam harfi gelmesiyle oluşur.",
+              "ل - ل",
+              "İdgam Bilagunne",
+              "وجعلت له مالا ممدودا"
+            ],
+            [
+              "Tenkinden sonra kef harfi gelmesi ihfa kuralıdır.",
+              "ك - ك",
+              "İhfa",
+              "فجعلهم كعصف مأكول"
+            ],
+            [
+              "Sakin nun harfinden sonra lam harfi kelime geçişinde idgam bilagunne oluşturur.",
+              "ن - ل",
+              "İdgam Bilagunne",
+              "كلا بل لا تكرمون اليتيم"
+            ],
+            [
+              "Sakin nun harfinden sonra ta harfi ihfa kuralıdır.",
+              "ن - ت",
+              "İhfa",
+              "قال تالله إن كدت لتردين"
+            ],
+            [
+              "Sakin nun harfinden sonra şın harfi ihfa kuralıdır.",
+              "ن - ش",
+              "İhfa",
+              "لمن شاء منكم أن يستقيم"
+            ],
+            [
+              "Tenkinden sonra lam harfi gelmesi idgam bilagunne oluşturur.",
+              "ل - ل",
+              "İdgam Bilagunne",
+              "هل في ذلك قسم لذي حجر"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 90,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "20.",
+              "answer": "Yanlış",
+              "alt_answers": [
+                "Cümle yanlıştır çünkü meddilin kuralı uzatma harfleriyle değil, vav ve yâ harflerinden önce üstün gelmesiyle yapılır.",
+                "Yanlış; çünkü meddilin harfleri vav ve yâ olup kendilerinden önceki harfin harekkesi üstündür."
+              ],
+              "explanation": "Meddilin harfleri vav (و) ve yâ (ي) sakin, kendilerinden önceki harfin harekesi ise üstün olur."
+            },
+            {
+              "label": "21.",
+              "answer": "Yanlış",
+              "alt_answers": [
+                "Yanlış bir ifadedir çünkü meddilazım en az üç veya dört elif miktarı uzatılır.",
+                "Cümle yanlıştır, meddilazım vacip olarak dört elif miktarı çekilir."
+              ],
+              "explanation": "Meddilazım meddi lazımdır ve hutve/okuyuş fark etmeksizin 4 elif miktarı uzatılması gereklidir."
+            },
+            {
+              "label": "22.",
+              "answer": "Doğru",
+              "alt_answers": [
+                "Doğrudur; her iki tecvit kuralında da sebep-i med olan sükün (arazî veya lazim sükün) bulunur.",
+                "Cümle doğrudur çünkü meddiarızda arızi sükün, meddilazımda ise lazım sükün sebep-i meddir."
+              ],
+              "explanation": "Meddiarızda durmaktan ötürü oluşan arızi sükün, meddilazımda ise kelimenin aslolan lazım sükünü sebep-i med olarak yer alır."
+            },
+            {
+              "label": "23.",
+              "answer": "Meddiarız, meddilazım, meddilin ve meddimuttasil/meddiMUNFASIL gibi med çeşitleri oluşur.",
+              "alt_answers": [
+                "Sükûn ve med kavramlarıyla meddiarız, meddilazım ve meddilin tecvit kuralları meydana gelir."
+              ],
+              "explanation": "Med harfinden sonra sükûn-i arız gelirse meddiarız, lazım sükün gelirse meddilazım oluşur."
+            },
+            {
+              "label": "24.",
+              "answer": "İdgam mealgunne, ihfa ve iklap kuralları gunneli (tiz/geniz sesli) olarak okunur.",
+              "alt_answers": [
+                "Gunne sıfatı idgam mealgunne, ihfa ve iklap tecvitlerinde uygulanır."
+              ],
+              "explanation": "Bu tecvitlerde ses genizde bir miktar tutularak (gunne yapılarak) seslendirilir."
+            },
+            {
+              "label": "25.",
+              "answer": "Taharet, te, se, cim, dâl, zel, zâ, sin, şin, sad, dat, tığ, zı, fe, kâf harfleridir (15 harftir).",
+              "alt_answers": [
+                "İhfa harfleri 15 tanedir: ت, ث, ج, د, ذ, ز, س, ش, ص, ض, ط, ظ, ف, ق, ك."
+              ],
+              "explanation": "Sakin nun veya tenvinden sonra bu 15 harften biri gelirse ihfa kuralı geçerli olur."
+            },
+            {
+              "label": "26.",
+              "answer": "İdgam misleyn",
+              "alt_answers": [
+                "Birbirinin aynısı olan aynı mahreç ve sıfattaki harflerin idgamına idgam misleyn denir."
+              ],
+              "explanation": "Mahreçleri ve sıfatları tamamen aynı olan iki harften birincisi sakin, ikincisi harekeli olduğunda idgam misleyn gerçekleşir."
+            },
+            {
+              "label": "27.",
+              "answer": "İdgam bilagunne ve meddiarız kuralları yer alır.",
+              "alt_answers": [
+                "Ayette tenvinden sonra lâm harfi geldiği için idgam bilagunne, durulduğunda ise meddiarız vardır."
+              ],
+              "explanation": "وَيْلٌ لِكُلِّ (ne) kelimesinde tenvinden sonra 'lâm' harfi gelmesi idgam bilagunne örneğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "A) Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mekke, yedi",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "hesap gününü",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B) Soru Cevap",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Maun kelimesi sözlükte; yardım ve zekât, su kabı, iğne, balta gibi ev eşyası anlamına gelir.",
+              "alt_answers": [
+                "Maun, yardım ve zekât manalarına gelmektedir.",
+                "Sözlük anlamı olarak yardım, menfaat ve ev eşyası demektir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Riya, ibadetleri ve iyi amelleri Allah rızası için değil, başkalarına göstermek ve övgü almak amacıyla yapmaktır.",
+              "alt_answers": [
+                "İyi işleri insanların beğenisini kazanmak için yapmaya riya denir.",
+                "Riya, gösteriş demektir; ibadetleri başkalarının görmesi için yapma durumudur."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Yetimi gözetmek, yoksula yardım etmek, namazı bilinçli ve duyarlı kılmak, ibadetlerde samimi olmak ve gösterişten kaçınmak.",
+              "alt_answers": [
+                "Yardımlaşma bilinci, yetim ve yoksullara merhamet, riyadan uzak durma ve namaza özen gösterme.",
+                "Toplumsal sorumlulukları yerine getirmek, samimiyet ve gösterişsiz ibadet etmek."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "C) Konu İşaretleme",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "142": {
+      "page": 142,
+      "pdf_page": 142,
+      "activities": [
+        {
+          "title": "A) Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mekke, beş",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "şirkte",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B) Soru Cevap",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Müşrik, Allah'a (cc) ortak koşan, O'nun yanında başka varlıkları da ilah edinen kimse demektir.",
+              "alt_answers": [
+                "Allah'ın ilâhlığında veya sıfatlarında başkalarını ortak kabul eden kişiye müşrik denir.",
+                "Müşrik, Allah'tan başkasına ibadet eden veya ortak koşan kimselerdir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "İbadet, kulun Allah'a duyduğu sevgi ve saygının bir ifadesi olarak O'nun rızasını kazanmak için yaptığı her türlü güzel ve hayırlı eylemdir.",
+              "alt_answers": [
+                "Allah'a saygı göstermek ve O'nun emirlerini yerine getirmek amacıyla yapılan her güzel iştir.",
+                "Kulluk bilinciyle Allah'ın razı olduğu davranışlarda bulunmaktır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Tevhit inancı, Allah'ın (cc) bir ve tek olduğuna, eşi ve benzeri bulunmadığına, O'ndan başka ilah olmadığına inanmaktır.",
+              "alt_answers": [
+                "Yaradan'ın birliğini kabul etmek ve ibadeti yalnızca O'na mahsus kılmaktır.",
+                "Allah'ın tekliğini kalben tasdik edip O'na hiçbir şeyi ortak koşmamaktır."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "C) Konu İşaretleme",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "X (Yanlış)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "143": {
+      "page": 143,
+      "pdf_page": 143,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanlar büyük bir başarı elde ettiklerinde genellikle sevinç, gurur ve şükür duyguları yaşarlar; bu durumda yapılacak en anlamlı davranış, başarıyı lütfeden Yüce Allah'a şükretmek ve alçak gönüllü kalmaktır.",
+              "alt_answers": [
+                "Büyük bir başarı karşısında sevinç çığlıkları atılır veya kutlamalar yapılır; en doğru davranış ise kibirlenmeden şükretmektir.",
+                "Elde edilen başarılar coşkuyla karşılanır ve bu süreçte tevazu gösterilerek Allah'a hamdedilmelidir."
+              ],
+              "explanation": "Nimet ve başarı karşısında şükür bilincinin önemini vurgulamaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Nasr suresi, Allah'ın yardımıyla İslam'ın zafer kazanacağını, zafer anında Allah'a hamdedilmesini ve bağışlanma (istiğfar) dilenmesini emreden üç ayetlik bir suredir.",
+              "alt_answers": [
+                "Medine döneminde inen bu sure, fetih sonrasında Allah'ı tespih etmeyi ve istiğfarda bulunmayı öğütler.",
+                "Allah'ın yardımıyla insanların grup grup İslam'a girmesini ve bu başarı sonrasında şükretmeyi anlatan bir suredir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik: Sureleri Öğreniyorum",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Konular",
+            "İlgili ayetler"
+          ],
+          "table_rows": [
+            [
+              "Allah'ın yardımı ve fethin gerçekleşmesi",
+              "1. Ayet: \"Allah'ın yardımı ve fetih geldiği zaman,\""
+            ],
+            [
+              "İnsanların İslam dinine girmesi",
+              "2. Ayet: \"İnsanların dalga dalga Allah'ın dinine girdiklerini gördüğün zaman,\""
+            ],
+            [
+              "Hamdetmek ve istiğfarda bulunmak",
+              "3. Ayet: \"Rabb'in hamdi ile tespih et ve O'ndan bağışlanma dile; çünkü O, tövbeleri çok kabul edendir.\""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik - Uygulama Adımları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Başarılar ve zaferler insanı gurura sevk etmemeli; aksine bu durum Allah'ın bir lütfu olarak görülerek O'na şükredilmeli ve kusurlar için bağışlanma istenmelidir.",
+              "alt_answers": [
+                "Her büyük başarı ve zaferin ardından kibirlenmek yerine Allah'a hamdedilmeli ve istiğfarda bulunulmalıdır.",
+                "Elde edilen her türlü başarı Allah'ın yardımıyla gerçekleşir, bu yüzden başarı anında tevazu ve şükür ön planda olmalıdır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Sınavda çok yüksek bir puan alarak başarılı olan bir öğrencinin havaya girmeyip \"Bu başarıda emeği geçen öğretmenlerime teşekkür ederim ve çalışmamın karşılığını nasip eden Allah'a şükrederim\" diyerek alçak gönüllü davranması.",
+              "alt_answers": [
+                "Zor bir projeyi başarıyla tamamlayan bir çalışanın, başarıyı sadece kendine mal etmeyip ekibine teşekkür etmesi ve Allah'a şükretmesi.",
+                "Önemli bir maçı kazanan sporcunun galibiyeti şımarmadan kutlaması ve destekleyen herkese teşekkür etmesi."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "147": {
+      "page": 147,
+      "pdf_page": 147,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - A) Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Medine, üç",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "fethin",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - B) Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hamt, Allah'ı övmek, yüceltmek, her türlü övgü ve şükranın yalnızca O'na ait olduğunu kabul etmek demektir.",
+              "alt_answers": [
+                "Yüce Allah'a bütün övgü, şükür ve minnettarlığın sunulması anlamına gelir.",
+                "Nimetleri verene karşı duyulan minnetin dile getirilmesi ve Allah'ın övülmesidir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "İstiğfar, işlenen günahların bağışlanması için Yüce Allah'tan af dilemek ve tövbe etmek demektir.",
+              "alt_answers": [
+                "Kulun yaptığı hatalardan pişmanlık duyarak Allah'tan affedilmesini istemesidir.",
+                "Günahların örtülmesi ve Yüce Allah'tan bağışlanma talebinde bulunulmasıdır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Başarı ve zafer anlarında kibirlenmemeyi, Allah'a hamdetmeyi, O'nu tespih etmeyi ve bağışlanma dilemeyi (istiğfar etmeyi) öğütler.",
+              "alt_answers": [
+                "Nimetler karşısında şımarmadan Allah'a şükretmeyi, O'nu yüceltmeyi ve hatalar için af dilemeyi tavsiye eder.",
+                "Elde edilen başarıların Allah'ın lütfu olduğunu unutmayarak tevazu ile hamt ve istiğfarda bulunmayı öğreter."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - C) Nasr Suresinde Değinilen Konular",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Y (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "D (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "D (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Y (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "D (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Y (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "Y (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "D (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "Y (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "D (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "154": {
+      "page": 154,
+      "pdf_page": 154,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - A) Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Medine, bir",
+              "alt_answers": [],
+              "explanation": "Ayetelkürsi Medine Dönemi'nde indirilmiştir ve Bakara suresinin 255. ayeti olmak üzere bir ayetten oluşur."
+            },
+            {
+              "label": "2.",
+              "answer": "ilmi",
+              "alt_answers": [],
+              "explanation": "Ayetelkürsi'de Allah'ın tek ve eşsiz olduğu, ilmi ve kudreti gibi yüce sıfatları anlatılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - B) Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bakara suresinde yer alır.",
+              "alt_answers": [
+                "Kur'an-ı Kerim'in Bakara suresinin 255. ayetidir.",
+                "Bakara suresinin 255. ayeti olarak bulunur."
+              ],
+              "explanation": "Ayetelkürsi, Kur'an-ı Kerim'in ikinci suresi olan Bakara suresinin 255. ayetidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Arş, ilahi ilim, ilahi hükümdarlık, hâkimiyet ve güç anlamlarına gelir.",
+              "alt_answers": [
+                "Kelime anlamı olarak arş, hâkimiyet, güç ve ilahi ilim demektir.",
+                "Allah'ın sıfatlarının tecelli ettiği güç ve egemenlik alanı anlamındadır."
+              ],
+              "explanation": "Âlimlere göre 'kürsi' kelimesi ilahi hükümranlık, güç ve ilim gibi anlamları ifade eder."
+            },
+            {
+              "label": "3.",
+              "answer": "En güzel isimler anlamına gelir ve Allah'ın bütün isimlerini ifade eder.",
+              "alt_answers": [
+                "Yüce Allah'ın en güzel isimlerinin tamamına verilen isimdir.",
+                "Kur'an ve hadislerde geçen Allah'ın isimlerinin bütününe esmayıhüsna denir."
+              ],
+              "explanation": "Esmayıhüsna sözlükte en güzel isimler demektir ve Yüce Allah'ın sıfatlarını yansıtan isimlerini kapsar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - C) Konu İşaretleme",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Ayetelkürsi'de oruç ibadetinden bahsedilmez."
+            },
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Ayetelkürsi'de Allah'ın birliği (tevhit inancı) vurgulanır."
+            },
+            {
+              "label": "3.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Özel olarak hamt etme konusu ele alınmaz."
+            },
+            {
+              "label": "4.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Namaz vakitleriyle ilgili bilgi bulunmaz."
+            },
+            {
+              "label": "5.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Yüce Allah'ın sınırsız kudreti anlatılır."
+            },
+            {
+              "label": "6.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hay ismi ile Allah'ın hayat sahibi olduğu belirtilir."
+            },
+            {
+              "label": "7.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Meleklerin görevleri bu ayetin ana konularından değildir."
+            },
+            {
+              "label": "8.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Allah'ın yüceliği ve azameti ifade edilir."
+            },
+            {
+              "label": "9.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Yaratılışın evrelerine değinilmemiştir."
+            },
+            {
+              "label": "10.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hay, Kayyum gibi Allah'ın güzel isimleri (esmayıhüsna) zikredilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
           "chart": null,
           "svg_diagram": "",
           "note": ""
