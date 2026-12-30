@@ -1,0 +1,3748 @@
+{
+  "grade": 9,
+  "grade_slug": "9-sinif",
+  "grade_label": "9. Sınıf",
+  "subject_slug": "peygamberimizin-hayati",
+  "subject": "Peygamberimizin Hayatı",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "peygamberimizin-hayati-meb-539",
+  "book_id": "9-sinif_peygamberimizin-hayati-meb-539",
+  "title": "Peygamberimizin Hayatı 9.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/peygamberimizin-hayati-9sinif-ders-kitabi_20261003_215114_083.pdf",
+  "pdf_hash": "e20a5b9475d11843f86bfbc37c0828e531ac23de18720e0bed640d2bb4e9f8c0",
+  "updated_at": "2026-12-30T14:18:50.238220+00:00",
+  "pages": {
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mekke'nin kuruluşunda Kâbe'nin varlığı, dini merkez oluşu ve ticaret yolları üzerinde bulunması etkili olmuştur.",
+              "alt_answers": [
+                "Kâbe gibi mukaddes bir mabedin burada bulunması ve ticaret yollarının kavşağında yer alması şehrin kurulmasında temel etkendir.",
+                "Şehrin ortaya çıkışında en önemli faktör dinî bir cazibe merkezi olan Kâbe ve güvenli ticaret güzergâhlarıdır."
+              ],
+              "explanation": "Diğer medeniyetler su kenarlarında kurulurken, Mekke çorak bir vadide yer almasına rağmen Kâbe sayesinde dinî ve ekonomik bir merkez olarak gelişim göstermiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Ticaret (kış ve yaz yolculukları)",
+              "alt_answers": [
+                "Mekkeliler geçimlerini ticaret kervanları aracılığıyla sağlıyorlardı.",
+                "Ekonomik kaynakları esas olarak ticaret yolculuklarına dayanmaktadır."
+              ],
+              "explanation": "Kureyş suresinde geçen ifadeler, Mekkelilerin özellikle kışın Yemen'e, yazın Şam'a yaptıkları ticaret yolculuklarına dikkat çekmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Ebrehe ile Çanakkale Benzeşmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Her iki olayda da güçlü devletler, stratejik veya dinî açıdan merkezi ve sembolik öneme sahip kutsal/jeopolitik bir merkezi (Kâbe ve İstanbul) ele geçirerek bölgedeki siyasi ve ideolojik üstünlüğü kendi lehlerine çevirmeyi amaçlamışlardır.",
+              "alt_answers": [
+                "Ebrehe'nin Kâbe'yi yıkmak isteyerek Arap Yarımadası'nda dini merkez olmayı hedeflemesi ile İtilaf Devletleri'nin İstanbul'u alarak Osmanlı'yı ve boğazları kontrol etmek istemesi benzer stratejik ve jeopolitik hedefler taşır.",
+                "Her iki girişim de rakip güçlerin merkezî ve simgesel konumuna son vererek bölgede mutlak hâkimiyet kurma isteğinden kaynaklanmıştır."
+              ],
+              "explanation": "Hedef alınan şehirlerin hem coğrafi yollar üzerinde bulunması hem de yüksek sembolik/dinî değer taşıması ortak noktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Bilgi Kartları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kâbe’nin inşasının şehrin siyasi, dinî ve ticari yapısına etkisi",
+              "answer": "Kâbe'nin varlığı Mekke'yi bölgenin en önemli dinî merkezi yapmış, hac dönemlerinde kurulan panayırlar sayesinde şehri uluslararası bir ticaret merkezi hâline getirmiş ve kabileler arası siyasette Kureyş'e liderlik kazandırmıştır.",
+              "alt_answers": [
+                "Kâbe, Mekke'nin hem putperestliğin inanç merkezi olmasını sağlamış hem de ticari kervanların uğrak yeri olarak ekonomik zenginlik ve siyasi nüfuz kazandırmıştır.",
+                "Kutsal mabedin burada yer alması şehri cazibe merkezi hâline getirerek dinî ritüellerle ticaretin iç içe geçmesini ve şehrin yönetiminde söz sahibi olmayı sağlamıştır."
+              ],
+              "explanation": "Hz. İbrahim tarafından temelleri atılan Kâbe, Mekke'nin tüm kimliğini ve ekonomik yapısını belirleyen temel unsurdur."
+            },
+            {
+              "label": "Mekke’nin putperestliğin merkezi hâline gelmesi ile ticari bir merkeze dönüşmesi arasındaki ilişki",
+              "answer": "Çeşitli kabilelerin putlarını Kâbe'ye getirmesi Mekke'yi Arap Yarımadası'nın dinî merkezi yapmış, bu durum hac dönemlerinde yoğun bir insan kalabalığı ve hareketlilik oluşturarak şehri aynı zamanda büyük bir ticaret ve panayır merkezi hâline getirmiştir.",
+              "alt_answers": [
+                "Putlar sayesinde kabilelerin hac için şehre akın etmesi, Mekkelilere geniş ticari pazarlar kurma ve ekonomik kazanç sağlama fırsatı sunmuştur.",
+                "Dinî ziyaretlerin ticari faaliyetlerle birleşmesi, putperestliğin yayılmasıyla Mekke'nin ekonomik gücünün artmasını doğrudan tetiklemiştir."
+              ],
+              "explanation": "Dinî motivasyonla şehre gelen kabileler yanlarında ticari mallar da getirmiş, bu da Mekke'yi iki alanda da merkez yapmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "Öğrenme Günlüğü",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Konuyla ilgili önceden bildiklerim:",
+              "answer": "Peygamberimizin Mekke'de doğduğunu, dedesi ve amcasının yanında büyüdüğünü biliyordum.",
+              "alt_answers": [
+                "Hz. Muhammed'in çocukluğunda yetim ve öksüz kaldığını biliyordum.",
+                "Peygamberimizin çocukluk dönemini Mekke'de geçirdiğini öğrenmiştim."
+              ],
+              "explanation": "Öğrencinin konu hakkındaki önceki bilgi birikimini kendi cümleleriyle ifade edeceği alandır."
+            },
+            {
+              "label": "Benim için yeni olan bilgiler:",
+              "answer": "Peygamberimizin sütannesinin yanında dört yaşına kadar kaldığını ve amcası Ebu Talib'in yanında yaşamaya başladığı dönemin detaylarını öğrendim.",
+              "alt_answers": [
+                "Peygamberimizin dedesi Abdülmuttalib'in vefatından sonra Ebu Talib'e emanet edildiğini öğrendim.",
+                "Hz. Muhammed'in çocukluk yıllarında yaşadığı yer değişimlerinin ayrıntılarını öğrendim."
+              ],
+              "explanation": "Metinden edinilen yeni bilgilerin özetlendiği alandır."
+            },
+            {
+              "label": "Peygamberimizin çocukluk yılları ile ilgili çıkarımlarım:",
+              "answer": "Zorluklar içinde büyümesine rağmen aile büyüklerinin sevgi ve şefkatiyle korunmuş, erdemli bir çocukluk geçirmiştir.",
+              "alt_answers": [
+                "Yaşadığı tüm kayıplara rağmen yakınları ona destek olmuş ve şefkatle yaklaşmıştır.",
+                "Peygamberimizin çocukluk dönemi sabır ve aile bağlarının önemini göstermektedir."
+              ],
+              "explanation": "Okunan metinden çıkarılan genel ana fikri ve kişisel değerlendirmeyi yansıtır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "Sea",
+              "alt_answers": [],
+              "explanation": "Hz. Muhammed, sütannesi Halime'nin yanındayken Benî Saide yurdunda kalmıştır."
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "altı",
+              "alt_answers": [],
+              "explanation": "Sütannesinin yanından döndükten sonra annesi Amine'nin vefatına kadar yaklaşık 2 yıl (altı yaşına kadar) onunla yaşamıştır."
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "Abdülmuttalib",
+              "alt_answers": [],
+              "explanation": "Annesinin vefatından sonra iki yıl boyunca dedesi Abdülmuttalib ile birlikte yaşamıştır."
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "sekiz",
+              "alt_answers": [],
+              "explanation": "Dedesinin vefatı üzerine sekiz yaşındayken amcası Ebu Talib'in evine taşınmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "Mekânların şehirleri hangi yönlerden etkilediğini yorumlayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mekânlar şehirlerin dinî, ekonomik, siyasi ve sosyal yapılarını doğrudan şekillendirir. Örneğin Kâbe gibi mukaddes mekânlar şehirleri birer inanç, ticaret ve cazibe merkezi hâline getirirken siyasi hâkimiyet mücadelelerinde de kilit rol oynar.",
+              "alt_answers": [
+                "Şehirlerin sahip olduğu stratejik, dinî veya coğrafi mekânlar o yerleşim yerinin gelişimini, nüfusunu ve diğer bölgelerle olan ticari ve siyasi ilişkilerini belirler.",
+                "Önemli merkezler ve kutsal mekânlar, şehirlerin hem ekonomik refahını artırmakta hem de o bölgeyi siyasi bir çekim merkezi yapmaktadır."
+              ],
+              "explanation": "Kâbe'nin Mekke'de bulunması şehrin tarih boyunca hem inanç hem de ticaret merkezi olmasını sağlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "Düşünüyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Cahiliye dönemine ait bazı olumsuz zihniyet ve alışkanlıkların İslam sonrasında da bir süre devam edebildiğini, bu tür kökleşmiş adetlerin toplumsal hayattan tamamen silinmesinin zaman aldığını gösterir.",
+              "alt_answers": [
+                "Bazı köklü cahiliye geleneklerinin nesiller boyu etkisini sürdürerek İslami dönemde bile insanları etkilemeye devam ettiğini ortaya koymaktadır.",
+                "İnsan tabiatındaki bazı olumsuz alışkanlıkların ve kabileci reflekslerin dinî değişimlere rağmen uzun süre varlığını koruyabildiğini ifade eder."
+              ],
+              "explanation": "Hadis-i şerif, insanların cahiliye döneminden kalma soy sopla övünme veya yas tutma gibi alışkanlıkları terk etmede zorlandıklarına dikkat çekmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "Etkinlik-1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yönerge",
+              "answer": "Cahiliye kültürünün oluşmasında kabile asabiyeti, kan davaları, adaletsizlikler ve batıl inançlar temel etken olarak yer almıştır.",
+              "alt_answers": [
+                "İslam öncesi Arap toplumunda zayıfın ezildiği, kabile dayanışmasının her şeyin üstünde tutulduğu ve çatışma kültürünün yaygın olduğu görülmektedir."
+              ],
+              "explanation": "Öğrencilerin grup çalışmasıyla İslam öncesi dönemin dinî, sosyal ve kültürel yapısını inceleyip ortak özellikler belirlemesi beklenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çıkış Bileti",
+              "answer": "Cahiliye kültürü; asabiyet anlayışı, kan davaları, adaletsizlik ve kabileler arası çatışmalar üzerine kurulmuş batıl değerler bütünüdür.",
+              "alt_answers": [
+                "İslam öncesi dönemde üstünlük ölçüsü olarak kabile soyu ve gücün kabul edilmesi, toplumsal barışı zedeleyen en büyük cahiliye tezahürüdür."
+              ],
+              "explanation": "Çıkış biletinde cahiliye kültürünün temel özelliklerini özetleyen kısa ve vurucu bir cümle yazılması istenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Düşünüyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Cahiliye Dönemi isimlendirmesi, toplumun putperest inançlara sahip olması, ahlaki değerleri hiçe sayması, zayıfların ezilmesi ve doğru inancın yerine batıl âdetlerin uygulanmasından kaynaklanmaktadır.",
+              "alt_answers": [
+                "Bu dönemde ahlaki ve dinî değerlerin bozulması, cehaletin yaygınlaşması ve putperestliğin hâkim olması bu isimlendirmenin temel sebebidir.",
+                "İslam öncesindeki yanlış inançlar, adaletsizlikler ve toplumsal yozlaşma Cahiliye Dönemi adının verilmesine yol açmıştır."
+              ],
+              "explanation": "Metinde geçen Cahiliye kavramı, yalnızca ilkesizlik veya bilgisizlik değil, aynı zamanda doğru olanın tersini yapma ve hakikati reddetme anlamlarını da taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Cahiliye Dönemi’ndeki din algısını yorumlayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Din algısı çıkarcı ve batıl temellere dayanmakta olup, putlar Allah'a yaklaşmak için aracı kabul edilmiş ve onlardan yalnızca dünya menfaati beklenmiştir.",
+              "alt_answers": [
+                "Halk putları kendi çıkarları doğrultusunda araç olarak görmüş, istekleri gerçekleşmediğinde onlara hakaret edebilmiştir.",
+                "Din anlayışı tevhidden uzaklaşarak putperestliğe evrilmiş, ibadetler ise tamamen dünyevi beklentiler üzerine kurulmuştur."
+              ],
+              "explanation": "Müşrikler putları sadece sıkıntılarını giderecek veya zafer kazandıracak birer araç olarak görmüş, kutsal bir aidiyetten ziyade menfaat ilişkisi kurmuşlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "Sayfa 26 Yorum Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sadoğulları yurdunda doğayla iç içe ve sağlıklı bir ortamda büyümesi, onun fiziksel olarak güçlü, gürbüz ve Arapçayı en doğru (fasih) şekilde konuşan bir insan olarak yetişmesini sağlamıştır.",
+              "alt_answers": [
+                "Sütannesinin yanında geçirdiği bu dönem, Hz. Muhammed'in hem dil becerilerini geliştirmesine hem de sağlıklı bir çocukluk geçirmesine katkıda bulunmuştur.",
+                "Şehir hayatının karmaşasından uzak, sakin bir köy ortamında yetişmesi onun karakterinin sabırlı ve doğal olmasını desteklemiştir."
+              ],
+              "explanation": "Arap geleneklerine göre çocukların temiz havada ve saf Arapça konuşulan kırsal bölgelerde büyümesi amaçlanıyordu."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "Sayfa 27 Yorum Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Aile büyüklerinden gördüğü şefkat ve ilgi, onun merhametli, vefalı, insanlara değer veren ve adaletli bir lider olmasında büyük rol oynamıştır; tıpkı ailemizin bize gösterdiği sevginin güven duygumuzu pekiştirmesi gibi.",
+              "alt_answers": [
+                "Yetim ve öksüz büyüse de sürekli koruyup kollanması onun eziklik hissetmesini engellemiş, aksine sevgi dolu ve dengeli bir kişilik geliştirmesini sağlamıştır.",
+                "Dedesi ve amcasından gördüğü merhamet, Hz. Muhammed'in hayatı boyunca zayıflara ve yetimlere karşı çok şefkatli davranmasının temelini oluşturmuştur."
+              ],
+              "explanation": "Çocukluk çağında alınan güven ve sevgi, bireyin ileriki yaşlardaki sosyal ilişkilerini ve liderlik vasıflarını doğrudan şekillendirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "Sosyal yapı kutusunda hürler, mevali ve köleler olarak üç sınıfın olduğu belirtilmiştir."
+            },
+            {
+              "label": "b)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "Tarih kutusunda Mekke'nin kurulmasında Kâbe'nin inşasının etkili olduğu ifade edilmiştir."
+            },
+            {
+              "label": "c)",
+              "answer": "Ulaşılamaz (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": "Metinde Hz. İbrahim zamanında tevhit inancının merkezi olduğu, zamanla putperestliğin hâkim olduğu yazar; yani 'tarih boyunca' ifadesi yanlıştır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "İklim kutusunda hava sıcaklığı ve kuraklık gibi coğrafi sebeplerden tarımın gelişmediği söylenmektedir."
+            },
+            {
+              "label": "d)",
+              "answer": "Ulaşılamaz (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": "Fil Vakası'nda Ebrehe'nin ordusu bozguna uğratılmış olup bu durum Mekke'nin itibarını zedelemiş değil, aksine artırmıştır."
+            },
+            {
+              "label": "e)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "Geçim kaynağı kutusunda Kâbe ve çevresinin putlarla doldurularak kabilelerin ilgisiyle ticari ve siyasi ayrıcalık kazanıldığı belirtilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Etkinlik-3",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Araştırma konularından biri seçilerek yönergedeki basamaklara göre sınıf ortamında paylaşım yapılmıştır.",
+              "alt_answers": [
+                "Seçilen araştırma konusu üzerine gerekli kaynak taraması yapılarak bilgiler derlenmiştir.",
+                "Habeşistan hicretiyle ilgili belirlenen konu detaylıca incelenip sınıfta sunulmuştur."
+              ],
+              "explanation": "Bu etkinlik öğrencilerin araştırma yapma, bilgileri teyit etme ve sunum becerilerini geliştirmeyi amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "Grafik Bilgi 1.3: Mekke Dönemi’nde müşriklerin İslam davetine karşı tavırları",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Münazara ve Münakaşa: Hz. Peygamber ile ataları diriltme ve melekleri gösterme gibi konularda tartışmaya girmeleri.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Alay ve İftira: Hz. Muhammed'e (sav) yönelik alaycı ifadeler kullanılması ve kâhin, mecnun, şair gibi iftiralar atılması.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Anlaşma Teklifi: Hz. Peygamber'e reise olabilme veya dinleri birleştirme gibi uzlaşma yolları teklif edilmesi.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Ebu Talib’e Baskı: Hz. Peygamber'e verdiği desteği çekmesi için amcası Ebu Talib'e defalarca müracaat edilmesi.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Haşimoğulları’na Ambargo: Resulullah'ı himaye eden Haşimoğulları'na baskı uygulanması için ambargo kararı alınması.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Fiilî Saldırı: Daveti durduramayacaklarını anlayan müşriklerin Hz. Peygamber'e karşı fiilî saldırı ve öldürme teşebbüslerinde bulunması.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Etkinlik-2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Ayet Analizi",
+              "answer": "Müşrikler atalarının inançlarına körü körüne bağlılık, kibir, ekonomik kaygılar, siyasi korkular ve vahyin kendilerinden birine gelmesini kabullenememe gibi gerekçelerle İslam davetine karşı çıkmışlardır.",
+              "alt_answers": [
+                "Ayetlerde belirtildiği üzere müşrikler geleneksel atalar kültünü koruma arzusu, statü kaybı korkusu ve kibir dolayısıyla İslam'a karşı direndi.",
+                "Mekkeli müşriklerin İslam'a karşı çıkış nedenleri arasında atalarının yolunu mutlak doğru görmeleri ve sosyal statülerini kaybetme endişesi yer almaktadır."
+              ],
+              "explanation": "Verilen ayetlerde (Zuhruf 23-24, Şuara 111, Kasas 57 vb.) müşriklerin atacılık taassubu, toplumsal sınıfsal kibirleri ve yurdumuzdan sürülürüz korkusu açıkça vurgulanmaktadır."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Katılıyorum. Çünkü müşrikler atalarının dinini korumakla dinî (taassup), zenginliklerini ve liderliklerini kaybetmemekle ekonomik, kabile üstünlüğü ve kibir duygularıyla da sosyolojik sebeplerle İslam'a karşı çıkmışlardır.",
+              "alt_answers": [
+                "Katılıyorum; nitekim ayetlerde hem ekonomik çıkarların hem de atalar geleneklerinin ve kabileci kibir anlayışının İslam'a direnişte temel rol oynadığı görülmektedir.",
+                "Kesinlikle katılıyorum çünkü müşriklerin tepkileri incelendiğinde dinî inanç taassubu ile birlikte ekonomik ve toplumsal statü kaygılarının etkili olduğu açıkça anlaşılmaktadır."
+              ],
+              "explanation": "Mekkeli müşriklerin muhalefeti tek bir nedene bağlı olmayıp inanç boyutu, kabile dayanışması (asabiyet) ve ekonomik çıkarların birleşimiyle şekillenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "Düşünüyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ayetlerde belirtildiği üzere Müslümanların zafer sonrasında gevşemesi, komutanın emirlerine itaat etmeyerek ganimet toplamak amacıyla yerlerini terk etmesi ve dünya menfaatini ahirete tercih etmesi savaşın seyrini değiştirmiş ve bozguna yol açmıştır.",
+              "alt_answers": [
+                "Okçuların yerlerini terk etmesi ve emirlere karşı gelinmesi savaşın kaybedilmesinde en önemli etken olmuştur.",
+                "Müslümanların zafer anındaki zaafları ve itaatsizlikleri Uhud'un sonucunu doğrudan etkilemiştir."
+              ],
+              "explanation": "Âl-i İmrân suresi 152-155. ayetlerde, Müslümanların zaferden sonra emre aykırı hareket etmesi ve dünyevi arzulara kapılmasının ilahi bir imtihanla sonuçlandığı vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Hudeybiye Antlaşması Araştırma Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hudeybiye Antlaşması'nın başlıca maddeleri şunlardır: Müslümanlar o yıl Kâbe'yi ziyaret edemeden Medine'ye dönecek, ancak ertesi yıl üç gün süreyle Mekke'yi ziyaret edebileceklerdi. Taraflar on yıl boyunca birbirleriyle savaşmayacaklardı. Mekkeli bir kimse velisinin izni olmadan Medine'ye sığınırsa geri verilecek, ancak Medineli biri Mekke'ye sığınırsa iade edilmeyecekti. Diğer Arap kabileleri taraflardan diledikleriyle antlaşma yapabilecekti.",
+              "alt_answers": [
+                "Antlaşma şartlarına göre Müslümanlar o yıl hac yapamayacak, sonraki yıl Mekke'ye gelebilecek ve taraflar arasında 10 yıl savaş yapılmayacaktı.",
+                "Mekkeli müşrikler İslam devletini bu antlaşmayla hukuken tanımış, karşılıklı barış ve iade şartları belirlenmiştir."
+              ],
+              "explanation": "Hudeybiye Antlaşması görünüşte Müslümanların aleyhine maddeler içerse de, İslam devletinin resmen tanınmasını sağlamış ve barış ortamı tebliğ faaliyetlerini hızlandırmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "Kavram Karikatürü",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "Karikatürdeki birinci öğrencinin 'Hicret'ten sonra Müşriklerin saldırıları sonucu meydana gelen savaşlar' ifadesinden çıkarılabilir."
+            },
+            {
+              "label": "b)",
+              "answer": "Ulaşılamaz (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": "Metinde ve karikatürde Taif yolculuğu ile ilgili herhangi bir bilgi geçmemektedir."
+            },
+            {
+              "label": "c)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "Hicret sonrasında Müslümanların zaferler kazanması ve Hudeybiye ile devlet başkanı olarak tanınmaları tebliğe yeni bir açılım getirmiştir."
+            },
+            {
+              "label": "ç)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "İlk öğrencinin müşriklerin baskılarının şiddetini artırması ve diğer öğrencilerin savaşlar/oyunlar hakkında söylediklerinden anlaşılır."
+            },
+            {
+              "label": "d)",
+              "answer": "Ulaşılamaz (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": "Müşriklerin her savaştan ağır yenilgiyle ayrıldığına dair karikatürde bilgi yoktur, bazı zaferler kazanıldığı belirtilmiştir."
+            },
+            {
+              "label": "e)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "Mekke dönemindeki sabır ve karşılık vermeme durumunun Hicret'ten sonra savaşlara ve zaferlere dönüştüğü ifade edilmiştir."
+            },
+            {
+              "label": "f)",
+              "answer": "Ulaşılamaz (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": "Kabilelerle ittifak kurulduğuna dair bu karikatürde bir ifade yer almamaktadır."
+            },
+            {
+              "label": "g)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": "Zor günlerin ardından kazanılan zaferler ve devlet başkanı olarak kabul edilme durumu sabrın mükâfatını göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "Etkinlik-4",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Kriteri",
+            "Mekke Dönemi",
+            "Medine Dönemi"
+          ],
+          "table_rows": [
+            [
+              "Müşriklerin Tutumu ve Tebliğe Engelleri",
+              "Müşrikler Hz. Peygamber’i tebliğden vazgeçirmek için alay, iftira, rüşvet teklifi gibi çeşitli yollara başvurmuştur.",
+              "Müşrikler, Hz. Peygamber’in İslam’ı yaymasını önlemek için Müslümanların Mekke’deki mallarına el koymak dâhil olmak üzere çeşitli faaliyetlerde bulunmuştur."
+            ],
+            [
+              "Fiziki Baskı ve Saldırılar",
+              "Müşrikler Hz. Peygamber’i öldürmek için çeşitli planlar yapmıştır.",
+              "Müşrikler, Hz. Peygamber’i ve Müslümanları ortadan kaldırmak gayesiyle savaşla sonuçlanan çeşitli saldırılar gerçekleştirmiştir."
+            ],
+            [
+              "Hz. Peygamber'in Tutumu",
+              "Hz. Peygamber, müşriklerin kaba tavırları karşısında yapıcı bir tutum sergilemiş ve nezaketi elden bırakmadan onları İslam’a davet etmeyi sürdürmüştür.",
+              "Hz. Peygamber, müşriklere karşı yapıcı tutumunu devam ettirmiş ve ordular karşı karşıya geldiğinde dahi önce barış teklif edip onları İslam’a davet etmiştir."
+            ],
+            [
+              "İttifaklar ve Çabalar",
+              "Mekkeli müşrikler, Hz. Peygamber’in tebliğ faaliyetlerine destek bulma çabalarını önlemeye çalışmıştır.",
+              "Mekkeli müşrikler, Hz. Peygamber’i desteksiz bırakmak için Medine çevresinde bulunan kabilelerle ve bazı Yahudi kabileleriyle ittifak kurmuştur."
+            ],
+            [
+              "Müslümanlara Yönelik Tavsiyeler / Karşılıklar",
+              "Hz. Peygamber, müşriklerin baskılarına karşı Müslümanlara sabır tavsiye etmiştir.",
+              "Hz. Peygamber, müşriklerin saldırıları karşısında Müslümanlara savaşmayı emretmiştir."
+            ],
+            [
+              "Hz. Peygamber'in Kimliği",
+              "Hz. Peygamber, müşriklerle ilişkilerinde dinî kimliğini kullanmıştır.",
+              "Müşriklerle ilişkilerinde Hz. Peygamber’in dinî kimliğinin yanında siyasi kimliği de devreye girmiştir."
+            ],
+            [
+              "Fiilî Mücadele Durumu",
+              "Hz. Peygamber, müşriklerin fiilî saldırılarına karşılık vermemiş, bu durum karşısında sabretmekle yetinmiştir.",
+              "Hz. Peygamber, müşriklerin saldırıları karşısında ordu hazırlayıp onlarla savaşmış ve zaferler kazanmıştır."
+            ],
+            [
+              "Tebliğ Sürecine Etkisi",
+              "Hz. Peygamber’in tebliğ faaliyetleri, müşriklerin tutumu sebebiyle tıkanma noktasına gelmiştir.",
+              "Hz. Peygamber’in tebliğ faaliyetlerini engellemeye çalışan müşriklerin bu çabaları sonuçsuz kalmış ve İslam hızla yayılmıştır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Grup Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Hiçbir Zaman (1)",
+            "Ara Sıra (2)",
+            "Çoğu Zaman (3)",
+            "Her Zaman (4)"
+          ],
+          "table_rows": [
+            [
+              "1. Grup üyeleri birbirleriyle yardımlaştı.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "2. Grubun ihtiyaçlarına göre sorumluluklar paylaşıldı.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "3. Grup üyeleri birbirlerinin fikirlerini dinledi.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "4. Grup üyeleri görev ve sorumluluklarını yerine getirirken kararlı davrandı.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "5. Programın akışı planlı ve sürükleyiciydi.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "6. Grup üyeleri zamanı verimli kullandı.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "7. Teknik beceriler (ses düzenleme, mikrofon kullanımı vb.) yeterli düzeyde kullanıldı.",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "8. Grup üyeleri çalışma sırasında birbirlerine saygılı davrandı.",
+              "",
+              "",
+              "",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Form Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Grubunuzun güçlü yanları nelerdir?",
+              "answer": "Grup içi iletişimin güçlü olması, görev dağılımının adil yapılması ve araştırmaların titizlikle yürütülmesi.",
+              "alt_answers": [
+                "Üyeler arası uyum, planlı çalışma ve etkili zaman yönetimi.",
+                "Herkesin üzerine düşen sorumluluğu eksiksiz yerine getirmesi."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Grubunuz etkinlik sırasında hangi zorluklarla karşılaştı?",
+              "answer": "Ses kaydı montajı sırasında teknik bazı aksaklıklar yaşanmış ancak kısa sürede giderilmiştir.",
+              "alt_answers": [
+                "Uygun radyo formatını belirlerken fikir ayrılıkları yaşanmış, müzakereyle çözülmüştür.",
+                "Zamanı planlarken program akış süresini tutturmakta başlangıçta zorlanılmıştır."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Grup olarak bir sonraki çalışmanızı iyileştirmek için ne önerirsiniz?",
+              "answer": "Daha erken saatte planlama yapılması ve teknik beceriler konusunda önceden pratik yapılması önerilir.",
+              "alt_answers": [
+                "Görev takiplerinin daha sık aralıklarla yapılması ve prova sayısının artırılması.",
+                "Araştırma aşamasında farklı kaynakların kullanımının çeşitlendirilmesi."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "1. Ünite Ölçme ve Değerlendirme - Grafik Yorumlama",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Ulaşılabilir (D)",
+              "alt_answers": [],
+              "explanation": "Müşriklerle Hudeybiye Antlaşması imzalanması ve Mekke'nin fethi süreçleri İslam devletinin hukuki ve siyasi varlığının kabul edildiğini gösterir."
+            },
+            {
+              "label": "b)",
+              "answer": "Ulaşılamaz (Y)",
+              "alt_answers": [],
+              "explanation": "Müşrikler başlangıçtan itibaren alay, iftira ve baskılarla İslam davetine karşı çıkmıştır, kayıtsız kalmamışlardır."
+            },
+            {
+              "label": "c)",
+              "answer": "Ulaşılabilir (D)",
+              "alt_answers": [],
+              "explanation": "Müslümanların mallarına el konulması, ekonomik baskılar ve fiilî saldırılar temel hak ve hürriyetlerden mahrum bırakıldıklarını kanıtlar."
+            },
+            {
+              "label": "ç)",
+              "answer": "Ulaşılamaz (Y)",
+              "alt_answers": [],
+              "explanation": "Habeşistan'a hicret Müslümanların kendi kararlarıyla (Hz. Peygamber'in izni/tavsiyesiyle olsa da doğrudan yönlendirmesiyle değil, baskılardan kaçmak için) gerçekleşmiştir."
+            },
+            {
+              "label": "d)",
+              "answer": "Ulaşılabilir (D)",
+              "alt_answers": [],
+              "explanation": "Grafikte tartışma, alay, ekonomik baskı, boykot ve askerî saldırı gibi birçok farklı yola başvurulduğu açıkça görülmektedir."
+            },
+            {
+              "label": "e)",
+              "answer": "Ulaşılamaz (Y)",
+              "alt_answers": [],
+              "explanation": "Metinde Hudeybiye Antlaşması'nın müşriklerin teklifiyle olduğuna dair bir bilgi bulunmamaktadır."
+            },
+            {
+              "label": "f)",
+              "answer": "Ulaşılabilir (D)",
+              "alt_answers": [],
+              "explanation": "Mekkeli müşriklerin engelleme çabalarına karşı sabır, hicret, savaşlar ve antlaşmalar süreci sonucunda Mekke fethedilmiştir."
+            },
+            {
+              "label": "g)",
+              "answer": "Ulaşılabilir (D)",
+              "alt_answers": [],
+              "explanation": "Habeşistan ve Medine'ye yapılan hicretler, Müslümanların inançları uğruna vatanlarını terk etmeyi göze aldıklarını gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "2-9. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "b (Ebu Talib’e baskı), c (Habeşistan’a hicret), ç (Haşimoğulları’na ambargo), g (Rıdvan Biati - Hudeybiye öncesi Mekke yakınlarında)",
+              "alt_answers": [
+                "Mekke döneminde yaşananlar arasında Ebu Talib'e baskı, Habeşistan'a hicret ve ambargo yer alır.",
+                "Hz. Muhammed'in Mekke'de tebliğ yürüttüğü süreçte Ebu Talib'e baskı ve Haşimoğulları'na ambargo yaşanmıştır."
+              ],
+              "explanation": "Mekke döneminde (hicret öncesinde) gerçekleşen olaylar ve Müslümanların Mekke'deyken karşılaştığı baskılar bu gruptadır."
+            },
+            {
+              "label": "3.",
+              "answer": "a (Bedir Savaşı), d (Hendek Savaşı), f (Mekke’nin Fethi)",
+              "alt_answers": [
+                "Müslümanların zaferiyle sonuçlanan askerî olaylar Bedir, Hendek ve Mekke'nin Fethi'dir.",
+                "Askerî olarak üstünlük sağlanan başlıca olaylar Bedir Savaşı, Hendek Savaşı ve Mekke'nin Fethi olarak sıralanır."
+              ],
+              "explanation": "Askerî mücadeleler sonucunda Müslümanların galip geldiği veya üstünlük kurduğu olaylar seçilmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "a (Bedir Savaşı), d (Hendek Savaşı), e (Hudeybiye Antlaşması), f (Mekke’nin Fethi), g (Rıdvan Biati), ğ (Uhud Savaşı)",
+              "alt_answers": [
+                "Medine döneminde gerçekleşen olaylar arasında Bedir, Uhud, Hendek, Hudeybiye, Rıdvan Biati ve Mekke'nin Fethi bulunur.",
+                "Hicretten sonraki süreçte Bedir, Uhud, Hendek savaşları ve Hudeybiye Antlaşması yaşanmıştır."
+              ],
+              "explanation": "Hicretten sonra Medine'de teşkilatlanan Müslümanların gerçekleştirdiği ve katıldığı tüm askerî ve siyasi olaylar Medine dönemindedir."
+            },
+            {
+              "label": "5.",
+              "answer": "e (Hudeybiye Antlaşması), f (Mekke’nin Fethi)",
+              "alt_answers": [
+                "İslamiyet'in yayılmasını hızlandıran en önemli olaylar Hudeybiye Antlaşması ve Mekke'nin Fethi'dir.",
+                "Mekkeli müşriklerin Müslümanları resmen tanıdığı Hudeybiye ve Mekke'nin Fethi İslam'ın yayılışını hızlandırmıştır."
+              ],
+              "explanation": "Hudeybiye Antlaşması ile sağlanan barış ortamı ve Mekke'nin fethi insanların İslam'a kitleler hâlinde girmesini sağlamıştır."
+            },
+            {
+              "label": "6.",
+              "answer": "a (Bedir Savaşı)",
+              "alt_answers": [
+                "Müslümanlar ile müşrikler arasındaki ilk askerî karşılaşma Bedir Savaşı'dır.",
+                "Tarafların silahlı olarak karşı karşıya geldiği ilk büyük çatışma Bedir'dir."
+              ],
+              "explanation": "Hicret sonrasında müşriklerin saldırılarına karşı Müslümanların katıldığı ilk büyük meydan savaşı Bedir'dir."
+            },
+            {
+              "label": "7.",
+              "answer": "f (Mekke’nin Fethi)",
+              "alt_answers": [
+                "Müslümanlar ile müşrikler arasındaki mücadeleyi kesin olarak sonlandıran olay Mekke'nin Fethi'dir.",
+                "Mekke'nin Fethi ile Kureyş'in direnişi kırılmış ve mücadele sona ermiştir."
+              ],
+              "explanation": "Mekke'nin fethiyle birlikte Mekkeli müşriklerin İslam'a karşı yürüttüğü askerî ve siyasi direnç tamamen sona ermiştir."
+            },
+            {
+              "label": "8.",
+              "answer": "a (Bedir Savaşı), c (Habeşistan’a hicret), d (Hendek Savaşı), e (Hudeybiye Antlaşması), f (Mekke’nin Fethi), g (Rıdvan Biati)",
+              "alt_answers": [
+                "Müslümanlar lehine sonuçlanan olaylar arasında Habeşistan hicreti, Bedir, Hendek, Hudeybiye ve Mekke'nin Fethi vardır.",
+                "Sürecin genelinde Müslümanların kazançlı çıktığı olaylar zaferler ve antlaşmalardır."
+              ],
+              "explanation": "Müslümanların güvenliğini artıran, devletleşmesini sağlayan veya zaferle sonuçlanan tüm gelişmeler bu kapsamdadır."
+            },
+            {
+              "label": "9.",
+              "answer": "d (Hendek Savaşı)",
+              "alt_answers": [
+                "Arap toplumunda bilinmeyen savunma stratejisinin uygulandığı savaş Hendek Savaşı'dır.",
+                "Medine etrafına hendek kazılarak yapılan savunma Arap yarımadasında bir ilktir."
+              ],
+              "explanation": "Selman-ı Farisi'nin teklifiyle Medine etrafına hendek kazılması Arap savaş stratejisinde ilk kez uygulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Peygamberimiz çok küçük yaşta önce annesini, ardından dedesini kaybetmiş; amcası Ebu Talib'in yanında büyümüştür. Aileî gelenekler, yetim kalması ve amcasının himayesi bu durumu zorunlu kılmıştır.",
+              "alt_answers": [
+                "Hz. Muhammed küçük yaşta yetim ve öksüz kaldığı için dedesi Abdulmuttalip ve amcası Ebu Talib'in yanında kalmıştır.",
+                "Aile büyüklerinin vefatı nedeniyle Hz. Muhammed çocukluğunda dedesi ve amcası tarafından korunup büyütülmüştür."
+              ],
+              "explanation": "Hz. Muhammed'in anne ve babasını erken yaşta kaybetmesi, onu aile büyüklerinin bakım ve gözetimi altında yaşamaya yöneltmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Soru Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Olay",
+            "Mekke'nin Merkezî Konumuna ve Önemine Etkisi"
+          ],
+          "table_rows": [
+            [
+              "Zemzem adı verilen suyun bulunması",
+              "Bölgede su kaynağının olması insanları ve kervanları cezbetmiş, yerleşimi ve merkeziyeti artırmıştır."
+            ],
+            [
+              "Kâbe’nin inşa edilmesi",
+              "Hz. İbrahim ve İsmail tarafından yapılan Kâbe, Mekke'yi Arap yarımadasının dinî ve kültürel merkezi haline getirmiştir."
+            ],
+            [
+              "Ebrehe’nin ordusunun yenilmesi",
+              "Kâbe'nin ilahi koruma altında olduğunun düşünülmesi Mekke'nin saygınlığını ve jeopolitik merkezî önemini artırmıştır."
+            ],
+            [
+              "Huzaalıların putperestliği getirmesi",
+              "Kâbe'nin putlarla doldurulması Mekke'nin dönemsel olarak Arap yarımadasının dinî hac merkezi olmasını pekiştirmiştir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Olaylar kronolojik ve Mekke'nin merkezîliğine katkı sırasına göre düzenlenmiştir."
+        },
+        {
+          "title": "11. Soru Gerekçe Açıklaması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Gerekçe",
+              "answer": "Zemzem suyunun varlığı hayati bir su kaynağı oluşturarak ilk yerleşimi sağlamış, Kâbe'nin inşası ve Fil olayı ise Mekke'nin tüm Araplar nezdinde dinî ve siyasi bir merkez olmasını kesinleştirmiştir.",
+              "alt_answers": [
+                "Önce su kaynağı bulunarak hayat başlamış, ardından Kâbe inşasıyla dinî merkez haline gelmiştir.",
+                "Mekke'nin merkezîleşmesinde suyun varlığı temel oluşturmuş, Kâbe ve Fil vakası burayı cazibe merkezi yapmıştır."
+              ],
+              "explanation": "Mekke'nin Arabistan'ın merkezi olmasında coğrafi, ekonomik ve dinî etkenler birbirini tamamlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Asabiyet (kabile taassubu ve soy üstünlüğü) anlayışı, liderliği ve üstünlüğü başka bir kabileye veya kişiye kaptırmama hırsına yol açmıştır. Müşrikler, Hz. Muhammed'in Haşimoğulları kabilesinden olmasını kıskanmış ve İslam'ın getirdiği eşitlik ilkesini kabile çıkarlarına aykırı buldukları için karşı çıkmışlardır.",
+              "alt_answers": [
+                "Kabilecilik (asabiyet) taassubu yüzünden müşrikler başka bir kabilenin liderliğini kabul etmek istememişlerdir.",
+                "Soy ve kabile üstünlüğü davası güden Mekkeliler, İslam'ın kabile bağlarını ikinci plana iten eşitlikçi yapısına karşı çıkmıştır."
+              ],
+              "explanation": "Cahiliye dönemindeki kabile dayanışması ve liderlik rekabeti, İslam'ın hakikatlerinden ziyade menfaat ve soy gururu nedeniyle davete karşı durulmasına neden olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "Ünite Sonu Ölçme Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metinde Yemen'in ticaret yollarındaki önemini kaybetmesi veya Ebrehe'nin bu yolla Yemen'i canlandırmak istemesi (I) ve Ebrehe'nin kilise açıp hacca davet ederek Hristiyanlığı yayma amacı gütmesi (III) vurgulanmıştır. II. öncülde geçen dostane ilişkiler ifadesi yanlıştır, amaç hakimiyet ve ticari üstünlüktür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Ünite Sonu Ölçme Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "Sosyal sebepler: Şeref, namus, canın korunması, akrabaya yardım, intikam duygusu ve kan davaları. Siyasi sebepler: Antlaşmaların ihlal ve iptali, rehinelerin öldürülmesi, sınır ihlalleri. Ekonomik sebepler: Kuraklık, su ve otlak arayışı, yoksulluk ve ganimet elde etme arzusu.",
+              "alt_answers": [
+                "Çatışmalar; sosyal olarak kan davaları ve intikam, siyasi olarak antlaşma ihlalleri ve sınır aşırılıkları, ekonomik olarak ise su, otlak ve ganimet arayışından kaynaklanmıştır.",
+                "Kabile savaşlarının çıkış nedenleri arasında sosyal alanda şeref ve intikam, siyasi alanda kabile güvenliği ve ihlaller, ekonomik alanda ise kıtlık ve geçim sıkıntısı yer almaktadır."
+              ],
+              "explanation": "Metindeki ifadeler dikkate alındığında savaşların temel gerekçeleri sosyal, siyasi ve ekonomik kategorilere ayrılabilmektedir."
+            },
+            {
+              "label": "14.",
+              "answer": "Asabiyet anlayışı, kabile bağlarını ve dayanışmayı aşırı derecede güçlendirirken bireysel adaletin yerini kabile adaletinin almasına yol açmış, kan davalarını körükleyerek toplumsal barışı ve güvenliği ortadan kaldırmıştır.",
+              "alt_answers": [
+                "Kabile taassubu (asabiyet), bireyleri haklı ya da haksız kendi kabilelerini korumaya itmiş, bu da toplum içinde sürekli bir çatışma ve kan davası kültürünün nesilden nesile aktarılmasına neden olmuştur.",
+                "Asabiyet duygusu toplumsal birlikteliği sağlasa da kabileler arası düşmanlıkları beslemiş ve genel bir huzursuzluk ortamı oluşturmuştur."
+              ],
+              "explanation": "Asabiyet, kabile üyelerinin haklı veya haksız her durumda birbirini desteklemesini zorunlu kılan bir dayanışma biçimidir."
+            },
+            {
+              "label": "15.",
+              "answer": "Çöl ikliminin zorlu yaşam şartları, kıt kaynaklar, su ve otlak yetersizliği gibi ekonomik etkenlerin yanı sıra şeref, intikam ve kan davası gibi kültürel kabuller savaşın süreklilik kazanmasına ve hayatın olağan bir parçası haline gelmesine neden olmuştur.",
+              "alt_answers": [
+                "Savaş; zorlu coğrafi koşullarda hayatta kalma mücadelesi, ekonomik yetersizlikler ve kabile onurunu koruma anlayışı nedeniyle Cahiliye toplumunda kaçınılmaz bir yaşam tarzı olmuştur.",
+                "Geçim sıkıntısı, ganimet kültürü ve kabileler arası rekabet, savaşın toplumda sürekli tekrarlanan bir olguya dönüşmesine yol açmıştır."
+              ],
+              "explanation": "Metinde belirtilen çöl şartları ve kabile değerleri savaşın bir zorunluluk gibi benimsenmesinde ana etkenlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "Ünite Sonu Ölçme Değerlendirme Soruları",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber'in sütanneye verilmesi Mekke'nin sıcak havasından uzakta daha sağlıklı büyütülmesi ve dönemin Arap örf ve âdetleri gereği çöl hayatının dil ve kültür kazandırması amacıyla yapılan bir gelenektir."
+            },
+            {
+              "label": "17.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Metinde Cahiliye dönemindeki savaş, yağma, intikam ve ganimet gibi kültürel pratikler anlatıldığı için en uygun başlık 'Cahiliye Kültürünün Tezahürleri'dir."
+            },
+            {
+              "label": "18.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Kâfirun suresindeki ayetler müşriklerin 'bir gün bizim ilahlarımıza siz tapın, bir gün de biz sizin ilahınıza tapalım' şeklindeki uzlaşma ve anlaşma teklifine net bir ret ve itiraz niteliğindedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Hatice ticaret hayatındaki başarısıyla ekonomik bağımsızlığı ve çalışkanlığı temsil eder; zorluklar karşısındaki dik duruşu, güvenilirliği ve eşine sağladığı manevi destekle günümüz insanlarına iş hayatında dürüstlük, aile içinde ise fedakârlık ve güçlü bir dayanışma örneği sunar.",
+              "alt_answers": [
+                "Hz. Hatice'nin kimliği, kadınların iş hayatında başarabileceğini gösterdiği gibi aile bağlarında sadakat ve fedakârlığın önemini vurgular.",
+                "O, ticaret ahlakı, güçlü karakteri ve eşine olan sadakatiyle modern çağ insanına hem iş yaşamında hem de aile ilişkilerinde rehberlik eder."
+              ],
+              "explanation": "Hz. Hatice'nin ekonomik hayattaki konumu ve Peygamberimizle olan ilişkisi değerlendirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İffetli oluşu (Tahire lakabı), ticaretle uğraşıp saygın bir konuma ulaşması, cömertliği, eşi Hz. Muhammed'e en zor anlarında destek olması ve güçlü bir karaktere sahip bulunması öne çıkan özellikleridir.",
+              "alt_answers": [
+                "Hz. Hatice; iffeti, ticari başarısı, cömertliği ve Hz. Peygamber'e gösterdiği vefa ile ön plana çıkmıştır.",
+                "Zenginliği, ticareti başarıyla yürütmesi, ahlaki üstünlüğü ve eşine olan sadakati onun en belirgin vasıflarıdır."
+              ],
+              "explanation": "Metinde ve yan kutularda Hz. Hatice'nin Tahire, Tacire, Kübra ve Sıddıka gibi sıfatlarla anıldığı, ticaretle uğraştığı ve iffetli bir hayat sürdüğü belirtilmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Güçlü bir aile altyapısına ve asil bir soya sahip olması, çevresindeki saygın kişilerden (Varaka bin Nevfel gibi) etkilenmesi ve eşi Hz. Muhammed'e duyduğu derin sevgi ve saygı bu davranışların temel sebepleridir.",
+              "alt_answers": [
+                "İçinde bulunduğu toplumun baskılarına rağmen ailesinden aldığı terbiye ve yüksek ahlaki değerler onun bu erdemli davranışları sergilemesinde etkili olmuştur.",
+                "Eşine olan sadakati, merhametli ve cömert yaratılışı, ihtiyaç sahiplerine yardım etme bilinci bu tavırları sergilemesini sağlamıştır."
+              ],
+              "explanation": "Hz. Hatice'nin Esedoğulları gibi saygın bir kabileden gelmesi ve çevresindeki hanif anlayış sahibi kişilerden etkilenmesi onun karakterini şekillendirmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Güvenilir, adaletli, merhametli, fedakâr, anlayışlı ve eşler arası istişareye önem veren bir yapıya sahip olmalıdırlar.",
+              "alt_answers": [
+                "Örnek bir aile reisi dürüst, cömert, hoşgörülü ve aile bireylerinin sıkıntılarına duyarlı olmalıdır.",
+                "Karşılıklı sevgi, saygı, sadakat ve fedakârlık duygularını benimsemiş kişiler rol model olarak alınmalıdır."
+              ],
+              "explanation": "Hz. Peygamber ve Hz. Hatice'nin örnek evliliğinden yola çıkarak ailede huzurun temelinin güven, istişare ve fedakârlığa dayandığı söylenebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "Aile hayatında sevgi, saygı ve şefkatin önemi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yorum",
+              "answer": "Aile hayatında sevgi, saygı ve şefkat huzurun, güvenin ve mutluluğun temelini oluşturur; eşlerin birbirine destek olmasını ve zorlukları aşmasını sağlar.",
+              "alt_answers": [
+                "Sevgi ve saygı, aile bağlarını güçlendirerek bireylerin kendilerini güvende hissetmesine ve sorunları birlikte çözmesine imkân tanır.",
+                "Şefkat ve anlayışın hâkim olduğu ailelerde huzur kalıcı olur, bireyler hayata daha güçlü tutunur."
+              ],
+              "explanation": "Hz. Muhammed ve Hz. Hatice'nin yirmi beş yıl süren örnek evliliği, karşılıklı sevgi, saygı ve istişarenin aileye kazandırdığı huzuru göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "Çıkış Bileti",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Çıkış Bileti",
+              "answer": "Hz. Hatice'nin Hz. Muhammed'le evlenmek istemesinde onun erdem sahibi, dürüst ve güvenilir bir insan olarak tanınması etkili olmuştur.",
+              "alt_answers": [
+                "Hz. Hatice, Peygamberimizin ahlaki üstünlüğüne, dürüstlüğüne ve güvenilirliğine duyduğu hayranlık nedeniyle onunla evlenmek istemiştir.",
+                "Peygamberimizin güvenilirliği ve erdemli kişiliği, Hz. Hatice'nin onunla hayatını birleştirmesinde en önemli sebep olmuştur."
+              ],
+              "explanation": "Metinde Hz. Hatice'nin evlilik kararında Hz. Muhammed'in dürüstlüğü ve güvenilirliğinin temel rol oynadığı vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Etkinlik-1",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çocukların aile içindeki sorumlulukları yaşlarına ve gelişim düzeylerine uygun olarak artmalı, ev işlerine ve ortak yaşamın düzenine katkı sağlamalıdır.",
+              "alt_answers": [
+                "Büyüdükçe bireyin üstlendiği sorumlulukların kapsamı genişlemeli ve aile içi yardımlaşma artırılmalıdır.",
+                "Aile içinde sorumluluk bilinci yaşla birlikte gelişir ve bireyin evdeki görevlerini çeşitlendirir."
+              ],
+              "explanation": "Metinde verilen ifadede çocukların yaşları ilerledikçe oda ve eşya toplamanın ötesine geçip ev temizliğine ve alışverişe destek olması gerektiği belirtilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Sahip olunan imkânların değerini bilmek, onları bilinçli ve tasarruflu kullanmayı sağlar; bu bilinç ise aile bütçesine ve ev işlerinde sorumluluk almaya katkı sunar. Örneğin odamızdaki eşyaları özenli kullanmak ve eve ait sorumlulukları yerine getirmek bu bilincin göstergesidir.",
+              "alt_answers": [
+                "Tasarruf bilinci ile aile içi sorumluluklar birbiriyle uyumludur; sahip olduklarına değer veren birey evdeki görevlerini de aksatmaz.",
+                "Bilinçli tüketim ve tasarruf alışkanlığı, bireyin ailesine karşı sorumluluklarını daha duyarlı bir şekilde yerine getirmesini sağlar."
+              ],
+              "explanation": "Tasarruf etmek öz denetim gerektirir; bu disiplin aile içinde üstlenilen görevlerin de eksiksiz ve sorumlu bir şekilde yerine getirilmesini kolaylaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "ÖZ DEĞERLENDİRME FORMU",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "1. Verilen metni dikkatli bir şekilde okudum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "2. Verilen sorular üzerine düşündüm.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "3. Konuya dair düşüncelerimi rahat bir şekilde ifade ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "4. Arkadaşlarımın düşüncelerine karşı saygılı oldum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "5. Konuyla ilgili farkındalık kazandım.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed'in ahlaki üstünlüğü, güvenilirliği, iffetli yapısı ve Mekke toplumundaki saygın kişiliği.",
+              "alt_answers": [
+                "Hz. Peygamber'in örnek ahlakı ve güvenilir bir tüccar olması.",
+                "O'nun dürüstlüğü ve asil karakteri."
+              ],
+              "explanation": "Hz. Hatice, Hz. Muhammed'in şahsiyetine ve ahlakına büyük bir hayranlık duymaktaydı."
+            },
+            {
+              "label": "2.",
+              "answer": "Hz. Hatice'nin erdemli, ahlaklı ve güvenilir bir insan olması, ayrıca bu evliliğin hayatına huzur ve bereket getireceğine inanması.",
+              "alt_answers": [
+                "Hz. Hatice'nin üstün ahlak sahibi ve saygın bir hanım olması.",
+                "Eş olarak her yönüyle uyumlu ve erdemli bir hayat arkadaşı bulması."
+              ],
+              "explanation": "Hz. Peygamber amcası Ebu Talip'in de desteğiyle bu evliliği uygun görmüştür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "Düşüncelerinizi Paylaşınız",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Olaylara farklı açılardan bakabilmek, önyargılarımızı azaltır, problemlere daha sakin ve akılcı çözümler bulmamızı sağlar, empati yeteneğimizi geliştirir ve bizi kriz durumlarında daha dayanıklı kılar.",
+              "alt_answers": [
+                "Farklı bakış açıları kazanmak hayatı daha geniş bir vizyonla değerlendirmemize ve doğru kararlar almamıza yardımcı olur.",
+                "Olayları çok yönlü ele almak yanlış anlamaları önler ve olaylar karşısında panik yapmadan çözüm üretmemizi sağlar."
+              ],
+              "explanation": "Hz. Hatice'nin ilk vahiy anında paniğe kapılmayıp sakin kalması ve durumu farklı bir bilgelikle değerlendirmesi buna en güzel örnektir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "Düşünüyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Müşrikler İslam davetinin hak olduğunu bildikleri hâlde menfaatlerini kaybetme korkusu, kabile taassubu ve diğer Arap kabilelerinin tepkisinden çekindikleri için açıktan iman etmekten kaçınmışlardır.",
+              "alt_answers": [
+                "Mekkeli müşrikler çıkarlarını korumak ve sosyal statülerini kaybetmemek amacıyla İslam'a karşı direnmişlerdir.",
+                "Hz. Muhammed'in hak olduğunu bildikleri hâlde kınanmaktan ve yurtsuz kalmaktan korktukları için inanmamışlardır."
+              ],
+              "explanation": "Metinde geçen müşriklerin kendi aralarındaki konuşmalar ve Kasas suresi 57. ayet, onların inat değil korku ve menfaat kaygısıyla hareket ettiklerini göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "Etkinlik-2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "O dönemdeki olağandışı durumu kavrayamayarak şaşkınlık yaşayabilir, endişeye kapılabilir veya olayı anlamlandırmakta güçlük çekebilirlerdi.",
+              "alt_answers": [
+                "Karşılaştığı bu durumun büyüklüğü karşısında korku duyup durumu anlamaya çalışabilirdiler.",
+                "Böyle bir durumun gerçekliğini sorgulayıp tedirginlik yaşayabilirlerdi."
+              ],
+              "explanation": "İlk vahiy gibi büyük ve sarsıcı bir tecrübe karşısında sıradan bir insanın şaşırması ve tedirgin olması olağan bir durumdur."
+            },
+            {
+              "label": "2.",
+              "answer": "Hz. Hatice'nin son derece sakin, ferasetli, güçlü bir iradeye sahip ve eşine en zor anında güven veren teskin edici bir kişiliği vardır.",
+              "alt_answers": [
+                "Olaylar karşısında soğukkanlılığını koruyabilen, güçlü sezgilere ve destekleyici bir karaktere sahiptir.",
+                "Zorluklar karşısında yılmayan, eşinin ahlaki erdemlerini en iyi şekilde fark edip ona sığınak olan bir yapıya sahiptir."
+              ],
+              "explanation": "Hz. Hatice'nin sözleri onun olayları doğru okuyan, basiretli ve güçlü bir karaktere sahip olduğunu gösterir."
+            },
+            {
+              "label": "3.",
+              "answer": "Hz. Peygamber'in yaşadığı ilk korku ve endişeyi azaltmış, kendisine olan güvenini pekiştirmiş ve bu kutlu yolda yalnız olmadığını hissettirmiştir.",
+              "alt_answers": [
+                "Omuzlarındaki yükün hafiflemesini sağlayarak ona manevi bir huzur ve güç vermiştir.",
+                "Peygamberlik görevine daha güçlü ve kararlı bir şekilde hazırlanmasında en büyük destekçisi olmuştur."
+              ],
+              "explanation": "En yakınındaki eşinden gördüğü bu samimi destek ve güven, Hz. Muhammed'in (s.a.v.) maneviyatını güçlendirmiştir."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Hz. Hatice, İslam'ın ilk yıllarında varlığıyla Hz. Muhammed'in en büyük sığınağı ve davasının en fedakâr destekçisi olmuştur.",
+              "alt_answers": [
+                "Hz. Hatice, maddi ve manevi tüm imkânlarını İslam davası ve Peygamberimiz uğrunda feda eden eşsiz bir hayat arkadaşıdır.",
+                "O, zor zamanlarda Peygamberimize güç veren, İslam'ın ilk iman eden ve fedakârlığıyla örnekleşen şahsiyettir."
+              ],
+              "explanation": "Çıkış biletinde Hz. Hatice'nin hem eş hem de ilk mümin olarak İslam tarihindeki eşsiz yeri özetlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hakim bin Hizam",
+              "alt_answers": [],
+              "explanation": "Hz. Hatice'nin yeğeni olan Hakim bin Hizam, ambargo yıllarında Müslümanlara gizlice gıda yardımı ulaştırmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Hüzün",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber hem amcası Ebu Talib'i hem de eşi Hz. Hatice'yi kaybettiği miladi 620 yılına Hüzün Yılı adını vermiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Alak",
+              "alt_answers": [],
+              "explanation": "Hira Mağarası'nda nazil olan ilk vahiy Alak suresinin ilk beş ayetidir."
+            },
+            {
+              "label": "4.",
+              "answer": "Ebu Leheb",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber'in amcası ve İslamiyet'in en şiddetli düşmanlarından biri olan Ebu Leheb hakkında Tebbet suresi inmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Nur Dağı'ndaki Hira Mağarası'nda",
+              "alt_answers": [
+                "Hira Mağarası'nda ibadet ve tefekkür için bulunurdu.",
+                "Nur Dağı Hira Mağarası'nda inzivaya çekilirdi."
+              ],
+              "explanation": "Peygamberimiz vahiy gelmeden önce Nur Dağı'nda bulunan Hira Mağarası'nda yalnızlıkta tefekkür ederdi."
+            },
+            {
+              "label": "6.",
+              "answer": "Hz. Hatice",
+              "alt_answers": [
+                "Eşi Hz. Hatice İslam'ı ilk kabul eden kişidir.",
+                "Hz. Hatice validemiz ilk müslümandır."
+              ],
+              "explanation": "Hz. Hatice, Peygamberimize ilk inanan ve İslam'la şereflenen ilk hanımdır."
+            },
+            {
+              "label": "7.",
+              "answer": "3 yıl",
+              "alt_answers": [
+                "Yaklaşık üç yıl sürmüştür.",
+                "Gizli davet dönemi üç yıl sürmüştür."
+              ],
+              "explanation": "İslam'ın ilk yıllarında tebliğ faaliyetleri yaklaşık üç yıl boyunca gizli olarak yürütülmüştür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "1. Yönergede yer alan uygulama adımlarına riayet ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "2. Çalışma planı hazırladım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "3. Güvenilir kaynaklardan araştırma yaptım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "4. Metnim için ana fikir oluşturdum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "5. Oluşturduğum metinde kronolojik sıraya riayet ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "6. Metnimi yazım kurallarına dikkat ederek oluşturdum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "7. Hz. Hatice'nin şahsiyeti hakkında bilgi sahibi oldum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "8. Hz. Hatice'nin Hz. Peygamber'in hayatındaki yerini anladım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "9. Yaptığım çalışmayı sınıfta arkadaşlarıma sundum.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "3. Çıkış",
+              "alt_answers": [],
+              "explanation": "Hz. Hatice Peygamberimizin ilk eşidir (D), evliliklerinden dört kızı olmuştur (D), evlilikleri yirmi beş yıl sürmüştür (Y -> Yanlış, çünkü yirmi beş yıl sürmüştür)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Hüzün Yılı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Etkinlik",
+              "answer": "Amcası Ebu Talib'i ve en büyük destekçisi eşi Hz. Hatice'yi peş peşe kaybetmenin derin üzüntüsünü yaşayan Peygamberimizin, bu zor dönemde Taif'te dahi aradığını bulamayışının ardından Allah'ın isra ve miraç mucizesiyle ona teselli vermesini konu alan duygusal bir öykü yazılır.",
+              "alt_answers": [
+                "Sevgili Peygamberimizin en karanlık ve yalnız anında Rabb'inin ikram ettiği miraç hediyesiyle yeniden umut bulmasının hikâyesi kaleme alınır.",
+                "Hüzün Yılı'nın ardından gelen ilahi tesellinin ve sabrın kalplerde uyandırdığı manevi huzur öyküleştirilir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "Araştırma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kudüs, ilk kıblemiz olan Mescid-i Aksa'yı barındırması ve peygamberler diyarı olması sebebiyle İslam dünyası için kutsaldır; günümüzde ise işgal altında ve müminlerin hukuki ve insani desteğini bekleyen kanayan bir yara durumundadır.",
+              "alt_answers": [
+                "Mescid-i Aksa'nın ev sahibi olan Kudüs, Müslümanların ortak haysiyeti ve kutsal emanetidir; bugün yaşanan haksızlıklara karşı İslam ümmetinin ortak bilincinde canlı tutulmaktadır."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "76": {
+      "page": 76,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "2. ÜNİTE ÖLÇME VE DEĞERLENDİRME SORULARI - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [],
+              "explanation": "Hz. Hatice, Hz. Peygamber'e ticaret kervanında görev vermiş ve ahlakından etkilenerek evlenmek istemiştir."
+            },
+            {
+              "label": "b)",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [],
+              "explanation": "İlk vahiy sonrasında Hz. Peygamber'i teskin etmesi ve Varaka b. Nevfel'e götürmesi bunu gösterir."
+            },
+            {
+              "label": "c)",
+              "answer": "Ulaşılamaz",
+              "alt_answers": [],
+              "explanation": "Grafikte Hz. Peygamber'in Hz. Hatice'ye karşı vefakâr tutumuna dair doğrudan bir bilgi yer almamaktadır, metin Hz. Hatice'nin özelliklerini anlatmaktadır."
+            },
+            {
+              "label": "ç)",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber'in çocuklarının annesi olarak hayatında derin izler bıraktığı ifade edilmektedir."
+            },
+            {
+              "label": "d)",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [],
+              "explanation": "Gizli davet sürecinde İslam'ın tebliği için gayret gösterdiği grafikte belirtilmiştir."
+            },
+            {
+              "label": "e)",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [],
+              "explanation": "Evliliği boyunca aile hayatına dair örnek alınacak davranışlar sergilemesi bunu destekler."
+            },
+            {
+              "label": "f)",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [],
+              "explanation": "Boykot sırasında zor durumdaki Müslümanların ihtiyaçları için tüm mal varlığını harcamıştır."
+            },
+            {
+              "label": "g)",
+              "answer": "Ulaşılamaz",
+              "alt_answers": [],
+              "explanation": "Grafikte Hira günlerinde yanında olduğu ve maddi ihtiyaçlarını karşıladığı söylenmektedir ancak yanına gidip eşlik ettiğine dair bilgi yoktur, inzivaya çekilmesine saygı duymuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "Ünite Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Nikâh dualarında Hz. Peygamber ile Hz. Hatice’nin anılması, onların örnek aile hayatının, karşılıklı sadakat ve sevgisinin yeni kurulan yuvalara rehber olması amaçlanmaktadır.",
+              "alt_answers": [
+                "Bu isimlerin zikredilmesi, onların evliliklerindeki huzur ve vefanın yeni evlenen çiftler için ideal bir model olarak benimsenmesini sağlar.",
+                "Hz. Peygamber ve Hz. Hatice'nin örnek evliliği, dualarla anılarak yeni yuvalarda da aynı sevgi ve bağın kurulması temenni edilir."
+              ],
+              "explanation": "Hz. Hatice ile Hz. Peygamber'in evliliği İslam aile hukuku ve ahlakı açısından en güzel örnektir."
+            },
+            {
+              "label": "7.",
+              "answer": "...hiç unutmamış, onu her zaman rahmetle ve büyük bir özlemle anmıştır.",
+              "alt_answers": [
+                "...sevgiyle ve güzel hatıralarla yâd etmeye devam etmiştir.",
+                "...hayırla yâd etmiş ve onun hatırasına hep saygı duymuştur."
+              ],
+              "explanation": "Peygamberimiz vefatından yıllar sonra bile Hz. Hatice'nin sevgisini ve vefasını her fırsatta dile getirmiştir."
+            },
+            {
+              "label": "8.",
+              "answer": "Hz. Peygamber’in dürüst, güvenilir, ahlaklı ve şefkatli bir şahsiyete sahip olması, Hz. Hatice’nin ona olan güvenini ve hayranlığını artırarak evlilik kararında etkili olmuştur.",
+              "alt_answers": [
+                "O'nun üstün ahlakı ve kişisel nitelikleri, iki cihan sevgisinin temelini oluşturan en önemli etkenlerdendir.",
+                "Peygamberimizin güvenilirliği ve ahlaki olgunluğu, eşi tarafından büyük bir takdirle karşılanmıştır."
+              ],
+              "explanation": "Metinde geçen kişisel nitelikler ve ahlaki özellikler başlığı altında yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "Ünite Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Metne göre kişisel nitelikler (ahlaki ve fiziki özellikler), tanışıklık, benzerlik (fikir ve değer yargı ortaklığı), ödüllendiricilik ve karşılıklı güven unsurları belirleyici olmuştur.",
+              "alt_answers": [
+                "Eşlerin ahlaki olgunluğu, değer yargılarındaki benzerlik ve aralarındaki karşılıklı sevgi bağı etkili olmuştur.",
+                "Kişilik özellikleri, benzer düşünce yapısı ve karşılıklı güven sevgiyi şekillendiren unsurlardır."
+              ],
+              "explanation": "Metinde sevgiyi belirleyen unsurlar sırasıyla açıklanmıştır."
+            },
+            {
+              "label": "10.",
+              "answer": "Rûm suresi 21. ayette ifade edilen huzur bulma, sevgi ve merhamet duyguları, Hz. Peygamber ile Hz. Hatice’nin evliliğinde en güzel şekilde tecelli etmiştir.",
+              "alt_answers": [
+                "Ayetin belirttiği eşlerin birbirinde sükûnet bulması, bu mübarek evlilikte tam anlamıyla gerçekleşmiştir.",
+                "Eşlerin birbirine ısınması ve aralarındaki şefkat bağı ayetteki ilahi kanunun somut bir örneğidir."
+              ],
+              "explanation": "Ayet aile hayatındaki huzur ve sevginin ilahi bir lütuf olduğuna dikkat çekmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Çoktan Seçmeli Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "I, II ve III numaralı maddeler Hz. Peygamber ile Hz. Hatice'nin evlilik sürecinde rol oynayan etkenler arasındadır; Ebu Talib'in himayesi evlilik kararından önceki genel bir durumdur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "77": {
+      "page": 77,
+      "pdf_page": 77,
+      "activities": [
+        {
+          "title": "Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Müşriklerin ahlaka aykırı tutumları, putperestliğin batıl inançları ve toplumdaki adaletsizlikler.",
+              "alt_answers": [
+                "Cahiliye toplumundaki yaygın sapkınlıklar ve ahlaki yozlaşma.",
+                "Toplumun içinde bulunduğu batıl inançlar ve haksızlıklar karşısındaki rahatsızlığı."
+              ],
+              "explanation": "Hz. Muhammed (sav), içinde yaşadığı toplumun inanç ve ahlak anlayışından uzak durarak Hira mağarasında tefekkür etmeyi tercih etmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Hz. Hatice'nin vefatından yıllar sonra bile onu rahmetle anması ve onun yakın dostlarına ikramda bulunması.",
+              "alt_answers": [
+                "Hz. Hatice'yi asla unutmayarak her anıldığında ona olan sevgisini ve sadakatini dile getirmesi.",
+                "Hz. Hatice'nin akrabalarına ve dostlarına vefa göstererek onlara ikramda bulunması."
+              ],
+              "explanation": "Hz. Peygamber, zor günlerinde kendisine destek olan eşi Hz. Hatice'nin vefatından sonra bile vefasını korumuştur."
+            },
+            {
+              "label": "4.",
+              "answer": "Bireyler aile içerisinde mütevazı olmalı, ev işlerinde eşlerine yardımlaşmalı ve kendi işlerini kendileri görmelidir.",
+              "alt_answers": [
+                "Aile hayatında kibirden uzak durulmalı, yardımlaşma ve sorumluluk bilinci ön planda olmalıdır.",
+                "Eşler ev içindeki sorumlulukları paylaşmalı ve sade bir yaşam sürmelidir."
+              ],
+              "explanation": "Hz. Peygamber'in evdeki mütevazı halleri bizlere aile içi yardımlaşmanın ve alçakgönüllülüğün önemini öğretir."
+            },
+            {
+              "label": "5.",
+              "answer": "Karşılıklı sevgi, saygı, güzel geçim, sadakat, huzur ve zorluklar karşısında sebat etme.",
+              "alt_answers": [
+                "Eşler arasında sevgi, uyum, fedakarlık ve bağlılık duygularının bulunması.",
+                "Geçimsizlik ve ayrılıktan uzak durularak karşılıklı anlayışla sürdürülen bir birliktelik."
+              ],
+              "explanation": "Nikâh dualarında geçen örnek aileler gibi, ideal bir aile de sevgi, huzur ve karşılıklı anlayış temelleri üzerine kurulmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "80": {
+      "page": 80,
+      "pdf_page": 80,
+      "activities": [
+        {
+          "title": "12. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metinde Hz. Peygamber'in Hz. Ali'nin bakımını üstlenmesinin sebebinin amcasının maddi zorlukları olduğuna dair herhangi bir bilgi yer almamaktadır; aksine sadece amcasının oğlu Ali'nin bakımını üstlenmek istediği belirtilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Medine'nin coğrafi konumu, Akabe biatlarıyla Müslümanların güvenli bir üssü hâline gelmesi ve Mekke'deki baskı ve ambargolar nedeniyle Müslümanların can güvenliğinin kalmaması.",
+              "alt_answers": [
+                "Müslümanların Mekke'de ibadet edemez hâle gelmesi ve Medine halkının İslam'a kucak açması.",
+                "Mekke'deki zulüm ve boykotlar ile Medine'nin stratejik ve siyasi bir sığınak olması."
+              ],
+              "explanation": "Hz. Peygamber Mekke'deki tıkanan tebliğ faaliyetlerini genişletmek ve güvenli bir ortam sağlamak için Medine'yi tercih etmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Görsel, insanların zorunlu göç (hicret, mültecilik) durumunu, arkalarında bıraktıkları hayatı ve yeni bir umuda doğru yolculuğunu tren garı temasıyla yansıtmaktadır.",
+              "alt_answers": [
+                "Vatanlarını terk etmek zorunda kalan ailelerin yaşadığı göç psikolojisini ve çaresizliği ifade eder.",
+                "Tarih boyunca yaşanan ve insanları yollara düşüren göç olgusunu simgelemektedir."
+              ],
+              "explanation": "Görsel, hicret gibi büyük yaşam değişimlerinin ve zorunlu göçlerin insan psikolojisi üzerindeki etkilerini anlamak amacıyla yorumlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Vatanını, evini ve sevdiklerini geride bırakmak zorunda kalmasına rağmen hayata tutunma mücadelesi vermesi ve karşılaştığı tüm zorluklara karşı sabırla direnmeye devam etmesi en çok dikkatimi çeken husus oldu.",
+              "alt_answers": [
+                "Yaşadığı onca acı ve yokluğa rağmen umudunu kaybetmeyerek yeni bir hayata adapte olmaya çalışması oldukça etkileyiciydi.",
+                "Sahip olduğu her şeyi bir gecede kaybedip sıfırdan başlamak zorunda kalmasına rağmen gösterdiği metanet çok dikkat çekiciydi."
+              ],
+              "explanation": "Bu soru, göç eden kişilerin yaşadığı travmaları ve hayata tutunma çabalarını empati kurarak fark etmeyi amaçlar."
+            },
+            {
+              "label": "2.",
+              "answer": "Ben de benzer bir durumda kalırsam ellerimdekilerin kıymetini bilerek sabırlı olur, karşılaştığım zorlukları aşmak için çalışır ve yardıma ihtiyacı olan insanlara karşı daima duyarlı davranırdım.",
+              "alt_answers": [
+                "Zorluklar karşısında pes etmeden yeni şartlara uyum sağlamaya çalışır, toplumsal dayanışma içinde yardımlaşarak bu süreci atlatmaya gayret ederdim.",
+                "Ümitsizliğe kapılmadan çalışmaya devam eder, vatan sevgisini ve insanî değerleri her zaman korurdum."
+              ],
+              "explanation": "Öğrencinin zor durumdaki insanlarla empati kurarak sorumluluk bilinci geliştirmesi hedeflenmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Göçün insan hayatında ne kadar büyük yıkımlara ve zorluklara yol açabileceğini görerek sahip olduğum huzur, güvenlik ve vatan gibi nimetlerin değerini daha iyi anladım.",
+              "alt_answers": [
+                "Dünyadaki mülteci ve göçmen sorunlarına karşı daha merhametli, duyarlı ve adil bir bakış açısı kazanmamı sağladı.",
+                "İnsanların her an her şeylerini kaybedebilecekleri gerçeği, hayatı ve insanları daha derin bir anlayışla değerlendirmeme neden oldu."
+              ],
+              "explanation": "Göç olgusunun bireyin dünya görüşü ve vicdani değerleri üzerindeki dönüştürücü etkisini fark ettirir."
+            },
+            {
+              "label": "4.",
+              "answer": "Bu farkındalık; çevremdeki mülteci veya göçmenlere karşı daha hoşgörülü, yardımsever ve anlayışlı davranmama, ayrıca israftan kaçınarak sahip olduklarımın kıymetini bilmeme vesile olur.",
+              "alt_answers": [
+                "Zor durumda olan insanlara yardım eli uzatma konusunda daha aktif olmamı ve toplumsal olaylara duyarlılığımı artırmasını sağlar.",
+                "Günlük hayatımda insanlara karşı daha sabırlı, şefkatli ve adaletli bir tutum sergilememe katkıda bulunur."
+              ],
+              "explanation": "Düşüncelerdeki olumlu değişimin, pratik hayattaki ahlaki ve insani davranışlara nasıl yansıyacağını sorgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "91": {
+      "page": 91,
+      "pdf_page": 91,
+      "activities": [
+        {
+          "title": "İstişare Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Savaş veya deprem gibi olağanüstü durumlarda öncelikle sakinliğin korunması, önceden belirlenmiş acil durum planına ve toplanma alanlarına hareket edilmesi, aile bireyleriyle iletişim kurularak güvenli bir yerde buluşulması kararlaştırılır.",
+              "alt_answers": [
+                "Olağanüstü durumlarda panik yapmadan hazırlanan acil durum çantasıyla güvenli alanlara geçilmeli ve aile içi iletişim kanalları açık tutulmalıdır.",
+                "Afet anlarında önceden planlanan tahliye yolları izlenmeli ve aile bireyleri birbirleriyle sürekli koordinasyon halinde olmalıdır."
+              ],
+              "explanation": "Bu soru, öğrencilerin günlük hayatlarında karşılaşılabilecek kriz durumlarına karşı planlı hareket etme bilinci kazanması ve istişare kültürünü benimsemesi amacıyla sorulmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "Venn Diyagramı - Akabe Biatleri Karşılaştırması",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Birinci Akabe Biati",
+              "answer": "Dinî konuları içerir, bireysel sözler alınmıştır, Medineli 6 kişi ile başlamış ve sonra 12 kişiye ulaşmıştır.",
+              "alt_answers": [
+                "Bireysel düzeyde dinî esasları kapsar ve Yesrib'de İslam'ın yayılmasını hızlandırmıştır.",
+                "Sadece inanç ve ahlaki temelli bireysel sözleşme niteliğindedir."
+              ],
+              "explanation": "Birinci Akabe Biati temel olarak inanç esasları ve bireysel ahlak kuralları üzerine kuruludur."
+            },
+            {
+              "label": "Ortak Özellikleri",
+              "answer": "Her iki biat de Hz. Muhammed ile Yesribli Müslümanlar arasında gerçekleşmiştir, İslam'ın yayılmasına zemin hazırlamıştır ve Akabe mevkiinde yapılmıştır.",
+              "alt_answers": [
+                "İki anlaşma da Mekke dışında güvenli bir merkez arayışının ve İslam tebliğinin birer aşamasıdır.",
+                "Her ikisinde de Müslümanlar Hz. Peygamber'e söz vermiş ve bağlılık bildirmiştir."
+              ],
+              "explanation": "Her iki biat de hicret öncesinde Medinelilerle yapılan ve İslam tarihi açısından dönüm noktası olan antlaşmalardır."
+            },
+            {
+              "label": "İkinci Akabe Biati",
+              "answer": "Toplumsal ve siyasi konuları içerir, askerî ve mali koruma sözü alınmıştır, 12 temsilci seçilmiştir ve hicretin yolunu açmıştır.",
+              "alt_answers": [
+                "Siyasi bir ittifak niteliği taşıyan ve Müslümanların korunmasını öngören kapsamlı bir sözleşmedir.",
+                "Toplumsal sorumlulukları ve Hz. Peygamber'i aileleri gibi koruma taahhüdünü barındırır."
+              ],
+              "explanation": "İkinci Akabe Biati ile Müslümanlar arasında siyasi bir ortaklık kurulmuş ve Medine'ye hicretin altyapısı hazırlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><text x=\"280\" y=\"25\" font-size=\"16\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">Akabe Biatleri Karşılaştırma Şeması</text><circle cx=\"180\" cy=\"170\" r=\"90\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"170\" r=\"90\" fill=\"#dc2626\" fill-opacity=\"0.15\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"130\" y=\"125\" font-size=\"13\" font-weight=\"bold\" fill=\"#2563eb\">Birinci Akabe</text><text x=\"130\" y=\"145\" font-size=\"12\" fill=\"#1e293b\">- Dinî konular</text><text x=\"130\" y=\"165\" font-size=\"12\" fill=\"#1e293b\">- Bireysel sözler</text><text x=\"130\" y=\"185\" font-size=\"12\" fill=\"#1e293b\">- 6+12 kişi</text><text x=\"430\" y=\"125\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"end\">İkinci Akabe</text><text x=\"430\" y=\"145\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">- Toplumsal/Siyasi</text><text x=\"430\" y=\"165\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">- Koruma ve İtaat</text><text x=\"430\" y=\"185\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">- 12 Temsilci</text><text x=\"280\" y=\"150\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Ortak Yönleri:</text><text x=\"280\" y=\"170\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">- Akabe'de yapıldı</text><text x=\"280\" y=\"188\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">- Hz. Peygamber ile</text><text x=\"280\" y=\"206\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">- İslam'ı yayma amaçlı</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Karşılaştırma",
+              "answer": "Birinci Akabe Biati daha çok bireysel inanç ve ahlak ilkelerini içerirken, İkinci Akabe Biati toplumsal ve siyasi bir ittifak niteliği taşıyarak hicretin zeminini hazırlamıştır.",
+              "alt_answers": [
+                "Birincisi dinî eğitimi ve bireysel sözleri kapsarken, ikincisi askerî ve siyasi koruma gibi toplumsal yükümlülükler getirmiştir.",
+                "İlk biat İslam'ın Medine'de duyulmasını sağlarken, ikinci biat Müslümanlar için güvenli bir yurt edinilmesini ve devletleşme adımı atılmasını sağlamıştır."
+              ],
+              "explanation": "Birinci Akabe Biati hazırlık ve tebliğ aşaması iken, İkinci Akabe Biati koruma ve siyasi birliktelik aşamasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "Tartışalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Mekkeli Müslümanlar, Yesribli (Medineli) Müslümanların daveti ve Akabe Biatleri ile sağlanan siyasi ittifak sayesinde baskıdan kurtularak güvenli bir yurda göç etme imkânı bulabilirdi.",
+              "alt_answers": [
+                "Müslümanlar ancak Yesrib halkının koruma sözü vermesi ve güvenli bir sığınak sağlaması sayesinde Mekke'deki zulüm ortamından kurtulabilirdi.",
+                "Yeni bir merkez bularak tebliğ faaliyetlerini özgürce yürütmek ve hicret etmek en kalıcı çözüm yolu olmuştur."
+              ],
+              "explanation": "Mekke'de artan baskılar karşısında dış destek aramak ve güvenli bir şehir olan Yesrib ile anlaşmak hayati bir çözüm olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - Öğrenme Günlüğü",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Öğrenme Günlüğü Alanı",
+            "Öğrenci Cevap Örneği"
+          ],
+          "table_rows": [
+            [
+              "Konuyla ilgili önceden bildiklerim:",
+              "Hz. Muhammed'in Medinelilerle yaptığı gizli görüşmeler olduğunu ve bu görüşmelere Akabe Biatleri denildiğini biliyordum."
+            ],
+            [
+              "Benim için yeni olan bilgiler:",
+              "Birinci Akabe Biati'nin bireysel dinî esasları, İkinci Akabe Biati'nin ise toplumsal ve siyasi koruma ile askerî ittifakı içerdiğini öğrendim."
+            ],
+            [
+              "Akabe Biatleri ile ilgili çıkarımlarım:",
+              "Akabe Biatleri, İslam'ın Mekke dışına yayılmasında, Medine'nin İslam devleti haline gelmesinde ve hicretin gerçekleşmesinde en önemli dönüm noktasıdır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "92": {
+      "page": 92,
+      "pdf_page": 92,
+      "activities": [
+        {
+          "title": "Etkinlik-3 Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "1. Senaryo yazımına başlamadan önce konuyla ilgili araştırma yaptım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "2. Yazma sürecimle ilgili bir plan hazırladım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "3. Senaryoyu yazım kurallarına uyarak hazırlamaya çalıştım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "4. Senaryoyu bitirdiğimde Müslümanların Hicret sürecinde neler yaşadığını anladım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "5. Dramatizasyon aşamalarına uygun olarak ısınma hareketlerini gerçekleştirdim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "6. Drama etkinliğimde aldığım role yönelik çalışma yaptım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "7. Drama öncesinde prova yaparak ortamı ve araçları kontrol ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "8. Rolümü anlaşılır tonda ve düzgün ifadelerle sundum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "9. Grup içinde aktif olarak sürece katıldım.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "96": {
+      "page": 96,
+      "pdf_page": 96,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Mus'ab bin Umeyr, Hz. Ali",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Hz. Ebubekir ile yol arkadaşlığı planlanmış, deve satın alınmış ve Sevr Mağarası rota olarak belirlenmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Müşrikler tarafından ödül konulmuş ve arama grupları oluşturulmuştur.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Kuba Mescidi'nin inşası, ilk cuma namazının kılınması",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "93": {
+      "page": 93,
+      "pdf_page": 93,
+      "activities": [
+        {
+          "title": "Bir Müslüman'ın her koşulda doğru ve güvenilir olmasını, sosyal hayata etkisi bakımından yorumlayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Doğruluk ve güvenilirlik (eminlik), toplumsal huzurun ve güven ortamının temelidir. Bir Müslüman'ın her koşulda bu ahlaki erdemleri sergilemesi insanlar arasında güven bağlarını güçlendirir, haksızlıkları önler ve toplumsal barışa katkı sağlar.",
+              "alt_answers": [
+                "Güvenilir bir insan olmak toplumda sevgi ve saygıyı artırır, insanlar arasındaki ilişkileri sağlamlaştırır.",
+                "Özünde doğru olan bireyler topluma örnek olur ve haksızlıkların azalmasında önemli rol oynar."
+              ],
+              "explanation": "Hz. Muhammed'in (sav) El-Emin sıfatı, Müslümanlar için her durumda dürüst olmanın rehberidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Tablo 3.3: Hz. Peygamber’in Hicret Süreci",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Süreç",
+            "Açıklama / Faaliyet"
+          ],
+          "table_rows": [
+            [
+              "Hicret Hazırlıkları",
+              "Hz. Peygamber Medine’ye hicret için Hz. Ebu Bekir’den gizlilik içinde hazırlık yapmasını istedi."
+            ],
+            [
+              "Hicret Hazırlıkları",
+              "Hicret sırasında Hz. Peygamber ve Hz. Ebu Bekir’e rehberlik etmesi için Abdullah bin Uraykıt isimli kılavuzla anlaşıldı."
+            ],
+            [
+              "Hicret Hazırlıkları",
+              "Hz. Peygamber, Hz. Ali’ye Mekkelilere ait olan emanetleri teslim etmesi ve düşmanlarını yanıltması için yatağında yatmasını tembihledi."
+            ],
+            [
+              "Hicret Hazırlıkları",
+              "Bilinen Yesrib güzergâhı yerine farklı bir yol tercih edildi."
+            ],
+            [
+              "Hicret Hazırlıkları",
+              "Hz. Ebu Bekir, oğlu Abdullah’tan Sevr’de bulundukları süre boyunca Mekke’den bilgi getirmesini istedi."
+            ],
+            [
+              "Hicret Hazırlıkları",
+              "Hz. Ebu Bekir, azatlısı Amir bin Füheyre’den sürüyü mağara civarında otlatmasını istedi; böylece izler silindi ve süt temin edildi."
+            ],
+            [
+              "Hicreti Engelleme Çabaları",
+              "Müşrikler, Mekke’nin çevresini ve dağlarını aramaya koyuldular."
+            ],
+            [
+              "Hicreti Engelleme Çabaları",
+              "Süvariler ile uzak bölgelere haber gönderildi."
+            ],
+            [
+              "Hicreti Engelleme Çabaları",
+              "Hz. Peygamber’in gitme ihtimaline karşılık sahil bölgelerine ulaklar sevk edildi."
+            ],
+            [
+              "Hicreti Engelleme Çabaları",
+              "Çevredeki su kuyularının sahiplerine haber yollandı."
+            ],
+            [
+              "Hicreti Engelleme Çabaları",
+              "Hz. Peygamber’in yakalanması karşılığında büyük ödüller vaat edildi."
+            ],
+            [
+              "Hicreti Engelleme Çabaları",
+              "Hz. Peygamber’i takip etmek için iz sürmekte mahir Kürz bin Alkame ile Süraka bin Malik görevlendirildi."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "100": {
+      "page": 100,
+      "pdf_page": 100,
+      "activities": [
+        {
+          "title": "Yurtlarını terk etmek zorunda kalan insanların...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Barınma eksikliği, işsizlik, yabancılaşma, travma ve ekonomik sıkıntılar yaşanabilir; günümüzde ise mültecilere yönelik psikolojik destek programları, konut projeleri, dil kursları ve istihdam çalışmaları yapılmalıdır.",
+              "alt_answers": [
+                "Göç eden kişiler ekonomik zorluklar, aidiyet problemleri ve psikolojik bunalımlarla karşılaşabilir; bu sorunların aşılması için devletler ve uluslararası kuruluşlar sosyal uyum ve barınma projeleri yürütmelidir.",
+                "Yerinden edilen bireylerin temel ihtiyaç, barınma ve iş bulma gibi sorunları ortaya çıkar; günümüzde bu durum sosyal yardımlar, psikolojik danışmanlık ve meslek edindirme kurslarıyla desteklenmektedir."
+              ],
+              "explanation": "Hicret eden muhacirlerin yaşadığı zorluklar üzerinden empati kurulması ve günümüzdeki göçmen sorunlarına yönelik insani çözümlerin tartışılması amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Farklı inanç ve kültürlere saygı göstermenin...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Toplumda huzurun, barışın, güven ortamının ve sosyal dayanışmanın korunmasını sağlar; çatışmaları önleyerek ortak bir yaşoma kültürü oluşturur.",
+              "alt_answers": [
+                "Farklılıklara saygı duymak toplumsal birlikteliği güçlendirir, önyargıları azaltır ve birlikte barış içinde yaşama bilincini geliştirir.",
+                "Toplumun tüm kesimlerinin birbirini kabullenmesi ve haklarına riayet etmesi, adalet duygusunun ve sosyal dengenin temelini oluşturur."
+              ],
+              "explanation": "Medine Vesikası ile farklı inançların bir arada barış içinde yaşatılmasının toplumsal yansımaları vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "101": {
+      "page": 101,
+      "pdf_page": 101,
+      "activities": [
+        {
+          "title": "Tablo 3.4: Medine Vesikası’nın Maddelerinden Bazıları",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Medine Vesikası Maddesi",
+            "Getirdiği Yasal / Toplumsal Düzenleme"
+          ],
+          "table_rows": [
+            [
+              "Bu vesika; Peygamber Muhammed tarafından Kureyş ile Yesribli müminler, Yahudiler ve onlara katılanlar için düzenlenmiştir.",
+              "Toplumdaki tüm grupları kapsayan ortak bir anayasal çerçeve oluşturmuştur."
+            ],
+            [
+              "Takva sahibi müminler; saldırganlara ve suç işleyenlere karşı birlikte hareket edecektir.",
+              "Suçlulara karşı toplu bir güvenlik ve adalet mekanizması kurulmuştur."
+            ],
+            [
+              "Medine’deki her zümre şehrin savunmasında kendine ait bölgeden sorumludur.",
+              "Şehrin savunma yükü tüm gruplar arasında paylaştırılmıştır."
+            ],
+            [
+              "Üzerinde ihtilafa düşülen konular Allah’a ve resulü Muhammed’e götürülecektir.",
+              "Anlaşmazlıkların çözümünde Hz. Muhammed hakem ve en yüksek otorite kabul edilmiştir."
+            ],
+            [
+              "Yahudilerin dinleri kendilerine, Müslümanların dinleri de kendilerinedir.",
+              "İnanç özgürlüğü güvence altına alınmıştır."
+            ],
+            [
+              "Bu vesikada zikredilen kişiler Yesrib’e saldıracak olanlara karşı yardımlaşacaktır.",
+              "Ortak savunma ve dayanışma yükümlülüğü getirilmiştir."
+            ],
+            [
+              "Yahudiler Müslümanların yanında savaştıkları müddetçe harcamalara katılacaklardır.",
+              "Askerî harcamalar ve ekonomik sorumluluklar ortaklaştırılmıştır."
+            ],
+            [
+              "Ne Kureyşliler ne de onlara yardım edenler himaye altına alınacaktır.",
+              "Devletin dış politikada ve güvenlikte tarafları netleştirilmiştir."
+            ],
+            [
+              "Bu vesika, haksız bir icraatta bulunan veya suç işleyenlere ayrıcalık sağlamaz.",
+              "Hukukun üstünlüğü ilkesi benimsenmiştir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "98": {
+      "page": 98,
+      "pdf_page": 98,
+      "activities": [
+        {
+          "title": "Etkinlik-5",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. a)",
+              "answer": "Babücibril",
+              "alt_answers": [
+                "Doğu tarafında yer alan kapıdır: Babücibril.",
+                "Görselde a ile gösterilen kapı Babücibril'dir."
+              ],
+              "explanation": "Metinde Mescid-i Nebevi'nin kapılarının doğuda babücibril, batıda babülatika ve kuzeyde babüsselam isimleriyle bilindiği belirtilmektedir."
+            },
+            {
+              "label": "1. b)",
+              "answer": "Babülatika",
+              "alt_answers": [
+                "Batı yönündeki kapının adı Babülatika'dır.",
+                "Görseldeki b harfi batıdaki Babülatika kapısını gösterir."
+              ],
+              "explanation": "Metin bilgilerine göre mescidin batı tarafında babülatika kapısı yer alır."
+            },
+            {
+              "label": "1. c)",
+              "answer": "Babüsselam",
+              "alt_answers": [
+                "Kuzey yönünde bulunan kapıdır: Babüsselam.",
+                "Görselde c harfi ile gösterilen kapı Babüsselam'dır."
+              ],
+              "explanation": "Metinde mescidin kuzeyindeki kapının Babüsselam olduğu ifade edilmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Suffe bölümüne aittir.",
+              "alt_answers": [
+                "a harfi ile gösterilen kapının yanındaki direkler Suffe'nin bulunduğu alana aittir.",
+                "Yatılı kalan sahabilerin eğitim gördüğü Suffe bölümüdür."
+              ],
+              "explanation": "Mescidin kuzeybatısında yer alan ve direklerle gölgelik yapılan kısım Suffe olarak adlandırılan eğitim ve barınma yeridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirme",
+              "answer": "Hz. Peygamber döneminde kerpiç duvarlı, hurma kütüğü direkli sade bir yapı olan Mescid-i Nebevi; günümüzde mermer işlemeleri, geniş avluları, minareleri ve milyonlarca kişinin ibadet edebileceği modern ve görkemli bir mimari yapıya kavuşmuştur.",
+              "alt_answers": [
+                "İlk dönemde küçük ve mütevazı bir mescit iken, günümüzde son derece genişletilmiş, kubbe ve minarelerle süslenmiş devasa bir külliye halini almıştır.",
+                "Geçmişte temel ihtiyaçların karşılandığı sade bir ibadethane ve eğitim merkeziyken, bugün modern mimari teknikleriyle yenilenmiş çok katlı geniş bir yapıdır."
+              ],
+              "explanation": "Tarihsel süreçte Müslümanların sayısının artmasıyla birlikte Mescid-i Nebevi pek çok kez genişletilmiş ve dönemin mimari özelliklerine göre yeniden inşa edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "cizye",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tanım",
+              "answer": "İslam devletlerinde gayrimüslim vatandaşlardan güvenlikleri ve askerlik yapmamaları karşılığında alınan vergi.",
+              "alt_answers": [
+                "Gayrimüslimlerden alınan koruma ve güvenlik vergisi.",
+                "İslam hâkimiyetini tanıyan gayrimüslimlerin ödediği vergi."
+              ],
+              "explanation": "Cizye, Medine Dönemi'nde gayrimüslimlerle ilişkileri düzenleyen mali ve hukuki bir esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "107": {
+      "page": 107,
+      "pdf_page": 107,
+      "activities": [
+        {
+          "title": "Düşüncelerinizi Paylaşınız",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Medine'de kurulan birlik ve kardeşlik ortamı, toplumsal huzur, Hudeybiye ile sağlanan güven ve Mekke'nin fethiyle elde edilen siyasi istikrar sayesinde gerçekleşmiştir.",
+              "alt_answers": [
+                "Hicret ile Medine'de güçlü bir İslam toplumu oluşturulması ve fetihlerle rakiplerin zayıflatılması bu gücü doğurmuştur.",
+                "Hicretin getirdiği teşkilatlanma ve Medine Sözleşmesi ile sağlanan birlik, Müslümanları yarımadanın lideri yapmıştır."
+              ],
+              "explanation": "Hicret, Müslümanlara kendi şehirlerini kurma, teşkilatlanma ve güçlü bir siyasi merkez oluşturma imkânı tanımıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "pdf_page": 108,
+      "activities": [
+        {
+          "title": "Etkinlik-6",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "GELİŞMELER",
+            "Dinî",
+            "Siyasî",
+            "Sosyal",
+            "Ekonomik"
+          ],
+          "table_rows": [
+            [
+              "Mescid-i Nebevi’nin inşası",
+              "X",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Muahat uygulaması",
+              "X",
+              "",
+              "X",
+              "X"
+            ],
+            [
+              "Medine Vesikası’nın teşekkülü",
+              "",
+              "X",
+              "X",
+              ""
+            ],
+            [
+              "Ezan okunmaya başlaması",
+              "X",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Medine pazarının kurulması",
+              "",
+              "",
+              "X",
+              "X"
+            ],
+            [
+              "Seriyye ve gazveler",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Münafıklarla mücadele edilmesi",
+              "",
+              "X",
+              "X",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Etkinlik-6 kapsamında İslam toplumunun teşekkülü sürecindeki faaliyetlerin ilgili olduğu alanlar tablosu."
+        },
+        {
+          "title": "Etkinlik-6 Soru 2",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Mescid-i Nebevi’nin inşası ve Muahat (kardeşlik) uygulaması, hem ibadet merkezi olması hem de toplumsal birlikteliği ve yardımlaşmayı sağlaması açısından İslam’ın yayılmasına en büyük katkıyı sağlamıştır.",
+              "alt_answers": [
+                "Medine Vesikası ve Mescid-i Nebevi inşası, toplumsal barışı ve birliği sağladığı için İslam'ın yayılmasında en etkili faaliyetlerdir.",
+                "Kardeşlik hukuku (Muahat) ve Mescid-i Nebevi'nin kurulması İslam toplumunun temelini atarak yayılmasını hızlandırmıştır."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Çıkış Bileti",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hicret; Müslümanların dinlerini özgürce yaşayabilmesi, baskılardan kurtulması ve İslam'ı yaymak için güvenli bir merkeze kavuşması amacıyla gerçekleştirilmiştir.",
+              "alt_answers": [
+                "Müslümanların Mekke'deki zulümden kurtulup Medine'de özgürce ibadet edebilmesi ve İslam devleti kurması Hicret'in temel sebebidir.",
+                "İslam'ın gelişimini sürdürebilmesi ve yeni bir medeniyetin kurulması için Mekke'deki baskılardan Medine'ye göç edilmiştir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "109": {
+      "page": 109,
+      "pdf_page": 109,
+      "activities": [
+        {
+          "title": "ÖZ DEĞERLENDİRME FORMU",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "1. Konuyla ilgili bilgi edinebileceğim kaynakları tespit ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "2. Gerekli araştırmayı yaparak edindiğim bilgileri kaydettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "3. Edindiğim bilgiler üzerinden konuyla ilgili çıkarımlarda bulundum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "4. Metnimin ana fikrini net olarak belirledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "5. Dikkat çekici ve merak uyandırıcı bir giriş paragrafı yazdım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "6. Metni yazarken düşüncelerimi örneklerle desteklemeye dikkat ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "7. Metni kendi görüş ve yorumlarım çerçevesinde şekillendirdim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "8. Metnimi yazarken yazım kurallarına uymaya dikkat ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "9. Metnime içeriği yansıtan ilgi çekici bir başlık verdim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "10. Medine’ye hicretin önemini kavradım.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Performans görevi kapsamında öğrencinin kendi kendine yapacağı örnek öz değerlendirme işaretlemeleri."
+        }
+      ]
+    },
+    "114": {
+      "page": 114,
+      "pdf_page": 114,
+      "activities": [
+        {
+          "title": "24. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "24.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Metinde Müslümanların müşriklerle henüz mücadele edilecek askerî güce kavuştuğundan bahsedilmemekte, aksine Mekke'deki baskı ve tıkanıklık nedeniyle Yesrib'e davet edilerek yeni bir çıkış yolu arandığı ifade edilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "25. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "25.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "I. maddede geçen seriyyeler askeri/politik alana, II. maddedeki ensar-muhacir kardeşliği ve III. maddedeki Medine Vesikası ise toplumsal alana ve birlikteliğe yöneliktir. Dolayısıyla toplumsal alanla ilgili olanlar II ve III'tür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "110": {
+      "page": 110,
+      "pdf_page": 110,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "a)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "b)",
+              "answer": "Ulaşılamaz (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "c)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ç)",
+              "answer": "Ulaşılamaz (İşaretlenmez)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "d)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "e)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "f)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "g)",
+              "answer": "Ulaşılabilir (İşaretlenir)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2-8. Sorular",
+          "type": "matching",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "b) Müşrikler",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "c) Yahudiler",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "b) Müşrikler",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "c) Yahudiler",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "a) Hristiyanlar",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "a) Hristiyanlar",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "b) Müşrikler",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "112": {
+      "page": 112,
+      "pdf_page": 112,
+      "activities": [
+        {
+          "title": "16. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "Hz. Peygamber Taif'te taşlanmış ve hakarete uğramıştır; ancak bu yolculuk İslam'ın Mekke dışında yeni bir sığınak ve tebliğ alanı bulması bakımından önemli bir aşama olmuş, ardından Yesrib (Medine) yolu açılmıştır.",
+              "alt_answers": [
+                "Taif yolculuğu ilk başta zorlukla sonuçlanmış gibi görünse de Hz. Peygamber'in kararlılığını artırmış ve Yesrib'e göçün zeminini hazırlamıştır.",
+                "Mekke'de daralan tebliğ faaliyetlerinin dış dünyaya açılması adına Taif, sabır ve direncin simgesi olmuştur."
+              ],
+              "explanation": "Taif halkı İslam'ı reddedip Hz. Peygamber'e şiddet uygulamış, ancak bu olay hicretin ve Medine döneminin başlamasında kritik bir dönemeç olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "17. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "Birinci Akabe Biati daha çok İslam esaslarının benimsenmesi ve karşılıklı iyi niyet üzerine kuruluyken; İkinci Akabe Biati'nde Yesribliler Hz. Peygamber'i ve Müslümanları koruyacaklarına dair askeri ve siyasi taahhütte bulunmuş, ayrıca temsilciler seçmişlerdir.",
+              "alt_answers": [
+                "Birinci biat bir inanç ve biat tazeleme tazyiki iken, İkinci Akabe Biati hicret kararının alındığı ve Medine'ye davetin resmileştiği savunma antlaşması niteliğindedir.",
+                "İkinci Akabe'yi birincisinden ayıran en temel fark, Medinelilerin Hz. Peygamber'i kendi canları gibi koruyacaklarına dair söz vermeleri ve temsilci seçmeleridir."
+              ],
+              "explanation": "Birinci Akabe'de sadece iman ve ahlaki prensipler yer alırken, İkinci Akabe'de koruma ve güvenlik garantisi verilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "18. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "Muhacirler, yeni yurtlarında barınma, geçim sıkıntısı ve ekonomik zorluklarla karşılaşmış; Ensar ile kurulan kardeşlik (muahat) sayesinde bu sorunlar aşılmıştır.",
+              "alt_answers": [
+                "Muhacirler yeni yurtlarında evsizlik ve yoksulluk gibi ekonomik ve sosyal uyum sorunlarıyla baş etmek zorunda kalmışlardır.",
+                "Mekke'den her şeylerini bırakarak gelen Müslümanlar Medine'de geçim ve barınma problemleri yaşamış, Ensar onlara kucak açmıştır."
+              ],
+              "explanation": "Hicret sonrası Ensar-Muhacir kardeşliği ile bu ekonomik ve sosyal sıkıntılar dayanışma içinde çözülmüştür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "İslam dini özgürce yaşanmaya başlanmış, Medine İslam Devleti'nin temelleri atılmış, Müslümanlar siyasi ve toplumsal bir güç haline gelmiş ve Medine Sözleşmesi ile toplumsal barış sağlanmıştır.",
+              "alt_answers": [
+                "Hicretle birlikte İslam toplumu baskıdan kurtulmuş, teşkilatlanma ve devletleşme süreci hız kazanmıştır.",
+                "Müslümanlar güvenli bir sığınağa kavuşarak medeniyet inşa etme imkânı bulmuşlardır."
+              ],
+              "explanation": "Hicret, İslam tarihinde takvimin başlangıcı kabul edilen ve siyasi egemenliğin kurulduğu dönüm noktasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "20. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "20.",
+              "answer": "Mescid-i Nebevi yalnızca ibadet edilen bir yer değil; devlet işlerinin görüşüldüğü meclis, kimsesizlerin barındığı Suffe, eğitim-öğretim merkezi ve toplumsal birliğin sağlandığı <b>merkez</b> işlevi görmüştür.",
+              "alt_answers": [
+                "Mescid-i Nebevi, İslam toplumunun inşasında ibadethane olmasının yanı sıra idari, hukuki ve eğitimsel faaliyetlerin yürütüldüğü ana üs olmuştur.",
+                "Toplumun her kesiminin buluştuğu Mescid-i Nebevi, İslam kardeşliğinin ve devlet teşkilatının kalbidir."
+              ],
+              "explanation": "Asr-ı saadet döneminde mescitler hayatın merkezinde yer almış, okul, parlamento ve sosyal yardımlaşma merkezi olarak kullanılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "21. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "21.",
+              "answer": "Ahmet, Ensar ve Muhacir kardeşliğini (Muahat) hatırlamıştır. Mekke'den hiçbir şeyi olmadan gelen Müslümanlara Medineli Müslümanların (Ensar) evlerini, mallarını ve imkânlarını paylaşarak örnek bir misafirperverlik ve kardeşlik sergilemesi bu duruma sebeptir.",
+              "alt_answers": [
+                "Ahmet, Hz. Peygamber dönemindeki Ensar'ın Muhacirlerle evlerini ve rızıklarını paylaşmasını sağlayan kardeşlik uygulamasını hatırlamıştır.",
+                "Depremzedelerle paylaşılan evler, Medinelilerin Mekkeli kardeşlerine gösterdiği fedakâr kardeşlik ahlakını akla getirmektedir."
+              ],
+              "explanation": "Ensar, mallarını ve evlerini Muhacirlerle yarı yarıya paylaşarak tarihin en büyük dayanışma örneğini sergilemiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "113": {
+      "page": 113,
+      "pdf_page": 113,
+      "activities": [
+        {
+          "title": "22. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "22.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Paragrafta akrabalarını ziyaret etmesi Taif yolculuğu (IV), müşriklerin tecrit ve ambargo uygulaması (II) ve Yesirlilerin yardım etmesiyle Akabe Biatleri (I) süreçlerine değinilmiştir; Habeşistan'a hicret metinde geçmemektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "23. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "23.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "IV numaralı maddede yer alan 'Biatin ardından Yesrib'de sorumluluğu üstlenecek temsilciler seçilmiştir' bilgisi İkinci Akabe Biati'ne aittir ve tablonun yapısı incelendiğinde IV ile V numaralı satırların işaretleme yerlerinin karşılıklı olarak kontrol edilmesi gerekmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "121": {
+      "page": 121,
+      "pdf_page": 121,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Katılıyorum. Çünkü kişisel temizlik mikropların yayılmasını önler, hastalıklardan korur ve bağışıklık sistemini güçlendirerek sağlıklı bir yaşam sürdürmemizi sağlar.",
+              "alt_answers": [
+                "Katılıyorum; zira temiz bir çevre ve beden, mikroorganizmaların üremesini engelleyerek hastalıklara karşı en önemli koruma kalkanını oluşturur.",
+                "Bu önermeye katılıyorum çünkü İslam dini ve modern tıp, hijyen kurallarına uymanın sağlıklı bir ömrün temel şartı olduğunu vurgulamaktadır."
+              ],
+              "explanation": "Temizlik ve sağlık arasındaki ilişki, hem dinî metinlerde hem de tıbbi araştırmalarda hijyenin hastalıklardan korunmadaki birincil rolüyle açıklanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "118": {
+      "page": 118,
+      "pdf_page": 118,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Derin bir şok, üzüntü, kimsesizlik hissi ve büyük bir inanç sarsıntısı yaşamış olabilirler.",
+              "alt_answers": [
+                "Sahabeler büyük bir elem ve ne yapacaklarını bilememe durumu içine girmişlerdir.",
+                "Peygamber sevgisinden ötürü derin bir keder ve öksüzlük psikolojisi hâkim olmuştur."
+              ],
+              "explanation": "Hz. Muhammed'in (sav) önderliğine ve rehberliğine alışmış olan toplum, onun vefatıyla büyük bir manevi boşluk ve üzüntü yaşamıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Hz. Ebu Bekir gibi önderlerin sükûnet çağrılarına uyarak Kuran ve sünnete sarılmışlar, devleti ve dini yaşatmaya odaklanmışlardır.",
+              "alt_answers": [
+                "Birlik ve beraberliği koruyarak, Hz. Peygamber’in bıraktığı mirası yaşatma bilinciyle hareket etmişlerdir.",
+                "Sabır ve tevekkül göstererek İslam'ın temel prensiplerine daha sıkı sarılmışlardır."
+              ],
+              "explanation": "Toplumsal dayanışma ve liderlerin yatıştırıcı konuşmaları duygusal travmanın atlatılmasında etkili olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Metin Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber’e duyduğu derin özlem, hatıraların canlanması ve ezan okurken sesinin düğümlenmesiyle hıçkırıklara boğulmuştur.",
+              "alt_answers": [
+                "Onun yokluğunun verdiği hüzün ve Resulullah'la geçirdiği günlerin hatırasıyla duygusal anlar yaşamıştır.",
+                "Ezanı okurken Resulullah'ı hatırlamış ve derin bir hasret duymuştur."
+              ],
+              "explanation": "Bilal-i Habeşi (ra) Hz. Peygamber'in en yakın müezzini olduğundan, onun yokluğunda ezan okumak ona çok ağır gelmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Medine'nin her köşesi Hz. Peygamber'e ait hatıralarla dolu olduğundan ve Resulullah'sız bir Medine ona dar geldiğinden kalmakta zorlanmıştır.",
+              "alt_answers": [
+                "Her sokakta ve mescitte Hz. Peygamber'in yokluğunu derin bir şekilde hissettiği için şehirde durmak istememiştir.",
+                "Hatıraların taze olması ve dayanılmaz bir özlem duyması onu Medine'den uzaklaştırmıştır."
+              ],
+              "explanation": "Aşırı üzüntü ve hasret insanı tanıdık mekânlardan uzaklaşmaya yöneltebilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Rüyasında Hz. Peygamber'in \"Beni ziyaret etmeyecek misin ey Bilal?\" sitemiyle karşılaşması etkili olmuştur.",
+              "alt_answers": [
+                "Resulullah'ı rüyasında görmesi ve kabrini ziyaret etme arzusu bu ziyareti tetiklemiştir.",
+                "Peygamber sevgisi ve rüyada aldığı davet."
+              ],
+              "explanation": "Rüya, Bilal-i Habeşi'nin (ra) içindeki bastırılmış özlemi yeniden gün yüzüne çıkarmıştır."
+            },
+            {
+              "label": "4.",
+              "answer": "Tüm Medine halkı ve sahabe Resulullah'ın yaşadığı günleri yeniden hatırlayarak sokaklara dökülmüş ve gözyaşlarına boğulmuştur.",
+              "alt_answers": [
+                "Halkta büyük bir heyecan ve nostalji dalgası yaratmış, derin bir hüzün ve sevinç bir arada yaşanmıştır.",
+                "Peygamber dönemindeki manevi atmosferin tekrar canlanmasına vesile olmuştur."
+              ],
+              "explanation": "Ses ve ezan, toplumsal hafızayı ve sevgiyi en güçlü tetikleyen unsurlardandır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "119": {
+      "page": 119,
+      "pdf_page": 119,
+      "activities": [
+        {
+          "title": "Araştırma Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsan hakları, kadın hakları, faiz ve kan davalarının kaldırılması, eşitsizliğin reddi, Kur'an ve sünnete sarılma bilinci vurgulanmıştır.",
+              "alt_answers": [
+                "Tüm Müslümanların kardeş olduğu, adaletin gözetilmesi gerektiği ve emanetlerin korunsun istenildiği mesajları verilmiştir.",
+                "Evrensel insan hakları prensipleri ve dinin temel kardeşlik ilkeleri hatırlatılmıştır."
+              ],
+              "explanation": "Veda Hutbesi, İslam'ın evrensel insan hakları ve ahlak ilkelerini özetleyen en önemli hitabelerden biridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "9-13. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "b, ç (Evs, Hazrec)",
+              "alt_answers": [],
+              "explanation": "Medine'nin yerli Arap halkı Evs ve Hazrec kabileleridir."
+            },
+            {
+              "label": "10.",
+              "answer": "f, g, h (Kaynuka, Kurayza, Nadir)",
+              "alt_answers": [],
+              "explanation": "Medine civarında yaşayan başlıca Yahudi kabileleri Benî Kaynuka, Benî Kurayza ve Benî Nadir'dir."
+            },
+            {
+              "label": "11.",
+              "answer": "a, d, e, i (Bedir, Hendek, Huneyn, Uhud)",
+              "alt_answers": [],
+              "explanation": "Müslümanların müşriklere karşı katıldığı başlıca savaşlardır."
+            },
+            {
+              "label": "12.",
+              "answer": "ğ, ı (Mute, Tebük)",
+              "alt_answers": [],
+              "explanation": "Mute Savaşı ve Tebük Seferi Bizans İmparatorluğu ve Hristiyan Arap kabilelerine karşı gerçekleştirilmiştir."
+            },
+            {
+              "label": "13.",
+              "answer": "a, c, ç, d, f, g, h, ı (Bedir, Hayber, Kaynuka, Hendek, Kurayza, Nadir, Mute, Tebük - genel olarak haklı mücadelelerin çoğu)",
+              "alt_answers": [],
+              "explanation": "İslam'ın yayılması ve güvenliğin sağlanması açısından Müslümanların lehine sonuçlanan faaliyetlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14-21. Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Medine'nin stratejik konumu, Akabe biatlarıyla Müslüman bir tabanın oluşmuş olması, Mekkelilerle ticaret yolları üzerinde bulunması ve Hz. Peygamber'in annesinin akrabalarının orada yer alması.",
+              "alt_answers": [
+                "Medine'nin coğrafi olarak elverişli olması, Akabe biatları ile güvenli bir sığınak hâline gelmesi ve halkının İslam'a açık olması.",
+                "Hicret için Medine'nin seçilmesinde önceden yapılan biatların ve şehrin elverişli sosyal yapısının büyük rolü vardır."
+              ],
+              "explanation": "Medine, İslam'ın ilk devletleşme modeli için en uygun altyapıya sahip şehirdi."
+            },
+            {
+              "label": "15.",
+              "answer": "Mekkelilerin baskı ve zulümleri sonucu Allah'ın izniyle planlanan Hicret, İslam'ın özgürce yaşandığı Medine İslam Devleti'nin kurulmasını sağlamıştır.",
+              "alt_answers": [
+                "Tevhide karşı gösterilen direnç Hicret'i zorunlu kılmış, sonuçta İslam medeniyetinin temelleri atılmıştır.",
+                "Mekke dönemindeki tıkanıklık, Hicret sayesinde aşılmış ve Medine'de yeni bir medeniyet doğmuştur."
+              ],
+              "explanation": "Hicret kaçış değil, davanın büyümesi için yapılan stratejik bir medeniyet hamlesidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "Okuma Parçası Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ashap, Hz. Peygamber’in vefatı karşısında büyük bir şok yaşamış, kimi sahabeler vefatını kabullenmekte zorlanarak aşırı tepki gösterirken (Hz. Ömer gibi), Hz. Ebu Bekir metanetini koruyarak toplumu sakinleştirmiş ve ayetlerle teselli etmiştir.",
+              "alt_answers": [
+                "Sahabeler Resulullah’ın aralarından ayrılışını derin bir acı ve şaşkınlıkla karşılamış, Hz. Ebu Bekir'in liderliği sayesinde durumun bir imtihan olduğu bilincine varıp sükûnet bulmuşlardır.",
+                "Hz. Peygamber’in vefatı müminleri derinden sarsmış, ilk anlardaki büyük fırtınalı duygusal tepkiler imanî bir teslimiyet ve metanetle yerini kabullenişe bırakmıştır."
+              ],
+              "explanation": "Şiirde ashabın yaşadığı derin elem, şaşkınlık ve Hz. Ebu Bekir'in 'İnna lillah ve inna ileyhi raciun' diyerek toplumu yatıştırması ve Kur'an ayetleriyle hitap etmesi vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "125": {
+      "page": 125,
+      "pdf_page": 125,
+      "activities": [
+        {
+          "title": "Cenaze Namazı Karşılaştırması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber’in cenaze namazı cemaatle toplu hâlde değil, küçük gruplar hâlinde ve ferdî olarak kılınmıştır; günümüzdeki cenaze namazları ise imam önderliğinde toplu bir cemaatle kılınmaktadır.",
+              "alt_answers": [
+                "Peygamber Efendimizin namazını erkekler, kadınlar ve çocuklar sırayla ve ayrı ayrı bireysel gruplar hâlinde kılarken, günümüzde cenaze namazı tüm cemaatle birlikte tek seferde kılınır.",
+                "Asr-ı saadette herkesin tek tek veya küçük gruplar hâlinde ferdî eda ettiği bu namaz, günümüzde saf tutularak toplu bir ibadet şeklinde yerine getirilmektedir."
+              ],
+              "explanation": "Hz. Peygamber’e duyulan yoğun sevgi ve hürmet, odaya aynı anda büyük kalabalıkların sığmaması gibi sebeplerle cenaze namazı ferdî olarak gerçekleştirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "128": {
+      "page": 128,
+      "pdf_page": 128,
+      "activities": [
+        {
+          "title": "4. Ünite Ölçme ve Değerlendirme Soruları",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Ebu Bekir",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber, hastalığı ağırlaşıp mescide çıkamadığı dönemde namazları kıldırması için Hz. Ebu Bekir'i görevlendirmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "Cennetülbakî",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber, vefatından kısa süre önce Cennetülbakî Mezarlığı'na giderek oradakiler için dua etmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Ravza-i Mutahhara",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber'in kabri ile minberi arasındaki kısım Ravza-i Mutahhara olarak adlandırılmaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "Hz. Ali",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber'in cenazesinin yıkanması ve kefenlenmesi yakın akrabaları ve Hz. Ali tarafından üstlenilmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "Hz. Ömer",
+              "alt_answers": [],
+              "explanation": "Hz. Muhammed'in vefat haberine ilk başta inanmak istemeyen ve kılıcını çekerek onun öldüğünü söyleyenin boynunu vuracağını belirten Hz. Ömer'dir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Hastalığının ağır olduğu dönemde odasının perdesini aralayarak ashabının namaz kılışını izlemiş, onlara tebessüm etmiş ve salah üzere olduklarını görünce memnuniyetini belirtmiştir.",
+              "alt_answers": [
+                "Hz. Peygamber rahatsızlığı sırasında odasının perdesini açıp mescitte ibadet eden sahabeleri izlemiş ve onlarla manevi bir bağ kurmuştur.",
+                "Gücü yettiğince ashabının arasına çıkmaya çalışmış, namazlarda onlarla birlikte bulunmuş ve onlara tavsiyelerde bulunmuştur."
+              ],
+              "explanation": "Hz. Peygamber ömrünün son anlarında dahi ümmetiyle iletişimde kalmaya özen göstermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Ona olan derin sevgiden, onun insanlığa getirdiği ilahi mesajı tebliğ etmesinden, ümmetine karşı gösterdiği merhamet, adalet ve fedakârlıklardan dolayı vefatından sonra da hürmet görmüştür.",
+              "alt_answers": [
+                "Hz. Peygamber'in ahlaki üstünlüğü, müminlere karşı merhametli duruşu ve İslam'ı yaymak için verdiği mücadele onun her zaman saygıyla anılmasını sağlamıştır.",
+                "Sahabenin ona duyduğu sarsılmaz sadakat ve onun İslam dini için yaptıklarının unutulmazlığı bu hürmetin en temel sebebidir."
+              ],
+              "explanation": "Metinde ifade edildiği üzere o, müminlere karşı merhametli ve tebliğ görevini eksiksiz yerine getiren bir önderdi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "129": {
+      "page": 129,
+      "pdf_page": 129,
+      "activities": [
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Ashabı, Hz. Peygamber’in kendisine indirilen ilahi vahyiy tebliğ ettiğine, ümmetine samimiyetle nasihatte bulunduğuna ve İslam'ı aziz kılmak için cihat ettiğine şahitlik etmiştir.",
+              "alt_answers": [
+                "Sahabeler onun dürüstlüğüne, tebliğ görevini eksiksiz yerine getirişine ve merhametli liderliğine şahitlik etmişlerdir.",
+                "Onun üstün ahlakına, insanlara karşı adaletli ve merhametli tavırlarına yakından tanıklık etmişlerdir."
+              ],
+              "explanation": "Metinde Hz. Ebu Bekir'in konuşmasında belirttiği gibi sahabe onun tebliğ ve cihadına şahitlik etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Ashabın Hz. Peygamber’e olan bağlılığı son derece güçLü ve fedakârdır; onlar asla imanlarından vazgeçmeyeceklerini ve onu hiçbir maddi değerle değişmeyeceklerini ifade etmişlerdir.",
+              "alt_answers": [
+                "Sahabenin Peygamber'e olan sevgisi ölümünden sonra bile azalmamış, onun getirdiği prensiplere bağlı kalacaklarını ve hatırasına asla ihanet etmeyeceklerini göstermiştir.",
+                "Onlar için Resulullah her şeyden kıymetliydi; bu yüzden vefatı onları derinden sarsmış ancak ilkelerine sadakatle bağlanmalarına vesile olmuştur."
+              ],
+              "explanation": "Ashap, 'Asla iman karşılığında bir bedel istemiyoruz ve onu para karşılığında satmayız' diyerek bağlılıklarını kanıtlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metinde Hz. Peygamber'in vefatının sahabeyi çok etkilediği (I) ve ashabının ona çok düşkün olduğu (II numaralı önermenin aksine III. önerme olan 'Hz. Peygamber ashabına çok düşkündür' ve I) durumları vurgulanmıştır. II numaralı önerme metinden çıkarılamaz. Dolayısıyla cevap I ve III (D şıkkı) olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "126": {
+      "page": 126,
+      "pdf_page": 126,
+      "activities": [
+        {
+          "title": "Bilgi Kartları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Hz. Peygamber’in cenaze işlemlerinde takip edilen sıra",
+              "answer": "Hz. Ali tarafından yıkanıp kefenlenmiş, ardından odasında yatağın üzerine konulmuştur. Önce erkekler, sonra kadınlar ve daha sonra çocuklar cemaatsiz (ferdî) olarak cenaze namazını kılmışlardır.",
+              "alt_answers": [
+                "Naaşı Hz. Ali tarafından yıkanıp kefenlendikten sonra yatağına konmuş, sırasıyla erkekler, kadınlar ve çocuklar ferdî olarak cenaze namazını kılmışlardır.",
+                "Cenaze işlemleri yıkanma ve kefenleme ile başlamış, ardından aile ve sahabelerin gruplar halinde bireysel olarak kıldığı namazla devam etmiştir."
+              ],
+              "explanation": "Hz. Peygamber'in vefatının ardından yakın akrabaları ve Hz. Ali cenaze hazırlıklarını tamamlamış, kalabalık bir cemaat yerine sırayla içeri girenler tarafından namazı kılınmıştır."
+            },
+            {
+              "label": "Hz. Peygamber’in cenaze namazının kılınış şekli",
+              "answer": "Cemaatle birlikte toplu olarak değil, o döneme özel bir uygulama şeklinde ayrı ayrı gruplar halinde ferdî olarak kılınmıştır.",
+              "alt_answers": [
+                "Cenaze namazı toplu bir cemaatle değil, içeriye sırayla giren erkek, kadın ve çocuk grupları tarafından ferdî olarak eda edilmiştir.",
+                "Diğer cenaze namazlarından farklı olarak imamlı ortak bir cemaat yerine herkesin kendi başına veya küçük gruplar halinde kıldığı ferdî bir namaz olmuştur."
+              ],
+              "explanation": "Sahabe arasında farklı uygulamalar tartışılmamış, imam olmaksızın peş peşe gelen gruplar namazı ayrı ayrı kılmayı tercih etmiştir."
+            },
+            {
+              "label": "Hz. Peygamber’in mübarek naaşının defnedildiği yer ve bu yerin tercih edilme nedeni",
+              "answer": "Hz. Aişe'nin odasına defnedilmiştir. Tercih edilme nedeni, Hz. Ebu Bekir'in Resulullah'tan \"Peygamberler vefat ettikleri yere defnedilirler.\" sözünü işittiğini söylemesidir.",
+              "alt_answers": [
+                "Naaşı Hz. Aişe'nin odasına gömülmüştür; bunun sebebi peygamberlerin ruhlarını teslim ettikleri yere defnedilmeleri gerektiği yönündeki hadistir.",
+                "Hz. Ebu Bekir'in aktardığı rivayet doğrultusunda, vefat ettiği hücreye (Hz. Aişe'nin odasına) defnedilmesi uygun görülmüştür."
+              ],
+              "explanation": "Defin yeri konusunda farklı görüşler ortaya çıkınca Hz. Ebu Bekir'in hatırlattığı sünnet/söz üzerine Hz. Aişe'nin odası seçilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Sahabe için Hz. Muhammed'in vefatı sadece bir liderin veya dostun kaybı değil, aynı zamanda ilahi vahyin kesilmesi anlamına geldiği için derin bir hüzün ve boşluk yaratmıştır.",
+              "alt_answers": [
+                "Hz. Peygamber'in vefatı sahabeyi en çok vahiy bağlantısının sona ermesi yönüyle derinden sarsmış ve onları gözyaşına boğmuştur.",
+                "Sahabeler, Allah Resulü'nün aralarından ayrılmasıyla birlikte dünyevi bir kayıttan ziyade gök kapılarının (vahyin) kapanmasının üzüntüsünü yaşamışlardır."
+              ],
+              "explanation": "Ümmü Eymen'in de belirttiği gibi, sahabeyi en çok ağlatan husus Allah ile insanlık arasındaki doğrudan ilahi iletişim kanalının (vahyin) kapanmış olmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "127": {
+      "page": 127,
+      "pdf_page": 127,
+      "activities": [
+        {
+          "title": "GRUP DEĞERLENDİRME FORMU",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirme Ölçütleri",
+            "Hiçbir Zaman (1)",
+            "Ara Sıra (2)",
+            "Çoğu Zaman (3)",
+            "Her Zaman (4)"
+          ],
+          "table_rows": [
+            [
+              "1. Grup üyeleri birbirleriyle yardımlaştı.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "2. Grup üyelerinin her biri çalışmadaki rol dağılımına uygun şekilde görev üstlendi.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "3. Grup üyeleri birbirinin görüş ve düşüncesine saygı gösterdi.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "4. Grup üyeleri zamanı verimli kullandı.",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "5. Grup üyeleri güvenilir kaynaklardan bilgi elde etti.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "6. Grup üyeleri bireysel sorumluluklarını yerine getirdi.",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "7. Grup üyeleri planlı şekilde hareket ederek ortak bir ürün oluşturdu.",
+              "",
+              "",
+              "",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Senaryo yazımı sırasında ses kayıt cihazı uyumsuzluğu ve ses düzenleme programlarını kullanırken bazı teknik aksaklıklarla karşılaştık.",
+              "alt_answers": [
+                "Teknik ekipman eksikliği ve ses kurgusu yaparken zamanı planlamakta zorluklar yaşadık.",
+                "Farklı fikirlerin çokluğundan dolayı senaryo akışını belirlemede kısa süreli anlaşmazlıklar oldu."
+              ],
+              "explanation": "Grup çalışmalarında karşılaşılan zorluklar, süreç içerisindeki iletişim ve teknik deneyim eksikliklerine dayanarak ifade edilmiştir."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "Bir sonraki çalışmada görev dağılımını daha erken yapmalı ve prova sürelerini önceden planlamalıyız.",
+              "alt_answers": [
+                "Teknik provaları son güne bırakmayarak daha planlı ve düzenli çalışmalıyız.",
+                "Farklı dijital ses düzenleme araçlarını önceden inceleyip çalışmamızı daha profesyonel hâle getirmeliyiz."
+              ],
+              "explanation": "Çalışmanın kalitesini artırmak için zaman yönetimi ve hazırlık aşamalarının geliştirilmesine yönelik önerilerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

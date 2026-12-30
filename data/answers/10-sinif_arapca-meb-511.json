@@ -11,7 +11,7 @@
   "title": "Arapça 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/arapca-10sinif-ders-kitabi_20261003_181023_622.pdf",
   "pdf_hash": "6dac9912b4c04bcdb97b6580d990410ccf9dbe885b1ab3b72f137161ffe9d734",
-  "updated_at": "2026-12-26T05:41:28.087463+00:00",
+  "updated_at": "2026-12-30T14:20:03.221360+00:00",
   "pages": {
     "8": {
       "page": 8,
@@ -9213,6 +9213,1104 @@
           "table_headers": [],
           "table_rows": [],
           "chart": null,
+          "note": ""
+        }
+      ]
+    },
+    "10": {
+      "page": 10,
+      "pdf_page": 10,
+      "activities": [
+        {
+          "title": "2. أجِبْ عَنِ السُّؤالَيْن حَسَبَ الحِوارِ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "يَدورُ الحِوارُ في الصَّباحِ (وَقتَ الفَطورِ).",
+              "alt_answers": [
+                "يَحدُثُ الحِوارُ صَباحًا أثناءَ تَناولِ الفَطورِ.",
+                "يقعُ هذا الحِوارُ في الصَّباحِ وقْتَ وَجبةِ الإفطارِ."
+              ],
+              "explanation": "Hivar metninde geçen 'صباح الخير' ve 'في الفطور اليوم' ifadelerinden konuşmanın sabah kahvaltıda geçtiği anlaşılır."
+            },
+            {
+              "label": "2.",
+              "answer": "يُفَضِّلُ خالِدٌ الفَطيرَةَ.",
+              "alt_answers": [
+                "خالِدٌ يُحِبُّ تَناوُلَ الفَطيرَةِ في الفَطورِ.",
+                "يَختارُ خالِدٌ الفَطيرَةَ على الخُبزِ."
+              ],
+              "explanation": "Metinde annenin 'أَتُفَضِّلُ الفَطيرَةَ أَمِ الخُبزَ؟' sorusuna خالد cevap olarak 'أُفَضِّلُ الفَطيرَةَ' demiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "11": {
+      "page": 11,
+      "pdf_page": 11,
+      "activities": [
+        {
+          "title": "4. استَمِعْ إلى الحِوارِ وأَكْمِلْهُ، ثُمَّ اقْرَأْه.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "تَشرَبينَ",
+              "alt_answers": [],
+              "explanation": "بُشرى: ماذا تشرَبينَ في الفَطورِ صَباحًا؟"
+            },
+            {
+              "label": "2.",
+              "answer": "أُحِبُّ",
+              "alt_answers": [],
+              "explanation": "عَلِيّ: أُحِبُّ الفَطيرَةَ والشَّايَ. وأنتِ ماذا تُحِبّينَ؟"
+            },
+            {
+              "label": "3.",
+              "answer": "أُريْدُ",
+              "alt_answers": [],
+              "explanation": "بُشرى: أُريْدُ الزَّيتونَ."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "136": {
+      "page": 136,
+      "pdf_page": 136,
+      "activities": [
+        {
+          "title": "18. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "نَوْشَهير - كابادوكيا",
+              "alt_answers": [],
+              "explanation": "Görselde Nevşehir'deki Kapadokya bölgesi ve balonlar yer almaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "إِزْمير - أَفْس",
+              "alt_answers": [],
+              "explanation": "Görselde İzmir'deki Efes Antik Kenti yer almaktadır."
+            },
+            {
+              "label": "3.",
+              "answer": "دِيار بَكْر - أَسْوار دِيار بَكْر",
+              "alt_answers": [],
+              "explanation": "Görselde Diyarbakır Surları yer almaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "إِسْطَنْبول - الباحات التَّارِيخِيَّة",
+              "alt_answers": [],
+              "explanation": "Görselde İstanbul'un tarihi alanları yer almaktadır."
+            },
+            {
+              "label": "5.",
+              "answer": "أَدْرَنَة - مَسْجِد ومُجَمَّع السَّلِيمِيَّة",
+              "alt_answers": [],
+              "explanation": "Görselde Edirne'deki Selimiye Camii ve Külliyesi yer almaktadır."
+            },
+            {
+              "label": "6.",
+              "answer": "سِيواس - مَسْجِد ومُسْتَشْفَى دِيورِيغِي",
+              "alt_answers": [],
+              "explanation": "Görselde Sivas'taki Divriği Ulu Cami ve Darüşşifası yer almaktadır."
+            },
+            {
+              "label": "7.",
+              "answer": "كارابوك - مَدينة صافران بولو",
+              "alt_answers": [],
+              "explanation": "Görselde Karabük'e bağlı Safranbolu tarihi evleri yer almaktadır."
+            },
+            {
+              "label": "8.",
+              "answer": "أَدِيمان - جَبَل نَمْرود",
+              "alt_answers": [],
+              "explanation": "Görselde Adıyaman'daki Nemrut Dağı kalıntıları yer almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "159": {
+      "page": 159,
+      "pdf_page": 159,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "يَعْبُرُونَ",
+              "alt_answers": [],
+              "explanation": "Ziyaretçiler birinci kapıdan geçiyor."
+            },
+            {
+              "label": "2.",
+              "answer": "سَنُسَافِرُ",
+              "alt_answers": [],
+              "explanation": "Yarın İzmir şehrine seyahat edeceğiz."
+            },
+            {
+              "label": "3.",
+              "answer": "تُحِبُّ",
+              "alt_answers": [],
+              "explanation": "Kız öğrenciler müzeyi ziyaret etmeyi seviyor."
+            },
+            {
+              "label": "4.",
+              "answer": "تَزُورُ",
+              "alt_answers": [],
+              "explanation": "Hatice, Bolu şehrindeki ninesini ziyaret ediyor."
+            },
+            {
+              "label": "5.",
+              "answer": "أَرْكَبُ",
+              "alt_answers": [],
+              "explanation": "Hasankeyf'e gitmek için otobüse biniyorum."
+            },
+            {
+              "label": "6.",
+              "answer": "يَشْعُرُونَ",
+              "alt_answers": [],
+              "explanation": "Adamlar Ulu Cami'yi ziyaret ederken büyük bir sevinç hissediyorlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "19. İstimâ'",
+          "type": "qa",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "Metin dinleme ve okuma etkinliğidir.",
+              "alt_answers": [],
+              "explanation": "Şam'daki Osmanlı eserleri olan Kasru'l-Azm ve Süleymaniye Külliyesi hakkında bilgi verilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "20. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "مَعْلûمَات عَن الأَثَر",
+            "قَصْر العَظْم",
+            "مُجَمَّع السَّلَيْمَانِيَّة"
+          ],
+          "table_rows": [
+            [
+              "فِيه مُتْحَف وَمَدْرَسَة",
+              "",
+              "X"
+            ],
+            [
+              "بُنِيَ فِي القَرْن الثَّامِن عَشَر",
+              "X",
+              ""
+            ],
+            [
+              "تَحْتَ حِمَايَة اليونسكو",
+              "",
+              "X"
+            ],
+            [
+              "مِن تَصْمِيم المِعْمَار سِنَان",
+              "",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "3. İhter el-icabete es-sahiha",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "t) ke",
+              "alt_answers": [],
+              "explanation": "Hüve yeş’uru bi-alemin fi batnihi ... (Erkek için hitap ve zamir uyumu dikkate alınmıştır.)"
+            },
+            {
+              "label": "2.",
+              "answer": "b) enfena",
+              "alt_answers": [],
+              "explanation": "Ne-ra bi-enfina (Burnumuzla görürüz / koku alırız veya ilgili organ eşleştirmesi)."
+            },
+            {
+              "label": "3.",
+              "answer": "th) tuhibbin",
+              "alt_answers": [],
+              "explanation": "Ente/Enti çekimine göre (Enti tuhibbiyna / tuhibbin)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Sil beyne el-kelimati ve es-suver",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1. Mürveb (Reçel/Marmelat)",
+              "answer": "1. görsel (kavanozdaki reçel)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Asel (Bal)",
+              "answer": "2. görsel (bal kavanozu ve kaşık)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Zeytun (Zeytin)",
+              "answer": "3. görsel (tabaktaki zeytinler)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4. Asir (Meyve suyu)",
+              "answer": "4. görsel (bardaktaki portakal suyu)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5. Bayd (Yumurta)",
+              "answer": "5. görsel (haşlanmış yumurta)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6. Cübn (Peynir)",
+              "answer": "6. görsel (peynir tabağı - not: listedeki kelime sırasına göre eşleşme)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Da' alamete (✔) ev () hasebe es-suver",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "✔",
+              "alt_answers": [],
+              "explanation": "Resimdeki spor dalı (Futbol / Kuretu'l-kadem) ile yazı uyuşmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "",
+              "alt_answers": [],
+              "explanation": "Resimdeki spor dalı (Voleybol) ile yandaki yazı (Kuretu's-selle / Basketbol) eşleşmemektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "✔",
+              "alt_answers": [],
+              "explanation": "Resimdeki spor dalı (Güreş / El-musaraa) ile yazı uyuşmaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "",
+              "alt_answers": [],
+              "explanation": "Resimdeki spor dalı (Basketbol) ile yandaki yazı (Kuretu'l-yed / Hentbol) eşleşmemektedir."
+            },
+            {
+              "label": "5.",
+              "answer": "",
+              "alt_answers": [],
+              "explanation": "Resimdeki aktivite (Binicilik / At binme) ile yandaki yazı (Es-sibaha / Yüzme) eşleşmemektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "162": {
+      "page": 162,
+      "pdf_page": 162,
+      "activities": [
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Metin okunur ve incelenir (İsra'nın günlük programı).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "سَتُصَلِّي إِسْرَاءُ فِي السَّاعَةِ الخَامِسَةِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "سَتَذْهَبُ إِسْرَاءُ إِلَى مَدْرَسَتِهَا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "سَتَرْجِعُ إِسْرَاءُ مِنَ المَدْرَسَةِ فِي السَّاعَةِ الثَّانِيَةِ ظُهْرًا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "سَتَلْعَبُ كُرَةَ السَّلَّةِ وَتَقْرَأُ كِتَابَهَا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "نَعَمْ، سَتَنَامُ إِسْرَاءُ فِي السَّاعَةِ العَاشِرَةِ لَيْلاً.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "163": {
+      "page": 163,
+      "pdf_page": 163,
+      "activities": [
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Cümleler dinlenir, görsellerle anlamları pekiştirilerek okunur.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "هُنَّ يَشْرَبْنَ الشَّايَ وَلَكِنَّهنَّ لَا يَشْرَبْنَ القَهْوَةَ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "أَنْتُمْ تَتَنَاوَلُونَ السَّمَكَ، وَلَكِنْ لَا تَتَنَاوَلُونَ الدَّجَاجَ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "أَنْتُنَّ تُفَضِّلْنَ الحَسَاءَ، وَلَكِنْ لَا تُفَضِّلْنَ البَقْلَاوَةَ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "160": {
+      "page": 160,
+      "pdf_page": 160,
+      "activities": [
+        {
+          "title": "7. Soru",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "مَسْجِد أولو (Üçüncü sıradaki Bursa Ulu Cami görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "بُحَيْرَة الأَسْماك (İkinci sıradaki Balıklıgöl görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "مَسْرَح أَسْبَنْدوس (En alttaki sağda yer alan Aspendos Tiyatrosu / Kapadokya bölgesi bağlamı)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "مَسْجِد السُّلْطان أَحْمَد (En üst sağdaki Sultanahmet Camii görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "مُتْحَف غوريم المَفْتوح (Kapadokya Göreme Açık Hava Müzesi görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "المَجْلِس الوَطَنِيّ التُّرْكِيّ الكَبِير (Sol ortadaki TBMM binası görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "جَهَّزْتُ فِيلمًا قَصِيرًا عَنْ قَلْعَةِ أَنْقَرَةَ التَّارِيخِيَّةِ لِعَرْضِهَا فِي الصَّفِّ.",
+              "alt_answers": [
+                "أَعْدَدْتُ فِيدْيo قَصِيرًا يَتَحَدَّثُ عَنْ آثَارِ مَدِينَةِ إِسْتَانْبُولَ.",
+                "قُمْتُ بِإِعْدَادِ تَقْرِيرٍ مُصَوَّرٍ عَنْ مَوَاقِعِ التُّرَاثِ العَالَمِيِّ فِي تُرْكِيَا."
+              ],
+              "explanation": "Öğrencinin yakın çevresindeki tarihî bir eser hakkında kısa bir video hazırlayıp sınıfta sunması istenen açık uçlu bir etkinliktir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "165": {
+      "page": 165,
+      "pdf_page": 165,
+      "activities": [
+        {
+          "title": "١٨. أكْمِلِ الجُمَلَ حَسَبَ السَّاعَاتِ كَمَا فِي المِثَالِ، ثُمَّ اقْرَأْهَا",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "Örnek",
+              "answer": "أَتَوَضَّأُ فِي السَّاعَةِ الخَامِسَةِ وَالنِّصْفِ",
+              "alt_answers": [],
+              "explanation": "Örnek olarak verilen saat 5:30 (السَّاعَة الخَامِسَة وَالنِّصْف) cümlesi."
+            },
+            {
+              "label": "١",
+              "answer": "السَّاعَة السَّابِعَة وَالرُّبْع",
+              "alt_answers": [],
+              "explanation": "7:15 saati 'السَّاعَة السَّابِعَة وَالرُّبْع' olarak tamamlanır."
+            },
+            {
+              "label": "٢",
+              "answer": "السَّاعَة الثَّانِيَة إِلا رُبْعًا",
+              "alt_answers": [],
+              "explanation": "2:45 saati 'السَّاعَة الثَّانِيَة إِلا رُبْعًا' olarak tamamlanır."
+            },
+            {
+              "label": "٣",
+              "answer": "السَّاعَة العَاشِرَة وَالثُّلُث",
+              "alt_answers": [],
+              "explanation": "10:20 saati 'السَّاعَة العَاشِرَة وَالثُّلُث' olarak tamamlanır."
+            },
+            {
+              "label": "٤",
+              "answer": "السَّاعَة الثَّانِيَة عَشْرَة",
+              "alt_answers": [],
+              "explanation": "12:00 saati 'السَّاعَة الثَّانِيَة عَشْرَة' olarak tamamlanır."
+            },
+            {
+              "label": "٥",
+              "answer": "السَّاعَة السَّادِسَة",
+              "alt_answers": [],
+              "explanation": "6:00 saati 'السَّاعَة السَّادِسَة' olarak tamamlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "١٩. اسْتَمِعْ إِلَى الجُمَلِ، وَاخْتَرِ السَّاعَةَ المُنَاسِبَةَ لِلصَّوْتِ",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "١",
+              "answer": "٥:١٥",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 1. cümle için doğru saat 5:15."
+            },
+            {
+              "label": "٢",
+              "answer": "٢:٢٠",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 2. cümle için doğru saat 2:20."
+            },
+            {
+              "label": "٣",
+              "answer": "٣:٤٥",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 3. cümle için doğru saat 3:45."
+            },
+            {
+              "label": "٤",
+              "answer": "١١:٤٥",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 4. cümle için doğru saat 11:45."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "166": {
+      "page": 166,
+      "pdf_page": 166,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَنقَرَة",
+              "alt_answers": [],
+              "explanation": "Mescid-i Evlû Ankara'dadır."
+            },
+            {
+              "label": "2.",
+              "answer": "أورفا",
+              "alt_answers": [],
+              "explanation": "Balıklıgöl (Buhayratü'l-Eşmak) Şanlıurfa'dadır."
+            },
+            {
+              "label": "3.",
+              "answer": "إستنبول",
+              "alt_answers": [],
+              "explanation": "Aspendos Tiyatrosu İstanbul'dadır."
+            },
+            {
+              "label": "4.",
+              "answer": "نوشهير",
+              "alt_answers": [],
+              "explanation": "Göreme Açık Hava Müzesi Nevşehir'dedir."
+            },
+            {
+              "label": "5.",
+              "answer": "إستنبول",
+              "alt_answers": [],
+              "explanation": "Ayasofya-i Kebir Cami-i Şerifi İstanbul'dadır."
+            },
+            {
+              "label": "6.",
+              "answer": "أَنقَرَة",
+              "alt_answers": [],
+              "explanation": "Türkiye Büyük Millet Meclisi Ankara'dadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "matching",
+          "items": [
+            {
+              "label": "أنا",
+              "answer": "أُسافر",
+              "alt_answers": [],
+              "explanation": "Mütekellim (birinci tekil şahıs) zamiri."
+            },
+            {
+              "label": "أنتَ",
+              "answer": "تُسافر",
+              "alt_answers": [],
+              "explanation": "Müzekker muhatap (eril ikinci tekil şahıs) zamiri."
+            },
+            {
+              "label": "أنتِ",
+              "answer": "تُسافرين",
+              "alt_answers": [],
+              "explanation": "Müennes muhatap (dişil ikinci tekil şahıs) zamiri."
+            },
+            {
+              "label": "أنتم",
+              "answer": "تُسافرون",
+              "alt_answers": [],
+              "explanation": "Müzekker muhatap (eril ikinci çoğul şahıs) zamiri."
+            },
+            {
+              "label": "أنتُنّ",
+              "answer": "تُسافرنَ",
+              "alt_answers": [],
+              "explanation": "Müennes muhatap (dişil ikinci çoğul şahıs) zamiri."
+            },
+            {
+              "label": "هُم",
+              "answer": "يُسافرون",
+              "alt_answers": [],
+              "explanation": "Müzekker gaip (eril üçüncü çoğul şahıs) zamiri."
+            },
+            {
+              "label": "هنَّ",
+              "answer": "يُسافرنَ",
+              "alt_answers": [],
+              "explanation": "Müennes gaip (dişil üçüncü çoğul şahıs) zamiri."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "pdf_page": 167,
+      "activities": [
+        {
+          "title": "3. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "السَّاعةُ الثَّالثةُ",
+              "alt_answers": [],
+              "explanation": "Dijital saat göstergesine göre saat 03:00."
+            },
+            {
+              "label": "2.",
+              "answer": "السَّاعةُ الثَّامنةُ و الأربعون دقيقة (أو الثَّاسعة إلَّا ثُلثًا)",
+              "alt_answers": [],
+              "explanation": "Dijital saat 08:40."
+            },
+            {
+              "label": "3.",
+              "answer": "السَّاعةُ العاشرةُ و الرُّبع",
+              "alt_answers": [],
+              "explanation": "Dijital saat 10:15."
+            },
+            {
+              "label": "4.",
+              "answer": "السَّاعةُ الواحدةُ و الرُّبع",
+              "alt_answers": [],
+              "explanation": "Dijital saat 01:15."
+            },
+            {
+              "label": "5.",
+              "answer": "السَّاعةُ الثَّالثةُ و النِّصف",
+              "alt_answers": [],
+              "explanation": "Dijital saat 03:30."
+            },
+            {
+              "label": "6.",
+              "answer": "السَّاعةُ التَّاسعةُ و النِّصف",
+              "alt_answers": [],
+              "explanation": "Dijital saat 09:30."
+            },
+            {
+              "label": "7.",
+              "answer": "السَّاعةُ العاشرةُ و الأربعون دقيقة (أو الحادية عشرة إلَّا ثُلثًا)",
+              "alt_answers": [],
+              "explanation": "Dijital saat 10:40."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "عَن",
+              "alt_answers": [],
+              "explanation": "بَعيد عَن (uzak) kalıbı."
+            },
+            {
+              "label": "2.",
+              "answer": "عَلى",
+              "alt_answers": [],
+              "explanation": "عَلى يَسارِ (solunda) kalıbı."
+            },
+            {
+              "label": "3.",
+              "answer": "مَع",
+              "alt_answers": [],
+              "explanation": "مَع (ile) edatı."
+            },
+            {
+              "label": "4.",
+              "answer": "في",
+              "alt_answers": [],
+              "explanation": "فِي (içinde, -de) harf-i ceri."
+            },
+            {
+              "label": "5.",
+              "answer": "إلَى",
+              "alt_answers": [],
+              "explanation": "مِن ... إِلَى ... (-den ... -e kadar) zaman zarfı yapısı."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "161": {
+      "page": 161,
+      "pdf_page": 161,
+      "activities": [
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "مَسْجِدُ أُولُو فِي بُورْسَة.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "بُحَيْرَةُ الْأَسْمَاكِ فِي شَانْلِي أَوْرَفَة.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "مُْتَحَفُ غُورِيمَ الْمَفْتُوحُ فِي نِيفْشَيهْر.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "مَسْرَحُ أَسْبَنْدُوسَ فِي أَنطَالْيَا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "حِصْنُ كَيْفَى فِي بَاتْمَان.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Etkinlik",
+              "answer": "أَجْرَيْتُ بَحْثًا عَنِ الْآثَارِ التَّارِيخِيَّةِ التُّرْكِيَّةِ وَعَرَضْتُهَا فِي الصَّفِّ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "168": {
+      "page": 168,
+      "pdf_page": 168,
+      "activities": [
+        {
+          "title": "5. İḫtari’l-İcābates-Ṣaḥīḥah",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ب) أُورفا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "ج) أَنْطَالْيَا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "أ) بُورْصَة",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "ت) مَكَّة المُكَرَّمَة",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "ج) المَدِينَة المُنَوَّرَة",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "أ) القُدْس الشَّرِيف",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "169": {
+      "page": 169,
+      "pdf_page": 169,
+      "activities": [
+        {
+          "title": "6. Ṣil beyne’l-kelimāti ve’ṣ-ṣuver",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "5",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Ḍa‘ ‘alāmet “✓” ev “✗” ḥasebe’ṣ-ṣūrah",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "✗",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Ursumu’s-sā‘āti ‘alā’ṣ-ṣuver",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yelkovan 6'da, akrep 3 ile 4 arasında (Saat 3 buçuk)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Yelkovan 3'te, akrep 5'in üzerinde (Saat 5 çeyrek geçe)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Yelkovan 9'da, akrep 7'nin üzerinde (Saat 7'ye çeyrek var)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Yelkovan 4'te, akrep 11'in üzerinde (Saat 11'i üçte bir geçe)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Yelkovan 8'de, akrep 2'nin üzerinde (Saat 2'ye üçte bir var)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
           "note": ""
         }
       ]

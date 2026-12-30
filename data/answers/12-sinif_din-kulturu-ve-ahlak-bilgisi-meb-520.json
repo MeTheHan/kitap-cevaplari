@@ -11,7 +11,7 @@
   "title": "Din Kültürü Ve Ahlak Bilgisi 12.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/din-kulturu-ve-ahlak-bilgisi-12sinif-ders-kitabi_20261003_190757_270.pdf",
   "pdf_hash": "70e3ade6e2caca716d877fd4eb795c935567728af1e4cc6ae647cabec4248ff9",
-  "updated_at": "2026-12-30T05:58:15.263687+00:00",
+  "updated_at": "2026-12-30T14:00:59.968145+00:00",
   "pages": {
     "11": {
       "page": 11,
@@ -2726,6 +2726,68 @@
                 "Özgürlük, akıl ve iradeyi koruyarak zararlı bağımlılıklardan uzak durmakla mümkündür."
               ],
               "explanation": "Bağımlılıkların aklın ve iradenin işlevini yitirmesine yol açarak insanı esir ettiği vurgulanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "119": {
+      "page": 119,
+      "pdf_page": 119,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Dinin korunmasını bildiren ifadeler",
+              "answer": "O'na hiçbir şeyi ortak koşmayın (şirk koşmayın).",
+              "alt_answers": [
+                "Allah'a ortak koșmamak.",
+                "Şirkin yasaklanması ve tevhit inancının korunması."
+              ],
+              "explanation": "Enam suresi 151. ayette geçen 'O'na hiçbir şeyi ortak koşmayın' ifadesi dinin temel esası olan tevhidin ve dolayısıyla dinin korunmasını ifade eder."
+            },
+            {
+              "label": "Canın korunmasını bildirin ifadeler",
+              "answer": "Haksız yere Allah'ın haram kıldığı cana kıymayın. Fakirlik endişesiyle çocuklarınızı öldürmeyin.",
+              "alt_answers": [
+                "Çocukların öldürülmesinin yasaklanması ve haksız yere cana kıyılmaması.",
+                "İnsan hayatının dokunulmazlığı ve cinayetin haram kılınması."
+              ],
+              "explanation": "Aiyette yer alan çocukların öldürülmemesi ve haksız yere cana kıyılmaması emirleri insan hayatının (canın) korunmasını amaçlar."
+            },
+            {
+              "label": "Malın korunmasını bildiren ifadeler",
+              "answer": "Yetim malına yaklaşmayın. Ölçüyü ve tartıyı adaletle tam yapın.",
+              "alt_answers": [
+                "Ticarette ölçü ve tartıya riayet etmek, yetim hakkı yummamak.",
+                "Haksız kazancın ve yetim malı yemenin yasaklanması."
+              ],
+              "explanation": "Ölçü ve tartının adaletli yapılması ile yetim malına haksız yere yaklaşılmaması malın korunması ilkesiyle doğrudan ilgilidir."
+            },
+            {
+              "label": "Neslin korunmasını bildiren ifadeler",
+              "answer": "Kötülüklerin (çirkinliklerin) açığına da gizlisine de yaklaşmayın.",
+              "alt_answers": [
+                "Zina ve benzeri iffetsizliklerin, gayrimeşru ilişkilerin yasaklanması.",
+                "Ahlaksızlık ve çirkin fiillerden uzak durulması."
+              ],
+              "explanation": "Aiyette geçen 'çirkinliklerin (fahşanın) açığına da gizlisine de yaklaşmayın' ifadesi neslin ve iffetin korunmasını kapsamaktadır."
+            },
+            {
+              "label": "Aklın korunmasını bildiren ifadeler",
+              "answer": "İşte size Allah bunu emretti ki aklınızı kullanasınız.",
+              "alt_answers": [
+                "Aklın çalıştırılması ve sağlıklı düşünmenin teşvik edilmesi.",
+                "İlahi emirlerin akıl sahipleri için birer öğüt olması."
+              ],
+              "explanation": "Ayetin sonunda geçen 'aklınızı kullanasınız' vurgusu, dinin emir ve yasaklarının anlaşılmasında ve uygulanmasında aklın korunmasının ve kullanılmasının önemini gösterir."
             }
           ],
           "table_headers": [],

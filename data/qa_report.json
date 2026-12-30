@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T06:02:56.384310+00:00",
-  "total_pages": 6201,
-  "clean_pages": 5720,
-  "flagged_pages_count": 481,
+  "generated_at": "2026-12-30T14:33:47.149306+00:00",
+  "total_pages": 6592,
+  "clean_pages": 6058,
+  "flagged_pages_count": 534,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.2,
+  "quality_score_pct": 91.9,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -63,6 +63,15 @@
     {
       "book_id": "10-sinif_arapca-meb-511",
       "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "124",
+      "pdf_page": 124,
+      "issues": [
+        "[3. İhter el-icabete es-sahiha] '1.' test şıkkı belirsiz: 't) ke'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
       "page_key": "133",
       "pdf_page": 133,
       "issues": [
@@ -94,6 +103,24 @@
       "pdf_page": 154,
       "issues": [
         "[1. Etkinlik] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "165",
+      "pdf_page": 165,
+      "issues": [
+        "[١٩. اسْتَمِعْ إِلَى الجُمَلِ، وَاخْتَرِ السَّاعَةَ المُنَاسِبَةَ لِلصَّوْتِ] '١' test şıkkı belirsiz: '٥:١٥'."
+      ]
+    },
+    {
+      "book_id": "10-sinif_arapca-meb-511",
+      "title": "Arapça 10.Sınıf Ders Kitabı",
+      "page_key": "168",
+      "pdf_page": 168,
+      "issues": [
+        "[5. İḫtari’l-İcābates-Ṣaḥīḥah] '1.' test şıkkı belirsiz: 'ب) أُورفا'."
       ]
     },
     {
@@ -969,6 +996,133 @@
       ]
     },
     {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "28",
+      "pdf_page": 28,
+      "issues": [
+        "[5. Etkinlik: Kavramları Tespit Edelim] 1 ile 3 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "29",
+      "pdf_page": 29,
+      "issues": [
+        "[6. Etkinlik: Araştıralım] 1 ile 4 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "35",
+      "pdf_page": 35,
+      "issues": [
+        "[Ayetler Üzerine Sorular] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "36",
+      "pdf_page": 36,
+      "issues": [
+        "[2.] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "40",
+      "pdf_page": 40,
+      "issues": [
+        "[Boşluk Doldurma Soruları] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "59",
+      "pdf_page": 59,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "68",
+      "pdf_page": 68,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "69",
+      "pdf_page": 69,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "98",
+      "pdf_page": 98,
+      "issues": [
+        "[1. Etkinlik] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "101",
+      "pdf_page": 101,
+      "issues": [
+        "Yabancı alfabe (Tayca/Farsça/Kiril/Çince vb.) karakter kayması tespit edildi."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "132",
+      "pdf_page": 132,
+      "issues": [
+        "[3.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "138",
+      "pdf_page": 138,
+      "issues": [
+        "[4. Etkinlik Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "148",
+      "pdf_page": 148,
+      "issues": [
+        "[8. Etkinlik Sureleri Öğreniyorum] 1 ile 3 arasındaki soru(lar) atlanmış olabilir."
+      ]
+    },
+    {
+      "book_id": "10-sinif_kur-an-i-kerim-meb-526",
+      "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
+      "page_key": "157",
+      "pdf_page": 157,
+      "issues": [
+        "[Aşağıdaki cümlelerde noktalı yerleri verilen sözcüklerden uygun olanlarıyla tamamlayınız.] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
       "book_id": "10-sinif_matematik-meb-76",
       "title": "Matematik 10.Sınıf Ders Kitabı",
       "page_key": "49",
@@ -1272,6 +1426,69 @@
       "pdf_page": 407,
       "issues": [
         "[6. Sıra Sizde (Devamı)] Alt şıklar 'b)' ile başlıyor ('a)' atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "24",
+      "pdf_page": 24,
+      "issues": [
+        "[Soru Kutusu] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "50",
+      "pdf_page": 50,
+      "issues": [
+        "[Etkinlik-1: İncele, Tartış, Yaz] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "52",
+      "pdf_page": 52,
+      "issues": [
+        "[Değerlendirme] Tablo hücrelerinin çoğu boş bırakılmış."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "67",
+      "pdf_page": 67,
+      "issues": [
+        "[B. Ölçme ve Değerlendirme] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "82",
+      "pdf_page": 82,
+      "issues": [
+        "[3. Ayet meallerinden hareketle savaşı gerekli kılan hususlar hakkında çıkarımlarınızı not ediniz.] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "100",
+      "pdf_page": 100,
+      "issues": [
+        "[B. 3-9. Sorular] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
+      ]
+    },
+    {
+      "book_id": "10-sinif_peygamberimizin-hayati-meb-540",
+      "title": "Peygamberimizin Hayatı 10.Sınıf Ders Kitabı",
+      "page_key": "122",
+      "pdf_page": 122,
+      "issues": [
+        "[D. 20-25. Sorular] 22 ile 24 arasındaki soru(lar) atlanmış olabilir."
       ]
     },
     {
@@ -1628,225 +1845,6 @@
       "pdf_page": 217,
       "issues": [
         "[Kontrol Noktası - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "22",
-      "pdf_page": 22,
-      "issues": [
-        "[3. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "27",
-      "pdf_page": 27,
-      "issues": [
-        "[6. Soru] '6.' test şıkkı belirsiz: 'Tüketim alışkanlıklarının deği'."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "71",
-      "pdf_page": 71,
-      "issues": [
-        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[3. Adım ve 4. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "116",
-      "pdf_page": 116,
-      "issues": [
-        "[Araştırma ve Düzenleme Çalışması] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "117",
-      "pdf_page": 117,
-      "issues": [
-        "[2. Adım - Sonuçların Yazılması] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "151",
-      "pdf_page": 151,
-      "issues": [
-        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "162",
-      "pdf_page": 162,
-      "issues": [
-        "[3. Adım ve Değerlendirme] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "207",
-      "pdf_page": 207,
-      "issues": [
-        "[2. Etkinlik - 3. Adım] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "245",
-      "pdf_page": 245,
-      "issues": [
-        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_cografya-meb-401",
-      "title": "Coğrafya Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "249",
-      "pdf_page": 249,
-      "issues": [
-        "[2. Adım] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "26",
-      "pdf_page": 26,
-      "issues": [
-        "[4. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir).",
-        "[4. Etkinlik] 2 ile 5 arasındaki soru(lar) atlanmış olabilir."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "29",
-      "pdf_page": 29,
-      "issues": [
-        "[6. Etkinlik] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "37",
-      "pdf_page": 37,
-      "issues": [
-        "[Boşluk Doldurma] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "97",
-      "pdf_page": 97,
-      "issues": [
-        "[6. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "103",
-      "pdf_page": 103,
-      "issues": [
-        "[9. Etkinlik] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "140",
-      "pdf_page": 140,
-      "issues": [
-        "[7. Etkinlik: Kur’an-ı Kerim’i Öğrenmenin İlkeleri] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "144",
-      "pdf_page": 144,
-      "issues": [
-        "[Ölçme ve Değerlendirme Soruları - 2, 3, 4, 5] Soru numaraları 2'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_din-kulturu-ve-ahlak-bilgisi-meb-519",
-      "title": "Din Kültürü Ve Ahlak Bilgisi 11.Sınıf Ders Kitabı",
-      "page_key": "162",
-      "pdf_page": 162,
-      "issues": [
-        "[4. Etkinlik] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_felsefe-meb-403",
-      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "24",
-      "pdf_page": 24,
-      "issues": [
-        "[Çevreye Duyarlı Yapılar] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_felsefe-meb-403",
-      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "54",
-      "pdf_page": 54,
-      "issues": [
-        "[2.2. UYGULAMA - Soru 2] Yalnızca 2. soru yanıtlanmış (1. soru atlanmış olabilir).",
-        "[2.2. UYGULAMA - Soru 3] Yalnızca 3. soru yanıtlanmış (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_felsefe-meb-403",
-      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "67",
-      "pdf_page": 67,
-      "issues": [
-        "[Metin Soruları] Soru numaraları 3'den başlıyor (1. soru atlanmış olabilir)."
-      ]
-    },
-    {
-      "book_id": "11-sinif_felsefe-meb-403",
-      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "71",
-      "pdf_page": 71,
-      "issues": [
-        "[Metin Sonu Soru] 'Doğru Şık' test şıkkı belirsiz: 'Dolayısıyla teknolojinin değer'."
-      ]
-    },
-    {
-      "book_id": "11-sinif_felsefe-meb-403",
-      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "94",
-      "pdf_page": 94,
-      "issues": [
-        "[Görüşleri İlgili Kişilere İşaretleme Etkinliği] Tablo hücrelerinin çoğu boş bırakılmış."
-      ]
-    },
-    {
-      "book_id": "11-sinif_felsefe-meb-403",
-      "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "99",
-      "pdf_page": 99,
-      "issues": [
-        "[Aşağıdaki metnin sonuna düşüncenin akışına göre getirilebilecek ifadeyi işaretleyiniz.] '1.' test şıkkı belirsiz: 'Bir delil, teist bir düşünür t'."
       ]
     }
   ]
