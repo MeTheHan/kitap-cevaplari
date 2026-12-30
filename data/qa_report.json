@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T23:47:52.868650+00:00",
-  "total_pages": 6144,
-  "clean_pages": 5669,
-  "flagged_pages_count": 475,
+  "generated_at": "2026-12-30T06:02:56.384310+00:00",
+  "total_pages": 6201,
+  "clean_pages": 5720,
+  "flagged_pages_count": 481,
   "qa_verified_pages": 0,
-  "quality_score_pct": 92.3,
+  "quality_score_pct": 92.2,
   "flagged": [
     {
       "book_id": "10-sinif_arapca-meb-511",
@@ -1843,10 +1843,10 @@
     {
       "book_id": "11-sinif_felsefe-meb-403",
       "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
-      "page_key": "103",
-      "pdf_page": 103,
+      "page_key": "99",
+      "pdf_page": 99,
       "issues": [
-        "[Senaryo Çalışması] 4 ile 6 arasındaki soru(lar) atlanmış olabilir."
+        "[Aşağıdaki metnin sonuna düşüncenin akışına göre getirilebilecek ifadeyi işaretleyiniz.] '1.' test şıkkı belirsiz: 'Bir delil, teist bir düşünür t'."
       ]
     }
   ]

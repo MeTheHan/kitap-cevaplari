@@ -11,7 +11,7 @@
   "title": "Din Kültürü Ve Ahlak Bilgisi 12.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/din-kulturu-ve-ahlak-bilgisi-12sinif-ders-kitabi_20261003_190757_270.pdf",
   "pdf_hash": "70e3ade6e2caca716d877fd4eb795c935567728af1e4cc6ae647cabec4248ff9",
-  "updated_at": "2026-12-29T23:46:25.676947+00:00",
+  "updated_at": "2026-12-30T05:58:15.263687+00:00",
   "pages": {
     "11": {
       "page": 11,
@@ -1820,6 +1820,912 @@
                 "Zenginlik, insanı şımartmamalı; aksine Allah yolunda harcanarak toplumsal adaletin sağlanmasında bir araç olmalıdır."
               ],
               "explanation": "Muhammed suresi 38. ayet ve Gazali'nin sözü bağlamında, malın cimrilik yapılarak tutulmaması, ihtiyaç sahipleriyle paylaşılması ve gerçek fakirliğin temel ihtiyaçların karşılanamaması olduğu vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yüce Allah insanların temiz ve helal olan rızıkları tüketmesini, bu sayede hem bedenen sağlıklı olmalarını hem de salih ameller işleyerek güzel işler yapmalarını istemektedir. Büyük günahlardan kaçınan kullarının küçük günahlarını affedeceğini müjdeleyerek manevi temizliğe ve kulluk bilincine dikkat çekmektedir.",
+              "alt_answers": [
+                "Ayetlerde helal beslenmenin ibadetlerin kabulü ve ahlaki olgunlaşma üzerindeki doğrudan etkisine vurgu yapılmıştır.",
+                "Müslümanların maddi ve manevi temizliğe özen göstermesi, haramlardan kaçınarak Allah'ın rızasını kazanması gerektiği belirtilmektedir."
+              ],
+              "explanation": "Ayetler, İslam dininde helal ve temiz gıdanın tüketilmesi ile Salih amel işleme bilinci arasında doğrudan bir bağ kurduğunu göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "pdf_page": 108,
+      "activities": [
+        {
+          "title": "Tartsialim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Islam'a gore birey maddi ihtiyaclarini karsilayacak ve ailesini gecindirecek mesru bir is sahibi olmalidir.",
+              "alt_answers": [
+                "Her musluman ailesinin gecimini saglayacak bir meslege sahip olmalidir.",
+                "Kisi calisarak helal ruzk kazanmakla yukumludur."
+              ],
+              "explanation": "Calisma hayati ve helal kazanc Islam'da bireyin temel sorumluluklarindandir."
+            },
+            {
+              "label": "2.",
+              "answer": "Imkani olanlar hayir faaliyetlerine katilmak ve toplumunhtiyac sahiplerine yardim etmek icin kazancindan pay ayirmalidir.",
+              "alt_answers": [
+                "Zenginlik olcusune gore yardimlasma faaliyetlerinde bulunulmalidir.",
+                "Sosyal dayanisma icin kazanctan infak edilmelidir."
+              ],
+              "explanation": "Toplumsal yardimlasma ve dayanisma Islam ahlakinin onemli bir parcasidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Is durustce ve en guzel sekilde yapilmali, uretilen mal ve hizmetle toplumun refahina katki saglanmalidir.",
+              "alt_answers": [
+                "Islami hassasiyetle is en iyi bicimde icra edilmelidir.",
+                "Uretim ve calismada kalite ve durustluk esas alinmalidir."
+              ],
+              "explanation": "Hz. Muhammed'in 'Muminler islerini en guzel sekilde yaparlar' hadisi bu sorumlulugu vurgular."
+            },
+            {
+              "label": "4.",
+              "answer": "Kisi mesleki bilgi, beceri ve ehliyete sahip olmalidir.",
+              "alt_answers": [
+                "Yaptigi isi en iyi yapabilmek icin mesleki yeterlilik kazanmalidir.",
+                "Gorevler ehil olan kisilere verilmelidir."
+              ],
+              "explanation": "Liyakat ve ehliyet calisma hayatinda basarinin anahtaridir."
+            },
+            {
+              "label": "5.",
+              "answer": "Haramdan korunmak ve helal kazanc saglamak icin gerekli dini ve ahlaki bilgiler ogrenilmelidir.",
+              "alt_answers": [
+                "Helal ve haram olculeri bilindikten sonra ticaret yapilmalidir.",
+                "Mesleki ahlak kurallari ogrenilip uygulanmalidir."
+              ],
+              "explanation": "Bilincsiz yapilan ticaret ve calismalar harama dusme riski tasir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "117": {
+      "page": 117,
+      "pdf_page": 117,
+      "activities": [
+        {
+          "title": "DERS DIŞI ETKİNLİK",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Zorluklara karşı sabırla ilgili olarak Bakara suresi 153. ayette \"Ey iman edenler! Sabır ve namaz ile Allah'tan yardım isteyin. Şüphesiz Allah sabredenlerle beraberdir.\" buyrulmaktadır. Hz. Muhammed (sav) ise \"Şaşılacak şeydir müminin durumu; her işi onun için bir hayırdır ve bu durum sadece mümine mahsustur: Başına sevindirici bir hal geldiğinde şükreder, bu onun için hayır olur; başına bir sıkıntı geldiğinde ise sabreder, bu da onun için hayır olur.\" buyurmuştur.",
+              "alt_answers": [
+                "Sabırla ilgili ayetler arasında Ali İmran suresi 200. ayet ve Asr suresi örnek verilebilir.",
+                "Zorluklar karşısında sabırlı olmak müminin en temel özelliklerinden biridir ve hadislerde de övülmüştür."
+              ],
+              "explanation": "Sabır, insan hayatındaki imtihanların aşılmasında en büyük erdemdir; ayet ve hadisler Müslümanları zorluklar karşısında metin olmaya çağırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "120": {
+      "page": 120,
+      "pdf_page": 120,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Allah'a hiçbir şeyi ortak koşmayın.",
+              "alt_answers": [
+                "Şirk koşmaktan sakının.",
+                "Yalnızca Allah'a kulluk edin ve O'na ortak koşmayın."
+              ],
+              "explanation": "Enam suresi 151. ayette şirk koşmanın haram kılındığı belirtilmektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "Ana babaya iyi davranın ve onları incitmeyin.",
+              "alt_answers": [
+                "Anne ve babaya saygıda kusur etmeyin.",
+                "Ana babaya karşı iyi ve merhametli olun."
+              ],
+              "explanation": "Ayetin devamında anne-babaya iyi davranılması emredilmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Fakirlik endişesiyle çocuklarınızı öldürmeyin.",
+              "alt_answers": [
+                "Çocuklarınızı rızık korkusuyla öldürmeyin.",
+                "Canın ve neslin korunması ilkesine aykırı olarak çocukları hayattan mahrum etmeyin."
+              ],
+              "explanation": "Canın ve neslin korunması kapsamında çocukların öldürülmesi yasaklanmıştır."
+            },
+            {
+              "label": "5.",
+              "answer": "Kötülüklerin açığına da gizlisine de yaklaşmayın.",
+              "alt_answers": [
+                "Zina ve benzeri çirkinliklerin açığına da gizlisine de yaklaşmayın.",
+                "Harama götüren her türlü çirkin davranıştan uzak durun."
+              ],
+              "explanation": "İslamiyet harama yaklaştıran ve götüren yolları da kapatmıştır."
+            },
+            {
+              "label": "6.",
+              "answer": "Haksız yere haksızlık yapmayarak kimsenin canına kıymayın.",
+              "alt_answers": [
+                "Haksız yere haksızlık yapıp cana kıymayın.",
+                "Meşru bir hak olmadıkça insan hayatına son vermeyin."
+              ],
+              "explanation": "Yaşam hakkının dokunulmazlığı Enam suresinde vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "122": {
+      "page": 122,
+      "pdf_page": 122,
+      "activities": [
+        {
+          "title": "Ünitemizi Değerlendirelim - Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Nahl suresi 115. ayette geçen zaruret hali sadece mecbur kalınan ve başkasının hakkına saldırmadan, haddi aşmadan bir miktar yeme iznini kapsar; 'haddi aşmadan her şey yenebilir' ifadesi yanlıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İstihale (fiziksel ve kimyasal dönüşüm) her maddeyi doğrudan helal hâle getirmez; necis veya haram olan bazı maddelerin özü tamamen değişmediği sürece hükmü devam edebilir."
+            },
+            {
+              "label": "4.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Paragrafta ziyan etmeden dürüst iş yapma ve hak sahiplerine hak verme dürüstlük, adalet, ölçülülük ve meşruluk ilkeleriyle ilgilidir; ancak 'ihsan' kavramına özel olarak değinilmemiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metinde faizin yasaklandığı vurgulanarak en güzel yardım ve kazanç vesilesi olarak faizsiz borç verme yöntemi olan 'karzıhasen' önerilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "125": {
+      "page": 125,
+      "pdf_page": 125,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hinduizmde inek başta olmak üzere bazı hayvanlar, Ganj nehri gibi bazı akarsular kutsal kabul edilir; ayrıca Brahma, Vişnu ve Şiva gibi tanrılara inanılır.",
+              "alt_answers": [
+                "Hinduizmde inekler kutsal sayılır ve Ganj nehri gibi bazı doğal unsurlara ibadet edilir.",
+                "Hinduizmde inek kutsallığı ile bilinir ve çok tanrılı bir inanç yapısı hakimdir."
+              ],
+              "explanation": "Hinduizm, doğayı ve bazı hayvanları kutsal addeden, çok tanrılı bir inanç sistemidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Kast sistemi, toplumun katı sınıflara ayrıldığı, sosyal hareketliliğin bulunmadığı ve kişilerin doğdukları sınıfın kurallarına uymak zorunda olduğu bir yapıdır.",
+              "alt_answers": [
+                "Toplumsal tabakalaşmanın sert kurallarla belirlendiği ve sınıflar arası geçişin olmadığı bir sistemdir.",
+                "Kast, kişilerin doğuştan belli bir sosyal sınıfa ait olduğu ve bu sınıftan çıkamadığı bir düzendir."
+              ],
+              "explanation": "Özellikle Eski Hindistan'da görülen bu sistem, toplumsal sınıfları kesin çizgilerle birbirinden ayırır."
+            },
+            {
+              "label": "3.",
+              "answer": "Hinduizm'in en yaygın sembolü 'Om' (Aum) sesidir; Budizm'de ise sekiz kollu dharma çarkı (Dharmachakra) ve lotus çiçeği önemli sembollerdir.",
+              "alt_answers": [
+                "Hinduizm için Om sembolü, Budizm için ise Dharma çarkı ve lotus çiçeği öne çıkar.",
+                "Hinduizmde Om, Budizmde ise lotus çiçeği ve dharma çarkı kutsal semboller olarak kabul edilir."
+              ],
+              "explanation": "Bu semboller dinlerin temel öğretilerini ve kozmolojik görüşlerini simgeler."
+            },
+            {
+              "label": "4.",
+              "answer": "Konfüçyüs, Çin'de ahlak, aile bağları ve erdemli yaşam üzerine öğretiler ortaya koymuş bir filozofdur; Buda (Siddhartha Gautama) ise Budizm'in kurucusu olup acı ve ıstıraptan kurtuluş yolu olan Nirvana'yı aramıştır.",
+              "alt_answers": [
+                "Konfüçyüs ahlaki değerleri savunan bir Çinli filozof, Buda ise Budizm'in kurucusu ve aydınlanmış kişidir.",
+                "Konfüçyüs toplumsal düzen ve erdemi savunurken, Buda Nirvana'ya ulaşma yolunu gösteren önderdir."
+              ],
+              "explanation": "Her iki figür de Uzak Doğu felsefe ve din tarihininde derin izler bırakmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "121": {
+      "page": 121,
+      "pdf_page": 121,
+      "activities": [
+        {
+          "title": "A. Açık Uçlu Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İcma, bir asirda yaşayan İslam müctehidlerinin dinî bir mesele üzerindeki ortak görüş birliğidir. İçtihat ise İslam hukukçularının ayet ve hadislerden yola çıkarak yeni meselelere hüküm çıkarma çabasıdır.",
+              "alt_answers": [
+                "İcma alimlerin bir konuda birleşmesi, içtihat ise delillerden hüküm çıkarma gayretidir.",
+                "Müctehidlerin ittifakına icma, çaba sarf ederek hüküm bulmaya ise içtihat denir."
+              ],
+              "explanation": "İslam hukukunda asıl kaynaklardan sonra gelen ikincil kaynaklar arasındadır."
+            },
+            {
+              "label": "2.",
+              "answer": "İslam, genel olarak zararlı, pis ve adaletsiz olan şeyleri haram kılarken; insanlığa faydalı, temiz ve adil olan şeyleri helal kılmaktadır.",
+              "alt_answers": [
+                "Aslî olanın helallik olduğu, zararın def edilmesi ve maslahatın celbedilmesi temel ölçüttür.",
+                "İslam'da haramlar sınırlı olup yasaklama ölçütü insanın ruh, akıl, can, mal ve nesil güvenliğidir."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Zekat ve sadaka gibi ibadetlerin farz kılınması, infak kültürünün teşvik edilmesi ve devlet eliyle sosyal adalet mekanizmalarının işletilmesidir.",
+              "alt_answers": [
+                "Toplumda yardımlaşma bilincinin yaygınlaştırılması ve zenginlerin mallarında yoksulların hakkının gözetilmesi."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "İşçinin hakları: Zamanında ve adil ücret, insani çalışma koşulları, güvenli ortam ve dinlenme hakkı. Görevleri: İşi en iyi şekilde yapmak, emanete riayet etmek, işverenle sözleşmeye sadık kalmak.",
+              "alt_answers": [
+                "Ücretin zamanında verilmesi işçinin hakkı; işi dürüst ve özenle yapmak ise görevidir."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Metinde hayat hakkından ve güvenliğinden bahsedilmektedir. B seçeneğindeki İsra suresi 31. ayet doğrudan canın korunmasını (çocukların öldürülmemesini) vurgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "123": {
+      "page": 123,
+      "pdf_page": 123,
+      "activities": [
+        {
+          "title": "C. Aşağıdaki soruları ayetlere göre cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanoğlunun tabiatın dengesini bozacak şekilde doğaya ve genetik yapıya müdahale etmesi, ayette belirtilen karada ve denizde düzenin bozulmasına sebep olmaktadır. GDO'lu ürünlerin doğanın dengesini ve insan sağlığını tehdit etmesi bu ilahi uyarı kapsamında değerlendirilir.",
+              "alt_answers": [
+                "İnsanların doğanın fıtratına ve dengesine zarar veren müdahaleleri, Rum suresi 41. ayette ifade edilen düzenin bozulması gerçeğini doğrulamaktadır.",
+                "GDO'lu ürünler ve yanlış tarımsal uygulamalar, ekolojik dengenin bozulmasına ve dolayısıyla insan sağlığının olumsuz etkilenmesine yol açmaktadır."
+              ],
+              "explanation": "Ayet, insanların kendi elleriyle yaptığı olumsuz müdahalelerin çevreye ve ekosisteme zarar vereceğini vurgular."
+            },
+            {
+              "label": "2.",
+              "answer": "Doğal kaynaklar bilinçli kullanılmalı, israftan kaçınılmalı, çevre kirliliği önlenmeli ve organik üretime önem verilerek ekolojik denge gözetilmelidir.",
+              "alt_answers": [
+                "Tabiatın korunması için sürdürülebilir çevre politikaları izlenmeli, doğal yaşam alanları tahrip edilmemelidir.",
+                "Bireyler çevre bilinciyle hareket etmeli, toplumsal düzeyde geri dönüşüm ve doğa dostu tüketim alışkanlıkları yaygınlaştırılmalıdır."
+              ],
+              "explanation": "Yeryüzündeki dengenin korunması emanet bilinciyle hareket etmeyi ve çevreye zarar vermemeyi gerektirir."
+            },
+            {
+              "label": "3.",
+              "answer": "Din emniyeti ihlal edildiğinde batıl inançlar ve sapkınlıklar artar; can emniyetinin bozulmasıyla şiddet ve cinayetler çoğalır; akıl emniyetinin zarar görmesi bağımlılıklara ve akli dengenin yitirilmesine yol açar; nesil emniyetinin ihlali aile kurumunu çökertir; mal emniyetinin kalmaması ise adaletsizliği, hırsızlığı ve ekonomik huzursuzluğu tetikler.",
+              "alt_answers": [
+                "Temel hakların korunmaması toplumsal kaosa, güven ortamının yok olmasına, ahlaki yozlaşmaya ve bireysel hak ihlallerine neden olur.",
+                "Zarurat-ı hamse olarak bilinen bu beş temel değerin çiğnenmesi hem dünya hem de ahiret huzurunun zedelenmesine yol açar."
+              ],
+              "explanation": "İslam hukukunda can, mal, akıl, nesil ve dinin korunması zaruret-i hamsedir ve toplumun huzurunun temelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ç. Aşağıda verilenleri uygun şekilde eşleştiriniz.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B (Organ nakli)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Ç (Haram)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "C (Zaruratıdiniye)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "A (Otopsi)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "D (Şirk)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "Çin Atasözü Yorumu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evrenin ve varlık aleminin yaratılışının ilahi bir kaynağa dayandığını, insanın ise geçmişine, ailesine ve atalarına bağlı olarak köklü bir kimlik kazandığını ifade eder.",
+              "alt_answers": [
+                "Her şeyin yaratıcısının Yüce Gök olduğunu, insanın da neslini ve özünü atalarından aldığını belirtir.",
+                "Evrensel düzenin üstün bir iradeye, insan hayatının ise ailevi ve atalardan gelen değerlere dayandığını vurgular."
+              ],
+              "explanation": "Konfüçyanizm inancında ve geleneksel Çin kültüründe atalara saygı ve gök inancı merkezi bir yer tutar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "132": {
+      "page": 132,
+      "pdf_page": 132,
+      "activities": [
+        {
+          "title": "Budist rahipler neden saçlarını kazıtır ve turuncu elbise giyerler?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Saçların kazıtılması ve turuncu renkli cübbe giyilmesi dünyevi süslerden, zevklerden ve kibirden vazgeçmenin, sade ve çileci bir yaşam sürdürerek Buda'nın yolunu takip etmenin sembolüdür.",
+              "alt_answers": [
+                "Budist rahipler bu kıyafet ve görünümle dünyaya olan bağlılıklarını azaltmayı ve nefislerini terbiye etmeyi amaçlarlar.",
+                "Saç kazıtmak ve turuncu cübbe giymek maddi arzuları bırakıp manevi arınmaya odaklanmanın bir göstergesidir."
+              ],
+              "explanation": "Budizm'de rahibin dünyevi bağlardan kurtulması ve sadeliği benimsemesi esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "YORUMLAYALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evrendeki hiçbir varlık kalıcı ve mutlak bir öze sahip değildir; her şey sürekli bir değişim ve dönüşüm halindedir.",
+              "alt_answers": [
+                "Buda bu sözüyle her şeyin geçici olduğunu, kalıcı olan hiçbir maddi veya manevi nesne bulunmadığını vurgulamıştır.",
+                "Varlık dünyasındaki her şey zamana bağlı olarak şekil değiştirir ve yok olup başka bir şeye dönüşür."
+              ],
+              "explanation": "Budizm'in temel öğretilerinden biri olan geçicilik (anicca) prensibine dayanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "138": {
+      "page": 138,
+      "pdf_page": 138,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Konfüçyüsçülükteki hiyerarşik toplum anlayışı, devlette ve ailede düzeni, huzuru ve adaleti sağlamak amacıyla karşılıklı sorumluluklara dayandırılmıştır. Krallık/babalık makamı görevlerini yerine getirirken alt kademedekiler de saygı ve itaat göstermelidir.",
+              "alt_answers": [
+                "Toplumsal hiyerarşi, her bireyin üstlendiği sorumlulukları eksiksiz yerine getirmesiyle devlet ve aile içinde kalıcı barışın sağlanmasını hedefler.",
+                "Bu anlayışa göre toplumdaki düzen, üst kademedekilerin adil yönetimi ile alt kademedekilerin sadakat ve itaati sayesinde korunur."
+              ],
+              "explanation": "Konfüçyüsçülükte erdemli yönetim, toplumsal yapının aileden başlayarak devlete kadar sıkı bir karşılıklı görev ve itaat zinciriyle örülmesini şart koşar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "140": {
+      "page": 140,
+      "pdf_page": 140,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kurucu",
+            "Kutsal Kitap",
+            "İbadet Yeri",
+            "Tanrı İnancı"
+          ],
+          "table_rows": [
+            [
+              "Konfüçyüs",
+              "Beş Klasik ve Dört Kitap",
+              "İmparatorluk Mabetleri, Konfüçyüs Mabetleri",
+              "Gök Tanrı (T'ien) inancı ve atalara saygı"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "142": {
+      "page": 142,
+      "pdf_page": 142,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Wu wei prensibi, tam bir eylemsizlikten ziyade hırstan, aşırı çabadan ve yapaylıktan kaçınarak doğanın akışına uyum sağlamayı ifade eder. İnsan bu anlayışla gereksiz rekabeti ve bencilliği bırakarak gerçek huzura ve hedeflerine ulaşabilir.",
+              "alt_answers": [
+                "Lao-Tzu'ya göre insan, doğayla uyum içinde yaşayarak ve hırslardan arınarak hedeflerine zorlanmadan ulaşabilir.",
+                "Wu wei ilkesi, akışına bırakma ve aşırı gayretten kaçınma prensibi olduğundan, insan bu sayede içsel huzuru yakalayarak başarılı olabilir."
+              ],
+              "explanation": "Taoizm'de wu wei, tabiata müdahale etmeden ve rekabet hırsı güütmeden yaşamak demektir; bu da insanın hayatını kolaylaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "144": {
+      "page": 144,
+      "pdf_page": 144,
+      "activities": [
+        {
+          "title": "Ders Dışı Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Etkinlik",
+              "answer": "Ganj Nehri'nin Hinduizm'deki kutsal yeri, yıkanma ritüelleri ve Ganj boyunca düzenlenen dini törenleri gösteren görsellerden oluşan dijital bir sunu hazırlanır.",
+              "alt_answers": [
+                "Hinduizm inancında arınma mekânı olarak kabul edilen Ganj Nehri'nin coğrafi konumu ve dinî ayinlerini içeren fotoğraflarla bir sunum oluşturulur.",
+                "Ganj Nehri'nin kutsallığını ve kıyısındaki ibadetleri anlatan görseller seçilerek slayt gösterisi hazırlanır."
+              ],
+              "explanation": "Bu etkinlik öğrencilerin araştırma yapma, görsel toplama ve Hint dinlerinin temel ritüellerini sunu formatında sunma becerilerini geliştirmeyi amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "146": {
+      "page": 146,
+      "pdf_page": 146,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metne göre yoga ve meditasyon bedeni spor amacıyla rahatlatmak için değil, kainatın değişmez özüne ulaşmak ve tabiatüstü güçlerle temas kurmak amacıyla yapılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Nirvana, insanın dünya ile bağını kesip yok olması anlamına gelmez; arzu, ihtiras, kin ve nefret ateşinin sönmesiyle kişinin aydınlanmaya kavuşmasını ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Yin-Yang sembolü Taoizm inancına aittir ve evrendeki zıt güçlerin dengesini ve uyumunu simgeler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "147": {
+      "page": 147,
+      "pdf_page": 147,
+      "activities": [
+        {
+          "title": "C. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnek",
+              "alt_answers": [],
+              "explanation": "Hinduizm'de inekler doğurganlık ve bereketin sembolü olarak kutsal kabul edilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Parya",
+              "alt_answers": [],
+              "explanation": "Hinduizm kast sisteminde sistem dışı bırakılan ve insan yerine konulmayan gruba Parya denir."
+            },
+            {
+              "label": "3.",
+              "answer": "Sangha",
+              "alt_answers": [],
+              "explanation": "Budizm'de dünyanın en eski rahipler topluluğuna Sangha teşkilatı denilmektedir."
+            },
+            {
+              "label": "4.",
+              "answer": "Om",
+              "alt_answers": [],
+              "explanation": "Hintlilerde ortak ibadet sembolü olan Vedaları okumaya başlamadan önce kutsal kabul edilen Om kelimesi söylenir."
+            },
+            {
+              "label": "5.",
+              "answer": "T'ien",
+              "alt_answers": [],
+              "explanation": "Konfüçyanizm’de tabiat düzeninin yöneticisi ve her şeyin üstündeki yaratıcı kudrete T'ien adı verilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ç. Metne Göre Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Konfüçyüs ismi, Üstad veya Filozof Kung anlamına gelen K'ung Fu-tzu'nun Latinceye uyarlanmış şeklidir.",
+              "alt_answers": [
+                "Bu isim, Çinli filozof K'ung Fu-tzu unvanının Batı dillerindeki (Latince) karşılığından türetilmiştir.",
+                "Konfüçyüs kelimesi, Üstad Kung'un adının Latinceleştirilmiş hâlidir."
+              ],
+              "explanation": "Metinde Konfüçyüs adının K'ung Fu-tzu'nun (Üstad veya Filozof Kung) Latincesi olduğu belirtilmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Konfüçyüs üç yaşında babasını kaybetmiş ve çocukluğu yoksulluklar içinde geçmiştir.",
+              "alt_answers": [
+                "Küçük yaşta babasını yitiren Konfüçyüs, hayatının erken dönemlerini maddi sıkıntılarla ve yoksulluk içinde geçirmiştir.",
+                "Çocukluk yıllarında babasını kaybetmiş ve ailesiyle birlikte yoksul bir yaşam sürmüştür."
+              ],
+              "explanation": "Metne göre Konfüçyüs üç yaşında babasını kaybetmiş ve hayatı yoksulluk içinde geçmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Eğitimdeki amacı geçmişin iyi bir yorumunu yapmak ve ideal insanlardan oluşan bir toplum kurmaktır.",
+              "alt_answers": [
+                "Eski bilgelerin faziletlerini yeni nesillere aktararak Çin'e barış getirmek ve ideal bir toplum oluşturmayı amaçlamıştır.",
+                "Topluma barış ve huzur kazandırmak için geçmişin erdemlerini yeni kuşaklara aktarmayı hedeflemiştir."
+              ],
+              "explanation": "Konfüçyüs eski bilgelerin faziletlerini aktararak Çin'e barış ve huzur getirmeyi, ideal insanlardan oluşan bir toplum kurmayı amaçlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "D. Eşleştirme",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1. Dharma",
+              "answer": "Hinduizm",
+              "alt_answers": [],
+              "explanation": "Dharma, Hinduizm ve Hint dinlerinde kozmik yasa, görev ve ahlasi düzen anlamına gelir."
+            },
+            {
+              "label": "2. Jen Tao",
+              "answer": "Konfüçyanizm",
+              "alt_answers": [],
+              "explanation": "Jen Tao, Konfüçyanizm felsefesinde insanlık yolu ve erdemli yaşam prensibidir."
+            },
+            {
+              "label": "3. Vihara",
+              "answer": "Budizm",
+              "alt_answers": [],
+              "explanation": "Vihara, Budist rahiplerin yaşadığı manastır ve ibadet merkezlerine verilen isimdir."
+            },
+            {
+              "label": "4. T'ien",
+              "answer": "Taoizm",
+              "alt_answers": [],
+              "explanation": "T'ien, Çin din geleneğinde ve Taoizm/Konfüçyanizm çizgisinde gök ve yüce varlık anlamındadır."
+            },
+            {
+              "label": "5. Tenasüh",
+              "answer": "Reenkarnasyon",
+              "alt_answers": [],
+              "explanation": "Tenasüh ruh göçü demektir ve reenkarnasyon kavramı ile eş anlamlıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "145": {
+      "page": 145,
+      "pdf_page": 145,
+      "activities": [
+        {
+          "title": "Ünitemizi Değerlendirelim - A. Açık Uçlu Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hinduizm'de Brahma adı verilen yüce bir yaratıcı güç ve mutlak varlık inancı vardır. Bunun yanı sıra evrendeki yaratma, koruma ve yok etme gibi ilahi vasıfları temsil eden Brahma, Vişnu ve Şiva gibi pek çok tanrı ve tanrıça figürü de inanışta yer alır.",
+              "alt_answers": [
+                "Hinduizm, her şeyin özü olan tek bir mutlak ruh (Brahma) inancına dayanmakla birlikte çok sayıda tanrı ve tanrıçayı da barındırır.",
+                "Yüce yaratıcı güç Brahma ile birlikte Vişnu ve Şiva gibi pek çok tanrı Hindu inanç sisteminin temelini oluşturur."
+              ],
+              "explanation": "Hinduizm panteist ve poliandrik özellikleri bir arada barındıran köklü bir gelenektir."
+            },
+            {
+              "label": "2.",
+              "answer": "Budizm'de ritüeller genellikle meditasyon yapma, tapınaklardaki Buda heykellerine çiçek, tütsü ve yiyecek sunma, mantralar okuma ve kutsal mekânları ziyaret etme (hac) üzerine kuruludur.",
+              "alt_answers": [
+                "Budist ibadetleri çoğunlukla zihni arındırmaya yönelik meditasyonlar, mantralar ve manastır ziyaretlerinden oluşur.",
+                "Tapınaklarda Buda heykelleri önünde yapılan saygı duruşları, tütsü yakma ve meditasyon pratikleri temel ritüellerdir."
+              ],
+              "explanation": "Budizm'de kurtuluş (Nirvana) bireysel çaba ve zihinsel disiplin ile elde edilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Kast sistemi, modern evrensel insan hakları ve İslam'ın öngördüğü insan onuru ve fırsat eşitliği prensibiyle tamamen çelişir; insanları doğuştan eşitsiz kabul eden katı bir sınıfsal ayrımdır.",
+              "alt_answers": [
+                "Eşitlik anlayışına bütünüyle aykırı olan kast sistemi, bireyleri doğumla alt ve üst sınıflara ayırarak adaletsiz bir toplumsal yapı oluşturur.",
+                "İnsanların eşit doğduğu prensibini reddeden bu sistem, sınıflar arası geçişe izin vermeyen otoriter bir ayrımdır."
+              ],
+              "explanation": "Kast sistemi toplumsal tabakalaşmanın en katı ve değiştirilemez biçimlerinden biridir."
+            },
+            {
+              "label": "4.",
+              "answer": "Taoizm'de bazı dağlar ve mağaralar ölümsüzlüğün mekânı, kutsal varlıkların ve ataların ruhlarının yaşadığı yerler olarak kabul edildiği için kutsal sayılmıştır.",
+              "alt_answers": [
+                "Taoist inanca göre dağlar ve mağaralar hem ruhsal sığınak hem de ölümsüzlük aleminin yeryüzündeki kapısı olarak görülür.",
+                "Bu mekânlar kutsal varlıkların barınağı olduğuna inanıldığı için ibadet ve ziyaret yeri olarak değerlendirilmiştir."
+              ],
+              "explanation": "Taoizm doğayla uyumu esas aldığı için doğal oluşumları manevi açıdan yüceltmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ünitemizi Değerlendirelim - B. Çoktan Seçmeli Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Metne göre bireyin çalışarak kastını değiştirme imkânı yoktur; bu nedenle C seçeneği metne göre söylenemez."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "112": {
+      "page": 112,
+      "pdf_page": 112,
+      "activities": [
+        {
+          "title": "Ders Dışı Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Helal gıda sertifikası, ürünlerin hammadde temininden ambalajlanmasına kadar İslami şartlara ve sağlık standartlarına uygun üretildiğini gösteren belgedir.",
+              "alt_answers": [
+                "Helal sertifikası, gıdaların İslami kurallara uygunluk onayını ifade eder.",
+                "Bu sertifika, tüketicilere güvenilir ve helal gıda tüketme imkanı sağlar."
+              ],
+              "explanation": "Öğrencinin araştırma yaparak helal gıda belgelendirme süreçlerini ve önemini sunum haline getirmesi amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Metin İçi Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Bağımlılık insanın iradesini zayıflatarak onu zararlı alışkanlıkların kölesi yapar; gerçek özgürlük ise zararlı maddelerden uzak durarak iradeye sahip olmaktır.",
+              "alt_answers": [
+                "Bağımlı olan bireyler kendi kararlarını alma yeteneğini kaybederek tutsak hayati yaşarlar.",
+                "Özgürlük, akıl ve iradeyi koruyarak zararlı bağımlılıklardan uzak durmakla mümkündür."
+              ],
+              "explanation": "Bağımlılıkların aklın ve iradenin işlevini yitirmesine yol açarak insanı esir ettiği vurgulanmaktadır."
             }
           ],
           "table_headers": [],

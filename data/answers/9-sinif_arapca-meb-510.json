@@ -1,0 +1,2120 @@
+{
+  "grade": 9,
+  "grade_slug": "9-sinif",
+  "grade_label": "9. Sınıf",
+  "subject_slug": "arapca",
+  "subject": "Arapça",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "arapca-meb-510",
+  "book_id": "9-sinif_arapca-meb-510",
+  "title": "Arapça 9.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/arapca-9sinif-ders-kitabi_20261003_180523_786.pdf",
+  "pdf_hash": "5c672b9ed1e1f9458ba33ffca0ee1ca801ab440c6939e7af568f6ff358837cc3",
+  "updated_at": "2026-12-30T06:01:29.187788+00:00",
+  "pages": {
+    "10": {
+      "page": 10,
+      "pdf_page": 10,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İsteme dayalı dinleme ve diyalogları takip etme etkinliğidir. Görsellerdeki karşılama ve tanışma diyalogları dinlenir ve anlamları kavranır.",
+              "alt_answers": [
+                "Metinleri dinleyerek görsellerle eşleştirme ve anlamlarını çıkarma çalışmasıdır.",
+                "Dinleme metnine göre görsellerdeki diyalogları anlama etkinliğidir."
+              ],
+              "explanation": "Bu etkinlikte öğrencilerden ses dosyalarını dinleyerek görsellerdeki tanışma ve selâmlaşma sahnelerini anlamlandırmaları istenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "11": {
+      "page": 11,
+      "pdf_page": 11,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Dinleme metnine göre doğru olan görsellerin altındaki daireler tik işareti (✓) ile işaretlenir.",
+              "alt_answers": [
+                "İşitilen diyaloglara uygun olan sahneler belirlenerek işaretlenir.",
+                "Dinlenen Arapça cümlelerle eşleşen görseller tespit edilip işaretlenir."
+              ],
+              "explanation": "Öğrenci ses kaydını dinler ve konuşmalarda geçen durumlara ait görselleri tespit ederek daire içine tik işareti koyar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Harfleri dinleyin ve tekrar edin.",
+              "alt_answers": [
+                "Arap alfabesindeki harfleri dinleyip seslendiriniz.",
+                "Dinleme metnine göre harfleri sesli olarak tekrar ediniz."
+              ],
+              "explanation": "Bu etkinlik öğrencilerin Arap alfabesindeki harflerin doğru telaffuzunu dinleyip pratik yapmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "Elif (ا) harfinin harekeli okunuşlarını dinleyin ve inceleyin.",
+              "alt_answers": [
+                "Elif harfinin üstün, esre ve ötre ile okunuşuna dikkat ediniz.",
+                "Harekelerine göre Elif harfinin ses değişimini dinleyip gözlemleyiniz."
+              ],
+              "explanation": "Kısa sesli harfler olan harekelerin (üstün, esre, ötre) Elif harfinin okunuşunu nasıl etkilediğini kavratır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Dinleyin, tekrar edin, noktalı harfleri yazın ve okuyun.",
+              "alt_answers": [
+                "Harfleri sesli dinleyip yazma alanındaki noktalı kısımları tamamlayınız.",
+                "Örnekteki harf ve harekeleri yazarak okuma çalışması yapınız."
+              ],
+              "explanation": "Öğrencilerin harfleri hem işitsel olarak algılaması hem de el becerisi geliştirerek yazması hedeflenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "Harfleri dinle, tekrar et, noktalı harfleri kuralına uygun yaz ve oku (Cim, Hı, Hha harflerinin üstün, esre ve ötreli okunuşları).",
+              "alt_answers": [],
+              "explanation": "Dinleme ve el becerisini geliştirmeye yönelik harf yazma ve sesletim etkinliğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Dinlenen sesli harf daire içine alınır ve okunur (Örnek ses kayıtlarına göre harfler işaretlenir).",
+              "alt_answers": [],
+              "explanation": "İşitsel ayırt etme ve doğru harfi tanıma çalışmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "8.",
+              "answer": "Harfleri dinle, tekrar et, noktalı harfleri kuralına uygun yaz ve oku (Dal, Zel, Ra, Zay harflerinin harekeli okunuşları).",
+              "alt_answers": [],
+              "explanation": "Yeni harflerin yazılış yönlerini öğrenme ve seslendirme pratiği."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "1. Satır: تَ, 2. Satır: جِ, 3. Satır: ذِ, 4. Satır: رِ harfleri dinlenerek daire içine alınır.",
+              "alt_answers": [],
+              "explanation": "Dinlenen sesin hangi harf ve hareke kombinasyonu olduğunu bulma ve işaretleme etkinliği."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "10. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Dinleme ve konuşma etkinliği: Görsellerdeki selâmlaşma kalıplarını dinleyiniz ve arkadaşınızla karşılıklı uygulayınız.",
+              "alt_answers": [
+                "Metindeki diyalogları ses kayıtlarına göre dinleyip sınıf içinde canlandırınız.",
+                "Karşılıklı selâmlaşma ifadelerini sesli olarak pratik yapınız."
+              ],
+              "explanation": "Bu etkinlik temel Arapça tanışma ve selâmlaşma kalıplarının (السَّلَامُ عَلَيْكُم, صَبَاحُ الْخَيْر, أَهْلًا وَسَهْلًا) doğru telaffuzla pratik edilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Dinleme ve uygulama etkinliği: İِجْلِسْ (Erkek için otur), İِجْلِسِي (Kız için otur), قُمْ (Erkek için kalk), قُومِي (Kız için kalk) emir ifadelerini dinleyiniz ve hareketlerle eşleştirerek tekrarlayınız.",
+              "alt_answers": [
+                "Emir fiillerini görsellerdeki hareketlerle birlikte sesli olarak tekrar ediniz.",
+                "Sınıf içi komutları dinleyip uygun fiziksel hareketleri uygulayınız."
+              ],
+              "explanation": "Bu etkinlik temel Arapça emir kipi kalıplarının cinsiyete göre (müzekkar/müennes) kullanımını öğretir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "وَعَلَيْكُمُ السَّلَامُ",
+              "alt_answers": [],
+              "explanation": "السَّلَامُ عَلَيْكُم selâmına karşılık olarak kullanılır."
+            },
+            {
+              "label": "2.",
+              "answer": "صَبَاحُ النُُّورِ",
+              "alt_answers": [],
+              "explanation": "صَبَاحُ الْخَيْر dileğine karşılık olarak verilir."
+            },
+            {
+              "label": "3.",
+              "answer": "أَهْلًا بِكَ",
+              "alt_answers": [],
+              "explanation": "أَهْلًا وَسَهْلًا ifadesine karşılık kibar bir cevap olarak verilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "Harfleri seslendirerek ve noktalı kısımları yazarak tamamlayınız.",
+              "alt_answers": [
+                "Verilen se, şın, sad ve dad harflerini kurallarına uygun şekilde yazıp okuyunuz.",
+                "Harflerin okunuş ve yazılış çalışmalarını yapınız."
+              ],
+              "explanation": "Arapça harflerin başta, ortada, sonda yazılışları ve hareke almış halleri sesli olarak dinlenip yazılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "س",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 1. satırda 'se' (س) harfi daire içine alınır."
+            },
+            {
+              "label": "2.",
+              "answer": "ضُ",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 2. satırda 'du' (ضُ) harfi daire içine alınır."
+            },
+            {
+              "label": "3.",
+              "answer": "ثِ",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 3. satırda 'ti' (ثِ) harfi daire içine alınır."
+            },
+            {
+              "label": "4.",
+              "answer": "خَ",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre 4. satırda 'ha' (خَ) harfi daire içine alınır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yazma Çalışması",
+              "answer": "ط, ظ, ع, غ harflerinin harekeleriyle (üstün, esre, ötre) ve kesik çizgileri takip ederek yazılması etkinliğidir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "عِ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "تَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "ذُ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "دَ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "19. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yönerge",
+              "answer": "ف، ق، ك harflerini dinle, tekrar et ve noktalı yerleri yazarak oku.",
+              "alt_answers": [],
+              "explanation": "Arapça harflerin başta, ortada ve sonda yazılışları ile hareke okunuşları pratik edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "20. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ث",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre ilgili harf daire içine alınır."
+            },
+            {
+              "label": "2.",
+              "answer": "ذ",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre ilgili harf daire içine alınır."
+            },
+            {
+              "label": "3.",
+              "answer": "ح",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre ilgili harf daire içine alınır."
+            },
+            {
+              "label": "4.",
+              "answer": "ك",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre ilgili harf daire içine alınır."
+            },
+            {
+              "label": "5.",
+              "answer": "ع",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre ilgili harf daire içine alınır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "21. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "21.",
+              "answer": "Harfleri seslendirerek yazma ve okuma alıştırmasıdır (ل, م, ن).",
+              "alt_answers": [
+                "Verilen harflerin okunuş ve yazılış çalışması.",
+                "Harflerin harekelenerek dinlenmesi ve yazılması."
+              ],
+              "explanation": "Dinleme metnine göre harflerin (lâm, mîm, nûn) farklı harekelerle okunuşlarını taklit etme ve kesik çizgileri tamamlama etkinliğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "22. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "22.",
+              "answer": "Dinlenen seslere göre harflerin harekelenmesi (işaretlenmesi) çalışması.",
+              "alt_answers": [
+                "İşitilen harf seslerinin doğru hareke ile eşleştirilmesi.",
+                "Dinlenen seslere uygun harflerin belirlenmesi."
+              ],
+              "explanation": "Öğrenci dinleme parçasını dinleyerek tablodaki harflerin doğru harekelerini belirler ve işaretler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "23. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "هَ، هُ، هِ، و, وُ، وِ، ي, يُ، يِ",
+              "alt_answers": [],
+              "explanation": "Harflerin üstün, esre ve trene göre sesletimi ve yazılış çalışmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "24. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dinleme metnine göre ilgili harflerin boş dairelere yazılması etkinliğidir.",
+              "alt_answers": [],
+              "explanation": "Öğrencinin dinlediği sesleri harf olarak dairelerin içine yazması beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أ، ع، ث، س، ص، ت، ط، ق، ك، ذ، ز، ظ، د، ض، ه، ح، خ",
+              "alt_answers": [],
+              "explanation": "Verilen harflerin okunması ve altındaki noktalı alanlara yazılması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "دَرَسَ، وَزَنَ، وَرَقَ، أَذِنَ، رَوِيَ، رَدِفَ، رُزِقَ، وُرِدَ، زُرِعَ",
+              "alt_answers": [],
+              "explanation": "Noktalı kelimelerin üzerinden gidilerek yazılması ve okunması."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İstemiç, ʃüm tebâdele'l-hivâra mea zemîlik.",
+              "alt_answers": [
+                "Dinle ve ardından arkadaşınla diyalogu karşılıklı gerçekleştir.",
+                "Dinleme metnini dinleyip arkadaşınla karşılıklı konuşma yap."
+              ],
+              "explanation": "Görseldeki akşamlaşma ve hediyeleşme diyaloglarının dinlenip arkadaşla canlandırılması istenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ve aleykümü's-selâm.",
+              "alt_answers": [
+                "Selâmün aleyküm ifadesine verilecek uygun karşılıktır.",
+                "Ve aleyküm selâm diyerek selamlaşma tamamlanır."
+              ],
+              "explanation": "Selamlama cümlesine uygun karşılık verme alıştırmasıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Mesâü'n-nûr.",
+              "alt_answers": [
+                "Akşamınız hayır olsun anlamına gelen mesâü'l-hayr ifadesinin cevabıdır.",
+                "Mesâü'l-hayr sözüne karşılık mesâü'n-nûr denir."
+              ],
+              "explanation": "Akşamlaşma ifadelerinin karşılıklı eşleştirilmesi ve söylenmesi."
+            },
+            {
+              "label": "3.",
+              "answer": "Afvân.",
+              "alt_answers": [
+                "Teşekkür ederim (şükran) ifadesine cevap olarak rica ederim denir.",
+                "Teşekküre karşılık afedersiniz veya rica ederim anlamında afvân kullanılır."
+              ],
+              "explanation": "Teşekkür etme ve karşılık verme kalıbı."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sol görsel",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine uygun olan doğru görselin seçilmesi."
+            },
+            {
+              "label": "2.",
+              "answer": "Sağ görsel",
+              "alt_answers": [],
+              "explanation": "Karşılaşma ve selâmlaşma anını gösteren doğru resim."
+            },
+            {
+              "label": "3.",
+              "answer": "Sol görsel",
+              "alt_answers": [],
+              "explanation": "Hediyeleşme veya yardımlaşma anını yansıtan doğru seçenek."
+            },
+            {
+              "label": "4.",
+              "answer": "Sağ görsel",
+              "alt_answers": [],
+              "explanation": "Öğretmen ve öğrenci iletişimini gösteren doğru görsel."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Elif",
+              "answer": "أ – ب – ت – ث – ج – ح – خ",
+              "alt_answers": [],
+              "explanation": "Harflerin farklı pozisyonlardaki (başta, ortada, sonda ve ayrı) yazılışları gösterilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "خَبَر",
+              "alt_answers": [],
+              "explanation": "Örnekte verildiği gibi uygun harf seçilerek kelime tamamlanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "جَعَل",
+              "alt_answers": [],
+              "explanation": "C harfinin orta ve baş konumundaki birleşimiyle kelime oluşturulmuştur."
+            },
+            {
+              "label": "3.",
+              "answer": "بَحث",
+              "alt_answers": [],
+              "explanation": "Se harfinin sonda ve bitişik yazımıyla kelime tamamlanmıştır."
+            },
+            {
+              "label": "4.",
+              "answer": "عَبَس",
+              "alt_answers": [],
+              "explanation": "B harfinin ortadaki birleşimiyle kelime tamamlanmıştır."
+            },
+            {
+              "label": "5.",
+              "answer": "تَرَك",
+              "alt_answers": [],
+              "explanation": "T harfinin baştaki yazılışıyla kelime tamamlanmıştır."
+            },
+            {
+              "label": "6.",
+              "answer": "جَد",
+              "alt_answers": [],
+              "explanation": "Cim harfinin sondaki şekliyle kelime tamamlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Elif",
+              "answer": "د – ذ – ر – ز – س – ش",
+              "alt_answers": [],
+              "explanation": "Noktalı harflerin el yazısı pratiği ve kelime okumaları."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "شَرِبَ",
+              "alt_answers": [],
+              "explanation": "Verilen harflerin birleştirilmesiyle oluşan kelime."
+            },
+            {
+              "label": "2.",
+              "answer": "بَزَرَ",
+              "alt_answers": [],
+              "explanation": "Harflerin birleştirilmiş hâlidir."
+            },
+            {
+              "label": "3.",
+              "answer": "دَبَحَ",
+              "alt_answers": [],
+              "explanation": "Harflerin kelime içindeki birleşimi."
+            },
+            {
+              "label": "4.",
+              "answer": "زَادَ",
+              "alt_answers": [],
+              "explanation": "Med harfi (elif) ile birleşen kelime."
+            },
+            {
+              "label": "5.",
+              "answer": "خَرَجَ",
+              "alt_answers": [],
+              "explanation": "Harflerin birleşimiyle oluşan kelime."
+            },
+            {
+              "label": "6.",
+              "answer": "سَبَحَ",
+              "alt_answers": [],
+              "explanation": "Sin harfinin baştaki yazılışı ile birleşen kelime."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yazma ve Okuma Alıştırması",
+              "answer": "ص، ض، ط، ظ، ع، غ harflerinin yazılış ve okuma çalışmaları yapılmıştır.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "Eşleştirme",
+              "answer": "ص - ص, ظ - ظ, غ - غ, ع - ع, ض - ض harfleri karşılıklı eşleştirilmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "10. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yazma ve Okuma Alıştırması",
+              "answer": "ف، ق، ك، ل harflerinin yazılış ve okuma çalışmaları yapılmıştır.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "فَرقَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "وَقَفَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "قَلَمَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "قَطَرَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "فَعَلَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "نَقَدَ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Harflerin farklı formlardaki yazılışlarının tamamlanması etkinliğidir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "hamd",
+              "answer": "ح - م - د",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ilm",
+              "answer": "ع - ل - م",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "qalam",
+              "answer": "ق - ل - م",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "samak",
+              "answer": "س - م - ك",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "walad",
+              "answer": "و - ل - د",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "kataba",
+              "answer": "ك - ت - ب",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ism",
+              "answer": "ا - س - م",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "daftar",
+              "answer": "د - ف - ت - ر",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Kelimelerin dinlenmesi, Harekelenmesi ve okunması etkinliğidir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Verilen kelimelerin doğru kurallara ve harekelerle okunması çalışmasıdır.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "قِسْم",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "فَتَحَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "مَرِضَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "قَوْمِي",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "وَهَبَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "حَرَسَ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "17. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "İsteme‘ ve lâhiz kıraâte’l-kelimât, sümme ikrahâ (Cezm işareti ile harflerin okunması dinlenir ve tekrar edilir).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "18. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "İkra’ el-kelimâti’l-âtiyete (Kelime okuma çalışmaları: min, lem, kul, sel, ente, izen, hamd, yevm, küntüm, entüm, leyse, anhüm).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "19. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "İsteme‘ ve lâhiz kıraâte’l-kelimât, sümme ikrahâ (Şedde işareti ile harflerin okunması dinlenir ve tekrar edilir).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "20. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "20.",
+              "answer": "İkra’ el-kelimâti’l-âtiyete (Şeddeli kelime okuma çalışmaları: sümme, mimme, kerrire, rabbü, tebe, rabbüke, enne, müdde, alleme, küllü, hakku, sebbaha).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "21. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek",
+              "answer": "كَيْفَ ← يَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "1.",
+              "answer": "نَحْنُ ← ن",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "بَعْدَ ← د",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "تِلْكَ ← ك",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "أَنْتَ ← ت",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "يَوْمَ ← م",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "قَبْلَ ← ل",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "عِنْدَ ← د",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "22. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek",
+              "answer": "عَلَّمَ ← عَ / ل / ل / م",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "1.",
+              "answer": "فَهَّمَ ← فَ / ه / ه / م",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "قَدَّرَ ← ق / د / د / ر",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "دَرَّسَ ← د / ر / ر / س",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "24. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek",
+              "answer": "ج + ي + ش = جَيْش",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "1.",
+              "answer": "خ + و + ف = خَوْف",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "ب + ز + د = بَرْد",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "ر + أ + س = رَأْس",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "ن + ج + م + ا = نَجْمَا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "أ + ب + ا = أَبًا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "ش + ج + ر + ة = شَجَرَةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "ز + ه + ر + ة = زَهْرَةٍ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "25. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "قَلَمٌ",
+              "alt_answers": [],
+              "explanation": "Dinleme ve okuma etkinliğidir."
+            },
+            {
+              "label": "2.",
+              "answer": "جَنَّةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "أَبَدًا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "شَهْرٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "عَمَلًا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "طَلَبٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "أُمَّةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "سَنَةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "دَفْتَرٌ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "26. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "إِنَّ",
+              "alt_answers": [],
+              "explanation": "Şeddeli harflerin yazılışı."
+            },
+            {
+              "label": "2.",
+              "answer": "أَنَّ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "رُبِّ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "رُدِّ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "جُلْلَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "عَزْزَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "لَفَفَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "لَعْلَلَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "عَلَّمَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "دَرَرَسَ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أُمَّةٌ → أُمَّةٌ",
+              "alt_answers": [],
+              "explanation": "Örnekteki gibi kelimelerin şeddeli yazılışları tamamlanır."
+            },
+            {
+              "label": "2.",
+              "answer": "بَرَكَةٌ → بَرَكَّةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "جَنَّةٌ → جَنَّةَّةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "تَرْجَمَةٌ → تَرْجَمَّةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "جُمْلَةٌ → جُمْلَّةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "حُزْمَةٌ → حُزْمَّةٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "خَيْرٌ → خَيِّرٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "دَرْسٌ → دَرِّسٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "9.",
+              "answer": "رَقْمٌ → رَقِّمٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "10.",
+              "answer": "صُلْحٌ → صُلِّحٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "11.",
+              "answer": "عَدْلٌ → عَدِّلٌ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "12.",
+              "answer": "قَلَمٌ → قَلِّمٌ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "الْكَلِمَاتُ",
+            "ـً",
+            "ـٌ",
+            "ـٍ"
+          ],
+          "table_rows": [
+            [
+              "مُعَلِّم",
+              "مُعَلِّمًا",
+              "مُعَلِّمٌ",
+              "مُعَلِّمٍ"
+            ],
+            [
+              "مَسْجِد",
+              "مَسْجِدًا",
+              "مَسْجِدٌ",
+              "مَسْجِدٍ"
+            ],
+            [
+              "حَجّ",
+              "حَجًّا",
+              "حَجٌّ",
+              "حَجٍّ"
+            ],
+            [
+              "زَهْرَة",
+              "زَهْرَةً",
+              "زَهْرَةٌ",
+              "زَهْرَةٍ"
+            ],
+            [
+              "مَدْرَسَة",
+              "مَدْرَسَةً",
+              "مَدْرَسَةٌ",
+              "مَدْرَسَةٍ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "فتح",
+              "alt_answers": [],
+              "explanation": "Harflerin kelime başındaki, ortasındaki ve sonundaki yazılışlarına göre birleştirilmesi."
+            },
+            {
+              "label": "2.",
+              "answer": "مدرسة",
+              "alt_answers": [],
+              "explanation": "Mim, dal, ra, sin ve ta harflerinin birleşimi."
+            },
+            {
+              "label": "3.",
+              "answer": "أَسَد",
+              "alt_answers": [],
+              "explanation": "Elife, sin ve dal harflerinin birleşimi."
+            },
+            {
+              "label": "4.",
+              "answer": "لِقَاء",
+              "alt_answers": [],
+              "explanation": "Lam, kaf, elif ve hemze birleşimi."
+            },
+            {
+              "label": "5.",
+              "answer": "مَسْجِد",
+              "alt_answers": [],
+              "explanation": "Mim, sin, cim ve dal harflerinin birleşimi."
+            },
+            {
+              "label": "6.",
+              "answer": "زَبَد",
+              "alt_answers": [],
+              "explanation": "Zay, ba ve dal harflerinin birleşimi."
+            },
+            {
+              "label": "7.",
+              "answer": "كَتَبَ",
+              "alt_answers": [],
+              "explanation": "Kef, ta ve ba harflerinin birleşimi."
+            },
+            {
+              "label": "8.",
+              "answer": "بَحَرَ",
+              "alt_answers": [],
+              "explanation": "Ba, ha ve ra harflerinin birleşimi."
+            },
+            {
+              "label": "9.",
+              "answer": "بَيْن",
+              "alt_answers": [],
+              "explanation": "Ba, ya ve nun harflerinin birleşimi."
+            },
+            {
+              "label": "10.",
+              "answer": "عَبَث",
+              "alt_answers": [],
+              "explanation": "Ayin, ba ve sa harflerinin birleşimi."
+            },
+            {
+              "label": "11.",
+              "answer": "ثَبَت",
+              "alt_answers": [],
+              "explanation": "Se, ba ve ta harflerinin birleşimi."
+            },
+            {
+              "label": "12.",
+              "answer": "طَلَب",
+              "alt_answers": [],
+              "explanation": "Tı, lam ve ba harflerinin birleşimi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "صَبّ",
+              "alt_answers": [],
+              "explanation": "Şeddeli ba harfinin doğru yazılışı."
+            },
+            {
+              "label": "2.",
+              "answer": "تَبْتَ",
+              "alt_answers": [],
+              "explanation": "İki ta ve şeddesiz/cezimli orta ba harfi ile doğru yazılış."
+            },
+            {
+              "label": "3.",
+              "answer": "شَدَّدَ",
+              "alt_answers": [],
+              "explanation": "Şın, dal ve dal harflerinin doğru birleştirilmiş hali."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "اكْتُبْ!",
+              "alt_answers": [],
+              "explanation": "Öğretmen öğrenciye yazmasını söylüyor (müfret müzekker emir)."
+            },
+            {
+              "label": "2.",
+              "answer": "اقْرَأْ!",
+              "alt_answers": [],
+              "explanation": "Öğretmen öğrenciye okumasını söylüyor."
+            },
+            {
+              "label": "3.",
+              "answer": "تَعَالَ!",
+              "alt_answers": [],
+              "explanation": "Erkek öğrenciye buraya gelmesi söyleniyor."
+            },
+            {
+              "label": "4.",
+              "answer": "قُمْ!",
+              "alt_answers": [],
+              "explanation": "Oturduğu yerden kalkması söyleniyor."
+            },
+            {
+              "label": "5.",
+              "answer": "تَعَالَيْ!",
+              "alt_answers": [],
+              "explanation": "Kız öğrenciye buraya gelmesi söyleniyor."
+            },
+            {
+              "label": "6.",
+              "answer": "اكْتُبِي!",
+              "alt_answers": [],
+              "explanation": "Kız öğrenciye yazması söyleniyor (müfret müennes emir)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İstemiç ilel-hivâreyn, sümme e'duhûmâ mea zemîlik.",
+              "alt_answers": [],
+              "explanation": "Diyalogları dinleyin, ardından arkadaşınızla birlikte tekrar edin."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Teâl min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen gel! (Erkek için)"
+            },
+            {
+              "label": "2.",
+              "answer": "Teâlî min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen gel! (Kız için)"
+            },
+            {
+              "label": "3.",
+              "answer": "İclis min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen otur! (Erkek için)"
+            },
+            {
+              "label": "4.",
+              "answer": "İclisî min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen otur! (Kız için)"
+            },
+            {
+              "label": "5.",
+              "answer": "Uktub min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen yaz! (Erkek için)"
+            },
+            {
+              "label": "6.",
+              "answer": "Uktubî min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen yaz! (Kız için)"
+            },
+            {
+              "label": "7.",
+              "answer": "İkra' min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen oku! (Erkek için)"
+            },
+            {
+              "label": "8.",
+              "answer": "İkra'î min fadlik!",
+              "alt_answers": [],
+              "explanation": "Lütfen oku! (Kız için)"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kelimeleri doğru telaffuz ederek kısa ve uzun ünlü (med harfi) arasındaki farkı kavrayınız.",
+              "alt_answers": [],
+              "explanation": "Med harfleri (elif, vav, ye) kendinden önceki harfin harekesini uzatır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "قَالَ - كَانَ - قَامَ - زéتُوْنٌ - يَكُوْنُ - قُلُوْبٌ - صَغِيْرٌ - كَبِيْرٌ - نَظِيْفٌ",
+              "alt_answers": [],
+              "explanation": "Noktalı harfler üzerinden yazma çalışması yapılarak kelimeler doğru şekilde okunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "عَمَّةٌ",
+              "alt_answers": [],
+              "explanation": "Amca sözcüğünün (عَمّ) sonuna müenneslik te (ة) eklenerek hala (عَمَّة) elde edilir."
+            },
+            {
+              "label": "2.",
+              "answer": "خَالَةٌ",
+              "alt_answers": [],
+              "explanation": "Dayı sözcüğünün (خَال) sonuna müenneslik te (ة) eklenerek teyze (خَالَة) elde edilir."
+            },
+            {
+              "label": "3.",
+              "answer": "طَالِبَةٌ",
+              "alt_answers": [],
+              "explanation": "Erkek öğrenci sözcüğünün (طَالِب) sonuna müenneslik te (ة) eklenerek kız öğrenci (طَالِبَة) elde edilir."
+            },
+            {
+              "label": "4.",
+              "answer": "جَمِيلَةٌ",
+              "alt_answers": [],
+              "explanation": "Erkekler için kullanılan güzel sıfatının (جَمِيل) sonuna müenneslik te (ة) eklenerek dişil hale getirilir."
+            },
+            {
+              "label": "5.",
+              "answer": "مُدِيرَةٌ",
+              "alt_answers": [],
+              "explanation": "Müdür sözcüğünün (مُدِير) sonuna müenneslik te (ة) eklenerek kadın müdür (مُدِيرَة) elde edilir."
+            },
+            {
+              "label": "6.",
+              "answer": "صَدِيقَةٌ",
+              "alt_answers": [],
+              "explanation": "Erkek arkadaş sözcüğünün (صَدِيق) sonuna müenneslik te (ة) eklenerek kız arkadaş (صَدِيقَة) elde edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Dinleme ve Okuma",
+              "answer": "Kelime çiftleri arasındaki harf, hareke ve anlam farkı dinlenmiş ve okunmuştur.",
+              "alt_answers": [],
+              "explanation": "Örnek kelimeler: مَدْرَسَة (okul) - مُدَرِّسَة (kadın öğretmen), حَمَام (güvercin) - حَمَّام (banyo), سَبَحَ (yüzdü) - سَبَّحَ (tespih çekti/tesbih etti)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَمَل",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre doğru duyulan kelime işaretlenir."
+            },
+            {
+              "label": "2.",
+              "answer": "سُؤَال",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre doğru duyulan kelime işaretlenir."
+            },
+            {
+              "label": "3.",
+              "answer": "سَيْف",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre doğru duyulan kelime işaretlenir."
+            },
+            {
+              "label": "4.",
+              "answer": "ثَوَاب",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre doğru duyulan kelime işaretlenir."
+            },
+            {
+              "label": "5.",
+              "answer": "نَظَر",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine göre doğru duyulan kelime işaretlenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "*",
+              "answer": "ج . ب . ا . ل",
+              "alt_answers": [],
+              "explanation": "Kelime harflerine ayrılmıştır."
+            },
+            {
+              "label": "1.",
+              "answer": "ح . ج . ا . ب",
+              "alt_answers": [],
+              "explanation": "Kelime harflerine ayrılmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "ر . س . و . ل",
+              "alt_answers": [],
+              "explanation": "Kelime harflerine ayrılmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "ج . ن . و . ب",
+              "alt_answers": [],
+              "explanation": "Kelime harflerine ayrılmıştır."
+            },
+            {
+              "label": "4.",
+              "answer": "ر . ح . ي . م",
+              "alt_answers": [],
+              "explanation": "Kelime harflerine ayrılmıştır."
+            },
+            {
+              "label": "5.",
+              "answer": "ك . ر . ي . م",
+              "alt_answers": [],
+              "explanation": "Kelime harflerine ayrılmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

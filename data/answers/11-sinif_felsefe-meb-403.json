@@ -11,7 +11,7 @@
   "title": "Felsefe Dersi 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/felsefe-dersi-11sinif-ders-kitabi_20261003_214213_339.pdf",
   "pdf_hash": "cf0936bb7cceda94615e1e587c4fbeabe21bb5980500e74662c0cd7221ef104e",
-  "updated_at": "2026-12-29T23:36:11.051053+00:00",
+  "updated_at": "2026-12-30T05:56:41.847829+00:00",
   "pages": {
     "16": {
       "page": 16,
@@ -9258,6 +9258,76 @@
                 "Toplumsal olaylar karşısında bilimsel ve eleştirel düşünme becerimi geliştirdim."
               ],
               "explanation": "Etkinliğin öğrenciye sağladığı bilişsel ve tutumsal kazanımların özetlendiği kısımdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "99": {
+      "page": 99,
+      "pdf_page": 99,
+      "activities": [
+        {
+          "title": "Aşağıdaki metnin sonuna düşüncenin akışına göre getirilebilecek ifadeyi işaretleyiniz.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bir delil, teist bir düşünür tarafından rasyonel ve makul kabul edilirken aynı delil ateist bir düşünür tarafından irrasyonel kabul edilebilir.",
+              "alt_answers": [],
+              "explanation": "Metinde delillerin ifade ettiği anlamın kişiden kişiye değişebileceği vurguladığından, aynı delilin teist ve ateist düşünürler tarafından farklı rasyonellikte değerlendirilebileceği sonucu çıkarılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Aşağıda eksik bırakılan paragrafları uygun biçimde tamamlayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çünkü inanç; akılla desteklendiğinde dogmatizmden uzaklaşır, bireyin inancını sorgulayarak ve anlamlandırarak benimsemesini sağlar.",
+              "alt_answers": [
+                "Dinlerin temel iddialarının rasyonel temellere oturtulması, inancın daha sağlam bir temelde yükselmesini ve eleştirilere karşı savunulabilir olmasını sağlar.",
+                "İnsan aklı, inancın doğrularını kavramaya ve anlamlandırmaya çalıştığı için bu temellendirme kaçınılmaz bir ihtiyaç olarak ortaya çıkar."
+              ],
+              "explanation": "Dinî iddiaların sadece körü körüne kabul edilmesi yerine akılla desteklenmesi felsefi açıdan temellendirme gereksinimini doğurur."
+            },
+            {
+              "label": "2.",
+              "answer": "Bu durum, dinin yalnızca ruhban sınıfının tekeline bırakılamayacak kadar evrensel ve bireysel bir tecrübe olduğunu gösterir.",
+              "alt_answers": [
+                "Thomas Aquinas'ın bu yaklaşımı, sıradan bireylerin de akıllarını kullanarak inanç esaslarını anlayabileceği fikrine dayanır.",
+                "Kilise babalarının otoritesine karşı çıkan bu anlayış, inancın bireysel kavrayışa açık olduğunu savunur."
+              ],
+              "explanation": "Thomas Aquinas skolastik felsefede akıl ve inanç uzlaşmasını savunurken dinin anlaşılmasında bireysel akıl yürütmeye önem vermiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Vahiy insanın bilmediği alanlarda rehberlik ederken, akıl bu bilgileri anlamlandırma ve sistemleştirme işlevini üstlenir.",
+              "alt_answers": [
+                "İbn Sina'ya göre zorunlu varlık olan Tanrı'nın idrak edilmesinde ve kanıtlanmasında akıl ile vahiy birbiriyle uyum içindedir.",
+                "Mümkün varlıkların varoluş gayesini anlamak için hem ilahi bilgiye hem de akli delillere ihtiyaç duyulur."
+              ],
+              "explanation": "İslam felsefesinde İbn Sina gibi filozoflar, akıl ve inancın (vahiy) birbirini destekleyen iki temel bilgi kaynağı olduğunu savunurlar."
+            },
+            {
+              "label": "4.",
+              "answer": "Çünkü mantık, doğru düşünmenin yasalarını koyarak diğer bilimlerin ve felsefi argümanların tutarlı, geçerli ve sistemli olmasını sağlar.",
+              "alt_answers": [
+                "Mantık disiplini, skolastik filozofların Tanrı'yı ve evreni anlamaya çalışırken kullandıkları en temel akıl yürütme araçlarını sunar.",
+                "Orta Çağ'da bilimler mantığın temelleri üzerine inşa edildiği için mantık diğer tüm alanların ön koşulu kabul edilmiştir."
+              ],
+              "explanation": "Skolastik felsefede Aristotelesçi gelenek benimsendiğinden, doğru akıl yürütmenin anahtarı olan mantık bilimi diğer bilimlerin temeline yerleştirilmiştir."
             }
           ],
           "table_headers": [],

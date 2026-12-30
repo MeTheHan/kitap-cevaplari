@@ -11,7 +11,7 @@
   "title": "Felsefe Dersi 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/felsefe-dersi-10sinif-ders-kitabi_20261013_140018_786.pdf",
   "pdf_hash": "93fce12600aea45e0d4fcd5c11d0059e4e5e9022cf41457f64e6c35da3713347",
-  "updated_at": "2026-12-29T23:32:05.820624+00:00",
+  "updated_at": "2026-12-30T05:56:22.483212+00:00",
   "pages": {
     "18": {
       "page": 18,
@@ -8862,6 +8862,253 @@
                 "Bilimsel bilgi sistemli ve sınanabilirken, astroloji gibi sözde bilimler her duruma uyarlanabilen genel önermeler barındırır."
               ],
               "explanation": "Önder'in vurguladığı kriterler bilimin ayırt edici metodolojik özelliklerini oluştururken, Nurten'in yaklaşımları dogmatik ve sınanamaz nitelikler taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "95": {
+      "page": 95,
+      "pdf_page": 95,
+      "activities": [
+        {
+          "title": "Mağara Benzetmesi Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Gerçeklik:",
+              "answer": "Mağaradaki nesnelerin gölgelerini oluşturan asıl nesneler ve mağara dışındaki gerçek dünyadır.",
+              "alt_answers": [
+                "Zihinden bağımsız olarak var olan asıl nesne ve olgulardır.",
+                "Mağaranın dışındaki gerçek varlık alanını temsil eder."
+              ],
+              "explanation": "Platon felsefesinde gerçeklik, insanın algılarından bağımsız olarak varlığını sürdüren idealar dünyası veya somut nesnelerdir."
+            },
+            {
+              "label": "1. Doğruluk:",
+              "answer": "Mağaradaki tutsakların gördüğü gölgelerin arkasındaki gerçek nesnelerin bilgisine ulaşma durumudur.",
+              "alt_answers": [
+                "Düşünce ve yargıların nesnesine uygunluk durumu.",
+                "Zihindeki bilginin dış dünyadaki gerçeklikle uyuşmasıdır."
+              ],
+              "explanation": "Doğruluk bir bilgi türüdür ve bilginin nesnesine uygunluğunu ifade eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Mağaradaki tutsakların duvarda gördüğü gölgeler sanıyı (görüyü), zincirlerden kurtulup dışarıdaki güneşi ve nesneleri gören kişinin ulaştığı durum ise bilgiyi temsil eder.",
+              "alt_answers": [
+                "Sanı, duyularımızla elde ettiğimiz yanıltıcı görünüşlerdir; bilgi ise akılla ulaşılan kesin ve nesnel gerçekliktir.",
+                "Gölgeler sıradan insanların yanılgı dolu sanılarını, dışarıdaki gerçekler ise hakiki bilgiyi simgeler."
+              ],
+              "explanation": "Platon'a göre sanı (doxa) duyusal dünyanın geçici nesnelerine yöneliktir, bilgi (episteme) ise ideaların kalıcı dünyasını konu alır."
+            },
+            {
+              "label": "3.",
+              "answer": "Gerçeklik var olanın kendisiyken (mağara dışındaki nesneler), doğruluk bu gerçekliğin zihinde doğru olarak yansıtılması ve kavranmasıdır.",
+              "alt_answers": [
+                "Gerçeklik ontolojik bir durumdur, doğruluk ise epistemolojik bir değerdir.",
+                "Gerçeklik mağarada veya dışarıda var olan nesnelerin varlığıdır, doğruluk ise bunların doğru bilinmesidir."
+              ],
+              "explanation": "Gerçeklik nesnel bir temele dayanır, doğruluk ise o gerçekliğe ilişkin kurulan yargının değeridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kavram Yanılgıları Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfadeler",
+            "Bilgi",
+            "Sanı",
+            "Doğru",
+            "Gerçek"
+          ],
+          "table_rows": [
+            [
+              "Dünya, Güneş'in etrafında döner.",
+              "✓",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "Bu film çok güzel.",
+              "",
+              "✓",
+              "",
+              "✓"
+            ],
+            [
+              "Elimde tuttuğum bu tebeşir beyazdır.",
+              "✓",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "Bilimsel olarak kanıtlanan X ilacı Y hastalığına iyi gelir.",
+              "✓",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "İnsanların tümü, iyi olanı yaptığından erdemlidir.",
+              "",
+              "✓",
+              "",
+              "✓"
+            ],
+            [
+              "Yarın yağmur yağacak.",
+              "",
+              "✓",
+              "",
+              ""
+            ],
+            [
+              "Su, deniz seviyesinde 100°C'ta kaynar.",
+              "✓",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "Masanın üzerinde kırmızı bir elma var.",
+              "✓",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "Çölde tarım yapılabilir.",
+              "✓",
+              "",
+              "✓",
+              "✓"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "194": {
+      "page": 194,
+      "pdf_page": 194,
+      "activities": [
+        {
+          "title": "Bilgi Alanları Sınıflandırma Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgi Alanı",
+            "Bilim",
+            "Bilim Olmayan",
+            "Gerekçe"
+          ],
+          "table_rows": [
+            [
+              "Alternatif tıp",
+              "",
+              "✓",
+              "Deneysel ve ampirik kanıt süreçlerinden tam olarak yoksundur."
+            ],
+            [
+              "Astroloji",
+              "",
+              "✓",
+              "Gök cisimlerinin insan karakteri üzerindeki etkileri test edilemez ve yanıltıcıdır."
+            ],
+            [
+              "Astronomi",
+              "✓",
+              "",
+              "Evrendeki gök cisimlerini gözlem, deney ve matematiksel modellerle inceler."
+            ],
+            [
+              "Biyoloji",
+              "✓",
+              "",
+              "Doğal olayları gözlemleyerek kanıt sunar ve test edilebilir."
+            ],
+            [
+              "Eczacılık",
+              "✓",
+              "",
+              "Kimyasal ve biyolojik yöntemlerle ilaçları inceler, bilimsel temele dayanır."
+            ],
+            [
+              "Feng Shui",
+              "",
+              "✓",
+              "Mekânsal enerjileri düzenleme iddiası bilimsel yöntemlerle test edilemez."
+            ],
+            [
+              "Grafoloji",
+              "",
+              "✓",
+              "El yazısından kişilik analizi yapma iddiası deneysel olarak doğrulanamaz."
+            ],
+            [
+              "Horoskop",
+              "",
+              "✓",
+              "Burç yorumları genel geçer ve nesnel kanıtlardan uzaktır."
+            ],
+            [
+              "Jeoloji",
+              "✓",
+              "",
+              "Yerin yapısını, taşları ve yer kabuğu hareketlerini bilimsel yöntemlerle inceler."
+            ],
+            [
+              "Meteoroloji",
+              "✓",
+              "",
+              "Atmosfer olaylarını gözlem, ölçüm ve sayısal modellerle analiz eder."
+            ],
+            [
+              "Numeroloji",
+              "",
+              "✓",
+              "Sayıların mistik anlamları olduğu iddiası deneysel temele dayanmaz."
+            ],
+            [
+              "Tıp",
+              "✓",
+              "",
+              "İnsan sağlığını koruma ve hastalıkları tedavi etme çalışmalarını bilimsel verilerle yürütür."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Sınıf Tartışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tartışma",
+              "answer": "Bilgi alanlarını sınıflandırırken ölçüt olarak olgusal denetlenebilirlik, gözlemlenebilirlik ve test edilebilirlik temel alınmıştır.",
+              "alt_answers": [
+                "Bilimsel olan ile olmayan ayrımında nesnel kanıt sunabilme ve ampirik yöntemler kullanılabilmesi ölçüt kabul edilmiştir.",
+                "Sınır çizme probleminde en temel ölçüt, iddiaların yanlışlanabilir olmasıdır."
+              ],
+              "explanation": "Bilim felsefesinde bir alanın bilim sayılabilmesi için yönteminin sistematik, ampirik ve denetlenebilir olması gerekmektedir."
             }
           ],
           "table_headers": [],
