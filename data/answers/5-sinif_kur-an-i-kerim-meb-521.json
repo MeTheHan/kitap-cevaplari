@@ -1,0 +1,3657 @@
+{
+  "grade": 5,
+  "grade_slug": "5-sinif",
+  "grade_label": "5. Sınıf",
+  "subject_slug": "kur-an-i-kerim",
+  "subject": "Kur'an-ı Kerim",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "kur-an-i-kerim-meb-521",
+  "book_id": "5-sinif_kur-an-i-kerim-meb-521",
+  "title": "Kur'an-ı Kerim 5.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-5sinif-ders-kitabi_20261003_191114_704.pdf",
+  "pdf_hash": "27c0345324c93d205f1de1862dfdcf0f3f17b8638dc77121c502f5116f9b1500",
+  "updated_at": "2026-12-31T23:45:49.433523+00:00",
+  "pages": {
+    "11": {
+      "page": 11,
+      "pdf_page": 11,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ezanın ve Kur'an-ı Kerim'in dilinin Arapça olması, İslam'ın ibadet ve mesaj dilinde birlik ve bütünlüğün sağlanmasında, tahrif olmaksızın korunmasında ve evrensel mesajın ilk kaynağıyla doğrudan bağ kurmada önemli bir rol oynamaktadır.",
+              "alt_answers": [
+                "İslam ibadetlerinin evrensel dili olan Arapça, Kur'an'ın orijinal metninin korunmasını ve dünyanın her yerindeki Müslümanların ortak bir ibadet dilinde buluşmasını sağlar.",
+                "Kur'an-ı Kerim ve ezan dili, tüm dünyadaki Müslümanların dini konularda ortak bir paydada buluşmasını ve dini metinlerin aslına uygun aktarılmasını kolaylaştırır."
+              ],
+              "explanation": "Arapça, Kur'an'ın indirildiği dil olduğu için ibadetlerde (ezan, namaz vb.) bu dilin korunması dinin aslî özelliklerinin evrensel düzeyde yaşatılmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kavramlar",
+              "answer": "Öğrencinin bildiği kavramların altındaki kutucukları işaretlemesi beklenir.",
+              "alt_answers": [
+                "Mahreç, Euzübesmele, Hareke, Dua ve İstiğfar kavramlarından bilinenler işaretlenir.",
+                "Öğrencinin aşina olduğu dini kavramların altındaki kutucuklar tiklenir."
+              ],
+              "explanation": "Kur'an-ı Kerim dersinde sıkça geçen temel terimlerin öğrenci tarafından tanınıp tanınmadığını yoklar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "1. Etkinlik: Kur'an-ı Kerim'i Öğrenmenin Önemi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Etkinlik Adımları",
+              "answer": "Kur'an-ı Kerim'i öğrenmenin önemi hakkındaki düşünceler sınıfta arkadaşlara sorulur ve maddeler hâlinde not edilir.",
+              "alt_answers": [
+                "Kur'an okumanın ve öğrenmenin insana huzur verdiğine ve sevap kazandırdığına yönelik görüşler derlenir.",
+                "Arkadaşların Kur'an öğrenmek hakkındaki fikirleri dinlenip ortak maddeler çıkarılır."
+              ],
+              "explanation": "Öğrencilerin Kur'an-ı Kerim'i öğrenmenin dini ve bireysel önemini kavrayabilmesi amacıyla yapılan interaktif bir sınıf içi çalışmadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "2. Etkinlik: Kur'an'ı Oku, Anla, Yaşa!",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Kur'an-ı Kerim'in indiriliş amacı sadece okunması değil, aynı zamanda ayetleri üzerinde düşünülmesi ve akıl sahiplerinin öğüt almasıdır.",
+              "alt_answers": [
+                "Sadece okumak yeterli olmayıp, ayetlerin anlamını düşünüp hayatımıza rehber edinmeliyiz.",
+                "Kur'an, ayetleri üzerinde derinlemesine düşünülerek öğüt alınması için indirilmiştir."
+              ],
+              "explanation": "Sad suresi 29. ayet mealine dayanarak Kur'an'ı okumanın yanında anlamanın ve tefekkür etmenin de temel amaç olduğu vurgulanmıştır."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "Kur'an-ı Kerim'i anlamak; bize doğru yolu gösterir, adaleti ve iyiliği öğütler, ahlaki değerlerimizi geliştirerek hayatımızı güzelleştirir.",
+              "alt_answers": [
+                "Ayetlerde yer alan ilahi emirleri anladığımızda güzel davranışlar sergiler ve huzurlu bir yaşam süreriz.",
+                "Kur'an'ın mesajlarını kavramak iyi bir insan olmamızı sağlar ve dünya-ahiret dengemizi kurar."
+              ],
+              "explanation": "Ayetin mesajından hareketle ilahi bilgilerin insan hayatına yön vererek ahlaki ve manevi güzellikler katacağı açıklanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Etkinlik Adı",
+              "answer": "Kur'an-ı Kerim'i Okumaya Euzübesmele ile Başlıyorum",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çünkü Kur'an-ı Kerim Yüce Allah'ın kelamıdır; onu doğru öğrenmek ve anlamak dünyada huzurlu, ahirette ise mutlu bir hayat yaşayabilmemiz için rehberimizdir.",
+              "alt_answers": [
+                "Yüce kitabımız Kur'an'ı öğrenmek, Allah'ın emir ve yasaklarını doğru anlayıp hayatımıza rehber edinmemizi sağlar.",
+                "Hayatımızı Allah'ın rızasına uygun düzenleyebilmek için Kur'an-ı Kerim'i öğrenmek büyük önem taşır."
+              ],
+              "explanation": "Kur'an-ı Kerim, insanlığa doğru yolu gösteren ilahi bir rehber olduğu için onu öğrenmek her Müslüman'ın temel sorumluluğudur."
+            },
+            {
+              "label": "2.",
+              "answer": "Çünkü Kur'an-ı Kerim'i okumak Yüce Allah'ın emridir ve okuyana sevap kazandıran ibadet niteliğinde bir eylemdir.",
+              "alt_answers": [
+                "Kur'an okumak hem Allah'a ibadet etme bilincini kazandırır hem de okuyana manevi kazanç ve sevap sağlar.",
+                "İlahi kelamı seslendirmek ve anlamaya çalışmak başlı başına bir ibadettir."
+              ],
+              "explanation": "Sevgili Peygamberimiz ve ayetler Kur'an okumanın ibadet olduğunu ve insanı Allah'a yaklaştırdığını bildirmektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "İstiaze: Eûzü billâhi mineşşeytânirracîm (Kovulmuş şeytanın şerrinden Allah'a sığınırım). Besmele: Bismillâhirrahmânirrahîm (Esirgeyen ve bağışlayan Allah'ın adıyla).",
+              "alt_answers": [
+                "Okumaya başlarken önce 'Eûzü billâhi mineşşeytânirracîm' denir, ardından 'Bismillâhirrahmânirrahîm' okunur.",
+                "Şeytandan Allah'a sığınmak için istiaze, işe Allah'ın adıyla başlamak için ise besmele çekilir."
+              ],
+              "explanation": "Kur'an okumadan önce şeytanın vesvesesinden korunmak için istiaze, rahmet ve bereket vesilesi olarak da besmele çekilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Kur'an-ı Kerim'e abdestli dokunulur, okunacağı zaman sessizce ve dikkatle dinlenir, yüksek yerlerde muhafaza edilir ve besmeleyle başlanır.",
+              "alt_answers": [
+                "Müslümanlar Kur'an okurken abdest alır, onu hürmetle dinler ve temiz yerlerde saklarlar.",
+                "Kitaba duyulan saygı abdest alma, saygıyla dinleme ve yüksekte tutma gibi davranışlarla gösterilir."
+              ],
+              "explanation": "Kur'an-ı Kerim ilahi kelam olduğu için maddi ve manevi temizlikle birlikte büyük bir hürmet gösterilerek okunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Seslendirme Çalışması",
+              "answer": "Kur'an harfleri (elif, be, te, se, cim, hâ, hı, dal, zel, ra, ze, sin, şin, sad, dad, tığ, zığ, ayın, gayın, fe, kaf, kef, lÂm, mim, nun, vav, he, ye) öğretmen rehberliğinde mahreçlerine dikkat edilerek seslendirilir ve doğru olanlar işaretlenir.",
+              "alt_answers": [
+                "Harflerin çıkış yerlerine (mahreç) uygun olarak doğru seslendirmesi yapılır.",
+                "Kur'an alfabesindeki harfler sırasıyla okunarak öğretmen kontrolünde onaylanır."
+              ],
+              "explanation": "Kur'an-ı Kerim okumaya geçiş aşamasında harflerin doğru seslendirilmesi ve ağız çıkış yerlerinin (mahreç) kavranması temel esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6. Adım",
+              "answer": "Harfleri telaffuz ederken mahreçlerine (çıkış yerlerine) dikkat edilmeli, kalın ve ince harfler ayırt edilmeli, peltek harfler dili dişlerin arasına hafifçe koyarak okunmalıdır.",
+              "alt_answers": [
+                "Her harfin kendine özgü ses değerine, kalınlık-incelik özelliğine ve mahrecine özen gösterilmelidir.",
+                "Peltek harfler doğru telaffuz edilmeli ve öğretmen uyarıları dikkate alınmalıdır."
+              ],
+              "explanation": "Kur'an harflerinin doğru okunması anlam bozulmalarını önlemek için çok önemlidir. Özellikle peltek ve kalın harflerde mahreç kontrolü yapılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Harflerin Mahreçleri Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Harf",
+            "Mahreç (Çıkış Yeri)",
+            "Türkçedeki Karşılığı"
+          ],
+          "table_rows": [
+            [
+              "ر",
+              "Dil ucu ile ön dişlerin üstündeki damak",
+              "\"R\" harfi gibidir."
+            ],
+            [
+              "ز",
+              "Dil ucu ile ön dişlerin üst yüzeyi",
+              "\"Z\" harfi gibidir."
+            ],
+            [
+              "س",
+              "Dil ucu ile ön dişlerin üst yüzeyi",
+              "\"S\" harfi gibidir."
+            ],
+            [
+              "ش",
+              "Dil ve üst damak ortası",
+              "\"Ş\" harfi gibidir."
+            ],
+            [
+              "ص",
+              "Dil ucu ile ön dişlerin üst yüzeyi",
+              "\"S\" harfinin kalın söylenen hâli gibidir (Sa)."
+            ],
+            [
+              "ض",
+              "Dil kenarı ile üst azı dişler",
+              "\"D\" ve \"Z\" harflerinin kalın hâlleri gibi söylenen iki tercihli bir harftir (Da-Za)."
+            ],
+            [
+              "ط",
+              "Dil ucu ile ön diş dipleri",
+              "\"T\" harfinin kalınlaştırılmış hâli gibidir (Ta)."
+            ],
+            [
+              "ظ",
+              "Dil ucu ile ön diş uçları",
+              "\"Z\" harfinin kalın ve dar söylenen hâli gibidir (Zı)."
+            ],
+            [
+              "ع",
+              "Boğaz ortası",
+              "Bağlamına göre \"A, İ, U ve Ğ\" gibi okunabilen bir harftir."
+            ],
+            [
+              "غ",
+              "Boğazın ağza en yakın kısmı",
+              "\"Ğ\" harfinin kalınlaştırılmış hâli gibidir (Ğa)."
+            ],
+            [
+              "ف",
+              "Üst ön diş uçlarıyla alt dudağın içi",
+              "\"F\" harfi gibidir."
+            ],
+            [
+              "ق",
+              "Dil kökü ve üst damak",
+              "\"G\" harfinin kalınlaştırılmış hâli gibidir (Ga)."
+            ],
+            [
+              "ك",
+              "Dil kökü ve küçük dil önü",
+              "\"K\" harfi gibidir."
+            ],
+            [
+              "ل",
+              "Dilin iki kenarı ucu ve üst damak",
+              "\"L\" harfi gibidir."
+            ],
+            [
+              "م",
+              "Alt ve üst dudak",
+              "\"M\" harfi gibidir."
+            ],
+            [
+              "ن",
+              "Dil ucu ile iki üst ön diş etleri",
+              "\"N\" harfi gibidir."
+            ],
+            [
+              "و",
+              "Alt ve üst dudak",
+              "\"V\" harfi gibidir."
+            ],
+            [
+              "ه",
+              "Boğaz sonu",
+              "\"H\" harfi gibidir."
+            ],
+            [
+              "ى",
+              "Dil ve üst damak ortası",
+              "\"Y\" harfi gibidir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Kur'an-ı Kerim harflerinin mahreç ve Türkçedeki karşılıklarını gösteren resmi ders kitabı tablosudur."
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "6. Etkinlik: Kur'an Harflerini Yazıyorum",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Harf Adı",
+            "Yazım Yönergesi"
+          ],
+          "table_rows": [
+            [
+              "Elif",
+              "Yukarıdan aşağıya doğru düz bir çizgi şeklinde yazılır."
+            ],
+            [
+              "Be",
+              "Sağdan sola doğru yay şeklinde çizilir, altına bir nokta konur."
+            ],
+            [
+              "Te",
+              "Sağdan sola doğru yay şeklinde çizilir, üstüne iki nokta konur."
+            ],
+            [
+              "Se",
+              "Sağdan sola doğru yay şeklinde çizilir, üstüne üç nokta konur."
+            ],
+            [
+              "Cim",
+              "Önce kıvrık baş kısmı yapılır, ardından alttaki çanak kısmı tamamlanır ve içine bir nokta konur."
+            ],
+            [
+              "Ha",
+              "Önce kıvrık baş kısmı yapılır, ardından alttaki çanak kısmı tamamlanır (noktasız)."
+            ],
+            [
+              "Hı",
+              "Önce kıvrık baş kısmı yapılır, ardından alttaki çanak kısmı tamamlanır, üstüne bir nokta konur."
+            ],
+            [
+              "Dal",
+              "Yukarıdan sağa ve aşağıya doğru kıvrılarak yazılır."
+            ],
+            [
+              "Zal",
+              "Dal harfi gibi yazılır ve üstüne bir nokta konur."
+            ],
+            [
+              "Ra",
+              "Yukarıdan sağa ve aşağıya doğru meyilli/kıvrık bir şekilde yazılır."
+            ],
+            [
+              "Zay",
+              "Ra harfi gibi yazılır ve üstüne bir nokta konur."
+            ],
+            [
+              "Sin",
+              "Üç küçük dişi yapıldıktan sonra uzun bir çanakla tamamlanır."
+            ],
+            [
+              "Şın",
+              "Sin harfi gibi yazılır ve üstüne üç nokta konur."
+            ],
+            [
+              "Sad",
+              "Önce oval bir baş kısmı yapılır, ardından çanakla tamamlanır."
+            ],
+            [
+              "Dad",
+              "Sad harfi gibi yazılır ve üstüne bir nokta konur."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "6. Etkinlik (Devamı): Kur'an Harflerini Yazıyorum",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Harf Adı",
+            "Yazım Yönergesi"
+          ],
+          "table_rows": [
+            [
+              "Tı",
+              "Yukarı doğru kavisli bir gövde ve üzerine dikey elif harfi çizilerek yazılır."
+            ],
+            [
+              "Zı",
+              "Tı harfi gibi yazılır ve üstüne bir nokta konur."
+            ],
+            [
+              "Ayn",
+              "Üstte küçük bir kavis ve altta büyük bir çanak kavis ile yazılır."
+            ],
+            [
+              "Gayn",
+              "Ayn harfi gibi yazılır ve üstüne bir nokta konur."
+            ],
+            [
+              "Fe",
+              "Küçük yuvarlak bir baş ve sağdan sola uzanan çanak kısmı ile yazılır, üstüne bir nokta konur."
+            ],
+            [
+              "Kaf",
+              "Yuvarlak derin bir çanak ve üstüne iki nokta konularak yazılır."
+            ],
+            [
+              "Kef",
+              "Yukarıdan aşağı ve sağdan sola çizilen ana gövde ile içindeki süslemesiyle yazılır."
+            ],
+            [
+              "Lam",
+              "Yukarıdan aşağı inip altta geniş bir kavisle yukarı dönerek yazılır."
+            ],
+            [
+              "Mim",
+              "Küçük yuvarlak baş kısmı ve aşağıya inen kuyruğu ile yazılır."
+            ],
+            [
+              "Nun",
+              "Ortasında bir nokta bulunan çanak şeklinde yazılır."
+            ],
+            [
+              "Vav",
+              "Küçük yuvarlak baş ve aşağıya doğru kıvrılan kuyrukla yazılır."
+            ],
+            [
+              "He",
+              "İç içe kıvrımlı halka şeklinde yazılır."
+            ],
+            [
+              "Ye",
+              "Altta kıvrımlı uzun bir çanak şeklinde yazılır, altına iki nokta konur."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Elif, be, te, te, cim, ha, hı, dal, zel, ra, ze, sin, şin, sad, dat, tığ, zığ, ayn, gayın, fe, kaf, küf, lam, mim, nun, vav, he, lam-elif, ye",
+              "alt_answers": [
+                "Kur'an harfleri Elif'ten başlayıp Ye harfi ile biten 28 harfli Arap alfabesi sırasıyla okunur.",
+                "Harfler klasik elifba sırasına göre seslendirilir."
+              ],
+              "explanation": "Kur'an harfleri sağdan sola doğru yazılan Arap alfabesinin geleneksel sıralamasına göre okunur."
+            },
+            {
+              "label": "2. Kalın harfler",
+              "answer": "Sad, dat, tığ",
+              "alt_answers": [
+                "Hı, zığ, gayın",
+                "Kaf, tığ, sad"
+              ],
+              "explanation": "Kalın (istila) harfler okunurken ses ağız içinde kalınlaşır."
+            },
+            {
+              "label": "2. İnce harfler",
+              "answer": "Elif, be, te",
+              "alt_answers": [
+                "Cim, dal, ra",
+                "Sin, lam, mim"
+              ],
+              "explanation": "İnce harfler okunurken ses ince çıkar ve kalınlaştırılmaz."
+            },
+            {
+              "label": "2. Peltek harfler",
+              "answer": "Te, zel, zığ",
+              "alt_answers": [
+                "Peltek te, peltek zel, peltek zığ",
+                "S, z ve z harflerinin dil ucu dişlerin ucuna değdirilerek söylenen şekilleri"
+              ],
+              "explanation": "Peltek harfler söylenirken dil ucu iki ön dişin ucuna hafifçe değdirilir."
+            },
+            {
+              "label": "2. Boğaz harfleri",
+              "answer": "Ha, ayn, he",
+              "alt_answers": [
+                "Hı, gayn, ha",
+                "Boğazın farklı bölgelerinden çıkan harfler"
+              ],
+              "explanation": "Boğaz harfleri boğazın ortası, başı ve sonundan çıkarılan gırtlak sesleridir."
+            },
+            {
+              "label": "3.",
+              "answer": "Mahreç, harflerin çıkış yeri demektir. Kur'an harflerinin ağız içinde boğaz, dudak, dil ve damak gibi hangi noktadan telaffuz edildiğini ifade eder.",
+              "alt_answers": [
+                "Harflerin seslendirildiği anatomik çıkış noktalarına mahreç denir.",
+                "Her harfin gırtlak, dil veya dudakta dayandığı ses merkezidir."
+              ],
+              "explanation": "Kur'an'ı usulüne uygun okumak için her harfin mahrecini bilmek şarttır."
+            },
+            {
+              "label": "4.",
+              "answer": "Harfler mahreçlerine uygun okunmadığı takdirde kelimelerin ve ayetlerin anlamları bozulabilir, hatta anlam tamamen değişebilir.",
+              "alt_answers": [
+                "Anlam kaymalarını önlemek ve Kur'an'ı aslına uygun okumak için mahreçlere dikkat edilmelidir.",
+                "Kelime anlamlarının yanlış anlaşılmaması için her harf kendi çıkış yerinden telaffuz edilmelidir."
+              ],
+              "explanation": "Tecvid ve mahreç kuralları Kur'an'ın anlam bütünlüğünü korumak için büyük önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görev",
+              "answer": "Kur'an harflerini içeren bilgi kartları hazırlanır, karıştırılır ve süre tutularak alfabe sırasına göre doğru bir şekilde dizilir.",
+              "alt_answers": [
+                "Harf kartları hızlı ve doğru sıralama becerisini geliştirmek amacıyla sıraya konur.",
+                "Öğrencinin harf sırasını pekiştirmesi için kart dizme çalışması yapılır."
+              ],
+              "explanation": "Bu görev öğrencilerin Kur'an harflerini sırasıyla tanımasını ve pekiştirmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Okuma Çalışması",
+              "answer": "Tabloda verilen üstün harekeli kelimeler (zeara, ehaze, emere, seele, keree vb.) kurallarına uygun olarak doğru seslendirilmiştir.",
+              "alt_answers": [
+                "Kelime tablolarındaki üstün harekeli Arapça harfler sesletim kurallarına göre okunmuştur.",
+                "Metindeki tüm kelimelerin üstün harekesi dikkate alınarak seslendirilmesi tamamlanmıştır."
+              ],
+              "explanation": "Üstün harekesi kelime okuma çalışmalarında harflerin ses değerlerini belirlemede temel esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Harfleri Kelime İçindeki Yerine Göre Yazıyorum (Sağ Sütun)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Harf",
+            "Başta",
+            "Ortada",
+            "Sonda"
+          ],
+          "table_rows": [
+            [
+              "ا",
+              "ا",
+              "ا",
+              "ا"
+            ],
+            [
+              "ب",
+              "ﺑ",
+              "ﺒ",
+              "ﺐ"
+            ],
+            [
+              "ت",
+              "ﺗ",
+              "ﺘ",
+              "ﺖ"
+            ],
+            [
+              "ث",
+              "ﺛ",
+              "ﺜ",
+              "ﺚ"
+            ],
+            [
+              "ج",
+              "ﺟ",
+              "ﺠ",
+              "ﺞ"
+            ],
+            [
+              "ح",
+              "ﺣ",
+              "ﺤ",
+              "ﺢ"
+            ],
+            [
+              "خ",
+              "ﺧ",
+              "ﺨ",
+              "ﺦ"
+            ],
+            [
+              "د",
+              "د",
+              "ﺪ",
+              "ﺪ"
+            ],
+            [
+              "ذ",
+              "ذ",
+              "ﺬ",
+              "ﺬ"
+            ],
+            [
+              "ر",
+              "ر",
+              "ﺮ",
+              "ﺮ"
+            ],
+            [
+              "ز",
+              "ز",
+              "ﺰ",
+              "ﺰ"
+            ],
+            [
+              "س",
+              "ﺳ",
+              "ﺴ",
+              "ﺲ"
+            ],
+            [
+              "ش",
+              "ﺷ",
+              "ﺸ",
+              "ﺶ"
+            ],
+            [
+              "ص",
+              "ﺻ",
+              "ﺼ",
+              "ﺺ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik - Harfleri Kelime İçindeki Yerine Göre Yazıyorum (Sol Sütun)",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Harf",
+            "Başta",
+            "Ortada",
+            "Sonda"
+          ],
+          "table_rows": [
+            [
+              "ض",
+              "ﺿ",
+              "ﻄ",
+              "ض"
+            ],
+            [
+              "ط",
+              "ﻃ",
+              "ﻄ",
+              "ﻂ"
+            ],
+            [
+              "ظ",
+              "ﻇ",
+              "ﻈ",
+              "ﻆ"
+            ],
+            [
+              "ع",
+              "ﻋ",
+              "ﻌ",
+              "ﻊ"
+            ],
+            [
+              "غ",
+              "ﻏ",
+              "ﻐ",
+              "ﻎ"
+            ],
+            [
+              "ف",
+              "ﻓ",
+              "ﻔ",
+              "ﻒ"
+            ],
+            [
+              "ق",
+              "ﻗ",
+              "ﻘ",
+              "ﻖ"
+            ],
+            [
+              "ك",
+              "ﻛ",
+              "ﻜ",
+              "ﻚ"
+            ],
+            [
+              "ل",
+              "ﻟ",
+              "ﻠ",
+              "ﻞ"
+            ],
+            [
+              "م",
+              "ﻣ",
+              "ﻤ",
+              "ﻢ"
+            ],
+            [
+              "ن",
+              "ﻧ",
+              "ﻨ",
+              "ﻦ"
+            ],
+            [
+              "و",
+              "و",
+              "ﻮ",
+              "ﻮ"
+            ],
+            [
+              "ه",
+              "ﻫ",
+              "ﻬ",
+              "ه ﻪ"
+            ],
+            [
+              "ي",
+              "ﻳ",
+              "ﻴ",
+              "ﻲ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "Kelimeleri okurken ince harfler ince, kalın harfler ise kalın seslendirilmeli; üstün harekesi ince harflerde e, kalın harflerde a sesi vermelidir.",
+              "alt_answers": [
+                "Harflerin üzerindeki üstün harekesine dikkat edilerek ince harfler e, kalın harfler a sesiyle okunmalıdır.",
+                "Doğru telaffuz için her harfin mahrecine ve kalınlık-incelik özelliklerine özen gösterilmelidir."
+              ],
+              "explanation": "Üstün harekesi, harflerin ince veya kalın olmasına göre ses değerini belirler. İnce harfler 'e', kalın harfler 'a' sesiyle okunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6. Adım",
+              "answer": "Peltek harfler okunurken dil ucu üst ön dişlerin ucuna hafifçe değdirilmeli, kalın harfler tok ve dolgun seslendirilmeli, ince harfler ise yumuşak ve zarif okunmalıdır.",
+              "alt_answers": [
+                "Harfleri telaffuz ederken peltek harflerde dilin diş uçlarına verilmesine, ince ve kalın harflerin özelliklerine dikkat edilmelidir.",
+                "Mahreçlerine uygun olarak harflerin kalın, ince veya peltek ses tonları doğru ayarlanmalıdır."
+              ],
+              "explanation": "Kur'an harflerinin doğru okunabilmesi için harfin sıfatına (kalın, ince, peltek) uygun seslendirme yapılması gerekir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Seslendirme",
+              "answer": "Ötре, esre ve üstün hareke işaretleri öğretmen rehberliğinde doğru bir şekilde seslendirilir ve kontrol edilir.",
+              "alt_answers": [],
+              "explanation": "Hareke, harflerin ünlü seslerle okunmasını sağlayan işaretlerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik - Üstün Harekeli Harfler",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun",
+            "6. Sütun",
+            "7. Sütun"
+          ],
+          "table_rows": [
+            [
+              "he",
+              "ha",
+              "cim",
+              "se",
+              "te",
+              "be",
+              "elif"
+            ],
+            [
+              "sad",
+              "sin",
+              "se",
+              "ze",
+              "ra",
+              "zel",
+              "dal"
+            ],
+            [
+              "kaf",
+              "fe",
+              "gayn",
+              "ayn",
+              "zı",
+              "tı",
+              "dad"
+            ],
+            [
+              "ye",
+              "he",
+              "ve",
+              "nun",
+              "mim",
+              "lam",
+              "kef"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Harflerin Mahreçleri Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Harf",
+            "Mahreç (Çıkış Yeri)",
+            "Türkçedeki Karşılığı"
+          ],
+          "table_rows": [
+            [
+              "ا",
+              "Boğaz sonu",
+              "E harfi gibidir."
+            ],
+            [
+              "ب",
+              "Alt ve üst dudak",
+              "B harfi gibidir."
+            ],
+            [
+              "ت",
+              "Dil ucu ile ön diş dipleri",
+              "T harfi gibidir."
+            ],
+            [
+              "ث",
+              "Dil ucu ile ön diş uçları",
+              "S harfinin yumuşak söylenen hâli gibidir (Se)."
+            ],
+            [
+              "ج",
+              "Dil ve üst damak ortası",
+              "C harfinin yumuşatılmış şeklidir."
+            ],
+            [
+              "ح",
+              "Boğaz ortası",
+              "H harfinin kalın söylenen hâli gibidir (Ha)."
+            ],
+            [
+              "خ",
+              "Boğazın ağza en yakın kısmı",
+              "H harfinin dar ve kalın söylenen hâli gibidir (Hı)."
+            ],
+            [
+              "د",
+              "Dil ucu ile ön diş dipleri",
+              "D harfi gibidir."
+            ],
+            [
+              "ذ",
+              "Dil ucu ile diş uçları",
+              "Z harfinin ince ve vurgusuz söylenen hâli gibidir (Ze)."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><text x='280' y='30' text-anchor='middle' font-size='16' font-weight='bold' fill='#1e293b'>Kur'an Harflerinin Çıkış Yerleri (Mahreçleri)</text><rect x='40' y='60' width='140' height='220' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/><text x='110' y='90' text-anchor='middle' font-size='14' font-weight='bold' fill='#2563eb'>Boğaz Harfleri</text><text x='110' y='130' text-anchor='middle' font-size='18' fill='#1e293b'>ا ح خ ع غ ه</text><rect x='210' y='60' width='140' height='220' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/><text x='280' y='90' text-anchor='middle' font-size='14' font-weight='bold' fill='#16a34a'>Dil Harfleri</text><text x='280' y='130' text-anchor='middle' font-size='16' fill='#1e293b'>ت ث ج د ذ ر ز</text><text x='280' y='160' text-anchor='middle' font-size='16' fill='#1e293b'>س ش ص ض ط ظ</text><text x='280' y='190' text-anchor='middle' font-size='16' fill='#1e293b'>ق ك ل ن ى</text><rect x='380' y='60' width='140' height='220' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/><text x='450' y='90' text-anchor='middle' font-size='14' font-weight='bold' fill='#dc2626'>Dudak Harfleri</text><text x='450' y='130' text-anchor='middle' font-size='18' fill='#1e293b'>ب ف م و</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "İnce harfler ince ve net bir 'i' sesiyle, kalın harfler ise kalın ve tok bir 'ı-i' arası sesle okunmalıdır.",
+              "alt_answers": [
+                "Esre harekesi harflerin altında yer alır ve ince harflerde 'i', kalın harflerde ise 'ı-i' tonunda seslendirme yapılmasını sağlar.",
+                "Kelimeleri telaffuz ederken harflerin mahreçlerine ve ince-kalın ses özelliklerine dikkat edilmelidir."
+              ],
+              "explanation": "Kur'an okumada esre (kesre) harekkesi harfin altına konulur ve sesli harf olarak ince sesler için 'i', kalın harfler için 'ı' tonunu verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Ötre harekesi harfleri ince harflerde u-ü arası, kalın harflerde ise u sesiyle okutur; bu nedenle okurken seslerin doğru ve net çıkarılmasına, harflerin uzatılmamasına dikkat edilmelidir.",
+              "alt_answers": [
+                "Ötre (u/ü) harekesi okunurken ses tonuna dikkat edilmeli ve harfler birbirine karıştırılmadan seslendirilmelidir.",
+                "İnce ve kalın harflerin ötre harekesiyle çıkardığı ses farkı gözetilerek telaffuz edilmelidir."
+              ],
+              "explanation": "Ötre, harfin üzerine konulan ve küçük bir vav harfine benzeyen bir harekettir. İnce harfleri u-ü, kalın harfleri ise u sesiyle okutur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun"
+          ],
+          "table_rows": [
+            [
+              "ÜZİNE",
+              "RÜZİQ",
+              "EMİRA",
+              "VÜCİDE",
+              "YÜRİTÜ"
+            ],
+            [
+              "KÜBİRÜ",
+              "KÜTİBA",
+              "HÜŞİRA",
+              "DÜBİCA",
+              "SÜTİHA"
+            ],
+            [
+              "SÜİLA",
+              "LÜİNA",
+              "KUTİCA",
+              "TUBİCA",
+              "ŞUİBA"
+            ],
+            [
+              "ÜKİDA",
+              "CÜMİCA",
+              "TÜCİDÜ",
+              "ĞÜFİRA",
+              "BÜĞYEN"
+            ],
+            [
+              "DURİBA",
+              "KÜBİLA",
+              "TÜSİLA",
+              "ZÜLİMA",
+              "TÜİTA"
+            ],
+            [
+              "HÜDA",
+              "YÜSİMÜ",
+              "YÜMİNA",
+              "TÜFİHA",
+              "HÜLİQA"
+            ],
+            [
+              "KÜBİRA",
+              "ZÜBİRA",
+              "NÜSİBÜ",
+              "TÜTİCA",
+              "ŞACERATÜN"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Tabloda verilen esre harekeli harflerin okunuşları öğretmenden dinlenmiştir.",
+              "alt_answers": [],
+              "explanation": "Esre harekeli harfler ince harflerde 'i' sesiyle, kalın harflerde ise 'ı-i' arası bir sesle okunur."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Dinlenen harfler koro hâlinde seslendirilmiştir.",
+              "alt_answers": [],
+              "explanation": "Öğrencilerin doğru telaffuzu grup olarak pratik yapması sağlanır."
+            },
+            {
+              "label": "3. Adım",
+              "answer": "Öğretmenin seçtiği esre harekeli harfler bireysel olarak seslendirilmiştir.",
+              "alt_answers": [],
+              "explanation": "Harflerin altındaki yatık çizgi olan esre harekesinin ses değerleri bireysel okuma ile pekiştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı - Kelime Okuma Etkinliği",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun"
+          ],
+          "table_rows": [
+            [
+              "İbilin",
+              "Ezin",
+              "Ezin",
+              "Rakibe",
+              "RagiBE"
+            ],
+            [
+              "Levi",
+              "Bakiye",
+              "Biyedin",
+              "Yediyin",
+              "Hayye"
+            ],
+            [
+              "Hafiye",
+              "Famine",
+              "Farihe",
+              "Falime",
+              "Marida"
+            ],
+            [
+              "Tabia",
+              "Nian",
+              "Semia",
+              "Vesia",
+              "Sanet"
+            ],
+            [
+              "Safeha",
+              "Vezin",
+              "Nashita",
+              "Hashia",
+              "Shahide"
+            ],
+            [
+              "Basira",
+              "Batira",
+              "Bariha",
+              "Ajibe",
+              "Yaliju"
+            ],
+            [
+              "Bahili",
+              "Siibe",
+              "Vazika",
+              "Gadiba",
+              " Dahika"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Kelimerin harekelerine dikkat edilerek doğru telaffuzla okunması sağlanır."
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanlar yaratıcısına sığınmak, ihtiyaçlarını arz etmek, yardım istemek, şükretmek ve huzur bulmak için dua ederler.",
+              "alt_answers": [
+                "Yüce Allah ile bağ kurmak, sıkıntıları gidermek ve rahmetini istemek amacıyla dua ederler.",
+                "Acziyetlerini itiraf edip her konuda Allah'tan yardım talep etmek için dua ederler."
+              ],
+              "explanation": "Dua, kulun Allah ile kurduğu en samimi iletişim yolu ve manevi sığınaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "10. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sutun",
+            "2. Sutun",
+            "3. Sutun",
+            "4. Sutun",
+            "5. Sutun",
+            "6. Sutun",
+            "7. Sutun"
+          ],
+          "table_rows": [
+            [
+              "u",
+              "bu",
+              "tu",
+              "thu",
+              "ju",
+              "hu",
+              "khu"
+            ],
+            [
+              "du",
+              "dhu",
+              "ru",
+              "zu",
+              "su",
+              "shu",
+              "su"
+            ],
+            [
+              "dhu",
+              "tu",
+              "zhu",
+              "u",
+              "ghu",
+              "fu",
+              "qu"
+            ],
+            [
+              "ku",
+              "lu",
+              "mu",
+              "nu",
+              "wu",
+              "hu",
+              "yu"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Ötre harekeli harflerin okuma tablosudur."
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "1. Adım: Harf Yazımı",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kalın Harf",
+            "İnce Harf",
+            "Peltek Harf"
+          ],
+          "table_rows": [
+            [
+              "ص (Sad)",
+              "ب (Ba)",
+              "ث (Se)"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek harf seçimi"
+        },
+        {
+          "title": "Gözlem Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Gözlem Formu",
+            "Geliştirilebilir",
+            "İyi",
+            "Çok İyi"
+          ],
+          "table_rows": [
+            [
+              "1. Kur'an harflerini (kalın, ince, peltek) doğru seçip kutucuklara yazabilme",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "2. Harflere üstün, esre ve ötre hareketlerinden birini ekleyebilme",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "3. Harekeler için farklı renkte kalemler kullanabilme",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "4. Kullandığı harekelerin isimlerini harflerin altına doğru yazabilme",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "5. Yazdığı harfleri harekeleriyle birlikte doğru telaffuz edebilme",
+              "",
+              "",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Öğrenci öz değerlendirme veya öğretmen gözlem formu örneği"
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - 1. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Harekeler, Kur'an harflerinin doğru okunmasını sağlayan üstün, esre ve ötre adı verilen işaretlerdir.",
+              "alt_answers": [
+                "Harflerin ince veya kalın okunmasını ve seslendirilmesini sağlayan küçük işaretlere hareke denir.",
+                "Kur'an harflerini harekeli okumak için kullanılan üstün, esre ve ötre işaretleridir."
+              ],
+              "explanation": "Harekeler harflerin sesli harflerle okunmasını sağlar. Örnek: Üstün ( َ ), esre ( ِ ), ötre ( ُ )."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - 2. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Hareke",
+            "İsmi",
+            "Hareke",
+            "İsmi",
+            "Hareke",
+            "İsmi"
+          ],
+          "table_rows": [
+            [
+              "Üstün ( َ )",
+              "Üstün",
+              "Esre ( ِ )",
+              "Esre",
+              "Ötre ( ُ )",
+              "Ötre"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - 3. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kelime",
+            "1. Hareke",
+            "2. Hareke",
+            "3. Hareke"
+          ],
+          "table_rows": [
+            [
+              "غُلِبَ",
+              "Ötre",
+              "Esre",
+              "Üstün"
+            ],
+            [
+              "مَلِكَ",
+              "Üstün",
+              "Esre",
+              "Üstün"
+            ],
+            [
+              "عَظُمَ",
+              "Üstün",
+              "Üstün",
+              "Ötre"
+            ],
+            [
+              "نُشِطَ",
+              "Ötre",
+              "Esre",
+              "Üstün"
+            ],
+            [
+              "مَثَلُ",
+              "Üstün",
+              "Üstün",
+              "Ötre"
+            ],
+            [
+              "مَعِدَ",
+              "Üstün",
+              "Esre",
+              "Üstün"
+            ],
+            [
+              "يِتُمُ",
+              "Esre",
+              "Ötre",
+              "Üstün"
+            ],
+            [
+              "رَجَعَ",
+              "Üstün",
+              "Üstün",
+              "Üstün"
+            ],
+            [
+              "حَسُنَ",
+              "Üstün",
+              "Ötre",
+              "Üstün"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "14. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Rabbena Âtina Duasıyla İsteklerimiz",
+            "Rabbenağfirli Duasıyla İsteklerimiz",
+            "Rabbicalni Duasıyla İsteklerimiz"
+          ],
+          "table_rows": [
+            [
+              "Dünyada ve ahirette iyilik ve güzellik verilmesi, cehennem azabından korunulması",
+              "Hesap gününde kişinin kendisinin, anne babasının ve tüm inananların bağışlanması",
+              "Kendisinin ve soyundan geleceklerin namazı devamlı kılanlardan olması"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek öğrenci tablosu doldurmasıdır."
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Rabbena dualarında Yüce Allah'tan dünyada ve ahirette iyilik verilmesi, cehennem azabından korunulması, namazı dosdoğru kılanlardan olunması ve kıyamet günü kendimizin, anne babamızın ve tüm müminlerin bağışlanması istenir.",
+              "alt_answers": [
+                "Bu dualar Allah'tan hem dünya hem ahiret mutluluğu, af ve bağışlanma dilememizi sağlar.",
+                "Dualar sayesinde hem kendimiz hem de ailemiz ve tüm inananlar için hayır ve mağfiret talep ederiz."
+              ],
+              "explanation": "Rabbena duaları Kuran'da geçen en kapsamlı ve en çok okunan dua ayetlerindendir."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Rabbena duaları, namazların son oturuşunda Tahiyyat, Salli ve Barik dualarından sonra okunur.",
+              "alt_answers": [
+                "Namazın son oturuşunda selam vermeden hemen önce okunmaktadır.",
+                "Farz ve sünnet namazların son oturuşunda salavatlardan sonra okunur."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.-5. Adımlar",
+              "answer": "Rabbena duaları tecvit kurallarına uygun ve hatasız olarak ezberlenmiştir.",
+              "alt_answers": [
+                "Duaların ezberi koro ve bireysel okuyuşlarla tamamlanmıştır.",
+                "Öğretmen rehberliğinde doğru telaffuzla ezber çalışmaları yapılmıştır."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Müslümanların dünya ve ahiret iyiliğini istediği dua Rabbena Âtina duasıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Namazların ilk rekâtında Fatiha suresinden önce okunan dua Sübhaneke'dir."
+            },
+            {
+              "label": "3.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Yüce Allah'a isteklerin iletilerek O'ndan yardım istenmesi dua olarak tanımlanır."
+            },
+            {
+              "label": "4.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Hz. İbrahim'in kendisi ve sonraki nesillerinin namaz kılanlardan olması için ettiği dua Rabbicalni duasıdır."
+            },
+            {
+              "label": "5.",
+              "answer": "Ç",
+              "alt_answers": [],
+              "explanation": "Müslümanların anne babaları ve tüm sevdikleri için ettikleri dua Rabbenağfirli duasıdır."
+            },
+            {
+              "label": "6.",
+              "answer": "F",
+              "alt_answers": [],
+              "explanation": "Allah'ı (cc) her türlü eksiklikten uzak tutarak yüceliğini ifade eden kavram tespihtir."
+            },
+            {
+              "label": "7.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Yüce Allah'tan bağışlanma ve af isteğinde bulunma anlamına gelen kavram istiğfardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2. Adım",
+              "answer": "Sübhaneke duası, Allah'ın yüceliğini, eksik sıfatlardan uzat olduğunu ve O'ndan başka ilah bulunmadığını belirten bir şükür ve tesbih duasıdır.",
+              "alt_answers": [
+                "Allah'ı her türlü eksiklikten tenzih eder, O'na övgüde bulunur ve yalnız O'na teslim oluruz.",
+                "Yüce Allah'ın büyüklüğünü ve birliğini anarak O'na olan bağlılığımızı ifade ederiz."
+              ],
+              "explanation": "Sübhaneke duasının anlamı, Allah'ın yüceliğini yüceltmek ve O'na sığınmak üzerine kuruludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1-5. Adımlar",
+              "answer": "Sübhaneke duası tecvit kurallarına dikkat edilerek ezberlenmiş ve öğretmen kontrolünde okunmuştur.",
+              "alt_answers": [
+                "Duayı öğretmen eşliğinde doğru telaffuzla ezberleyip tekrar ettik.",
+                "Karekod desteğiyle ezber çalışması yapılarak kurallarına uygun okundu."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "Aşağıdaki cümlelerde boş bırakılan yerleri uygun sözcüklerle tamamlayınız.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "euzübesmele",
+              "alt_answers": [],
+              "explanation": "Kur'an-ı Kerim okunmaya başlanırken Euzübesmele çekilir."
+            },
+            {
+              "label": "12.",
+              "answer": "mahreç",
+              "alt_answers": [],
+              "explanation": "Harflerin çıkış yerlerine mahreç denir."
+            },
+            {
+              "label": "13.",
+              "answer": "hareke",
+              "alt_answers": [],
+              "explanation": "Harflerin ünlü olarak seslendirilmesini sağlayan işaretler harekelerdir."
+            },
+            {
+              "label": "14.",
+              "answer": "Rabbicalni",
+              "alt_answers": [],
+              "explanation": "Hz. İbrahim, Rabbicalni duası ile kendisinin ve neslinin namaz kılmasını istemiştir."
+            },
+            {
+              "label": "15.",
+              "answer": "ötre",
+              "alt_answers": [],
+              "explanation": "Harfin üstüne yazılan ve küçük bir vav harfine benzeyen hareke ötreatedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Aşağıdaki çoktan seçmeli soruların doğru cevabını işaretleyiniz.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Kur'an-ı Kerim'e saygıdan dolayı bel hizasından aşağıda tutulmaz, yüksek bir yere konulur."
+            },
+            {
+              "label": "17.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "D seçeneğindeki harfler farklı mahreçlerden karışık verilmiştir, tek bir gruba ait değildir."
+            },
+            {
+              "label": "18.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Nûn (ن) harfinin kelime ortasında kendinden önceki ve sonraki harfe bitişik yazılışı C seçeneğindeki gibidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "Doğru - Yan yanlış Soruları",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Rabbena duaları Kur'an-ı Kerim'de (Bakara suresi 201 ve İbrahim suresi 41. ayetler) yer almaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Harekeler harflerin sesli okunmasını sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Sübhaneke duası namazlarda okunan dualardandır."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Müslümanlar kutsal kitapları Kur'an-ı Kerim'e derin bir saygı gösterir."
+            },
+            {
+              "label": "5.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Boğaz harfleri (huruf-u halk) hem, he, ayn, ha, gayn ve hı harfleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Harekelerle Kelimeleri Eşleştirme",
+          "type": "matching",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "E",
+              "alt_answers": [],
+              "explanation": "Sükire kelimesinde sırasıyla Üstün + Üstün + Ötre harekeleri bulunur (şü-ki-re kelimesi için harf harekeleri Ötre + Esre + Üstün şeklindedir)."
+            },
+            {
+              "label": "7.",
+              "answer": "Ç",
+              "alt_answers": [],
+              "explanation": "Avece kelimesinde sırasıyla Üstün + Esre + Üstün harekeleri bulunur."
+            },
+            {
+              "label": "8.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Sıdkun kelimesinde Ötre + Esre + Üstün (verilen örnekte A ile eşleşmiştir)."
+            },
+            {
+              "label": "9.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hasene kelimesinde Esre + Üstün + Üstün harekeleri bulunur."
+            },
+            {
+              "label": "10.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Hasibe kelimesinde Üstün + Üstün + Esre harekeleri bulunur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Ölçme ve Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "23.",
+              "answer": "Dua, kul ile Allah arasında güçlü bir bağ kurar; insanın moralini yükseltir, yalnızlık hissiyatını giderir ve zorluklarla baş etme gücü verir.",
+              "alt_answers": [
+                "Dua etmek insanı rahatlatır, umut aşılar ve Allah'a yakınlaştırarak huzur verir.",
+                "İnsanın manevi yönden güçlenmesini ve sıkıntılar karşısında sabırlı olmasını sağlar."
+              ],
+              "explanation": "Dua ibadetin özüdür ve insanın psikolojik, manevi direncini artırır."
+            },
+            {
+              "label": "24.",
+              "answer": "\"Sübhânekellâhümme ve bi hamdik\" ve \"Tebârakesmük ve teâlâ ceddük\" ifadeleri Yüce Allah'ı öven ve yücelten bölümlerdir.",
+              "alt_answers": [
+                "Allah'ın adının mübarek olduğu ve şanının yüce olduğu vurgulanan ifadeler yer alır.",
+                "Hamd ile birlikte Allah'ın noksan sıfatlardan uzak olduğu belirtilir."
+              ],
+              "explanation": "Sübhaneke duası hem tespih (tenzih) hem de hamd ifadeleri barındırır."
+            },
+            {
+              "label": "25.",
+              "answer": "Rabbena dualarında istenilenler: 2. Ahiret hayatı için iyilikler istenir. 3. Cehennem azabından korunma istenir. 4. Müminler için bağışlanma (mağfiret) istenir. 5. Hesap günü anne baba ve tüm müminler için af istenir. 6. Dünya ve ahirette güzellikler ihsan edilmesi istenir.",
+              "alt_answers": [
+                "Rabbena dualarında hem dünya hem ahiret saadeti ve bağışlanma talep edilir.",
+                "İyilik, güzellik, cehennemden korunma ve affedilme istenmektedir."
+              ],
+              "explanation": "Rabbena atinâ ve Rabbenağfirli duaları kapsamlı birer af ve hayır dileğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "I.ncisi dua, II.ncisi istiaze (euzübesmele), III.ncüsü tespih kavramını tanımlar."
+            },
+            {
+              "label": "20.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "A seçeneğindeki harflerin (mim, kef, be, cim, fe) tamamı ince harflerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Açık Uçlu Sorular",
+          "type": "qa",
+          "items": [
+            {
+              "label": "21.",
+              "answer": "Kur'an-ı Kerim, Yüce Allah tarafından Cebrail aracılığıyla Hz. Muhammed'e indirilen son ilahi kitaptır.",
+              "alt_answers": [
+                "İslam'ın ana kitabı olan Kur'an, insanları doğru yola iletmek için gönderilen ilahi kelamdır.",
+                "Son ilahi kitap olan Kur'an-ı Kerim, Hz. Muhammed'e vahiy yoluyla indirilmiştir."
+              ],
+              "explanation": "Kur'an-ı Kerim'in tanımı, onun ilahi kaynaklı son kitap ve Hz. Muhammed'e indirilen rehber oluşuyla yapılır."
+            },
+            {
+              "label": "22.",
+              "answer": "Kur'an-ı Kerim'i öğrenmek Allah'ın rızasını kazandırır, ahlakımızı güzelleştirir ve doğru yolu bulmamızı sağlar.",
+              "alt_answers": [
+                "İlahi mesajları anlamamıza, ibadetlerimizi doğru yapmamıza ve hayatımıza yön vermemize yardımcı olur.",
+                "Dünya ve ahiret mutluluğuna ulaşmamız için bize rehberlik eder."
+              ],
+              "explanation": "Kur'an okumak ve öğrenmek hem dini vecibeleri yerine getirmek hem de bireysel ve ahlaki gelişim için temel kaynaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hareke ve özel işaretler şemasında yer alan üstün, esre, ötre, cezim ve şedde işaretleri incelenmiştir.",
+              "alt_answers": [],
+              "explanation": "Öğrencinin bildiği hareke ve işaretleri tanıması amacıyla hazırlanan hazırlık çalışmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Kur'an-ı Kerim'in hatasız, kurallarına uygun, doğru ve anlaşılır bir şekilde okunmasını sağlamak amacıyla bu özel işaretler kullanılmıştır.",
+              "alt_answers": [
+                "Ayetlerin doğru telaffuz edilmesi ve anlam karışıklıklarının önlenmesi için özel işaretler konulmuştur.",
+                "Harflerin okunuş özelliklerini belirterek okuma kolaylığı sağlamak amacıyla bu işaretler geliştirilmiştir."
+              ],
+              "explanation": "Arap alfabesinde harekeler ve özel imlâ işaretleri, metnin yanlış okunmasını önlemek için hayati önem taşır."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "Tahiyyat duası (Et-Tahiyyâtü) ve Salli-Barik dualarında kelimeişehadet geçmektedir.",
+              "alt_answers": [
+                "Namazda oturuşlarda okunan Tahiyyat duası içinde kelimeişehadet barındırır.",
+                "Et-Tahiyyâtü duası ve bazı salavat duaları örnek olarak verilebilir."
+              ],
+              "explanation": "Tahiyyat duasının 'Eşhedü enlâ ilâhe illallâh ve eşhedü enne Muhammeden abdühû ve resûlüh' kısmında kelimeişehadet yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "4. 5. ve 6. Adım Kelime Seslendirme Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Tablo Okuma",
+              "answer": "Tabloda verilen cezimli kelimeler (i̇ẕ, tüzig, yütüb, tuḫfe, iley, felev, ente, reyib, keşf, tilk, misl, ders, cism, şehr, ḫayr, ʿilm, yuḫric, küntüm, eslim, yekʿal, bir, min, ḳüm, tünếir vb.) kuralına uygun olarak cezim sesine dikkat edilerek okunur.",
+              "alt_answers": [],
+              "explanation": "Cezim işareti, kendinden önceki harfin harekesi ile birlikte okunmasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Kelimeler telaffuz edilirken cezimli harflerin duraksama yapılmadan, kendinden önceki harfe çarptırılarak ve ses yutulmadan net bir şekilde okunmasına dikkat edilmelidir.",
+              "alt_answers": [
+                "Cezimli harflerin okunuşunda sesin akışı kesilmeden önceki harfle birleştirilmesi sağlanmalıdır.",
+                "Harflerin mahreçlerine dikkat edilerek cezmin verdiği duraksama doğru vurgulanmalıdır."
+              ],
+              "explanation": "Cezim, harfin saniyelik bir duruşla ve netlikle seslendirilmesini gerektirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. 2. ve 3. Adım",
+              "answer": "Şeddeli harflerin okuma tablosu (eẕẕe, ebben, ette, etc.) şeddenin getirdiği iki aşamalı okuma kuralına (birincisi cezimli, ikincisi harekesiyle) uygun olarak seslendirilir.",
+              "alt_answers": [],
+              "explanation": "Şedde, bir harfin yazılışta bir kez, okunuşta ise iki kez (biri cezimli, biri harekeli) seslendirilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "1. Etkinlik - Cezim İşareti Bulunan Harf ve Kelimelerin Okunuşunu Öğreniyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Tabloda verilen cezimli harflerin okunuşları öğretmen tarafından seslendirildi ve dinlendi.",
+              "alt_answers": [],
+              "explanation": "Cezim işareti harfleri hareketsiz okutur ve kendinden önceki harfe bağlar."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Dinlenen cezimli harfler ve heceler koro hâlinde seslendirildi.",
+              "alt_answers": [],
+              "explanation": "Koro hâlinde okuma, telaffuzun pekişmesini sağlar."
+            },
+            {
+              "label": "3. Adım",
+              "answer": "Tablodaki cezimli ifadeler (ab, ib, ub, at, it, ut vb.) bireysel olarak seslendirildi.",
+              "alt_answers": [],
+              "explanation": "Öğretmenin rehberliğinde harflerin cezimli okunuşları bireysel uygulamalarla pekiştirildi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "Şeddeli harfler iki defa okunur; birincisi cezimsiz olarak kendinden önceki harfe bağlanır, ikincisi ise kendi Hareketiyle seslendirilir. Bu nedenle şeddeli harfler üzerinde bir duraklama yapılmadan vurgulu ve bekletilmeden okunmalıdır.",
+              "alt_answers": [
+                "Şedde işareti harfin iki kez okunmasını sağlar; ilk harf cezmli okunurken ikinci harf kendi Hareketiyle okunur.",
+                "Şeddeli harfleri okurken harfin şeddesine vurgu yapılmalı ve birinci harf önceki harfe birleştirilmelidir."
+              ],
+              "explanation": "Şedde, Kur'an tilavetinde harfin şeddesiz haline göre daha baskın ve tok okunmasını sağlayan önemli bir tecvit/okuma kuralıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Tabloda yer alan kelimeler cezim ve şedde kurallarına uygun olarak, harflerin mahreçlerine dikkat edilerek okunmuştur.",
+              "alt_answers": [
+                "Cezimli ve şeddeli kelimeler metne uygun şekilde seslendirilmiştir.",
+                "Çalışma yaprağındaki kelimeler kurallara riayet edilerek okunmuştur."
+              ],
+              "explanation": "Bu sayfada öğrencilerin cezmli ve şeddeli kelimeleri hatasız okuyabilmesi için pratik yapması amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "Kelimerin sonundaki tenvin (iki esre) sesleri telaffuz edilirken harfin ince veya kalın olmasına dikkat edilmeli, ince harfler 'in', kalın harfler 'ın' sesiyle okunmalıdır.",
+              "alt_answers": [
+                "Tenvinli kelimeleri okurken sesin genizden gelmemesine ve doğru tonlamayla çıkarılmasına özen gösterilmelidir.",
+                "Harflerin okunuş özelliklerine (ince/kalın) uyularak iki esre sesi net bir şekilde sezdirilmelidir."
+              ],
+              "explanation": "İki esre işareti, harfin altına konur ve ince harflerde 'in', kalın harflerde ise 'ın' sesi verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1., 2. ve 3. Adımlar",
+              "answer": "Tabloda verilen iki ötreli harfler (ün-un arası veya un sesiyle) koro hâlinde ve bireysel olarak kuralına uygun şekilde seslendirilir.",
+              "alt_answers": [
+                "Harflerin üzerindeki iki ötre işareti dikkate alınarak seslendirme çalışmaları tamamlanır.",
+                "Öğretmen eşliğinde iki ötreli harflerin okunuşları dinlenir ve tekrar edilir."
+              ],
+              "explanation": "İki ötre işareti harfin üzerine konur; ince harfleri 'ün-un', kalın harfleri ise 'un' sesiyle okutur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 58,
+      "activities": [
+        {
+          "title": "1. Kontrol Noktası",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "3. çıkış",
+              "alt_answers": [],
+              "explanation": "Cümlelerin doğruluk değerleri izlendiğinde 3. çıkışa ulaşılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><text x=\"280\" y=\"30\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Kontrol Noktasi - Yonlendirilmis Agac Cikisi</text><rect x=\"180\" y=\"60\" width=\"200\" height=\"40\" rx=\"6\" fill=\"#2563eb\"/><text x=\"280\" y=\"85\" font-size=\"14\" fill=\"#ffffff\" text-anchor=\"middle\">3. Çıkış (Doğru Yol)</text><line x1=\"280\" y1=\"100\" x2=\"280\" y2=\"160\" stroke=\"#16a34a\" stroke-width=\"3\" marker-end=\"url(#arrow)\"/><text x=\"280\" y=\"200\" font-size=\"15\" font-weight=\"bold\" fill=\"#16a34a\" text-anchor=\"middle\">Ulaşılan Çıkış: 3. Çıkış</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "2. Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kelime",
+            "İşaret Türü",
+            "Kelime",
+            "İşaret Türü"
+          ],
+          "table_rows": [
+            [
+              "يُحِبُّ",
+              "Ş",
+              "حُكْمَ",
+              "C"
+            ],
+            [
+              "نِصْفُ",
+              "C",
+              "كَشْف",
+              "C"
+            ],
+            [
+              "قُوَّةt (قُوّت)",
+              "Ş",
+              "كَسْمُكَ",
+              "C"
+            ],
+            [
+              "سُنَّةt (سُنّت)",
+              "Ş",
+              "حَمْدِكَ",
+              "C"
+            ],
+            [
+              "تَبَّتْ (تَبّت)",
+              "Ş",
+              "عَدُوٌّ",
+              "Ş"
+            ],
+            [
+              "رَبِّكُمْ",
+              "CŞ",
+              "جَدِّكَ",
+              "CŞ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "Kelime sonundaki iki üstün (tenvin) sesi doğru ve net bir şekilde telaffuz edilmeli, elif harfinin bulunduğu yerlerde uzatılmadan okunmalıdır.",
+              "alt_answers": [
+                "Tenvinli kelimeler okunurken ses dengesine dikkat edilmeli ve harflerin mahreçleri gözetilmelidir.",
+                "İki üstün işaretinin kelimeye kattığı 'an/en' sesi düzgün ve akıcı bir şekilde çıkarılmalıdır."
+              ],
+              "explanation": "Kur'an okurken tenvin (iki üstün, iki esre, iki ötre) kurallarına uygun seslendirme yapmak, lafzın anlamını ve okuyuş estetiğini korumak için önemlidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "İki esreli harflerin okunuşu öğretmen rehberliğinde dinlenmiştir.",
+              "alt_answers": [],
+              "explanation": "İki esre harflerin altında yer alır ve ince harflere 'in', kalın harflere ise 'in-ın' arası bir ses kazandırır."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Dinlenen iki esreli harfler koro hâlinde seslendirilmiştir.",
+              "alt_answers": [],
+              "explanation": "Koro hâlinde okuma, öğrencilerin ses uyumunu ve doğru telaffuzu pekiştirmesini sağlar."
+            },
+            {
+              "label": "3. Adım",
+              "answer": "İki esreli harfler tablodan karışık olarak seçilip bireysel şekilde okunmuştur.",
+              "alt_answers": [],
+              "explanation": "Bireysel okuma çalışması, öğrencilerin harfleri ve harekeleri tek başına tanıma becerisini geliştirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Kelimerin okunuşunda iki ötre (ün-un) sesine dikkat edilmeli, harflerin ince ve kalın okullarına özen gösterilmelidir.",
+              "alt_answers": [
+                "Tenvin işaretlerinden olan iki ötre sesinin vurgusuna dikkat edilerek kelimeler doğru telaffuz edilmelidir.",
+                "Harflerin mahreçlerine ve iki ötreli okunuş kurallarına uyulmalıdır."
+              ],
+              "explanation": "İki ötre (ün / un) sesini verirken dudaklar öne doğru uzatılmalı ve ince-kalın harf ayrımına dikkat edilmelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tablodaki kelimeler tenvin (iki üstün, iki esre, iki ötre) işaretlerine dikkat edilerek usulüne uygun okunmuştur.",
+              "alt_answers": [
+                "Tenvin çeşitlerinin ses değerleri gözetilerek kelimeler seslendirilmiştir.",
+                "Metindeki tenvinli kelimelerin doğru telaffuzları çalışılmıştır."
+              ],
+              "explanation": "İki üstün 'an/en', iki esre 'in/in', iki ötre 'ün/ün' seslerini verir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İki Üstün",
+              "answer": "Üstün harekesinin ikincisinin eklenmesiyle oluşmuştur.",
+              "alt_answers": [
+                "Üstün harekesinin çift yazılmış halidir.",
+                "Tek üstün işaretinin yan yana iki kez yazılmasına benzer."
+              ],
+              "explanation": "İki üstün işareti, üstün harekesinin çift olarak yazılmasıyla meydana gelir."
+            },
+            {
+              "label": "İki Esre",
+              "answer": "Esre harekesinin ikincisinin eklenmesiyle oluşmuştur.",
+              "alt_answers": [
+                "Esre işaretinin çift yazılmış halidir.",
+                "Tek esre işaretinin alt alta iki kez yazılmasına benzer."
+              ],
+              "explanation": "İki esre işareti, esre harekesinin çift olarak yazılmasıyla meydana gelir."
+            },
+            {
+              "label": "İki Ötre",
+              "answer": "Ötre harekesinin ikincisinin eklenmesi veya kıvrık bir biçimde çift yazılmasıyla oluşmuştur.",
+              "alt_answers": [
+                "Ötre işaretinin çift yazılmış halidir.",
+                "Tek ötre işaretinin yanına küçük bir kıvrım eklenmesine benzer."
+              ],
+              "explanation": "İki ötre işareti, ötre harekesinin ikili formuna benzer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun",
+            "6. Sütun",
+            "7. Sütun"
+          ],
+          "table_rows": [
+            [
+              "en / an",
+              "ben / ban",
+              "ten / tan",
+              "then / than",
+              "cen / can",
+              "hen / han",
+              "ḫen / ḫan"
+            ],
+            [
+              "den / dan",
+              "ḏen / ḏan",
+              "ren / ran",
+              "zen / zan",
+              "sen / san",
+              "şen / şan",
+              "ṣen / ṣan"
+            ],
+            [
+              "ḍen / ḍan",
+              "ṭen / ṭan",
+              "ẓen / ẓan",
+              "ʿen / ʿan",
+              "ġen / ġan",
+              "fen / fan",
+              "ḳen / ḳan"
+            ],
+            [
+              "len / lan",
+              "men / man",
+              "nen / nan",
+              "wen / wan",
+              "hen / han",
+              "yen / yan",
+              "ken / kan"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Etkinlik tablosunda yer alan tenvinli harflerin okunuş örnekleridir."
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "matching",
+          "items": [
+            {
+              "label": "fahm",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "Cezim işareti içerir."
+            },
+            {
+              "label": "uhillet",
+              "answer": "4",
+              "alt_answers": [],
+              "explanation": "Şedde ve cezim işaretleri içerir."
+            },
+            {
+              "label": "fadlan",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Tenvin (iki üstün) içerir."
+            },
+            {
+              "label": "sahr",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Şedde işareti içerir."
+            },
+            {
+              "label": "kavmun",
+              "answer": "6",
+              "alt_answers": [],
+              "explanation": "Cezim ve tenvin işaretleri içerir."
+            },
+            {
+              "label": "rabbikum",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Şedde işareti içerir."
+            },
+            {
+              "label": "cismun",
+              "answer": "6",
+              "alt_answers": [],
+              "explanation": "Cezim ve tenvin işaretleri içerir."
+            },
+            {
+              "label": "yukezzibu",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Şedde işareti içerir."
+            },
+            {
+              "label": "lehünne",
+              "answer": "5",
+              "alt_answers": [],
+              "explanation": "Şedde ve tenvin işaretleri içerir."
+            },
+            {
+              "label": "ebeden",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Tenvin (iki üstün) içerir."
+            },
+            {
+              "label": "qavlün",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Tenvin (iki ötre) içerir."
+            },
+            {
+              "label": "übligukum",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "Cezim işareti içerir."
+            },
+            {
+              "label": "tuassiru",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Şedde işareti içerir."
+            },
+            {
+              "label": "bağteten",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Tenvin (iki üstün) içerir."
+            },
+            {
+              "label": "leallehüm",
+              "answer": "2",
+              "alt_answers": [],
+              "explanation": "Şedde işareti içerir."
+            },
+            {
+              "label": "bişey'in",
+              "answer": "6",
+              "alt_answers": [],
+              "explanation": "Cezim ve tenvin işaretleri içerir."
+            },
+            {
+              "label": "ileyhi",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "Cezim işareti içerir."
+            },
+            {
+              "label": "ehaden",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Tenvin (iki üstün) içerir."
+            },
+            {
+              "label": "lehebin",
+              "answer": "3",
+              "alt_answers": [],
+              "explanation": "Tenvin (iki esre) içerir."
+            },
+            {
+              "label": "minhüm",
+              "answer": "1",
+              "alt_answers": [],
+              "explanation": "Cezim işareti içerir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Resim kâğıdına farklı Kur'an-ı Kerim harfleri yazılmıştır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Üstün harekeli elif harfi yazılmış ve yanındaki harfe cezim, şedde veya tenvin eklenerek farklı renkli kalemler kullanılmıştır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Kullanılan işaretleri tanıtan kısa bilgiler harflerin yanına eklenmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Hazırlanan poster öğretmene sunulmuş ve sınıf panosunda sergilenmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2. Adım",
+              "answer": "Tahiyyat duası, namazlarda okuduğumuz ve Allah'a olan kulluğumuzu, saygımızı sunduğumuz, Hz. Peygamber'e selam ve salavat gönderdiğimiz çok kıymetli bir duadır. Bu duada Allah'ın yüceliği anılır, Peygamber Efendimiz'e ve salih kullara selam gönderilerek İslam kardeşliği pekiştirilir.",
+              "alt_answers": [
+                "Namazların oturuşlarında okuduğumuz Tahiyyat duası, Allah'a tazimde bulunmamızı, Hz. Muhammed'e ve tüm salih kullara selam ve rahmet dileyerek inancımızı tazelememizi sağlar.",
+                "Tahiyyat duası ile Allah'ın birliğini tasdik eder, Hz. Peygamber'in elçiliğine şehadet eder ve O'na selam göndererek sevgimizi ifade ederiz."
+              ],
+              "explanation": "Tahiyyat duası, Miraç Gecesi'nde gerçekleşen ilahi hitaplaşmayı hatırlatır ve namazın ayrılmaz bir parçasıdır."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Tahiyyat duasında en çok \"Sana selam olsun Ey Peygamber!\" ifadesi dikkatimi çekti çünkü bu ifade Hz. Muhammed ile doğrudan bir bağ kurmamızı ve O'na sevgi ile saygımızı sunmamızı sağlamaktadır.",
+              "alt_answers": [
+                "Duada \"Selam bize ve Allah'ın salih kulları üzerine olsun\" cümlesi çok etkileyici çünkü sadece kendimizi değil, tüm iyi kulları dualarımıza dahil etmemizi öğretiyor.",
+                "\"Allah'tan başka ilah yoktur ve Muhammed O'nun kulu ve elçisidir\" şehadeti, inancımızın en temel ve güçlü ifadesi olduğu için en çok dikkatimi çeken kısımdır."
+              ],
+              "explanation": "Dualardaki hitaplar ve selamlaşma ifadeleri, hem Peygamberimizle manevi bir köprü kurar hem de toplumsal birliktelik bilincini pekiştirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Selam, hürmet, mülk ve bütün güzel övgüler Allah'a mahsustur. Ey Peygamber! Allah'ın selamı, rahmeti ve bereketi senin üzerine olsun. Selam bizim üzerimize ve Allah'ın iyi kullarına olsun. Şahitlik ederim ki Allah'tan başka ilah yoktur ve yine şahitlik ederim ki Muhammed O'nun kulu ve elçisidir.",
+              "alt_answers": [
+                "Tahiyyat duası, Allah'a olan övgüleri, Peygamberimize selamı ve Kelime-i Şehadet'i içeren bir namaz duasıdır.",
+                "Bu dua ile Allah'ın yüceliğini anar, Peygamberimize ve salih kullara selam gönderir, inancımızı tazeleriz."
+              ],
+              "explanation": "Tahiyyat duası, Miraç gecesinde Hz. Peygamber ile Yüce Allah arasındaki diyalogdan esinlenerek namazların oturma bölümlerinde okunur."
+            },
+            {
+              "label": "2.",
+              "answer": "Namazların ilk ve son oturuşlarında okunur.",
+              "alt_answers": [
+                "Namazda hem oturuşlarda (ka'de) okunmaktadır.",
+                "İkinci rek'atın sonunda (ilk oturuş) ve son rek'attaki oturuşta okunur."
+              ],
+              "explanation": "Tahiyyat duası namazın hem ilk hem de son oturmasında okunan sünnet bir duadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "saygı",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "Allah",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "salih",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "selam",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5. Boşluk",
+              "answer": "şehadet",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6. Boşluk",
+              "answer": "ilah",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7. Boşluk",
+              "answer": "Muhammed",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfadeler",
+            "Ulaşılabilir / Ulaşılamaz"
+          ],
+          "table_rows": [
+            [
+              "1. Tahiyyat duası, Müslümanların Allah'a (cc) dua etmeleri ve O'ndan istekte bulunmaları için bir fırsattır.",
+              "Ulaşılamaz"
+            ],
+            [
+              "2. Tahiyyat duasında Allah'ın (cc) tek ilah olduğu vurgulanır.",
+              "Ulaşılabilir"
+            ],
+            [
+              "3. Tahiyyat duası Yüce Allah ile melekler arasında geçen bir konuşmadır.",
+              "Ulaşılamaz"
+            ],
+            [
+              "4. Tahiyyat duasında Hz. Peygamber'in Kadir Gecesi’nde Cebrail ile konuşması anlatılır.",
+              "Ulaşılamaz"
+            ],
+            [
+              "5. Dua ve ibadetler yalnızca Allah (cc) için yapılır.",
+              "Ulaşılabilir"
+            ],
+            [
+              "6. Tahiyyat duasıyla Hz. Muhammed'e (sav) olan saygı ve sevgi ifade edilir.",
+              "Ulaşılabilir"
+            ],
+            [
+              "7. Tahiyyat duasında Allah'ın (cc) kullarını koruyup gözeten olduğu bilgisi yer alır.",
+              "Ulaşılabilir"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Tahiyyat Duasını Anlıyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görev 1 (Rahmet Grubu)",
+              "answer": "Allah'ın kullarına sevgi, şefkat, merhamet göstermesi ve bağışlaması anlamına gelir.",
+              "alt_answers": [
+                "Yaradan'ın kullarına merhamet etmesi ve iyilik vermesidir.",
+                "Allah'ın şefkat ve bağışlamasının kul üzerindeki tecellisidir."
+              ],
+              "explanation": "Rahmet kelimesi dinî literatürde Allah'ın bağışlaması ve koruması anlamında kullanılır."
+            },
+            {
+              "label": "Görev 1 (Tahiyyat Grubu)",
+              "answer": "Selamlama, esenlik, yaşama sevinci ve yüceltme anlamlarına gelir.",
+              "alt_answers": [
+                "Saygı sunma ve esenlik dileme demektir.",
+                "Allah'a ibadet edip selam ve hürmet sunmayı ifade eder."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Görev 2 (Rahmet Grubu)",
+              "answer": "Zor durumda kalan birine yardım etmek, sevdiklerimize merhametli davranmak.",
+              "alt_answers": [
+                "Çevremizdeki insanlara ve hayvanlara şefkatle yaklaşmak.",
+                "Bir hata yapıldığında affedici ve bağışlayıcı olmak."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Görev 2 (Tahiyyat Grubu)",
+              "answer": "Namazda otururken okunan Tahiyyat duasıyla Allah'a saygı ve bağlılık sunmak.",
+              "alt_answers": [
+                "Büyüklerimize selam verip hürmet göstermek.",
+                "Günlük hayatta insanlara selamlaşarak esenlik dilemek."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Görev 3 (Rahmet Grubu)",
+              "answer": "Rahmet, kalpleri ısıtan ilahi bir şefkattir.",
+              "alt_answers": [
+                "Allah'ın rahmeti her şeyi kuşatmıştır.",
+                "Merhamet et ki merhamet bulasın."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Görev 3 (Tahiyyat Grubu)",
+              "answer": "Tahiyyat, Allah'a sunulan en güzel selamdır.",
+              "alt_answers": [
+                "Namazın özü, Allah'a hürmet ve duadır.",
+                "Esenlik ve selam duasıyla Rabbimize yöneliyoruz."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "71": {
+      "page": 71,
+      "pdf_page": 71,
+      "activities": [
+        {
+          "title": "8. Etkinlik - Gözlem Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Gözlem Formu",
+            "Geliştirilebilir",
+            "İyi",
+            "Çok İyi"
+          ],
+          "table_rows": [
+            [
+              "1. Dinlediği bölümleri doğru telaffuzla, koro içinde aktif olarak tekrar edebilme",
+              "Gerekli telaffuz desteği verilir",
+              "Kısmen uyum sağlar",
+              "Tam ve aktif uyum sağlar"
+            ],
+            [
+              "2. Duayı bölümler hâlinde hatasız ezberleyebilme",
+              "Bazı kelimelerde hata yapar",
+              "Genellikle hatasız okur",
+              "Tamamen hatasız ezberler"
+            ],
+            [
+              "3. Ezberlediği bölümleri birleştirerek duayı bütün olarak doğru ve akıcı okuyabilme",
+              "Duraksamalar yaşar",
+              "Akıcı okumada başarılıdır",
+              "Kesintisiz ve akıcı okur"
+            ],
+            [
+              "4. Öğretmenine bireysel olarak okurken doğru ve akıcı bir şekilde ezbere okuyabilme",
+              "Bireysel okumada heyecanlanır",
+              "Güzel bir şekilde okur",
+              "Mükemmel düzeyde okur"
+            ],
+            [
+              "5. Harflerin çıkış yerlerine (mahreç) ve telaffuzuna dikkat edebilme",
+              "Mahreç çalışmalarına ihtiyaç duyar",
+              "Genel olarak dikkat eder",
+              "Harfleri tam mahrecinden çıkarır"
+            ],
+            [
+              "6. Duayı duraksamadan, ritmik ve akıcı bir şekilde okuyabilme",
+              "Ritim ve akıcılık geliştirilmelidir",
+              "Ritmik okumaya uygundur",
+              "Oldukça akıcı ve ritmiktir"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "76": {
+      "page": 76,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "2. Tema Ölçme ve Değerlendirme",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "24.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "25.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "26.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "Aşağıdaki cümleler ile kavramları verilen harflerle eşleştirerek doğru harfin yanındaki kutucuğa yazınız.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Soru No",
+            "Açıklama",
+            "Cevap Harfi"
+          ],
+          "table_rows": [
+            [
+              "8.",
+              "Harfin altına konan, sol taraftan aşağı doğru eğik, üst üste, küçük çift çizgidir.",
+              "D"
+            ],
+            [
+              "9.",
+              "Harfin üzerine konan, şapkalı vav şekline benzeyen bir işarettir.",
+              "C"
+            ],
+            [
+              "10.",
+              "Harfin üzerine küçük bir daire şeklinde yazılan işarettir.",
+              "A"
+            ],
+            [
+              "11.",
+              "Harfin üzerine konan, sol taraftan aşağı doğru eğik, üst üste, küçük çift çizgidir.",
+              "B"
+            ],
+            [
+              "12.",
+              "Harfin üzerine konan ve ters \"m\" şekline benzeyen küçük bir işarettir.",
+              "Ç"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Aşağıdaki kelimelerde hangi harekelerin bulunduğunu tespit ediniz. Harekelerle kelimeleri örnekteki gibi eşleştiriniz.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Soru No",
+            "Kelime",
+            "Eşleşen Harf"
+          ],
+          "table_rows": [
+            [
+              "13.",
+              "قَوْمٍ",
+              "C"
+            ],
+            [
+              "14.",
+              "مَرَّةً",
+              "D"
+            ],
+            [
+              "15.",
+              "نَقُصَّ",
+              "A"
+            ],
+            [
+              "16.",
+              "حَظٍّ",
+              "Ç"
+            ],
+            [
+              "17.",
+              "كَنْزٌ",
+              "B"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Kur'an-ı Kerim'in anlamının bozulmadan doğru anlaşılması ve okunması için kurallara uygun okunması çok önemlidir.",
+              "alt_answers": [
+                "Ayetlerin manasının yanlış anlaşılmasını önlemek adına doğru tilavet şarttır.",
+                "Kur'an'ı aslına uygun okumak ibadetin kabulü ve anlam bütünlüğü açısından elzemdir."
+              ],
+              "explanation": "Harekeler ve özel işaretler kelimelerin anlamını doğrudan değiştirebileceği için hatasız okuma büyük önem taşır."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "Elhamdülillah ifadesi genellikle bir nimete kavuşulduğunda, şükür gerektiren durumlarda veya yemek sonrasında kullanılır; Fatiha suresindeki hamt ve övgü mesajıyla doğrudan ilişkilidir.",
+              "alt_answers": [
+                "Günlük hayatta teşekkür ve şükür amaçlı söylenir, Fatiha'daki Allah'a övgü anlamıyla birebir örtüşür.",
+                "Mutluluk ve rahatlık anlarında şükretmek için kullanılır, Fatiha'nın başındaki hamt ifadesinin manasını yansıtır."
+              ],
+              "explanation": "Fatiha suresi 'Hamd alemlerin Rabbi olan Allah'a mahsustur' ayetiyle başlar ve tüm övgülerin O'na olduğunu belirtir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "18. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "A, Ç, D, F, G, H",
+              "alt_answers": [],
+              "explanation": "Tablodaki harfler arasında cezim işareti barındıran kelimelerin harfleri listelenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "A, C, D, H",
+              "alt_answers": [],
+              "explanation": "Şedde işareti (harfin üzerinde şın şeklindeki işaret) içeren kelimelerin bulunduğu kutucuk harfleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "20. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "20.",
+              "answer": "A, D, H",
+              "alt_answers": [],
+              "explanation": "Hem cezim hem de şedde işaretini aynı kelimede bulunduran harfler seçilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "21. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "21.",
+              "answer": "B, E, I, I (İ)",
+              "alt_answers": [],
+              "explanation": "Cezim ve tenvin (çift üstün, çift esre, çift ötre) işaretlerinin birlikte yer aldığı kelimelerin kutucuk harfleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "22. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "22.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "İki ötre (رفعр tanwin) işareti harfin üzerinde iki küçük vav şekline benzer ( ٌ ) biçimdedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "23. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "23.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "A şıkkındaki kelimede (تبت) şedde işareti bulunmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "80": {
+      "page": 80,
+      "pdf_page": 80,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kelimelerin yazılışları aynı olsa bile anlamları karışırdı ve cümlelerin ne anlama geldiği anlaşılmazdı.",
+              "alt_answers": [
+                "Okuma ve anlam karmaşası yaşanır, kelimeler yanlış telaffuz edilirdi.",
+                "Yazım ve telaffuz yanlışları ortaya çıkarak iletişim kopukluğuna yol açardı."
+              ],
+              "explanation": "Türkçede düzeltme işareti (şapka) ince okutma ve uzatma işlevine sahiptir; konulmadığında kelimenin anlamı tamamen değişebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kelime Seslendirme Çalışması",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "ASSELAMU",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Kelimeyi doğru seslendirebiliyorum kutucuğu için işaretleme alanıdır."
+            },
+            {
+              "label": "QALE",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Kelimeyi doğru seslendirebiliyorum kutucuğu için işaretleme alanıdır."
+            },
+            {
+              "label": "MUHİT",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Kelimeyi doğru seslendirebiliyorum kutucuğu için işaretleme alanıdır."
+            },
+            {
+              "label": "EUZU",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Kelimeyi doğru seslendirebiliyorum kutucuğu için işaretleme alanıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "82": {
+      "page": 82,
+      "pdf_page": 82,
+      "activities": [
+        {
+          "title": "1. Etkinlik (Devamı) - 7. Adım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "Med harfleri (elif, vav, ye) kendinden önceki harfin harekesine göre uzatılarak okunur;elif üstünlü harfi bir elif miktarı, vav ötreli harfi, ye ise esreli harfi uzatır.",
+              "alt_answers": [
+                "Kelimeleri seslendirirken med harflerinin uzatma kurallarına ve harekelere dikkat edilmelidir.",
+                "Uzatma harfleri olan elif, vav ve ye sesleri gerektiği kadar uzatılarak telaffuz edilmelidir."
+              ],
+              "explanation": "Kur'an-ı Kerim okurken med harfleri (elif, vav, ye) kelimenin anlamını bozmadan kuralına uygun bir ses uzunluğuyla okunmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "81": {
+      "page": 81,
+      "pdf_page": 81,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Tabloda verilen med harfi ile birleşmiş harflerin okunuşları öğretmen rehberliğinde dinlenmiştir.",
+              "alt_answers": [],
+              "explanation": "Elif med harfinin kendinden önceki harfi bir elif miktarı uzatarak okumasını sağlayan seslendirme çalışmaları yapılmıştır."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "Harfler koro hâlinde doğru bir şekilde seslendirilmiştir.",
+              "alt_answers": [],
+              "explanation": "Ba, ta, şim, cim vb. harflerin elif ile uzatılarak okunuşu toplu halde pratik edilmiştir."
+            },
+            {
+              "label": "3. Adım",
+              "answer": "Öğretmenin uyarıları dikkate alınarak harfler uzatma sürelerine dikkat edilerek tekrar okunmuştur.",
+              "alt_answers": [],
+              "explanation": "Bir parmak kaldırma veya indirme süresi kadar (bir elif miktarı) uzatma kuralı uygulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "table",
+          "items": [
+            {
+              "label": "1. - 3. Adımlar",
+              "answer": "Harflerin ötre harekesiyle ve vav harfi yardımıyla uzatılarak (u, ü sesiyle) okunuşu dinlenmiş ve koro halinde seslendirilmiştir.",
+              "alt_answers": [
+                "Vav harfinin med harfi olarak kendinden önceki ötreli harfi uzatması kuralına uygun seslendirme yapılmıştır.",
+                "Öğretmen eşliğinde vav med harfinin sesletim çalışmaları tamamlanmıştır."
+              ],
+              "explanation": "Med harfi olan vav (و), kendinden önceki harfin ötreli olması durumunda harfi bir elif miktarı uzatarak okutur."
+            }
+          ],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun",
+            "6. Sütun",
+            "7. Sütun"
+          ],
+          "table_rows": [
+            [
+              "أُو",
+              "بُو",
+              "تُو",
+              "ثُو",
+              "جُو",
+              "حُو",
+              "خُو"
+            ],
+            [
+              "دُو",
+              "ذُو",
+              "رُو",
+              "زُو",
+              "سُو",
+              "شُو",
+              "صُو"
+            ],
+            [
+              "ضُو",
+              "طُو",
+              "ظُو",
+              "عُو",
+              "غُو",
+              "فُو",
+              "قُو"
+            ],
+            [
+              "كُو",
+              "لُو",
+              "مُو",
+              "نُو",
+              "وُو",
+              "هُو",
+              "يُو"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "7. Adım Telaffuz Çalışması",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "Med harfi olan vav (و) kendinden önceki ötre harekeli harfi bir elif miktarı uzatır. İnce harflerde u-ü arası, kalın harflerde ise u sesiyle telaffuz edilmesine dikkat edilmelidir.",
+              "alt_answers": [
+                "Vav harfi med harfi olduğunda çekilerek okunmalı, uzatma miktarına ve harflerin kalınlık-incelik özelliklerine dikkat edilmelidir.",
+                "Sakin vav harfinden önceki harfin ötreli olduğuna dikkat edilerek ses ince harflerde ü, kalın harflerde u sesiyle uzatılmalıdır."
+              ],
+              "explanation": "Kur'an-ı Kerim'de med harflerinden olan vav, kendinden önceki harfin ötreli olması durumunda harfin sesini bir elif miktarı uzatır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "3. Etkinlik - Med Harflerini Tanıyorum",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "1. Sütun",
+            "2. Sütun",
+            "3. Sütun",
+            "4. Sütun",
+            "5. Sütun",
+            "6. Sütun",
+            "7. Sütun"
+          ],
+          "table_rows": [
+            [
+              "i",
+              "bi",
+              "ti",
+              "thi",
+              "ji",
+              "hi",
+              "khi"
+            ],
+            [
+              "di",
+              "dhi",
+              "ri",
+              "zi",
+              "si",
+              "shi",
+              "sadi"
+            ],
+            [
+              "dadi",
+              "ti",
+              "dhi",
+              "ai",
+              "ghi",
+              "fi",
+              "qi"
+            ],
+            [
+              "ki",
+              "li",
+              "mi",
+              "ni",
+              "wi",
+              "hi",
+              "yi"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Med harfi (ya) ile harflerin esreli bir şekilde bir elif miktarı uzatılarak okunuş tablosudur."
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "7. Adım Telaffuz Değerlendirmesi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7. Adım",
+              "answer": "Med harfi olan ye (ي) harfi kendinden önceki esre harekeli harfi bir elif miktarı uzatmalı, ince harfleri i sesiyle kalın harfleri ise i-ı arası bir sesle seslendirmelidir.",
+              "alt_answers": [
+                "Med harfi (ي) önceki esre ile birlikte bir elif miktarı uzatılarak okunmalıdır.",
+                "Kelime içindeki uzatma harfleri doğru ses tonuyla ve harfin kalınlık ince durumuna dikkat edilerek seslendirilmelidir."
+              ],
+              "explanation": "Sakin ye (ي) kendinden önceki harfin esre olmas͂ durumunda med harfi görevini üstlenerek sesi bir elif miktarı uzatır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 90,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Verilen kelimelerin doğru telaffuzu öğretmen rehberliğinde pratik yapılarak öğrenilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Kelimenin kurallara uygun olarak seslendirilmesi sağlanır."
+            },
+            {
+              "label": "3.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Âsar ve çeker işaretlerinin okunuş kurallarına dikkat edilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Harflerin uzatma miktarlarına uyularak seslendirme yapılır."
+            },
+            {
+              "label": "5.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Metin içindeki med ve kasır kuralları uygulanarak okunur."
+            },
+            {
+              "label": "6.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": "Âsar-çeker işaretinin bulunduğu kelimeler doğru seslendirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
