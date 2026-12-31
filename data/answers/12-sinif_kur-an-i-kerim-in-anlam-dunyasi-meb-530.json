@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim'in Anlam Dünyası 12.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerimin-anlam-dunyasi-12sinif-ders-kitabi_20261003_210343_255.pdf",
   "pdf_hash": "1f84aa4ddadb08c529120fbe14e0c315d59eaeb08b8c41d991e3556ba2dbd0fe",
-  "updated_at": "2026-12-31T06:03:13.004345+00:00",
+  "updated_at": "2026-12-31T14:18:58.199659+00:00",
   "pages": {
     "9": {
       "page": 9,
@@ -4314,6 +4314,141 @@
               "answer": "D",
               "alt_answers": [],
               "explanation": "Kıyamet süreçlerinin sırasına göre önce sûr'a ilk üflenişle kâinattaki canlıların ölmesi (III), ardından göklerin ve yerin çökmesiyle kıyametin kopması (IV), daha sonra sûr'a ikinci üflenişle diriliş (I) ve nihayet mahşerde toplanma (II) gerçekleşir. Bu sıralama D seçeneğinde (III-IV-I-II) verilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "D) Boşluk Doldurma Soruları",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Hz. Muhammed (sav)",
+              "alt_answers": [],
+              "explanation": "Kur'an-ı Kerim'de Peygamber Efendimize itaat pek çok ayette doğrudan Allah'a itaatle birlikte zikredilmiştir."
+            },
+            {
+              "label": "15.",
+              "answer": "muamelat",
+              "alt_answers": [],
+              "explanation": "Kur'an'ın ana konuları arasında inanç, ibadet, ahlak ve insanlar arası ilişkileri düzenleyen muamelat yer alır."
+            },
+            {
+              "label": "16.",
+              "answer": "teslimiyet",
+              "alt_answers": [],
+              "explanation": "Sünnet, Hz. Muhammed'in (sav) tebliğ ve uygulamalarıdır; Müslümana düşen bunlara teslimiyetle uymaktır."
+            },
+            {
+              "label": "17.",
+              "answer": "evrensel",
+              "alt_answers": [],
+              "explanation": "Kur'an'ın hükümleri ve mesajları tüm zamanlara ve insanlığa hitap ettiği için evrenseldir."
+            },
+            {
+              "label": "18.",
+              "answer": "Kur'an-ı Kerim ilimlerinden",
+              "alt_answers": [],
+              "explanation": "Müfessirler tefsir faaliyetini yürütürken çeşitli Kur'an ve İslami ilimlerden yararlanırlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "143": {
+      "page": 143,
+      "pdf_page": 143,
+      "activities": [
+        {
+          "title": "C) Doğru-Yanlış Soruları",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İyiliğin yayılması toplumsal huzuru ve yardımlaşmayı artırır."
+            },
+            {
+              "label": "10.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "İstişare sadece kişisel konularda değil, toplumsal, idari ve dini konularda da yapılır."
+            },
+            {
+              "label": "11.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hz. Muhammed (sav) daima alın teriyle kazanmayı ve helal rızık peşinde koşmayı teşvik etmiştir."
+            },
+            {
+              "label": "12.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Hesap gününü düşünmek insanı umutsuzluğa değil, sorumluluk bilinciyle doğru ve güzel işler yapmaya sevk eder."
+            },
+            {
+              "label": "13.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Kur'an-ı Kerim'de Hz. Meryem, Hz. Asiye ve Melike Belkıs örnek şahsiyetler olarak övülmüştür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "D) Boşluk Doldurma Soruları",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Al-i İmran",
+              "alt_answers": [],
+              "explanation": "Kur'an'da kadınların adının geçtiği veya kadınlara dair hükümler içeren sureler arasında Al-i İmran, Nisa, Meryem ve Mümtehine yer alır."
+            },
+            {
+              "label": "15.",
+              "answer": "Habib-i Neccar",
+              "alt_answers": [],
+              "explanation": "Yasin suresinde anlatılan Ashabülkarye kıssasında elçilere ilk iman eden ve onları savunan kişi Habib-i Neccar'dır."
+            },
+            {
+              "label": "16.",
+              "answer": "infak",
+              "alt_answers": [],
+              "explanation": "İnsanları sevmek, saygı duymak ve maddi-manevi yardımda bulunmak infak bilincinin temelini oluşturur."
+            },
+            {
+              "label": "17.",
+              "answer": "emanet",
+              "alt_answers": [],
+              "explanation": "Allah'ın insana yüklediği sorumluluklar ve ibadetler birer emanet bilinciyle yerine getirilmelidir."
+            },
+            {
+              "label": "18.",
+              "answer": "helal kazanç",
+              "alt_answers": [],
+              "explanation": "İslam dini insanların alın teriyle ve meşru yollardan helal kazanç elde etmesini emreder."
             }
           ],
           "table_headers": [],

@@ -1,0 +1,4785 @@
+{
+  "grade": 7,
+  "grade_slug": "7-sinif",
+  "grade_label": "7. Sınıf",
+  "subject_slug": "din-kulturu-ve-ahlak-bilgisi",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "din-kulturu-ve-ahlak-bilgisi-meb-516",
+  "book_id": "7-sinif_din-kulturu-ve-ahlak-bilgisi-meb-516",
+  "title": "Din Kültürü Ve Ahlak Bilgisi 7.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi_20261003_185019_272.pdf",
+  "pdf_hash": "cc441ce1fa7c1825dfcf1585c4611062142cabdf32e4114411c52fcf20c1baf8",
+  "updated_at": "2026-12-31T14:38:38.821328+00:00",
+  "pages": {
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "Üniteye Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Şiirde kelebeğin kanat sesi, hava, elektrik enerjisi, meyvenin tadı ve gülün kokusu gibi gözle görülmeyen ancak etkileri ve varlığı hissedilen varlıklardan ve olgulardan bahsedilmektedir.",
+              "alt_answers": [
+                "Gözle görülemeyen ama etkileriyle varlığı bilinen kelebek sesi, hava, elektrik, tat ve koku gibi unsurlar ele alınmıştır.",
+                "Şiirde doğrudan gözle algılanamayan fakat varlığı hissedilen hava, elektrik, ses, tat ve koku gibi varlıklar konu edinilmiştir."
+              ],
+              "explanation": "Şiirdeki dizeler dikkatle incelendiğinde duyu organlarıyla doğrudan şekli veya rengi görülemeyen ancak sonuçları yaşanan kavramlar sıralanmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Şiirde belirtildiği gibi havayı göremediğimiz hâlde nefes almamız, elektriği göremesek de motorları işletmesi ve çiçeklerin kokusunu gözle göremesek de alabilmemiz; onların etkilerini ve sonuçlarını bizzat tecrübe etmemizdendir.",
+              "alt_answers": [
+                "Göremediğimiz varlıkların varlığını, onların yarattığı etkileri, sonuçları ve eserleri gözlemleyerek kabul ederiz.",
+                "Bir şeyin var olması için mutlaka gözle görülmesi gerekmez; şiirde anlatıldığı üzere etkileri hissedilen nice varlık vardır."
+              ],
+              "explanation": "Bilimsel ve akli olarak bir varlığın bilinmesi için kendisinin doğrudan görülmesi şart değildir; bıraktığı eser, eserden hareketle müessire (yaratıcıya veya sebebe) ulaşmayı sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kelime-i şehadet getirmek, namaz kılmak, oruç tutmak, zekât vermek ve hacca gitmek.",
+              "alt_answers": [
+                "İslam'ın temel şartları olan beş esas",
+                "İmanın ve İslam'ın temel pratik ile inanç kuralları"
+              ],
+              "explanation": "İslam dininin temel ibadet ve inanç esasları beş şart üzerine kuruludur."
+            },
+            {
+              "label": "2.",
+              "answer": "Melekler nurdan yaratılmış, Allah'ın emirlerini yerine getiren gözle görülmeyen varlıklardır; ahiret hayatı ise dünya hayatından sonra başlayacak olan sonsuzluk yurdudur.",
+              "alt_answers": [
+                "Melekler inanç esaslarımızdandır, ahiret ise dünyadaki yaptıklarımızın hesabını vereceğimiz ebedi hayattır.",
+                "Gözle göremediğimiz melekler ve ölüm sonrası başlayacak olan ahiret inancı dinimizin temel konularındandır."
+              ],
+              "explanation": "Melek ve ahiret inancı imanın şartları arasında yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Varlıklar Şeması",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect x='210' y='20' width='140' height='45' rx='8' fill='#2563eb'/><text x='280' y='48' fill='#ffffff' font-size='16' font-weight='bold' text-anchor='middle'>Varlıklar</text><path d='M 280 65 L 280 100 L 140 100 L 140 130' fill='none' stroke='#94a3b8' stroke-width='2'/><path d='M 280 100 L 420 100 L 420 130' fill='none' stroke='#94a3b8' stroke-width='2'/><rect x='70' y='130' width='140' height='45' rx='8' fill='#16a34a'/><text x='140' y='158' fill='#ffffff' font-size='15' font-weight='bold' text-anchor='middle'>Görülebilen Varlıklar</text><rect x='350' y='130' width='140' height='45' rx='8' fill='#7c3aed'/><text x='420' y='158' fill='#ffffff' font-size='15' font-weight='bold' text-anchor='middle'>Görülemeyen Varlıklar</text><text x='140' y='205' fill='#1e293b' font-size='13' text-anchor='middle'>İnsan, bitki, hayvan, dağ, taş</text><text x='420' y='205' fill='#1e293b' font-size='13' text-anchor='middle'>Melek, cin, ruh, akıl, ahiret</text></svg>",
+          "note": "Varlıklar âleminin sınıflandırılması şeması yanıtı."
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "1. Etkinlik: Varlıklar Âlemini Sınıflandırıyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Araştırma Sonucu",
+              "answer": "Kâinattaki varlıklar duyu organlarımızla algılayabildiklerimiz (görülebilenler) ve duyularla doğrudan algılayamayarak varlığını akıl ve vahiy yoluyla bildiklerimiz (görülemeyenler) olmak üzere ikiye ayrılır. Görülebilenlere insan ve hayvanlar örnekken; melek, cin ve akıl gibi kavramlar görülemeyen varlıklar âlemine girer.",
+              "alt_answers": [
+                "Evrendeki varlıkları duyularımızla algılanan maddî varlıklar ve yalnızca bilgi veya vahiy yoluyla inandığımız soyut varlıklar şeklinde sınıflandırabiliriz.",
+                "Gözle görülen canlı cansız her şeyin yanında, melek ve ahiret gibi gaybî olan görülemeyen varlıklar da yaratılmıştır."
+              ],
+              "explanation": "Kâinattaki varlıklar görülebilen ve görülemeyenler olarak geniş bir çeşitliliğe sahiptir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görülebilen Varlıklar",
+              "answer": "bitki (1), kedi (3), dağ (5), insan (6), kablosuz ağ (7), mikrop (9)",
+              "alt_answers": [
+                "Duyu organlarıyla veya teknolojik araçlarla algılanabilen varlıklar: bitki, kedi, dağ, insan, kablosuz ağ, mikrop",
+                "Gözle görülebilen ya da mikroskop vb. araçlarla tespit edilebilen varlıklar bu gruptadır."
+              ],
+              "explanation": "Duyu organlarımızla veya aletlerle varlığı kanıtlanabilen ve algılanabilen somut nesne ve canlılar görülebilen varlıklardır."
+            },
+            {
+              "label": "Görülemeyen Varlıklar",
+              "answer": "merhamet (2), zekâ (4), melek (8), şeytan (10)",
+              "alt_answers": [
+                "Duyu organlarıyla algılanamayan soyut ve gaybî varlıklar: merhamet, zekâ, melek, şeytan",
+                "Yalnızca vahiy yoluyla hakkında bilgi sahibi olduğumuz ve gözle görülmeyen kavram ve varlıklar"
+              ],
+              "explanation": "Duyu organlarıyla doğrudan algılanamayan, varlığı akıl ve vahiy yoluyla kabul edilen soyut kavramlar ve gayb âlemine ait varlıklardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "Hz. Âdem Kıssasından Çıkardığınız Dersler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kibir ve büyüklenme, kişinin Allah'ın emirlerine karşı gelmesine ve rahmetten uzaklaşmasına yol açar.",
+              "alt_answers": [
+                "Büyüklenmek ve kibirli olmak insanın düşüşüne ve yanlış yapmasına neden olur.",
+                "Haddini bilmeyip kibir göstermek isyana ve kötülüğe zemin hazırlar."
+              ],
+              "explanation": "İblis'in kendini ateşten yaratıldığı için üstün görmesi ve kibirlenmesi onun cennetten kovulmasına sebep olmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "Allah'ın emirlerine itaat etmek ve hata yapıldığında tevbe etmek gerekir.",
+              "alt_answers": [
+                "Yüce Allah'ın buyruklarına boyun eğmek ve teslimiyet göstermek esastır.",
+                "İlahi emirlere karşı gelmemek ve kulluk bilinciyle hareket etmek önemlidir."
+              ],
+              "explanation": "Meleklerin ilahi emir karşısında teslimiyet göstermesi ve Hz. Âdem'in bilmediğini itiraf edip öğrenmesi kulluk bilincini gösterir."
+            },
+            {
+              "label": "3.",
+              "answer": "İnsan, yeryüzünde halife olarak yaratılmış üstün özelliklerle donatılmış bir varlıktır.",
+              "alt_answers": [
+                "İnsanoğlu Allah tarafından özel bir değerle ve sorumlulukla yaratılmıştır.",
+                "Yaratılış gayemiz Allah'a kulluk etmek ve yeryüzünü imar etmektir."
+              ],
+              "explanation": "Hz. Âdem'e varlıkların isimlerinin öğretilmesi ve meleklere üstün kılıınması insanın potansiyelini ve değerini ortaya koyar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "2. Etkinlik: Melekler Nasıl Varlıklardır?",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ayet ve Hadisler",
+            "Özellikler"
+          ],
+          "table_rows": [
+            [
+              "... Allah'ın kendilerine verdiği emirlere karşı gelmeyen ve kendilerine emredilen şeyi yapan melekler vardır. (Tahrim suresi 6. ayet)",
+              "İradesizdirler, Allah'ın emirlerine tam olarak itaat ederler."
+            ],
+            [
+              "... Biz, ona Cebrail'i göndermiştik de ona tam bir insan şeklinde görünmüştü. (Meryem suresi 17. ayet)",
+              "Allah'ın izniyle farklı suretlere (insan kılığına) bürünebilirler."
+            ],
+            [
+              "Melekleri de Rablerini hamd ile tespih edip yücelterek Arş'ın etrafını kuşatmış hâlde görürsün... (Zümer suresi 75. ayet)",
+              "Sürekli Allah'ı zikrederler ve ibadet halindedirler."
+            ],
+            [
+              "Şüphesiz Allah ve melekleri Peygamber'e salat ediyorlar. Ey iman edenler! Siz de ona salat edin, selam edin. (Ahzab suresi 56. ayet)",
+              "İnananlara dua ederler ve hayırtaşıyıcıdırlar."
+            ],
+            [
+              "İlim talebi uğrunda evinden çıkan herkesin bu davranışından melekler rıza ve hoşnutluklarını açıklamak üzere kanatlarını onun için indirdiler. (Ebu Davud, “İlim”, 1)",
+              "İlim sahiplerine değer verirler ve onların işlerinden hoşnut olurlar."
+            ],
+            [
+              "Melekler nurdan, cinler yalın ateşten, Âdem ise (topraktan) yaratıldı. (Müslim, “Zühd”, 60)",
+              "Nurdan yaratılmış varlıklardır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme (Akrostiş)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "M",
+              "answer": "Maddesel olmayan, nurani varlıklardır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "E",
+              "answer": "Emredilenleri eksiksiz ve hemen yerine getirirler.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "L",
+              "answer": "Lütuf ve iyilikle insanlara yaklaşırlar.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "E",
+              "answer": "En yüce makamda Allah'ı tespih ederler.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "K",
+              "answer": "Kusursuz ve günahsız olarak yaratılmışlardır.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "3. Etkinlik: Meleklerin Görevleri",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ayet ve Hadisler",
+            "İsmi",
+            "Görevi"
+          ],
+          "table_rows": [
+            [
+              "De ki: \"Sizin için görevlendirilen ölüm meleği canınızı alacak, sonra Rabbinize döndürüleceksiniz.\"",
+              "Azrail (as)",
+              "Ölüm vakti gelenlerin canını almak"
+            ],
+            [
+              "Üstelik, biri insanın sağ tarafında, biri sol tarafında oturmuş iki alıcı melek de (onun yaptıklarını) alıp kaydetmektedir...",
+              "Kiramen Kâtibin",
+              "İnsanın sağında ve solunda yer alarak iyi ve kötü davranışlarını kaydetmek"
+            ],
+            [
+              "Sûra üflenir ve Allah’ın dilediği kimseler dışında göklerdeki herkes ve yerdeki herkes ölür. Sonra ona bir daha üflenir...",
+              "İsrafil (as)",
+              "Kıyametin kopması ve yeniden diriliş için sûra üflemek"
+            ],
+            [
+              "İman edenlere sebat kazandırsın... Kur’an’ı Ruhulkudüs’ün indirdiğini söyle.",
+              "Cebrail (as)",
+              "Peygamberlere vahiy getirmek"
+            ],
+            [
+              "Mümin bir kimse kabrine konulduğunda ve onun için melekler gelip sorguya çekildiğinde...",
+              "Münker ve Nekir",
+              "Kabirde insanları sorguya çekmek"
+            ],
+            [
+              "... Gökten inen yağmur, yerden biten bitki ona emanet edildi…",
+              "Mikâil (as)",
+              "Tabiat olaylarını ve rızıkların dağıtılmasını yürütmek"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Tablodaki ayet ve hadislere göre meleklerin isimleri ve görevleri eşleştirilmiştir."
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - Bulmaca",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "KİRAMEN KÂTİBİN",
+              "alt_answers": [],
+              "explanation": "İnsanların bütün davranışlarını kaydetmekle görevli yazıcı meleklerdir."
+            },
+            {
+              "label": "2.",
+              "answer": "İSRAFİL",
+              "alt_answers": [],
+              "explanation": "Kıyameti ve öldükten sonra dirilmeyi bildirmekle (sûra üflemekle) görevli büyük melektir."
+            },
+            {
+              "label": "3.",
+              "answer": "MELEK",
+              "alt_answers": [],
+              "explanation": "Nurdan yaratılmış, gözle görülemeyen hayırlı varlıklardır."
+            },
+            {
+              "label": "4.",
+              "answer": "ŞEYTAN",
+              "alt_answers": [],
+              "explanation": "Büyüklük taslayarak Allah'ın emrine karşı gelen ve isyan eden ateşkaba varlıktır (İblis)."
+            },
+            {
+              "label": "5.",
+              "answer": "AZRAİL",
+              "alt_answers": [],
+              "explanation": "Ölüm vakti gelenlerin canını almakla görevli ölüm meleğidir."
+            },
+            {
+              "label": "6.",
+              "answer": "CEBRAİL",
+              "alt_answers": [],
+              "explanation": "Peygamberlere Allah'ın emir ve yasaklarını (vahiy) getirmekle görevli melektir."
+            },
+            {
+              "label": "7.",
+              "answer": "MÜNKER NEKİR",
+              "alt_answers": [],
+              "explanation": "Ölümden sonra kabirde insanları sorgulamakla görevli meleklerdir."
+            },
+            {
+              "label": "8.",
+              "answer": "CİN",
+              "alt_answers": [],
+              "explanation": "Ateşten yaratılmış, ir sahibi olan ve gözle görülemeyen varlıklardır."
+            },
+            {
+              "label": "9.",
+              "answer": "MİKÂİL",
+              "alt_answers": [],
+              "explanation": "Tabiat olayları ve canlıların rızıklarının dağıtılmasıyla görevli büyük melektir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Amel defteri ve hesap",
+              "alt_answers": [
+                "İnsanların yaptıklarının kaydedildiği defter ve hesaba çekilme",
+                "Amellerin yazıldığı kitap ve hesap günü"
+              ],
+              "explanation": "İsra suresi 13-14. ayetlerinde insanın amelinin boynuna yüklendiğinden ve hesap sorulacağından bahsedilmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Adalet terazisi ve mizan",
+              "alt_answers": [
+                "Kıyamet günü kurulacak adalet terazisi",
+                "Amellerin tartılacağı mizan"
+              ],
+              "explanation": "Enbiya suresi 47. ayetinde kıyamet günü için adalet terazilerinin kurulacağı ifade edilmektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "Ecel ve ölüm",
+              "alt_answers": [
+                "Her insan için belirlenmiş yaşam süresi",
+                "Ömür ve ölüm vakti"
+              ],
+              "explanation": "Enam suresi 2. ayetinde her birine bir ecel tayin edildiği belirtilmektedir."
+            },
+            {
+              "label": "4.",
+              "answer": "Sûr ve kıyamet",
+              "alt_answers": [
+                "Sûra üfürülmesi ve insanların bir araya getirilmesi",
+                "Kıyametin kopuşu"
+              ],
+              "explanation": "Kehf suresi 99. ayetinde sûra üfürüleceği ve insanların toplanacağı anlatılmaktadır."
+            },
+            {
+              "label": "5.",
+              "answer": "Cehem",
+              "alt_answers": [
+                "İnkâr edenler için hazırlanmış azap yeri",
+                "Cehennem azabı"
+              ],
+              "explanation": "Mülk suresi 6. ayetinde rablerini inkâr edenler için cehennem azabı olduğu bildirilmektedir."
+            },
+            {
+              "label": "6.",
+              "answer": "Cennet",
+              "alt_answers": [
+                "İçinden ırmaklar akan mutluluk yurdu",
+                "Salih amellerin karşılığı olan cennetler"
+              ],
+              "explanation": "Buruc suresi 11. ayetinde inananlar için içinden ırmaklar akan cennetler olduğu müjdelenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "Meleklerin Görevleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "Eceli gelen kişilerin ruhunu almakla görevlidir.",
+              "alt_answers": [
+                "Ölüm meleği olarak can almakla görevlidir.",
+                "İnsanların ruhunu teslim almakla görevli melektir."
+              ],
+              "explanation": "Azrail (as), ölüm meleği (Melekü'l-mevt) olarak anılır ve eceli gelenlerin ruhunu almakla görevlendirilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Allah'ın buyruklarını ve vahiyleri peygamberlere ulaştırmakla görevlidir.",
+              "alt_answers": [
+                "Vahiy meleğidir, Allah'ın mesajlarını peygamberlere bildirir.",
+                "Peygamberlere vahiy getirmekle görevli baş meleklerden biridir."
+              ],
+              "explanation": "Cebrail (as), Allah ile peygamberler arasında elçilik yapan ve vahiy getiren meleklerin en büyüğüdür."
+            },
+            {
+              "label": "4.",
+              "answer": "Tabiat olaylarını ve rızık işlerini düzenlemekle görevlidir.",
+              "alt_answers": [
+                "Yağmur, rüzgâr gibi Doğa olaylarını yönetmekle görevlidir.",
+                "Evrendeki meteorolojik ve rızıkla ilgili işleri yürütür."
+              ],
+              "explanation": "Mikâil (as), evrendeki tabiat olaylarını ve canlıların rızık işlerini idare etmekle görevli melektir."
+            },
+            {
+              "label": "5.",
+              "answer": "Kıyametin kopuşunu bildirmek üzere sûra üflemekle görevlidir.",
+              "alt_answers": [
+                "Sûra üfleyerek kıyameti başlatmakla görevli melektir.",
+                "Kıyamet vaktinde sûra üfleyecektir."
+              ],
+              "explanation": "İsrafil (as), kıyametin kopuşunu ve yeniden dirilişi müjdelemek için sûra üflemekle görevlendirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Ayet ve Hadislerle Kavram Eşleştirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "6.",
+              "answer": "a) amel defteri",
+              "alt_answers": [],
+              "explanation": "Kehf suresi 49. ayette insanın dünyada yaptığı amellerin yazıldığı kitaptan (amel defteri) bahsedilmektedir."
+            },
+            {
+              "label": "7.",
+              "answer": "h) mizan",
+              "alt_answers": [],
+              "explanation": "Araf suresi 8. ayette amellerin tartılması (mizan) konusuna değinilmektedir."
+            },
+            {
+              "label": "8.",
+              "answer": "b) baas",
+              "alt_answers": [],
+              "explanation": "Yasin suresi 51. ayette kabirlerden kalkış yani yeniden diriliş (baas) anlatılmaktadır."
+            },
+            {
+              "label": "9.",
+              "answer": "c) cehennem",
+              "alt_answers": [],
+              "explanation": "Al-i İmran suresi 12. ayette inkârcıların toplanacağı cehennem ateşinden bahsedilmektedir."
+            },
+            {
+              "label": "10.",
+              "answer": "d) ecel",
+              "alt_answers": [],
+              "explanation": "Enam suresi 2. ayette her insan için belirlenen yaşam süresinden (ecel) söz edilmektedir."
+            },
+            {
+              "label": "11.",
+              "answer": "g) mahşer",
+              "alt_answers": [],
+              "explanation": "Hadiste insanların hesap için toplanacağı meydan olan mahşer yeri zikredilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "Değerlendirme - Bulmaca",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bulmaca",
+              "answer": "Ömür, Ecel, Kıyamet, Baas, Mahşer, Amel Defteri, Mizan, Cennet, Cehennem",
+              "alt_answers": [
+                "Bulmacada ahiret hayatıyla ilgili dokuz kavram gizlenmiştir.",
+                "Ömür, ecel, kıyamet, baas, mahşer, amel defteri, mizan, cennet ve cehennem kavramları bulmacadan bulunmuştur."
+              ],
+              "explanation": "Ayet ve hadislerde geçen ahiret hayatına ait temel kavramlar bulmaca içerisinde yatay, dikey ve çapraz olarak gizlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "Düşünüyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dünyadaki mal, mülk ve makamın geçici olduğunu, asıl önemli olanın ahiret hayatına hazırlık yapmak olduğunu ifade eder.",
+              "alt_answers": [
+                "İnsanın ömrünün sınırlı olduğunu ve herkesin bir gün ölümü tadarak dünyadan ayrılacağını mecazi bir dille anlatır.",
+                "Dünya hayatının geçiciliğine ve ölüm gerçeğine dikkat çekilmektedir."
+              ],
+              "explanation": "Nasreddin Hoca fıkrasındaki 'ölçmüş, biçmiş, gidiyor' ifadesi, insanın dünya yolculuğunun bir sonu olduğunu ve herkesin hayatının sonunda ahirete intikal edeceğini esprili ve düşündürücü bir dille vurgulamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "5. Etkinlik - Meraklı Genç",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirilecek Tutum ve Davranışlar",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Ahiret hayatıyla ilgili merak ettiğim soruları belirledim.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Sorularımı oluştururken düşündürücü ve sorgulamaya yönelik ifadeler kullandım.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Sorularımı ahiret hayatının aşamalarıyla doğru şekilde ilişkilendirdim.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Sorularımı not kâğıtlarına yazdım.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Sorularımı öğretmenimle kontrol ettim.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Sorularımı sınıf panosunda sergiledim.",
+              "Evet",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ahiret hayatı, dünyada yapılanların karşılığının eksiksiz alınacağı ve adaletin tam anlamıyla tecelli edeceği yerdir; akıllı insan da ölümden sonrası için hazırlık yapandır.",
+              "alt_answers": [
+                "Dünya hayatında işlenen amellerin ahirette karşılık bulacağı, bu nedenle kişinin ahireti düşünerek yaşaması gerektiği vurgulanmıştır.",
+                "Hz. Peygamber'in hadisi, dünya ile ahiret arasındaki sıkı bağı ve insanın hesabını bilerek yaşamasının önemini açıklamaktadır."
+              ],
+              "explanation": "Rad suresindeki ayetlerde iyilik yapanların cennetle mükâfatlandırılacağı belirtilirken, hadiste de akıllı kişinin kendini hesaba çekerek ahirete hazırlanan kişi olduğu ifade edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Düşünüyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Allah'ın adil, merhametli ve affedici olmasıyla ilgili olarak insanların hatalarından tövbe etmelerine fırsat tanıması ve iyilikleri kat kat ödüllendirmesi örnek verilebilir.",
+              "alt_answers": [
+                "Hata işleyenlere hemen ceza verilmeyip düşünme ve af dileme süresi tanınması Allah'ın merhametine örnektir.",
+                "İyiliklerin karşılığının on katıyla verilmesi O'nun rahmetinin genişliğini gösterir."
+              ],
+              "explanation": "Allah'ın adaletinde zülüm yoktur, merhametinde ise kullarına her zaman tövbe kapısını açık tutması esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Ölümle başlayıp ebediyen sürecek olan hayat ahiret hayatıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Kıyametin ne zaman kopacağını Allah'tan başka kimse bilmez; peygamberler de bunu bilmez."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İnsan, yaptığı her şeyin hesabını vereceğini bilerek adil bir yaşam sürmelidir."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Baas, öldükten sonra yeniden dirilmek demektir ve ahiret basamaklarındandır."
+            },
+            {
+              "label": "5.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Sûra üfleyen melek İsrafil'dir (as), Cebrail değil."
+            },
+            {
+              "label": "6.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Ahiret gününe iman, İslam'ın inanç esaslarından biridir."
+            },
+            {
+              "label": "7.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Cennet, inananların sonsuza kadar kalacağı ahiret yurdudur."
+            },
+            {
+              "label": "8.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Mahşer, kıyamet sonrası insanların hesaba çekilmek üzere toplanacağı yerdir."
+            },
+            {
+              "label": "9.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Kıyametin kopmasıyla evrendeki mevcut düzen altüst olur ve sona erer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Melek ve ahiret inancına sahip bir insan, yaptıklarının kaydedildiğini bildiği için dürüst davranır, kimsenin hakkına girmez ve kötülükten uzak durur.",
+              "alt_answers": [
+                "Ahirete inanan kimse, dünya hayatının bir imtihan olduğunu bilerek her davranışında ölçülü ve dürüst olur.",
+                "Hesap verme bilinci, insanın her adımda iyiliği seçmesini ve adaletten ayrılmamasını sağlar."
+              ],
+              "explanation": "Meleklerin her ameli kaydettiği ve ahirette hesap verileceği inancı, bireyin ahlaki olgunluğa ulaşmasında temel motivasyondur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bilgi",
+              "answer": "Etkinlik yönergesinde verilen ayetler, hadis ve örnek olay okunarak sınıf içi tartışma ve düşün-eşleş-paylaş çalışması yapılır.",
+              "alt_answers": [],
+              "explanation": "Bu aşamada metinlerin tahlili yapılarak sonraki sayfalardaki soruların altyapısı oluşturulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Düşün",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Adalet, dürüstlük, güvenilirlik, yardımlaşma ve kul hakkına riayet etme değerlerine vurgu yapılmaktadır.",
+              "alt_answers": [
+                "Metinlerde özellikle hakkaniyet, emaneti koruma ve güzel ahlak ön plana çıkarılmıştır.",
+                "İyilik yapmak, adil olmak ve başkalarının haklarına saygı göstermek vurgulanan temel değerlerdir."
+              ],
+              "explanation": "Ayet ve hadisler ahlaki erdemleri emrederken, örnek olay bu erdemlerin hayata nasıl yansıdığını göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Eşleş",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Melek ve ahiret inancı, insanın her an denetlendiği ve yaptıklarının hesabını vereceği bilincini geliştirerek bu değerlerin yaşanmasını kolaylaştırır.",
+              "alt_answers": [
+                "Ahiret inancı sayesinde insan, ilahi adaletten emin olur ve dünyada dürüstlükten vazgeçmez.",
+                "Meleklerin gözetimi altında olduğunu bilen kimse, kötülükten kaçınarak güvenilir bir insan olur."
+              ],
+              "explanation": "İnanç esasları ile güzel ahlak arasında doğrudan bir sebep-sonuç ilişkisi bulunmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Paylaş",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ulaşılan ortak sonuçlar sınıf ortamında arkadaş ve öğretmenlerle paylaşılır.",
+              "alt_answers": [],
+              "explanation": "Grup çalışması ile ortak akıl ve paylaşım bilinci pekiştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ahirete inanan insan, başkasının hakkını gasp etmekten sakınır.",
+              "alt_answers": [
+                "Hesap günü inancı, kalplere dürüstlük ve huzur tohumu eker.",
+                "Melekler şahittir her işimize, dürüstlük yaraşır müminin kalbine."
+              ],
+              "explanation": "Öğrencilerin melek ve ahiret inancının kazandırdığı erdemleri kafiye ve özlü söz biçiminde ifade etmesi beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "35": {
+      "page": 35,
+      "pdf_page": 35,
+      "activities": [
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Meleklerin her an yaptıklarımızı kaydettiğini bilmek ve onların koruyucu/destekleyici varlığına inanmak bize her zaman dürüst ve iyi olma konusunda güçlü bir bilinç ve motivasyon kazandırır.",
+              "alt_answers": [
+                "Davranışlarımın melekler tarafından yazıldığını bilmek kötülükten uzak durmamı sağlar.",
+                "Melek inancı, Allah'ın sevgisini kazanmak için ahlaklı yaşamamda bana rehberlik eder."
+              ],
+              "explanation": "Meleklere iman, kulun her daim gözetlendiği bilinciyle hareket etmesini sağlayarak ahlaki olgunlaşmayı destekler."
+            },
+            {
+              "label": "2.",
+              "answer": "Dünya hayatının geçici olmadığını ve yaptıklarımızın hesabını vereceğimiz sonsuz bir ahiret hayatının bulunduğunu bilmek hayatımıza gerçek bir amaç ve değer kazandırır.",
+              "alt_answers": [
+                "Ahiret inancı, yaşanan acılara ve haksızlıklara karşı sabretmemizi ve hayatı anlamlı kılmamızı sağlar.",
+                "Ölümün son olmadığını bilmek yok olma korkusunu giderip huzur verir."
+              ],
+              "explanation": "Ahiret inancı insanın ölüm ötesi umudunu yeşertir ve dünya sıkıntılarına karşı dayanma gücü verir."
+            },
+            {
+              "label": "3.",
+              "answer": "Dünyada yapılan her iyilik ve kötülüğün karşılığının eksiksiz verileceğini bilmek, insanı adaletli, sorumlu ve başkalarının haklarına saygılı bir birey hâline getirir.",
+              "alt_answers": [
+                "Yaptıklarımızdan hesaba çekileceğimizi bilmek görev ve sorumluluklarımızı titizlikle yerine getirmemizi sağlar.",
+                "Hesap verme bilinci, insanı başkalarına zarar vermekten alıkoyar."
+              ],
+              "explanation": "Ahiret inancı, bireyin toplumsal kurallara ve ahlaki sorumluluklara uymasında en büyük iç denetim mekanizmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kompozisyon Başlığı",
+              "answer": "Ebedî Huzurun Anahtarı: Melek ve Ahiret Bilinci",
+              "alt_answers": [
+                "Ahiret İnancıyla Anlam Kazanan Hayat",
+                "Vicdanın Sesi ve Sonsuzluk Yolu"
+              ],
+              "explanation": "Melek ve ahiret inancının insana kazandırdığı ahlaki erdemleri, sorumluluk bilincini ve iç huzuru kapsayan uygun bir başlıktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirilecek Tutum ve Davranışlar",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Nâs suresinin okunuşunu dikkatli bir şekilde dinledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nâs suresinin anlamını dikkatli bir şekilde dinledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nâs suresini arkadaşlarımla sesli tekrar ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nâs suresinin anlamını arkadaşlarımla sesli tekrar ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nâs suresindeki kelimeleri doğru telaffuz ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nâs suresinin anlamını hatasız okudum.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Etkinlik: Hayatımda Nâs Suresi",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Allah’a (cc) Sığınılacak Durumlar",
+            "Kendi Hayatınızdan Örnekler"
+          ],
+          "table_rows": [
+            [
+              "Kötü düşüncelerden ve vesveseden korunmak",
+              "Karanlıkta veya yalnız kalınca korktuğumda Ayetel Kürsi ve Nâs suresini okuyarak Allah'a sığınırım."
+            ],
+            [
+              "İç huzursuzluk ve kaygı durumları",
+              "Sınav kaygısı yaşadığımda sakinleşmek için Allah'a dua edip O'ndan yardım dilerim."
+            ],
+            [
+              "Ahlakı olumsuz etkileyen kötü alışkanlıklardan uzak durma",
+              "Yalan söyleme veya öfkelenme gibi kötü huylara yöneldiğimde hemen Allah'a sığınıp nefsimi kontrol etmeye çalışırım."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Soru",
+              "answer": "Nâs suresi genellikle sabah ve akşamları, namazlardan sonra, dua ederken veya korku ve endişe hissedilen durumlarda okunur.",
+              "alt_answers": [
+                "Günlük hayatımızda huzursuzluk hissettiğimizde, yatmadan önce koruma amacıyla veya ibadetler sonrasında Nâs suresini okuruz.",
+                "Allah'a sığınma ihtiyacı duyduğumuz her an ve günlük ibadetlerimizde Nâs suresini okumayı tercih ederiz."
+              ],
+              "explanation": "Nâs suresi, insanın gizli vesveselerden ve kötülüklerden korunmak için Allah'a sığınmasını ifade eden koruyucu bir suredir."
+            },
+            {
+              "label": "2. Soru",
+              "answer": "Nâs suresinde, insanların Rabbine, Melikine ve İlahına sığınılması gerektiği; insanların kalbine vesvese veren sinsi vesvesecinin (şeytanın) şerrinden ve hem cinlerden hem de insanlardan oluşan kötülük kaynaklarından yalnızca Allah'a sığınılması emredilir.",
+              "alt_answers": [
+                "Surede Allah'ın insanların Rabbi, meliki ve ilahı olduğu vurgulanarak içimizdeki kötü düşünceleri fısıldayan vesvesecinin şerrinden O'na sığınmamız gerektiği özetlenmiştir.",
+                "İnsanların sığınabileceği en güvenli merciin Allah olduğu belirtilerek, cinlerin ve insanların şerrinden O'nun korumasına sığınılması anlatılır."
+              ],
+              "explanation": "Nâs suresinin ana teması sığınma (istiâze) olup Allah'ın sıfatları anılarak her türlü iç ve dış kötülükten O'na sığınılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sıralama",
+              "answer": "2, 5, 3, 4, 6, 1",
+              "alt_answers": [],
+              "explanation": "Nâs suresinin ayet sıralaması şöyledir: 1. Kul eûzü birabbinnâs (2), 2. Melikinnâs (5), 3. İlâhinnâs (3), 4. Elleẕî yüvesvisü fî sudûrinnâs (4), 5. Min şerril vesvâsil ḫannâs (6), 6. Minel cinneti vennâs (1)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "Farklı Kaydet",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Özet",
+              "answer": "Bu ünitede meleklerin özellikleri ve görevlerini, ahiret hayatının aşamalarını (Ölüm, kıyamet, yeniden diriliş, mahşer, hesap, cennet ve cehennem) ve dünya hayatının ahiret için bir tarlası olduğunu öğrendik.",
+              "alt_answers": [
+                "Melek ve ahiret inancının esaslarını, gaipten haber veren melek türlerini ve dünya yaptıklarımızın hesabını vereceğimiz ebedi ahiret yurdunu bu ünitede kavradık.",
+                "Görünmeyen varlıklar aleminden melekleri ve inanç esaslarından biri olan ahiret hayatının aşamalarını detaylıca öğrendik."
+              ],
+              "explanation": "Melek ve Ahiret İnancı ünitesinin genel tekrarı niteliğinde kısa bir özdür."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Kutu (Sol Üst)",
+              "answer": "Arkadaşlarına iyi davranır.",
+              "alt_answers": [
+                "Çevresindeki arkadaşlarına karşı hoşgörülü ve kibardır.",
+                "Akranlarıyla ilişkilerinde her zaman iyi niyetlidir."
+              ],
+              "explanation": "Meleklere ve ahirete inanan insan, ahlaklı olmayı ve çevresine iyilikle yaklaşmayı ilke edinir."
+            },
+            {
+              "label": "2. Kutu (Sol İkinci)",
+              "answer": "Güvenilir bir kişiliğe sahiptir.",
+              "alt_answers": [
+                "Sözünde durur ve kimseye haksızlık etmez.",
+                "İnsanların kendisine emanet ettiği şeyleri korur."
+              ],
+              "explanation": "Ahiret inancı ve meleklerin her an yanımızda olduğu düşüncesi (kİraMen Kâtibîn) dürüstlüğü ve güvenilirliği tetikler."
+            },
+            {
+              "label": "3. Kutu (Sol Üçüncü)",
+              "answer": "Sorumluluk bilinciyle hareket eder.",
+              "alt_answers": [
+                "Yaptığı her davranışın hesap verme bilincindedir.",
+                "Görevlerini aksatmadan yerine getirmeye özen gösterir."
+              ],
+              "explanation": "Ahirette yapılan her şeyin hesabının sorulacağı inancı kişiye sorumluluk kazandırır."
+            },
+            {
+              "label": "4. Kutu (Sol Alt)",
+              "answer": "Çevreye ve doğaya karşı duyarlıdır.",
+              "alt_answers": [
+                "Tüm canlılara merhametle yaklaşıp korur.",
+                "Yeryüzündeki hiçbir nimete zarar vermemeye özen gösterir."
+              ],
+              "explanation": "Evrendeki her şeyin Allah'ın birer ayeti ve emaneti olduğu inancı çevre bilinci oluşturur."
+            },
+            {
+              "label": "5. Kutu (Sağ Üst)",
+              "answer": "İbadetlerini eksiksiz yerine getirmeye çalışır.",
+              "alt_answers": [
+                "Allah'ın emir ve yasaklarına titizlikle uyar.",
+                "Rızasını kazanmak için ibadetlerini düzenli yapar."
+              ],
+              "explanation": "Ahiret yurduna hazırlık bilinci ibadetleri aksatmadan yapmayı sağlar."
+            },
+            {
+              "label": "6. Kutu (Sağ İkinci)",
+              "answer": "Kötü alışkanlıklardan ve günahlardan kaçınır.",
+              "alt_answers": [
+                "Yalan, iftira ve hırsızlık gibi kötülüklerden uzak durur.",
+                "Haram olan davranışlara karşı mesafelidir."
+              ],
+              "explanation": "Meleklerin her an kayıtta olduğu ve ahirette cezalandırma olacağı bilinci kötülükten alıkoyar."
+            },
+            {
+              "label": "7. Kutu (Sağ Üçüncü)",
+              "answer": "Karşılaştığı zorluklarda sabırlı olur.",
+              "alt_answers": [
+                "Musibetler karşısında isyan etmez, metanetli durur.",
+                "Her sıkıntının bir imtihan olduğunu bilerek teselli bulur."
+              ],
+              "explanation": "Dünya hayatının geçici ve bir imtihan yeri olduğu ahiret inancıyla kavranır."
+            },
+            {
+              "label": "8. Kutu (Sağ Alt)",
+              "answer": "Yardımlaşma ve paylaşmaya önem verir.",
+              "alt_answers": [
+                "İhtiyaç sahipleriyle malını ve imkânlarını paylaşır.",
+                "Cömert bir hayat sürer, bencillikten uzak durur."
+              ],
+              "explanation": "Ahiret kazancının ancak iyilikle olacağı inancı infak bilincini geliştirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "1. Ünite Ölçme ve Değerlendirme Soruları - Tanılayıcı Dallanmış Ağaç",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "1. Çıkış",
+              "alt_answers": [],
+              "explanation": "Öğrenci yönlendirici okları takip ederek \"Çevremizde duyu organlarıyla algılanamayan varlıklar da bulunur.\" (D) -> \"Gayb kavramı; Kur’an’da, görülemeyen varlıklar için kullanılır.\" (D) -> \"Meleklerin iradeleri vardır.\" (Y) adımlarını izleyerek 1. Çıkış'a ulaşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><text x=\"20\" y=\"30\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">1. Çıkış (1. Ünite Ölçme ve Değerlendirme)</text><rect x=\"40\" y=\"70\" width=\"480\" height=\"40\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"55\" y=\"95\" font-size=\"13\" fill=\"#334155\">Doğru/Yanlış adımları takip edildiğinde ulaşılan sonuç: 1. Çıkış</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Önceden Bildiklerim",
+            "Merak Ettiklerim"
+          ],
+          "table_rows": [
+            [
+              "Nâs suresi Kur'an-ı Kerim'in son suresidir ve sığınma dualarından biridir.",
+              "Nâs suresi hangi olay üzerine indirilmiştir ve faziletleri nelerdir?"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Dünya hayatı geçici bir oyun ve oyalama yeriyken, ahiret yurdu ebedî ve hakiki mutluluk yeridir. Akıllı insan, ahiretini düşünerek dünya hayatını iyilik ve ibadetle değerlendiren kişidir.",
+              "alt_answers": [
+                "Dünya hayatının geçici olduğunu bilen mümin, kalıcı olan ahiret yurdu için hazırlık yapar.",
+                "Ahiret inancı, insanın dünya hayatını boş şeylerle harcamak yerine erdemli yaşamasını sağlar."
+              ],
+              "explanation": "Ayet ve hadisler, dünya hayatının geçiciliğine ve asıl hayatın ahiret olduğuna dikkat çekmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Ahiret inancı insana huzur, sorumluluk bilinci ve adalet duygusu kazandırır. İnsan, yaptıklarının hesabını vereceğini bildiği için kötülükten uzak durur ve güzel davranışlarda bulunur.",
+              "alt_answers": [
+                "Ahiret inancına sahip birey, hayatına bir anlam yükler ve her davranışında bilinçli hareket eder.",
+                "Ölüm sonrası hayata inanç, insana zorluklar karşısında sabır ve umut aşılar."
+              ],
+              "explanation": "Ahiret inancının birey üzerindeki ahlaki ve psikolojik olumlu etkileri açıklanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "16. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "A) ölüm - kıyamet - baas - mahşer - mizan - cennet/cehennem",
+              "alt_answers": [],
+              "explanation": "Ahiret hayatının aşamaları kronolojik olarak sırasıyla verilmiştir: Önce ölüm gerçekleşir, ardından kıyamet kopar, baas (yeniden diriliş) olur, mahşerde toplanılır, mizan da ameller tartılır ve son olarak cennet veya cehenneme gidilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "17. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Ayetlerde iyilerle kötülük yapanların bir olmayacağı ve herkesin yaptığı amelin karşılığını göreceği belirtilmektedir. C şıkkındaki 'İnsanlar ne yaparsa yapsın affedilecektir' ifadesi ayetle çelişmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "18. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Ahirete inanan bir insanın adaletle hükmetmesi ve toplumda iyiliklerin yayılması için çaba göstermesi beklenir. II numaralı öncüldeki duyarsız davranmak ifadesi inançlı birine uygun değildir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Kur'an-ı Kerim'de 'gayb' kavramı gözle görülemeyen, duyu organları veya akılla doğrudan kavranamayan âlemi ifade eder; görülebilen varlıklar için kullanılmaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "20. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "20.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Metinde tırtılın koza içinde kalıp kelebek olarak yeniden hayata dönmesi, ahirette insanların yeniden diriltilmesi olayına benzetilmiştir. Bakara suresi 28. ayette de insanın yokken yaratılması, öldürüldükten sonra tekrar diriltileceği ve sonunda Allah'a döndürüleceği bildirilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Önceden Bildiklerim",
+            "Bu Etkinlikte Öğrendiklerim"
+          ],
+          "table_rows": [
+            [
+              "Hac ve umre ibadetlerinin Kâbe'yi ziyaret etmek amacıyla yapıldığını biliyordum.",
+              "Haccın mal ve bedenle yapılan, yılın belirli günlerinde Arafat'ta vakfe yapılarak yerine getirilen farz bir ibadet olduğunu öğrendim."
+            ],
+            [
+              "Haccın İslam'ın şartlarından biri olduğunu biliyordum.",
+              "Haccın farz olabilmesi için Müslüman olmak, akıllı ve ergenlik çağına girmek, sağlıklı ve hür olmak, ekonomik güce ve yol güvenliğine sahip olmak gerektiğini öğrendim."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "Haccın Yapılışı Aşamaları (1, 2, 3, 9, 10)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. İhram",
+              "answer": "Gusül abdesti alınır, mikat sınırında ihrama girilerek iki rekât ihram namazı kılınır, niyet edilip telbiye duası okunur.",
+              "alt_answers": [
+                "Mikat sınırında ihrama girilip namaz kılınarak haccın ilk aşaması olan niyet ve telbiye ile başlanır.",
+                "Hac ibadetine başlarken gusledilir, ihrama girilerek niyet edilir ve telbiye okunur."
+              ],
+              "explanation": "Hac ibadetinin başlangıç adımı olan ihram, mikat sınırlarında niyet ve telbiye ile gerçekleştirilir."
+            },
+            {
+              "label": "2. Kudüm Tavafı",
+              "answer": "Kâbe'de ilk tavaf (kudüm) yapılır, ardından iki rekât tavaf namazı kılınarak dua edilir.",
+              "alt_answers": [
+                "Mekke'ye varıldığında Kâbe'de karşılama amacıyla kudüm tavafı yapılıp namaz kılınır.",
+                "Kâbe ziyareti sonrasında iki rekâtlık tavaf namazı kılınarak ilk tavaf tamamlanır."
+              ],
+              "explanation": "Mekke'ye gelen afaki (dışarıdan gelen) hacı adaylarının Kâbe'yi ilk selamlayışları kudüm tavafı ile olur."
+            },
+            {
+              "label": "3. Arafat Vakfesi",
+              "answer": "Zilhicce ayının 9. gününde (Arife Günü) Arafat'ta farz olan vakfe yapılır.",
+              "alt_answers": [
+                "Arife günü Arafat bölgesinde hac ibadetinin rüknü olan vakfe gerçekleştirilir.",
+                "Zilhicce'nin dokuzuncu günü Arafat'ta vakfeye durulur."
+              ],
+              "explanation": "Vakfe, haccın en önemli farzlarından biridir ve Arife günü Arafat'ta yapılır."
+            },
+            {
+              "label": "9. Say",
+              "answer": "Safa ve Merve Tepeleri arasında say yapılır.",
+              "alt_answers": [
+                "Hz. Hacer'in su arayışını anmak üzere Safa ile Merve arasında say ibadeti yerine getirilir.",
+                "Safa ve Merve tepeleri arasında gidiş-geliş şeklinde say yapılır."
+              ],
+              "explanation": "Say, Safa ile Merve arasında dört gidiş ve üç geliş olmak üzere yapılan bir hac ibadetidir."
+            },
+            {
+              "label": "10. Veda Tavafı",
+              "answer": "Mekke'den ayrılmadan önce vacip olan veda tavafı yapılır ve tavaf namazı kılınır.",
+              "alt_answers": [
+                "Kutsal topraklardan ayrılmadan evvel veda tavafı eda edilip namaz kılınır.",
+                "Mekke'ye veda ederken vacip olan son tavaf gerçekleştirilir."
+              ],
+              "explanation": "Veda tavafı, hac ibadetini tamamlayıp Mekke'den ayrılmadan önce yapılması vacip olan son görevdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "Haccın Yapılışı Aşamaları (4, 5, 6, 7, 8)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4. Müzdelife Vakfesi",
+              "answer": "Arife günü güneş battıktan sonra Arafat'tan Müzdelife'ye geçilir, küçük taşlar toplanır ve sabah namazı sonrası vakfe yapılır.",
+              "alt_answers": [
+                "Arafat dönüşü Müzdelife'de gecelenir, taşlar toplanıp sabah vakfesi eda edilir.",
+                "Müzdelife'de vakfe yapılarak şeytan taşlamada kullanılacak taşlar toplanır."
+              ],
+              "explanation": "Müzdelife vakfesi haccın vaciplerindendir ve Arife'yi bayrama bağlayan gece gerçekleşir."
+            },
+            {
+              "label": "5. Şeytan Taşlama",
+              "answer": "Kurban Bayramı'nın ilk günü ve diğer günlerde Mina'da şeytan taşlanır.",
+              "alt_answers": [
+                "Bayram günleri boyunca Mina'daki sembolik taşlama mahallerine taş atılır.",
+                "Mina sınırları içinde şeytan taşlama görevi yerine getirilir."
+              ],
+              "explanation": "Hz. İbrahim'in sünnetine uyularak Mina'da şeytan taşlama görevi günlerinde ifa edilir."
+            },
+            {
+              "label": "6. Kurban Kesimi",
+              "answer": "Mina'da kurban kesilir.",
+              "alt_answers": [
+                "Hac ibadeti gereği Mina'da kurbanlar kesilir.",
+                "Bayram günlerinde kurban kesim vazifesi Mina'da gerçekleştirilir."
+              ],
+              "explanation": "Hacu temettü ve kıran hacısı olanların Mina'da kurban kesmesi vaciptir."
+            },
+            {
+              "label": "7. Saç Tıraşı",
+              "answer": "Saçlar tıraş edilerek veya kısaltılarak ihramdan çıkılır.",
+              "alt_answers": [
+                "Saçların kesilmesi veya kısaltılmasıyla ihram yasakları sona erer.",
+                "Tıraş olunarak ihram halinden çıkış sağlanır."
+              ],
+              "explanation": "Tıraş olmak veya saçları kısaltmak haccın tahallül (ihramdan çıkış) aşamasıdır."
+            },
+            {
+              "label": "8. Ziyaret Tavafı",
+              "answer": "Kâbe'ye gidilerek farz olan ziyaret tavafı yapılır ve orada tavaf namazı kılınır.",
+              "alt_answers": [
+                "Haccın rüknü olan ziyaret tavafı Kâbe'de eda edilip namazı kılınır.",
+                "Bayram günlerinde Kâbe'ye dönülerek farz olan ziyaret tavafı gerçekleştirilir."
+              ],
+              "explanation": "Ziyaret tavafı (ifâza tavafı) haccın farzlarından biridir ve bayram günlerinde yapılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "Dolduralım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Hangi hayvanlar kurban edilebilir?",
+            "Kaç yaşını doldurmuş olmalıdır?",
+            "Kaç kişi adına kesilebilir?"
+          ],
+          "table_rows": [
+            [
+              "Koyun",
+              "1 yaşını doldurmuş olmalıdır",
+              "1 kişi adına kesilebilir"
+            ],
+            [
+              "Keçi",
+              "1 yaşını doldurmuş olmalıdır",
+              "1 kişi adına kesilebilir"
+            ],
+            [
+              "Sığır ve Manda",
+              "2 yaşını doldurmuş olmalıdır",
+              "1 ila 7 kişi arasında ortaklaşa kesilebilir"
+            ],
+            [
+              "Deve",
+              "5 yaşını doldurmuş olmalıdır",
+              "1 ila 7 kişi arasında ortaklaşa kesilebilir"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "Değerlendirme - Öz Değerlendirme",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirilecek Tutum ve Davranışlar",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Sadece hac ibadetine ait unsurları belirledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Sadece umre ibadetine ait unsurları belirledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Hac ve umre ibadetlerine ait ortak unsurları belirledim.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Haccın yapılış sırası",
+              "answer": "d, e, g, a, ç, f, c, ğ, ı",
+              "alt_answers": [],
+              "explanation": "Hac ibadeti sırasıyla ihrama girilir, kudüm tavafı yapılır, Arafat vakfesi ve Müzdelife vakfesi yapılır, şeytan taşlanır, kurban kesilir, ziyaret tavafı yapılır, saç tıraşı olunup ihramdan çıkılır ve veda tavafı ile tamamlanır."
+            },
+            {
+              "label": "Umrenin yapılış sırası",
+              "answer": "d, h, b, ğ",
+              "alt_answers": [],
+              "explanation": "Umre ibadeti sırasıyla ihrama girilir, tavaf yapılır, say yapılır ve saç tıraşı olunarak tamamlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Kurban ibadeti, Allah'ın rızasını kazanmak ve yardımlaşmak amacıyla belirli şartları taşıyan hayvanın usulüne uygun olarak kesilmesidir.",
+              "alt_answers": [
+                "Kurban, İslam'da hem bir ibadet hem de toplumsal yardımlaşma ve dayanışma vesilesidir.",
+                "Maddi durumu iyi olan müslümanların belirli zamanlarda kestiği kurban, Allah'a yakınlaşma aracıdır."
+              ],
+              "explanation": "Kurban ibadeti hem mali hem de ibadeti yerine getiren kişiyi Allah'a yaklaştıran önemli bir ibadettir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik - Fedakârlık Örneği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Yönerge",
+              "answer": "Sevdiklerimizin mutluluğu ve huzuru için zamanımızdan, maddi imkânlarımızdan vazgeçebilir, zor anlarında yanlarında olabiliriz.",
+              "alt_answers": [
+                "Ailemizin ve sevdiklerimizin ihtiyaçlarını karşılamak için fedakârlıkta bulunur, onlara destek oluruz.",
+                "Sevdiklerimizi korumak ve mutlu etmek amacıyla kendi isteklerimizden fedakârlık edebiliriz."
+              ],
+              "explanation": "Fedakârlık, sevgiyi ve sadakati gösteren en önemli değerlerden biridir."
+            },
+            {
+              "label": "2. Yönerge (Metin Başlığı)",
+              "answer": "Hz. İbrahim ve Hz. İsmail'in Teslimiyeti",
+              "alt_answers": [
+                "Büyük İmtihan ve Teslimiyet",
+                "İlahi Emir Karşısında Sadakat"
+              ],
+              "explanation": "Metin, Hz. İbrahim ve oğlu Hz. İsmail'in Allah'ın emrine karşı gösterdikleri örnek teslimiyeti anlatmaktadır."
+            },
+            {
+              "label": "3. Yönerge",
+              "answer": "Hz. İbrahim ve Hz. İsmail, Allah'a olan derin sevgileri, imanları ve O'nun emirlerine karşı kusursuz itaatleri nedeniyle bu fedakârlıkta bulunmuşlardır.",
+              "alt_answers": [
+                "Onlar, Yaratıcı'nın her emrini yerine getirme konusunda tam bir bağlılık ve teslimiyet içinde oldukları için bu büyük imtihanı göğüslemişlerdir.",
+                "Allah'ın rızasını her şeyin üstünde tutarak ilahi emre boyun eğmişlerdir."
+              ],
+              "explanation": "Peygamberlerin Allah sevgisi ve imanı en üst düzeydedir."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Kurban ibadeti, Hz. İbrahim ve Hz. İsmail'in Allah'ın emrine boyun eğip teslim olmalarının bir hatırası ve o sadakatin simgesidir.",
+              "alt_answers": [
+                "Kurban kesmek, Hz. İbrahim'in Allah'a olan sadakatinin ve teslimiyetinin günümüzdeki bir devamı ve sembolüdür.",
+                "Hz. İbrahim ile oğlunun yaşadığı bu büyük teslimiyet olayı, kurban ibadetinin temel dayanağını oluşturur."
+              ],
+              "explanation": "Kurban ibadeti tarihsel kökenini Hz. İbrahim ve Hz. İsmail'in kıssasındaki bu büyük teslimiyetten alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 58,
+      "activities": [
+        {
+          "title": "Hac ve Umre İbadetinin Kazandırdıkları",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İnsanın Ahlaki Gelişimine Katkıları",
+            "Müslümanların İletişim ve Etkileşimine Katkıları"
+          ],
+          "table_rows": [
+            [
+              "Sabırlı olmayı, duyguları kontrol etmeyi ve nefis terbiyesini öğretir.",
+              "Farklı ülke ve kültürlerden milyonlarca Müslüman'ın tanışmasını ve kaynaşmasını sağlar."
+            ],
+            [
+              "Kötü söz ve davranışlardan uzak durarak sorumluluk bilincini geliştirir.",
+              "Müslümanların kardeşlik duygularını pekiştirir ve büyük bir aile bilinci kazandırır."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "2. Etkinlik: Neyi Aynı Neyi Farklı?",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Hac (Sadece Hac)",
+              "answer": "a, c, e, g (Belirli bir zamanda yapılır, Şeytan taşlama vardır, Vakfe yapılır, Farz olan bir ibadettir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Umre (Sadece Umre)",
+              "answer": "b, f (Belirli bir zamanı yoktur, Sünnet olan bir ibadettir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Ortak (Hac ve Umre)",
+              "answer": "ç, d, ğ, h (Tavaf yapılır, Say yapılır, İhrama girilir, Allah (cc) rızası için yapılır)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><ellipse cx=\"210\" cy=\"160\" rx=\"130\" ry=\"100\" fill=\"#f472b6\" fill-opacity=\"0.4\" stroke=\"#db2777\" stroke-width=\"2\" /><ellipse cx=\"350\" cy=\"160\" rx=\"130\" ry=\"100\" fill=\"#86efac\" fill-opacity=\"0.4\" stroke=\"#16a34a\" stroke-width=\"2\" /><path d=\"M 280 87 A 100 100 0 0 1 280 233 A 100 100 0 0 1 280 87 Z\" fill=\"#fde047\" fill-opacity=\"0.5\" stroke=\"#ca8a04\" stroke-width=\"2\" /><text x=\"140\" y=\"150\" font-size=\"14\" font-weight=\"bold\" fill=\"#be185d\">HAC</text><text x=\"140\" y=\"170\" font-size=\"12\" fill=\"#334155\">a, c, e, g</text><text x=\"380\" y=\"150\" font-size=\"14\" font-weight=\"bold\" fill=\"#15803d\">UMRE</text><text x=\"380\" y=\"170\" font-size=\"12\" fill=\"#334155\">b, f</text><text x=\"260\" y=\"160\" font-size=\"14\" font-weight=\"bold\" fill=\"#854d0e\">ORTAK</text><text x=\"255\" y=\"180\" font-size=\"12\" fill=\"#334155\">ç, d, ğ, h</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "table",
+          "items": [
+            {
+              "label": "Merak ettiğim konuları belirledim.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Zihin haritasını uygun şekilde doldurdum.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Belirlediğim soruları arkadaşlarımla paylaştım.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Soruları öğretmen rehberliğinde cevapladım.",
+              "answer": "Evet",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [
+            "Değerlendirilecek Tutum ve Davranışlar",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Merak ettiğim konuları belirledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Zihin haritasını uygun şekilde doldurdum.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Belirlediğim soruları arkadaşlarımla paylaştım.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Soruları öğretmen rehberliğinde cevapladım.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "pdf_page": 72,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dedecim / Anneciğim, Kurban Bayramı'nı en içten dileklerimle kutlar, ellerinden öperim. Sağlık ve huzur dolu nice bayramlar dilerim.",
+              "alt_answers": [
+                "Mübarek Kurban Bayramı'nı kutlar, büyüklerimizin ellerinden, küçüklerimizin gözlerinden öperim.",
+                "Uzakta olsak da kalbimiz bir. Kurban Bayramı'nız mübarek olsun kıymetli aile büyüğüm."
+              ],
+              "explanation": "Aile büyüklerine bayram tebriği yazarken hürmet ve sevgi belirten samimi bir üslup kullanılmalıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yönerge",
+              "answer": "Bayram namazına gitmek, esans sürmek, teşrik tekbiri getirmek, bayramlaşmak, harçlık vermek, hacı adaylarını uğurlamak, kurban kesip etini komşulara dağıtmak, akrabalarla telefonla konuşmak, baklava yapmak ve misafirlere şeker ikram etmek.",
+              "alt_answers": [
+                "Metinde geçen hac uğurlama töreni, bayram namazı, kurban eti dağıtımı ve akraba ziyaretleri geleneklerimiz arasındadır.",
+                "Cami çıkışı bayramlaşma, harçlık verme, hacıların eğitimi ve kurban paylaşımı metindeki geleneklerdir."
+              ],
+              "explanation": "Metinde yer alan hac ve kurban ibadetlerinin toplumumuzdaki kültürel yansımaları ve gelenekleri tespit edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "4. Etkinlik: Kurban Niçin Kesilir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Çıkarım (Hac suresi, 28. ayet)",
+              "answer": "Kurban ibadeti Allah'ın adını anmak, O'na şükretmek ve elde edilen rızkı yoksullar ve fakirlerle paylaşarak toplumsal yardımlaşmayı sağlamak amacıyla kesilir.",
+              "alt_answers": [
+                "Allah'ın rızasını kazanmak, O'nu anmak ve fakirleri sevindirmek için kurban kesilir.",
+                "Allah'ın bize verdiği nimetlere şükretmek ve etini yoksullarla paylaşarak dayanışma oluşturmak amacıyla kesilir."
+              ],
+              "explanation": "Ayet, kurban kesilirken Allah'ın adının anılması gerektiğini ve etinden yoksullara da yedirilmesini emreder."
+            },
+            {
+              "label": "2. Çıkarım (Hac suresi, 34. ayet)",
+              "answer": "Yalnızca bir olan Allah'a teslim olmak, O'na kulluk etmek ve ilahi emirlere boyun eğmek amacıyla kurban ibadeti meşru kılınmıştır.",
+              "alt_answers": [
+                "Allah'ın emirlerine bağlılık göstermek ve O'na teslimiyetin bir göstergesi olarak kurban kesilir.",
+                "Sadece Allah'a kulluk etmek ve O'nun koyduğu ilkelere boyun eğmek için kurban ibadeti yerine getirilir."
+              ],
+              "explanation": "Ayet, kurban kesmenin Allah'a teslim olmanın ve O'nun birliğini kabul etmenin bir yolu olduğunu vurgular."
+            },
+            {
+              "label": "3. Çıkarım (Hac suresi, 37. ayet)",
+              "answer": "Kurbanın et veya kanı değil, kesenin takvası yani Allah'a olan sadakati ve içtenliği O'na ulaşır; amaç Allah'a yakınlaşmak ve O'nun büyüklüğünü idrak etmektir.",
+              "alt_answers": [
+                "Kurban ibadetindeki temel amaç, kişinin Allah'a karşı sorumluluk bilincini (takva) geliştirmesidir.",
+                "Allah katında önemli olan maddî sunular değil, kulun samimiyeti ve Allah'a olan bağlılığıdır."
+              ],
+              "explanation": "Ayet, ibadetlerde şekilsel olandan ziyade niyetin ve takva bilincinin esas olduğunu açıkça belirtir."
+            },
+            {
+              "label": "4. Çıkarım (Tirmizi, Sıfatü'l-Kıyame, 33)",
+              "answer": "İhtiyaç sahiplerine sadaka olarak dağıtılan kurban eti, ahirette gerçek kazanç ve sevap olarak insanın yanına döner.",
+              "alt_answers": [
+                "Başkalarına ikram edilen ve dağıtılan mallar aslında ahiret yatırımı olarak bize kalır.",
+                "Kurban olarak hak yolunda harcanan mallar, manevi kazanç olarak insanla birlikte kalır."
+              ],
+              "explanation": "Hz. Peygamber, dağıtılan kurban etinin hayır olarak ebediyen geride kalacağını ifade etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "Gelenekleri Gözlemleme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kurban etlerinin komşularla ve ihtiyaç sahipleriyle paylaşılması, bayram sabahı aile bireylerinin camiye gidip bayram namazı kılması ve akabinde büyüklerin ellerinin öpülmesi geleneklerini çevremizde yakından gözlemliyoruz.",
+              "alt_answers": [
+                "Toplumumuzda bayramlarda akraba ve komşu ziyaretlerinin yapılması, kurban kesilerek fakirlerle paylaşılması en yaygın geleneklerdendir.",
+                "Hacca giden veya hacdan gelen yakınları karşılamak için evlerinin ziyaret edilmesi ve zemzem-hurma ikram edilmesi kültürümüzde yaşatılmaktadır."
+              ],
+              "explanation": "Hac ve kurban ibadetlerinin toplumsal birlikteliği ve yardımlaşmayı güçlendiren yönleri halk kültüründe canlı tutulmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Çıkış Kartı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirme",
+              "answer": "Hac ve kurban ibadetleri; Müslümanlar arası kaynaşmayı, yardımlaşmayı, paylaşma bilincini artırır ve ortak kültürel değerlerimizin nesilden nesile aktarılmasını sağlar.",
+              "alt_answers": [
+                "Bu ibadetler toplumsal dayanışmayı pekiştirir, birlik ve beraberlik ruhunu güçlendirerek ortak bir kültür mirası oluşturur.",
+                "Müslümanların ortak bir amaç etrafında buluşmasını sağlayarak kardeşlik bağlarını ve hoşgörü kültürünü canlı tutar."
+              ],
+              "explanation": "Çıkış kartı etkinliğinde öğrenciden hac ve kurbanın toplumsal ve kültürel önemini özetlemesi beklenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Görsel",
+              "answer": "Hac dönüşü misafirlere hurma ve zemzem ikram edilmesi geleneği.",
+              "alt_answers": [
+                "Hac ibadetini tamamlayıp gelenlerin akraba ve komşularına ikramda bulunması.",
+                "Hacılarla ilgili kültürel ikram ve misafirperverlik gelenekleri."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "2. Görsel",
+              "answer": "Kutsal toprakların ziyaret edilmesi ve hac ibadetinin toplu olarak yerine getirilmesi.",
+              "alt_answers": [
+                "Milyonlarca Müslümanın Kabe etrafında hac ibadetini birlikte yapması.",
+                "Hac ibadetinin birlik, beraberlik ve eşitlik boyutu."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3. Görsel",
+              "answer": "Kurban ibadetinin yardımlaşma ve dayanışma yoluyla toplumsal yardımlaşma kurumlarına (Kızılay vb.) yansıması.",
+              "alt_answers": [
+                "Kurban bayramı vesilesiyle yapılan bağışlar ve yardım faaliyetleri.",
+                "Kurbanın bereketinin yardımlaşma kuruluşları aracılığıyla paylaşılması."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4. Görsel",
+              "answer": "Bayramlarda büyüklerin ellerinin öpülmesi ve saygı gösterilmesi geleneği.",
+              "alt_answers": [
+                "Küçüklerin bayram vesilesiyle büyüklerin elini öperek hayır dualarını alması.",
+                "Aile içi hürmet ve bayramlaşma geleneklerinin yaşatılması."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "75": {
+      "page": 75,
+      "pdf_page": 75,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Önceden Bildiklerim",
+            "Merak Ettiklerim"
+          ],
+          "table_rows": [
+            [
+              "Kâfirun suresi Kur'an-ı Kerim'in son sayfalarında yer alan kısa surelerden biridir ve namazlarda okunur.",
+              "Kâfirun suresi hangi olay üzerine indirilmiştir ve surenin temel ana fikri nedir?"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "76": {
+      "page": 76,
+      "pdf_page": 76,
+      "activities": [
+        {
+          "title": "7. Etkinlik: Kâfirun Suresini Dinleme ve Okuma",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kâfirun suresi ve anlamı dinlenmiş ve grupça tekrar edilmiştir.",
+              "alt_answers": [],
+              "explanation": "Kâfirun suresinin doğru telaffuzla okunması ve ezberlenmesi hedeflenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "77": {
+      "page": 77,
+      "pdf_page": 77,
+      "activities": [
+        {
+          "title": "Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirilecek Tutum ve Davranışlar",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Kâfirun suresini dikkatli bir şekilde dinledim.",
+              "Evet",
+              "Kısmen",
+              "Hayır"
+            ],
+            [
+              "Kâfirun suresinin anlamını dikkatli bir şekilde dinledim.",
+              "Evet",
+              "Kısmen",
+              "Hayır"
+            ],
+            [
+              "Kâfirun suresini arkadaşlarımla sesli tekrar ettim.",
+              "Evet",
+              "Kısmen",
+              "Hayır"
+            ],
+            [
+              "Kâfirun suresinin anlamını arkadaşlarımla sesli tekrar ettim.",
+              "Evet",
+              "Kısmen",
+              "Hayır"
+            ],
+            [
+              "Kâfirun suresindeki kelimeleri doğru telaffuz ettim.",
+              "Evet",
+              "Kısmen",
+              "Hayır"
+            ],
+            [
+              "Kâfirun suresinin anlamını hatasız okudum.",
+              "Evet",
+              "Kısmen",
+              "Hayır"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik: Fişlerle Öğreniyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kâfirun suresinin ayetleri sırasıyla: 1. Rahman ve Rahîm olan Allah’ın adıyla, 2. De ki: Ey Kâfirler!, 3. Ben sizin kulluk ettiklerinize kulluk etmem., 4. Siz de benim kulluk ettiğime kulluk edecek değilsiniz., 5. Ben sizin kulluk ettiklerinize kulluk edecek değilim., 6. Siz de benim kulluk ettiğime kulluk edecek değilsiniz., 7. Sizin dininiz size, benim dinim de banadır.",
+              "alt_answers": [],
+              "explanation": "Sure ayetlerinin anlam bütünlüğüne ve sırasına uygun olarak fişler dizilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "80": {
+      "page": 80,
+      "pdf_page": 80,
+      "activities": [
+        {
+          "title": "1. Ünite Ölçme ve Değerlendirme Soruları - Doğru / Yanlış Bulmaca",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Hac zilhicce ayında yapılır, recep ayında yapılmaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "81": {
+      "page": 81,
+      "pdf_page": 81,
+      "activities": [
+        {
+          "title": "2. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "Haccın Yapılışı - 1. Boşluk",
+              "answer": "ihram",
+              "alt_answers": [],
+              "explanation": "Mikat sınırlarında ihrama girilerek hacca niyet edilir."
+            },
+            {
+              "label": "Haccın Yapılışı - 2. Boşluk",
+              "answer": "vakfe",
+              "alt_answers": [],
+              "explanation": "Arafat'ta Arife günü vakfe yapılır."
+            },
+            {
+              "label": "Haccın Yapılışı - 3. Boşluk",
+              "answer": "Mina",
+              "alt_answers": [],
+              "explanation": "Bayramın ilk günü şeytan taşlamak için Mina bölgesine geçilir."
+            },
+            {
+              "label": "Haccın Yapılışı - 4. Boşluk",
+              "answer": "kurban",
+              "alt_answers": [],
+              "explanation": "Şeytan taşlama sonrasında kurban kesilir."
+            },
+            {
+              "label": "Haccın Yapılışı - 5. Boşluk",
+              "answer": "say",
+              "alt_answers": [],
+              "explanation": "Ziyaret tavafından sonra Safa ile Merve arasında say görevi yapılır."
+            },
+            {
+              "label": "Umrenin Yapılışı - 1. Boşluk",
+              "answer": "ihram",
+              "alt_answers": [],
+              "explanation": "Umre için de mikat sınırında ihrama girilir."
+            },
+            {
+              "label": "Umrenin Yapılışı - 2. Boşluk",
+              "answer": "tavaf",
+              "alt_answers": [],
+              "explanation": "Kâbe ziyaret edilir ve tavaf yapılır."
+            },
+            {
+              "label": "Umrenin Yapılışı - 3. Boşluk",
+              "answer": "say",
+              "alt_answers": [],
+              "explanation": "Safa ve Merve arasında say gerçekleştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Kurban Çeşitleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Akika Kurbanı",
+              "answer": "Yeni doğan çocuğun Allah'a şükrü olarak kesilen kurbandır.",
+              "alt_answers": [
+                "Çocukların dünyaya gelmesinin ardından şükür amacıyla kesilen kurbandır.",
+                "Yeni doğan bebek için Allah'a şükretmek nassıyla kesilen kurban çeşididir."
+              ],
+              "explanation": "Akika kurbanı sünnet müekked hükmündedir."
+            },
+            {
+              "label": "Şükür Kurbanı",
+              "answer": "Bir nimete kavuşulması veya bir sıkıntıdan kurtulunması dolayısıyla kesilen kurbandır.",
+              "alt_answers": [
+                "İstenen bir dileğin gerçekleşmesi veya mutlu bir olay sonrasında şükür için kesilir.",
+                "Allah'ın verdiği nimetlere teşekkür maksadıyla kesilen kurbandır."
+              ],
+              "explanation": "Maddeten veya manen ferahlığa ulaşınca kesilmesi müstehaptır."
+            },
+            {
+              "label": "Adak Kurbanı",
+              "answer": "Kişinin şartlı veya şartsız olarak Allah rızası için kesmeyi vaat ettiği kurbandır.",
+              "alt_answers": [
+                "Gerçekleşmesini istediği bir dilek için kişinin yapmayı adadığı kurbandır.",
+                "Dinen yükümlü olmadığı hâlde kişinin kendisine vacip kıldığı kurban türüdür."
+              ],
+              "explanation": "Adanan şeyin gerçekleşmesi durumunda bu kurbanın kesilmesi vacip olur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "Kâfirun Suresi Etkinlik ve Özeti",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Özet",
+              "answer": "Kâfirun suresinde Hz. Muhammed'e ve müslümanlara inançlarından taviz vermemeleri gerektiği kesin bir dille bildirilmiştir. Sure, batıl inançlarla hak dinin asla uzlaşamayacağını vurgulayarak 'Ben sizin kulluk ettiklerinize kulluk etmem, siz de benim kulluk ettiğime kulluk edecek değilsiniz' ilkesini ortaya koyar ve 'Sizin dininiz size, benim dinim banadır' diyerek inanç özgürlüğünü ve net duruşu özetler.",
+              "alt_answers": [
+                "Sure, İslam inancının başka inançlarla karıştırılamayacağını, herkesin kendi inancında özgür olduğunu ve Müslümanların inançlarında tavizsiz durması gerektiğini anlatır.",
+                "Kâfirun suresi, müşriklerin uzlaşma tekliflerini reddederek inancın korunmasını ve dinî konularda net bir çizgi çekilmesi gerektiğini vurgular."
+              ],
+              "explanation": "Kâfirun suresi inancın korunması, tevhitten ödün verilmemesi ve başkalarının inancına baskı yapmadan kendi yolunda kararlı yürümeyi öğütler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirme - Doğru / Yanlış",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Kâfirun suresi inanç konusunda net ve tavizsiz bir duruş sergiler."
+            },
+            {
+              "label": "2.",
+              "answer": "Yanlış",
+              "alt_answers": [],
+              "explanation": "Müslümanların başkalarının inancını benimsemesi değil, kendi inancını koruması ve karıştırmaması anlatılır."
+            },
+            {
+              "label": "3.",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Surenin son ayetinde 'Sizin dininiz size, benim dinim banadır.' ifadesi yer alır."
+            },
+            {
+              "label": "4.",
+              "answer": "Yanlış",
+              "alt_answers": [],
+              "explanation": "Din hiçbir zaman zorla kabul ettirilemez; surede zorlama yoktur, herkesin yolu kendisinedir."
+            },
+            {
+              "label": "5.",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Müşriklerin İslam'dan taviz koparma ve uzlaşma baskılarına karşı net bir cevap niteliğindedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası - Eşleştirme",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Lâ a’büdü mâ ta’büdûn → Ben sizin kulluk ettiklerinize kulluk etmem.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Velâ entüm âbidûne mâ a’büd → Siz de benim kulluk ettiğime kulluk edecek değilsiniz.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Velâ ene âbidümmâ abettüm → Ben sizin kulluk ettiklerinize kulluk edecek değilim.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Leküm dînüküm veliye dîn → Sizin dininiz size, benim dinim de banadır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Ḳul yâ eyyühel kâfirûn → De ki: “Ey Kâfirler!”",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "79": {
+      "page": 79,
+      "pdf_page": 79,
+      "activities": [
+        {
+          "title": "Farkli Kaydet - Ünite Özeti",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Özet",
+              "answer": "Bu ünitede İslam'ın temel ibadetlerinden olan hac ve umrenin yapılışını, farzlarını, vaciplerini, mekânlarını (Kâbe, Arafat vb.) ve kurban ibadetinin dinî hükmü ile toplumsal dayanışmadaki önemini öğrendik.",
+              "alt_answers": [
+                "Hac ve umre ibadetlerinin ritüellerini, ihramın anlamını ve kurban ibadetinin yardımlaşma bilincine katkılarını kavradık.",
+                "Müslümanların hac için bir araya gelmesini, umre ziyaretlerini ve kurban ibadetiyle Allah'a yakınlaşma çabasını bu ünitede işledik."
+              ],
+              "explanation": "Ünitenin ana teması hac, umre ve kurban ibadetlerinin hem bireysel hem de toplumsal yönleridir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "82": {
+      "page": 82,
+      "pdf_page": 82,
+      "activities": [
+        {
+          "title": "Ünite Değerlendirme Soruları (4-10)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "a) Arafat, d) Mina, e) Müzdelife",
+              "alt_answers": [],
+              "explanation": "Hac ibadeti sırasında ziyaret edilen ve vakfe, şeytan taşlama gibi menasitin yapıldığı başlıca mekânlardır."
+            },
+            {
+              "label": "5.",
+              "answer": "c) Merve, f) Safa",
+              "alt_answers": [],
+              "explanation": "Say ibadeti Safa ile Merve tepeleri arasında yapılır."
+            },
+            {
+              "label": "6.",
+              "answer": "b) ihram",
+              "alt_answers": [],
+              "explanation": "Hac veya umre için girilen kutsal hal ve erkeklerin giydiği dikişsiz iki parçalık kıyafettir."
+            },
+            {
+              "label": "7.",
+              "answer": "c) Kâbe, c) Merve, f) Safa, i) umre, g) tavaf",
+              "alt_answers": [],
+              "explanation": "Kâbe, Safa, Merve, umre ve tavaf hem hac hem de umre ibadetinde ortak olarak yer alır."
+            },
+            {
+              "label": "8.",
+              "answer": "g) şavt, ğ) tavaf",
+              "alt_answers": [],
+              "explanation": "Kâbe'nin etrafında bir kez dönmeye şavt, yedi şavttan oluşan tam dönüşe ise tavaf denir."
+            },
+            {
+              "label": "9.",
+              "answer": "a) Arafat, c) Kâbe, ğ) tavaf, i) vakfe",
+              "alt_answers": [],
+              "explanation": "Haccın farzları ihram, vakfe (Arafat) ve tavaf (Kâbe ziyareti) olarak belirlenmiştir."
+            },
+            {
+              "label": "10.",
+              "answer": "i) umre",
+              "alt_answers": [],
+              "explanation": "Umre, hac ayları dışındaki zamanlarda da Kâbe'nin ziyaret edilmesiyle yapılan bir ibadettir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Kurban edilecek hayvanın sağlıklı, kusursuz ve belirli bir yaşını doldurmuş olması gerekir; koyun ve keçi 1, sığır ve manda 2, deve ise 5 yaşını doldurmalıdır.",
+              "alt_answers": [
+                "Kurbanlık hayvanların sağlıklı, organları tam ve cinslerine göre gerekli yaş sınırını geçmiş olması şarttır.",
+                "İslam'a göre kurban edilecek hayvanın belirli bir yaşa gelmiş, besili ve fiziksel bir kusuru bulunmayan hayvanlardan seçilmesi gerekir."
+              ],
+              "explanation": "Kurban ibadetinin geçerli olabilmesi için hayvanın türüne göre yaş ve sağlık şartlarını taşıması dinî bir zorunluluktur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Hac ibadeti kişide manevi bir arınma, birlik ve beraberlik bilinci, kardeşlik duygusu ve günahlardan tövbe ederek hayatına daha bilinçli devam etme isteği uyandırmıştır.",
+              "alt_answers": [
+                "Katılımcılar hac sonrasında daha sabırlı, hoşgörülü olduklarını ve İslam kardeşliğini yakından deneyimlediklerini belirtmişlerdir.",
+                "İbadet insanlarda Allah'a bağlılığı artırmış, toplumsal kaynaşmayı ve eşitlik duygusunu pekiştirmiştir."
+              ],
+              "explanation": "Hac, mahşeri bir kalabalığı bir araya getirdiği için bireylerin ruh dünyasında ve sosyal ilişkilerinde derin olumlu değişimler meydana getirir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "İnanç ve ibadet konularında kimsenin kimseye baskı yapamayacağı, herkesin inancında özgür olduğu ve inançlar konusunda kesin bir ayrım olduğu vurgulanmaktadır.",
+              "alt_answers": [
+                "Hiç kimsenin başkasının dinini benimsemeye zorlanamayacağı ve herkesin kendi inancından sorumlu olduğu mesajı verilir.",
+                "İnanç özgürlüğü ve İslam'ın başka din mensuplarına yönelik hoşgörülü ama net duruşu ifade edilmiştir."
+              ],
+              "explanation": "Kâfirun suresindeki bu ifade, inançta uzlaşma olmayacağını ancak herkesin kendi inancını yaşamakta serbest olduğunu belirtir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Soru Örneği: Hangisi hac ve umre ibadetine başlarken niyet edilip kıyafet giyerek girilen haldir? Doğru Cevap: A) İhrama girmek",
+              "alt_answers": [
+                "Soru: Kâbe ziyaretinde giyilen dikişsiz iki parçalık kıyafetle ilgili niyet edilen durum nedir? Cevap: A) İhrama girmek"
+              ],
+              "explanation": "Verilen seçenekler arasında 'İhrama girmek' hac ve umrenin başlangıç şartıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "B) Yalnız V",
+              "alt_answers": [],
+              "explanation": "Arafat, Mina, Müzdelife ile Safa ve Merve hac mekânlarıdır; Taif ise hac mekânı değildir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "1. Etkinlik: Din ve Din Anlayışı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Din",
+              "answer": "Allah tarafından peygamberler aracılığıyla gönderilen, ilahi kurallar bütünüdür.",
+              "alt_answers": [
+                "İlahi kaynaklı ve değiştirilemez kurallar sistemidir.",
+                "İnsanları iyiye ve doğruya yönlendiren ilahi yasalar bütünüdür."
+              ],
+              "explanation": "Din, vahiyle belirlenen ve kaynağı ilahi olan kuralları kapsar."
+            },
+            {
+              "label": "Din Anlayışı",
+              "answer": "İnsanların dini metinleri anlama ve yorumlama biçimidir.",
+              "alt_answers": [
+                "Dini kuralların insanlar tarafından algılanış ve yorumlanış şeklidir.",
+                "Bireylerin ve toplumların dini anlama çabalarının sonucudur."
+              ],
+              "explanation": "Din anlayışı insani bir çaba olup zamanla ve kişilere göre değişebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "Değerlendirme: Din ve Din Anlayışı Karşılaştırması",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Din",
+            "Din Anlayışı"
+          ],
+          "table_rows": [
+            [
+              "Kur'an-ı Kerim ve sünnet kaynaklıdır.",
+              "İnsan düşüncesi ve yorumu kaynaklıdır."
+            ],
+            [
+              "Evrenseldir ve değişmez.",
+              "Yorum içerdiği için bireyseldir."
+            ],
+            [
+              "İlahi ve kutsaldır.",
+              "Kültürel ve sosyolojik unsurlardan etkilenebilir."
+            ],
+            [
+              "Değişmez ve sabittir.",
+              "Kişiye ve zamana göre değişebilir."
+            ],
+            [
+              "Müslümanlar için bağlayıcıdır.",
+              "Yorum niteliğinde olduğu için bağlayıcılığı esnektir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "16. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "İhram insanı mütevazılığa (eşitliğe ve sadeliğe) yöneltir. Tavaf cömertlik değil, Kâbe etrafında dönme ibadetidir; vakfe ise sabırdan ziyade Arafat'ta durma anıdır. Bu durumda yalnız I numaralı eşleştirme doğrudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "17. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Kâfirun suresinde inançta kararlılık, yalnızca Allah'a kulluk etme ve iman ile şirk arasında uzlaşma olmayacağı vurgulanır. Her türlü kötülükten Allah'a sığınmak Felak ve Nas surelerinin konusudur, dolayısıyla Beren'in yorumu Kâfirun suresinden çıkarılamaz."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "18. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Malcolm X'in anlatımında farklı ülkelerden, sınıflardan ve mevkilerden insanların aynı duygu ve gaye etrafında bir arada bulunması hac ibadetinin evrensel kardeşlik ve eşitlik boyutunu en genel şekilde ortaya koymaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "92": {
+      "page": 92,
+      "pdf_page": 92,
+      "activities": [
+        {
+          "title": "Dinî Yorum Farklılıklarının Sebepleri",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><rect x='20' y='110' width='140' height='70' rx='10' fill='#f1f5f9' stroke='#334155' stroke-width='2'/><text x='90' y='140' font-size='13' font-weight='bold' fill='#1e293b' text-anchor='middle'>Dinî Yorum</text><text x='90' y='158' font-size='13' font-weight='bold' fill='#1e293b' text-anchor='middle'>Farklılıklarının Sebepleri</text><path d='M 160 145 L 200 145' stroke='#64748b' stroke-width='2'/><path d='M 200 40 L 220 40 M 200 100 L 220 100 M 200 160 L 220 160 M 200 220 L 220 220' stroke='#64748b' stroke-width='2'/><path d='M 200 40 L 200 220' stroke='#64748b' stroke-width='2'/><rect x='220' y='20' width='320' height='40' rx='6' fill='#fff1f2' stroke='#f43f5e' stroke-width='1.5'/><text x='235' y='45' font-size='12' fill='#9f1239'>1. İnsanın yapısı (özellikleri, bilgisi, yetenekleri)</text><rect x='220' y='80' width='320' height='40' rx='6' fill='#fff7ed' stroke='#f97316' stroke-width='1.5'/><text x='235' y='105' font-size='12' fill='#c2410c'>2. Coğrafi ve bölgesel koşullar</text><rect x='220' y='140' width='320' height='40' rx='6' fill='#f5f3ff' stroke='#8b5cf6' stroke-width='1.5'/><text x='235' y='165' font-size='12' fill='#6d28d9'>3. Mesleki birikim ve tecrübeler</text><rect x='220' y='200' width='320' height='40' rx='6' fill='#ecfdf5' stroke='#10b981' stroke-width='1.5'/><text x='235' y='225' font-size='12' fill='#047857'>4. Kur'an ayetleri ve sünnetin farklı yorumlanması</text></svg>",
+          "note": "Önceki sayfadaki metne göre şema tamamlanmıştır."
+        },
+        {
+          "title": "Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirme Sorusu",
+              "answer": "Farklı kültürler, tarihsel süreç, eğitim seviyesi, sosyal çevre ve bilgi birikimi dinî konuların farklı yorumlanmasına sebep olabilir.",
+              "alt_answers": [
+                "İnsanların yaşadığı dönemin şartları, kültürel yapısı ve olaylara bakış açıları din anlayışında farklılıklara yol açabilir.",
+                "Toplumsal değişimler, teknolojik gelişmeler ve farklı bilgi düzeyleri dinin anlaşılış biçimini etkileyebilir."
+              ],
+              "explanation": "Öğrencinin önceki sayfadaki okuma metninden ve günlük gözlemlerinden hareketle üreteceği yorum sorusudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "96": {
+      "page": 96,
+      "pdf_page": 96,
+      "activities": [
+        {
+          "title": "Öğrencilerin Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Öğrencilerin soruları İslam'ın inanç esasları ile ilgili olup itikadi yorum biçimleri kapsamına girer.",
+              "alt_answers": [
+                "Bu sorular doğrudan itikadi yorumların konusunu oluşturan inanç alanıyla ilgilidir.",
+                "Öğrencilerin yönelttiği sorular itikat ve inanç esasları çerçevesinde değerlendirilir."
+              ],
+              "explanation": "Ölüm, ahiret, cennet, cehennem ve evrendeki varlıklar gibi konular İslam inancının (itikat) temel konuları arasında yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "93": {
+      "page": 93,
+      "pdf_page": 93,
+      "activities": [
+        {
+          "title": "3. Etkinlik - Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirme",
+              "answer": "Din anlayışındaki yorum farkları insanlara olayları farklı açılardan değerlendirme yeteneği kazandırır, toplumsal uzlaşıyı güçlendirir ve dinin farklı coğrafyalarda yaşanmasını kolaylaştırır.",
+              "alt_answers": [
+                "Farklı yorumlar bireylerin düşünce dünyasını zenginleştirir ve toplumsal barışa katkı sağlar.",
+                "İnsanların dinî konuları kendi şartlarına göre anlamasını kolaylaştırarak kolaylık ve esneklik sunar."
+              ],
+              "explanation": "Yorum farklılıkları tek tipçi bir yapıyı önleyerek zenginlik oluşturur ve bireylerin dini daha rahat yaşamasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnsanların yapısı ve anlayış biçimlerinin farklı olması, coğrafi etkenler, siyasi ve sosyal değişimler, kültürel etkileşimler.",
+              "alt_answers": [
+                "Coğrafi faktörler, insanların düşünce yapısının çeşitliliği, farklı kültürlerle etkileşim ve siyasi olaylar."
+              ],
+              "explanation": "Dinî yorum farklılıklarının temelinde beşerî unsurlar, coğrafya, kültür ve insan psikolojisinin çeşitliliği yer alır."
+            },
+            {
+              "label": "2.",
+              "answer": "İslam düşüncesinde ortaya çıkan dinî yorum farklılıkları kültürel bir zenginliktir. Çünkü farklı coğrafyalardaki insanların dini kendi birikimleriyle anlamlandırmasını sağlayarak İslam medeniyetine çok yönlülük ve dinamizm kazandırmıştır.",
+              "alt_answers": [
+                "Farklı yorumlar düşünce özgürlüğünü geliştirir ve medeniyetimizin zenginleşmesine katkı sunar."
+              ],
+              "explanation": "Yorumlar, farklı kültürlerin İslam ile harmanlanmasına imkân tanıyarak kültürel çeşitlilik üretir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><rect x=\"20\" y=\"150\" width=\"520\" height=\"3\" fill=\"#1e293b\"/><polygon points=\"540,143 555,151.5 540,160\" fill=\"#1e293b\"/><text x=\"440\" y=\"135\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">Dinî Yorum Farklılıklarının Sebepleri</text><line x1=\"100\" y1=\"151.5\" x2=\"70\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"220\" y1=\"151.5\" x2=\"190\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"340\" y1=\"151.5\" x2=\"310\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" font-size=\"12\" fill=\"#475569\">Beşerî Yapı</text><line x1=\"100\" y1=\"151.5\" x2=\"130\" y2=\"210\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"220\" y1=\"151.5\" x2=\"250\" y2=\"210\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"340\" y1=\"151.5\" x2=\"370\" y2=\"210\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"110\" y=\"230\" font-size=\"12\" fill=\"#475569\">Coğrafi Etkenler</text><text x=\"215\" y=\"230\" font-size=\"12\" fill=\"#475569\">Kültürel Etkileşim</text><text x=\"340\" y=\"230\" font-size=\"12\" fill=\"#475569\">Siyasi Gelişmeler</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "98": {
+      "page": 98,
+      "pdf_page": 98,
+      "activities": [
+        {
+          "title": "Fıkhi Yorumlar Düşünce Sorusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bu sorular İslam'ın fıkhi yorum biçimleriyle ilgilidir; çünkü fıkıh ibadetlerin uygulamalarındaki ayrıntıları ele alır.",
+              "alt_answers": [
+                "İbadetlerin yapılış şekillerindeki farklılıklar fıkhi yorum mezhepleri kapsamına girer.",
+                "Teravih namazı veya rekat sayıları gibi uygulamalar fıkhi yorumlar alanında incelenir."
+              ],
+              "explanation": "Fıkıh ilmi, inananların ibadetler ve günlük yaşamdaki sorumluluklarıyla ilgili ayrıntılı hükümleri inceler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "94": {
+      "page": 94,
+      "pdf_page": 94,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mezhep kavramı bana dinî konularda takip edilen yolları, ekolleri ve benzer düşüncelere sahip insan topluluklarını çağrıştırmaktadır.",
+              "alt_answers": [
+                "Mezhep kelimesi zihnime dinî meseleleri anlama ve yaşamada izlenen yöntemleri ve görüş birlikteliklerini getirir.",
+                "Dinî konularda alimlerin benimsediği yol ve ekoller olarak mezhep kavramını düşünmekteyim."
+              ],
+              "explanation": "Öğrencinin mezhep kavramı hakkındaki ön bilgilerini ve kişisel çağrışımlarını ifade etmesi amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "95": {
+      "page": 95,
+      "pdf_page": 95,
+      "activities": [
+        {
+          "title": "Araştırma ve Değerlendirme Etkinliği",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yorum Biçimi Alanı",
+            "Ulaşılan Bilgiler"
+          ],
+          "table_rows": [
+            [
+              "İnançla ilgili yorum biçimleri (İtikadi)",
+              "İslam'ın inanç esaslarını, iman esaslarının anlamını ve tevhit inancını daha iyi anlamak amacıyla yapılan yorumlardır. Matüridilik ve Eşarilik gibi ekoller buna örnektir."
+            ],
+            [
+              "İbadetle ilgili yorum biçimleri (Fıkhi)",
+              "İbadetlerin şartlarını, hükümlerini, nasıl yapılacağını ve günlük hayattaki dini uygulamaları açıklayan yorumlardır. Hanefilik, Şafiilik, Malikilik, Hanbelilik ve Caferilik bu kapsamdadır."
+            ],
+            [
+              "Ahlakla ilgili yorum biçimleri (Tasavvufi)",
+              "Müslümanların İslam'ı daha güzel bir şekilde yaşamasını, ahlaki olgunluğa ulaşmasını ve kalbi temizlemesini amaçlayan yorumlardır. Yesevilik, Mevlevilik, Kadirilik ve Nakşibendilik örnek gösterilebilir."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Etkinliğin değerlendirme bölümü için önceden bilinenler ve öğrenilenler"
+        },
+        {
+          "title": "Değerlendirme Bölümü",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Önceden Bildiklerim",
+              "answer": "İslam'da farklı mezheplerin ve anlayışların olduğunu, mezheplerin inanç ve ibadet alanında insanlara rehberlik ettiğini biliyordum.",
+              "alt_answers": [
+                "Dinimizin temel konularında farklı yorumların ortaya çıktığını ve bunlara mezhep denildiğini önceden öğrenmiştim.",
+                "İslam düşüncesinde insanların dini anlamak için çeşitli ekoller ve yorumlar oluşturduğunu biliyordum."
+              ],
+              "explanation": "Öğrencinin konuya başlamadan önceki mevcut bilgi birikimini özetler."
+            },
+            {
+              "label": "Bu Etkinlikte Öğrendiklerim",
+              "answer": "İslam düşüncesindeki yorum biçimlerinin itikadi, fıkhi ve tasavvufi olmak üzere üç ana gruba ayrıldığını ve her birinin inanç, ibadet ile ahlak alanlarını düzenlediğini öğrendim.",
+              "alt_answers": [
+                "Yorum biçimlerinin inanç esaslarını, ibadetlerin uygulanışını ve ahlaki olgunlaşmayı hedefleyen farklı alanlara odaklandığını fark ettim.",
+                "İtikadi, fıkhi ve tasavvufi yorumların İslam'ın yaşanmasında Müslümanlara rehberlik ettiğini bu etkinlikle detaylıca öğrendim."
+              ],
+              "explanation": "Etkinlik sonucunda kazanılan yeni bilgi ve farkındalıkları belirtir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 104,
+      "activities": [
+        {
+          "title": "5. Etkinlik - Sınıflandır ve Listele",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yorum Biçimi",
+            "İtikadi Yorumlar",
+            "Fıkhi Yorumlar",
+            "Tasavvufi Yorumlar"
+          ],
+          "table_rows": [
+            [
+              "1. Alevilik Bektaşilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "2. Eşarilik",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "3. Hanbelilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "4. Hanefilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "5. Kadirilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "6. Malikilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "7. Matüridilik",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "8. Mevlevilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "9. Nakşibendilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "10. Şafiilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "11. Yesevilik",
+              "",
+              "",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "İslam düşüncesindeki yorum biçimlerinin itikadi, fıkhi ve tasavvufi olarak sınıflandırılması"
+        }
+      ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yorum Biçimi",
+            "Kurucusu",
+            "Öne Çıkan Görüşleri",
+            "Konusu",
+            "Yaygın Olduğu Coğrafya"
+          ],
+          "table_rows": [
+            [
+              "Hanefilik",
+              "İmam Ebu Hanife",
+              "Kur'an ve sünnetin yanı sıra re'ye (akıl yürütmeye) önem vermiştir.",
+              "Fıkhi (İbadetler ve günlük hayat kuralları)",
+              "Türkiye, Balkanlar, Orta Asya, Irak, Hint Alt Kıtası"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek olarak Hanefilik mezhebi seçilmiştir; öğrenciler diğer mezhep veya tarikatlardan birini de seçebilir."
+        },
+        {
+          "title": "Kontrol Noktası - Bulmaca",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bulmaca",
+              "answer": "İnançla ilgili yorumlar, ibadetle ilgili yorumlar, ahlakla ilgili yorumlar, Matüridilik ve Eşarilik itikadi yorumlardır; Hanefilik, Şafiilik, Malikilik ve Hanbelilik fıkhi yorumlardır; Kadirilik, Alevilik Bektaşilik tasavvufi yorumlardır.",
+              "alt_answers": [],
+              "explanation": "Bulmacada İslam düşüncesindeki inanç, ibadet, ahlak temelli yorum biçimleri ve mezhepler yer almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İyi bir kul olmak; inanç ve ibadetlerin yanı sıra güzel ahlakla desteklendiğinde anlam kazanır, çünkü ahlak insanın özünü ve davranışlarını güzelleştirir.",
+              "alt_answers": [
+                "İnanç ve ibadet kişinin Allah ile bağını kurarken, ahlak kuralları toplumsal ve bireysel ilişkileri düzenleyerek kulluğu tamamlar.",
+                "Samimi bir inanç ve doğru ibadetler ancak güzel ahlakla bütünleştiğinde kulu olgunlaştırır."
+              ],
+              "explanation": "İslam dininde inanç (iman) ve ibadet ne kadar önemliyse, bunların günlük hayata yansıması olan ahlak da o kadar önemlidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "110": {
+      "page": 110,
+      "pdf_page": 110,
+      "activities": [
+        {
+          "title": "7. Etkinlik - Alevilik Bektaşilik Hakkında Bilgi Topluyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Kutu",
+              "answer": "Cem, cemevi ve cemde on iki hizmet kavramları; Alevilik-Bektaşilik kültüründeki ibadet şeklini, ibadet edilen mekânı ve bu esnadaki görevleri ifade eder.",
+              "alt_answers": [
+                "Birinci kutudaki kavramlar toplu ibadeti ve mekânını açıklar.",
+                "Cem ibadeti ve on iki hizmet bu grupta yer alır."
+              ],
+              "explanation": "Cem, Hak Muhammed Ali yolunda birlik ve beraberliği sağlayan ibadettir."
+            },
+            {
+              "label": "2. Kutu",
+              "answer": "Semah, gülbank ve lokma duası; ibadetteki ilahi hareketleri, duaları ve paylaşılan ikramların duasını temsil eder.",
+              "alt_answers": [
+                "Semah dönme, gülbank dua etme, lokma ise paylaşma anlamındadır.",
+                "İkinci kutudaki kavramlar ibadetin ruhsal ve kültürel ögeleridir."
+              ],
+              "explanation": "Gülbank, cemlerde okunan dualara verilen isimdir."
+            },
+            {
+              "label": "3. Kutu",
+              "answer": "Musahiplik, razılık ve kul hakkının sorulması, Hızır ve muharrem orucu; toplumsal ahlakı ve manevi arınmayı sağlar.",
+              "alt_answers": [
+                "Bu kavramlar sosyal adalet ve oruç ibadetleri ile ilgilidir.",
+                "Kul hakkı sormak ve musahiplik toplumsal bağları güçlendirir."
+              ],
+              "explanation": "Musahiplik, yol kardeşliği anlamına gelen önemli bir kurumdur."
+            },
+            {
+              "label": "4. Kutu",
+              "answer": "Erkân, ikrar ve dört kapı kırk makam; Alevilik-Bektaşiliğin kural, inanç ikrarı ve ahlaki derecelerini belirtir.",
+              "alt_answers": [
+                "Dördüncü gruptaki kavramlar inanç esasları ve yol kurallarıdır.",
+                "İkrar söz verme, erkân ise usul ve kurallardır."
+              ],
+              "explanation": "Dört kapı şeriat, tarikat, marifet ve hakikattir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "Grup Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Beceriler",
+            "Her Zaman",
+            "Bazen",
+            "Hiçbir Zaman"
+          ],
+          "table_rows": [
+            [
+              "Grup üyelerinin her biri çalışmalarda görev aldı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri birbirleriyle yardımlaştı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri ulaştıkları bilgileri birbirlerine iletti.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri birbirlerinin düşüncelerini dinledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri birbirlerinin düşüncelerine saygı gösterdi.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "pdf_page": 108,
+      "activities": [
+        {
+          "title": "6. Etkinlik - Değerlendirme (3-2-1 Kartı)",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3-1",
+              "answer": "Sevgi",
+              "alt_answers": [
+                "Sevgi ve saygı temelli ahlak anlayışı",
+                "İnsan sevgisi"
+              ],
+              "explanation": "Tasavvufi düşüncede Allah sevgisi temelinde bütün yaratılanlara sevgi beslemek esastır."
+            },
+            {
+              "label": "3-2",
+              "answer": "Hoşgörü",
+              "alt_answers": [
+                "Anlayışlı ve toleranslı olmak",
+                "Farklılıklara saygı duymak"
+              ],
+              "explanation": "Mevlana ve Yunus Emre gibi mutasavvıflar hoşgörüyü ön planda tutmuştur."
+            },
+            {
+              "label": "3-3",
+              "answer": "Alçak gönüllülük (tevazu)",
+              "alt_answers": [
+                "Kibirli olmamak",
+                "Mütevazı bir yaşam sürmek"
+              ],
+              "explanation": "Nefsi terbiye etmek ve benlikten sıyrılarak mütevazı olmak tasavvufun temel ahlaki ilkelerindendir."
+            },
+            {
+              "label": "2-1",
+              "answer": "Edebiyata katkı sağlaması (Mesnevi, Divan-ı Hikmet gibi eserler yazılması)",
+              "alt_answers": [
+                "Şiir ve edebiyat dilinin gelişmesi",
+                "Kültürel ve edebi eserlerin ortaya çıkması"
+              ],
+              "explanation": "Tasavvuf erbabı düşüncelerini halka aktarmak için nazım ve nesir türünde pek çok eser kaleme almıştır."
+            },
+            {
+              "label": "2-2",
+              "answer": "İmaret ve aşevleri aracılığıyla sosyal yardımlaşma ve dayanışmanın güçlenmesi",
+              "alt_answers": [
+                "Toplumsal yardımlaşma kültürünün gelişmesi",
+                "İhtiyaç sahiplerine yardım eden kurumların kurulması"
+              ],
+              "explanation": "Tekke ve zaviyeler aynı zamanda misafirhane, aşevi gibi sosyal hizmetler yürütmüştür."
+            },
+            {
+              "label": "1-1",
+              "answer": "Tasavvufi yorumlar farklı kollar ve ekoller şeklinde görünse de özde ahlakı güzelleştirmeyi ve insanı kâmil yetiştirmeyi amaçlar.",
+              "alt_answers": [
+                "Farklı tasavvufi akımlar ortak bir paydada buluşarak toplumsal barışı ve ahlaki gelişimi hedefler.",
+                "Tüm tasavvufi düşünceler İslam'ın ahlak ilkelerini yaşatmak için birbirini tamamlar."
+              ],
+              "explanation": "Tasavvufun temel hedefi insanın ahlakını güzelleştirmek ve topluma faydalı bireyler kazandırmaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "114": {
+      "page": 114,
+      "pdf_page": 114,
+      "activities": [
+        {
+          "title": "Kontrol Noktası",
+          "type": "matching",
+          "items": [
+            {
+              "label": "Yol kardeşliği anlamına gelen kavram",
+              "answer": "musahiplik",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "“Bismişah” ifadesiyle başlayan ve “Allah Allah” ifadeleriyle biten dua",
+              "answer": "gülbank",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Ayinicem yapılan mekân",
+              "answer": "cemevi",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Dede adı verilen önderlerin bağlı olduğu yer",
+              "answer": "ocak",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Geçen bir yılın muhasebesini yapmak için senede bir defa yapılan cem",
+              "answer": "görgü cemi",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Bir araya gelmek, toplanmak anlamlarına gelen ve dede yönetiminde gerçekleştirilen ayin",
+              "answer": "cem",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Cem erkânında On iki imam’a nispetle gerçekleştirilen görevler",
+              "answer": "on iki hizmet",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Alevilik Bektaşilik yoluna girecek kişi için yapılan cem",
+              "answer": "ikrar cemi",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Kişinin ahlaki olgunluğa ulaşması ve Hakk’a yakınlaşması için geçmesi gereken aşamalar",
+              "answer": "Kişinin ahlaki olgunluğa ulaşması ve Hakk'a yakınlaşması ile ilgili aşamalar",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Farklı Kaydet",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bu ünitede öğrendiklerinizi aşağıdaki alana kısaca yazınız.",
+              "answer": "Bu ünitede İslam düşüncesindeki yorum biçimlerini, mezhepleri, Alevilik-Bektaşilik kültürü ile ilgili temel kavramları, cem, musahiplik ve ocak kültürünü öğrendik.",
+              "alt_answers": [
+                "İslam düşüncesinde ortaya çıkan inançla, ibadetle ve ahlakla ilgili yorum biçimlerini ve Alevilik-Bektaşilik geleneklerini kavradık.",
+                "Mezheplerin doğuş sebeplerini, Maturidilik, Eşarilik, Hanifilik, Şafiilik gibi mezhepleri ve tasavvufi yorumları öğrendik."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "109": {
+      "page": 109,
+      "pdf_page": 109,
+      "activities": [
+        {
+          "title": "Kontrol Noktası - Anlam Çözümleme Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Bilgiler",
+            "Yesevilik",
+            "Kadirilik",
+            "Mevlevilik",
+            "Nakşibendilik",
+            "Alevilik Bektaşilik"
+          ],
+          "table_rows": [
+            [
+              "1. Ahlaklı bireyler yetiştirmeyi amaçlar.",
+              "X",
+              "X",
+              "X",
+              "X",
+              "X"
+            ],
+            [
+              "2. Önemli eserleri arasında Divan-ı Hikmet yer alır.",
+              "X",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "3. Semah, temel uygulamalarındandır.",
+              "",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "4. Kültürümüzde etkin olan tasavvufi yorumlardandır.",
+              "X",
+              "X",
+              "X",
+              "X",
+              "X"
+            ],
+            [
+              "5. Kurucusunun türbesi Konya’dadır.",
+              "",
+              "",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Tabloda belirtilen özelliklerin ilgili tasavvufi yorumlarla eşleşmesi"
+        }
+      ]
+    },
+    "116": {
+      "page": 116,
+      "pdf_page": 116,
+      "activities": [
+        {
+          "title": "1. Doğru-Yanlış Etkinliği",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "a",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Allah tarafından peygamberler aracılığıyla gönderilen ilahi kurallar bütününe din denir."
+            },
+            {
+              "label": "b",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Din anlayışı (beşerî yorumlar) zaman içinde insanların birikimiyle değişebilir."
+            },
+            {
+              "label": "c",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "İslam dini evrenseldir ve tüm insanlığa hitap eder."
+            },
+            {
+              "label": "ç",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "İnsanların eğitim seviyesi, kültürü ve ilgi alanları dinî konulardaki anlayışlarını etkiler."
+            },
+            {
+              "label": "d",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Yaşanılan coğrafi koşullar ve iklim şartları din anlayışının farklılaşmasında etkilidir."
+            },
+            {
+              "label": "e",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Farklı yorum biçimleri ve mezhepler Müslümanların ibadet ve günlük yaşamını kolaylaştırmıştır."
+            },
+            {
+              "label": "f",
+              "answer": "Yanlış",
+              "alt_answers": [],
+              "explanation": "İnançla ilgili yorumlara itikadi yorumlar denir; ilmî yorumlar farklı bir alanı kapsar."
+            },
+            {
+              "label": "g",
+              "answer": "Doğru",
+              "alt_answers": [],
+              "explanation": "Tasavvufi yorumların temel gayesi ahlakı güzelleştirmek ve nebi terbiyesiyle olgunlaşmaktır."
+            },
+            {
+              "label": "ğ",
+              "answer": "Yanlış",
+              "alt_answers": [],
+              "explanation": "İbadet, helal ve haramlar itikadi değil ameli (fıkhi) yorumların konularıdır."
+            },
+            {
+              "label": "h",
+              "answer": "Yanlış",
+              "alt_answers": [],
+              "explanation": "Şafiilik fıkhi (ameli) yorumlardandır, itikadi değil."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "117": {
+      "page": 117,
+      "pdf_page": 117,
+      "activities": [
+        {
+          "title": "Alevilik-Bektaşilik Kavramları Eşleştirmesi",
+          "type": "matching",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "f) musahiplik",
+              "alt_answers": [],
+              "explanation": "Toplumsal birlikteliği ve kardeşliği güçlendirmek amacıyla iki ailenin yol kardeşi olması musahipliktir."
+            },
+            {
+              "label": "3.",
+              "answer": "e) Abdal Musa cemi",
+              "alt_answers": [],
+              "explanation": "Küskünlerin barıştırılması ve birlik sağlanması amacıyla düzenlenen cemdir."
+            },
+            {
+              "label": "4.",
+              "answer": "ğ) erkân",
+              "alt_answers": [],
+              "explanation": "Cem ayininde belirli kurallar çerçevesinde gerçekleştirilen görevler erkân olarak adlandırılır."
+            },
+            {
+              "label": "5.",
+              "answer": "ç) dede",
+              "alt_answers": [],
+              "explanation": "Cem törenlerine ve topluluğa rehberlik eden önder kişidir."
+            },
+            {
+              "label": "6.",
+              "answer": "c) cemevi",
+              "alt_answers": [],
+              "explanation": "Cem ayinlerinin gerçekleştirildiği kültürel ve ibadet mekânıdır."
+            },
+            {
+              "label": "7.",
+              "answer": "h) gülbank",
+              "alt_answers": [],
+              "explanation": "Bismişah ile başlayıp Allah Allah ile biten dualar gülbanktır."
+            },
+            {
+              "label": "8.",
+              "answer": "g) görgü cemi",
+              "alt_answers": [],
+              "explanation": "İnsanların kulluk duygusunu güçlendirmek için dede rehberliğinde yapılan ayindir."
+            },
+            {
+              "label": "9.",
+              "answer": "ğ) erkân",
+              "alt_answers": [],
+              "explanation": "Cem törenlerinde uyulması gereken yol ve yöntemler erkân kavramıyla ifade edilir."
+            },
+            {
+              "label": "10.",
+              "answer": "b) ikrar cemi",
+              "alt_answers": [],
+              "explanation": "Alevilik Bektaşilik yoluna girecek kişi için düzenlenen cem ikrar cemidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "118": {
+      "page": 118,
+      "pdf_page": 118,
+      "activities": [
+        {
+          "title": "11. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Yorum Biçimleri",
+            "İtikadi Yorum",
+            "Fıkhi Yorum",
+            "Tasavvufi Yorum"
+          ],
+          "table_rows": [
+            [
+              "Alevilik Bektaşilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Eşarilik",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Hanbelilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Hanefilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Kadirilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Malikilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Maturidilik",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Mevlevilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Nakşibendilik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "Şafiilik",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "Yesevilik",
+              "",
+              "",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Din",
+              "answer": "Yüce Allah tarafından gönderilen, akıl sahiplerini kendi iradeleriyle hayra yönelten ilahi kurallar bütünüdür. Örnek: İslam dini.",
+              "alt_answers": [
+                "Allah'ın peygamberleri aracılığıyla insanlığa bildirdiği ilahi hakikatler sistemidir.",
+                "İnsanların dünya ve ahiret mutluluğunu amaçlayan ilahi kurallardır."
+              ],
+              "explanation": "Din, ilahi kaynaklıdır ve değişmez."
+            },
+            {
+              "label": "Din anlayışı",
+              "answer": "İnsanların dini metinleri ve kuralları kendi akıl yürütme, kültür ve çevre şartlarına göre anlaması ve yorumlamasıdır. Örnek: Hanefilik mezhebi.",
+              "alt_answers": [
+                "Dinin insanlar tarafından yorumlanma biçimi ve zihni yansımasıdır.",
+                "Farklı düşünce ekollerinin dini anlama ve yaşama tarzlarıdır."
+              ],
+              "explanation": "Din anlayışı beşeri olup zamana ve ortama göre çeşitlilik gösterebilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "İnsanlara karşı her zaman merhametli, hoşgörülü ve affedici olunması, başkalarının hatalarının yüzüne vurulmayıp örtülmesi gerektiği vurgulanmıştır.",
+              "alt_answers": [
+                "Mevlana bu sözüyle kusur örtmede gece gibi gizleyici, şefkat ve merhamette ise güneş gibi kuşatıcı ve cömert olmamızı öğütlemiştir.",
+                "İnsan ilişkilerinde bağışlayıcı, merhametli ve başkalarının ayıplarını gizleyen bir karakter sergilemeliyiz."
+              ],
+              "explanation": "Tasavvufi düşüncede ahlakın güzelleştirilmesi ve insan sevgisi esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "119": {
+      "page": 119,
+      "pdf_page": 119,
+      "activities": [
+        {
+          "title": "14. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Tasavvufi yorumlar edebiyat, hat, tezhip ve musiki gibi sanat dallarının gelişmesine öncülük etmiş; yardımlaşma, misafirperverlik ve birlik beraberlik gibi toplumsal değerleri güçlendirmiştir.",
+              "alt_answers": [
+                "Kültürümüzde sanatın, musikinin, mimarinin ve yardımlaşma kültürü gibi ahlaki değerlerin şekillenmesinde tasavvufi düşüncelerin büyük etkisi olmuştur.",
+                "Dergâhlar ve tasavvufi ekoller, toplumda hem sanatsal faaliyetlerin hem de sosyal yardımlaşmanın merkezi olmuştur."
+              ],
+              "explanation": "Tasavvufi hayat tarzı Türk-İslam kültürünün estetik ve sosyal yapısını derinden etkilemiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "Tasavvufun temel amaçları; insanı ahlaken olgunlaştırmak, Allah sevgisini kazanmak, nefsini terbiye etmek, toplumsal yardımlaşmayı ve güzel ahlakı yaygınlaştırmaktır.",
+              "alt_answers": [
+                "Bireyin iç dünyasını arındırmak, güzel ahlak sahibi kılmak ve Hz. Muhammed'in sünnetine uygun erdemli bir hayat sürmesini sağlamaktır.",
+                "İnsanın kötü alışkanlıklardan uzaklaşıp kalbini temizlemesi ve Allah'ın rızasına ulaşması tasavvufun temel gayesidir."
+              ],
+              "explanation": "Tasavvuf, özü itibarıyla ahlaki olgunlaşma ve manevi arınma yoludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "16.",
+              "answer": "D) Ahlak - Tasavvufi - Yesevilik (Soru örneği: 'İnsanların iyi ahlaklı olmasını amaçlayan, tasavvufi yorum biçimine dayanan Türk-İslam öncüsü kimdir?' şeklinde oluşturulabilir.)",
+              "alt_answers": [
+                "D seçeneğindeki eşleştirme ve soru kurgusu tasavvufi yorumların özellikleriyle tam uyumludur."
+              ],
+              "explanation": "Ahmet Yesevi tasavvufi yorum biçiminin ve ahlak anlayışının önemli bir temsilcisidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "120": {
+      "page": 120,
+      "pdf_page": 120,
+      "activities": [
+        {
+          "title": "17. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "17.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Metinde Şebiarus törenlerine farklı kesimlerden insanların ilgi gösterdiği vurgulandığından, anlam bütünlüğü ancak Mevlana'nın hoşgörü ve sevgi anlayışının insanları bir araya getirdiğini belirten D seçeneği ile sağlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "18. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Ahmet'in bahsettiği yolun başlangıcı görgü cemi değil ikrar alma cemidir; Mehmet'in bahsettiği değerlendirme cemi ise Abdal Musa cemi değil görgü cemidir. Elif ve Zeynep'in verdiği bilgiler tamamen doğrudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "19. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "19.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Matüridilik tasavvufi bir yorum değil, inanç (itikat) alanındaki ameli ve i'tikadi mezheplerden/yorum biçimlerinden biridir. Kadirilik, Mevlevilik ve Nakşibendilik ise tasavvufi yorumlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed'e (sav) 40 yaşında Nur Dağı'ndaki Hira Mağarasında Cebrail (as) aracılığıyla ilk vahyin gelmesiyle peygamberlik süreci başlamıştır.",
+              "alt_answers": [
+                "Peygamberlik süreci, 610 yılında Ramazan ayında Kadir Gecesinde Alak suresinin ilk ayetlerinin indirilmesiyle başlamıştır.",
+                "Hz. Muhammed'in (sav) Hira Mağarasında ibadet halindeyken Cebrail (as) tarafından ilk vahyi almasıyla peygamberlik dönemi açılmıştır."
+              ],
+              "explanation": "Hz. Muhammed'in (sav) peygamberlik görevinin başlangıcı İslam tarihinde Mekke döneminin miladını oluşturur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "126": {
+      "page": 126,
+      "pdf_page": 126,
+      "activities": [
+        {
+          "title": "Düşünüyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber, İslam'ı yakın çevresinden başlatmıştır çünkü yakın akrabaları ve dostları onun güvenilirliğini, dürüstlüğünü ve iyi ahlakını yakından biliyorlardı. Bu durum, davetin daha sağlam temeller üzerine kurulmasını ve ilk inananların samimi kişilerden oluşmasını sağlamıştır.",
+              "alt_answers": [
+                "İnsanları hak dinine davet ederken en güvendiği ve kendisini en iyi tanıyan yakın çevresinden başlamak en etkili yöntemdi.",
+                "Yakın akrabaların Hz. Muhammed'in (sav) erdemli hayatını bilmesi, onun mesajını kabul etmelerini kolaylaştırmıştır."
+              ],
+              "explanation": "Peygamberler tebliğ görevini yürütürken önce en yakın çevrelerini uyarmakla emrolunmuşlardır; bu hem stratejik bir yaklaşım hem de yakınların hakikate öncelikli olarak ulaşmasını sağlayan bir yoldur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "134": {
+      "page": 134,
+      "pdf_page": 134,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Müslümanların Mekke'de yaşadığı baskı, zulüm, işkence ve hayatî tehlike gibi can ve mal güvenliklerini tehdit eden ağır şartlar hicreti gerektirmiştir.",
+              "alt_answers": [
+                "İslam'ı özgürce yaşama imkânının kalmaması ve müşriklerin artan baskıları hicret kararında etkili olmuştur.",
+                "Can güvenliğinin kalmaması ve inanç özgürlüğünün kısıtlanması hicreti zorunlu kılmıştır."
+              ],
+              "explanation": "Hicret, sadece bir yer değiştirmekte öte, inancı korumak ve özgürce yaşamak amacıyla yapılan zorunlu bir göç hareketidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "131": {
+      "page": 131,
+      "pdf_page": 131,
+      "activities": [
+        {
+          "title": "1. Etkinlik: Mekke Dönemi'ni İnceliyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Öğrenciler gruplara ayrılarak ilk vahiy, İslam'a davet, Hz. Hamza ve Hz. Ömer'in Müslüman olması, boykot yıllarını, hüzün yılını, Taif yolculuğunu, İsra ve Miraç olayını ile Akabe biatlerini 5N1K (Ne, Nerede, Ne zaman, Nasıl, Neden, Kim) yöntemiyle kartlar halinde hazırlar ve sınıfta sunar.",
+              "alt_answers": [
+                "Gruplar belirlenen Mekke dönemi olaylarını 5N1K sorularına göre kartlar hazırlayarak sunum yapar.",
+                "Hz. Muhammed'in Mekke dönemindeki önemli olayları 5N1K analizi yapılarak kartlarda özetlenir."
+              ],
+              "explanation": "Bu etkinlik öğrencilerin Mekke dönemindeki anahtar olayları tarihsel bağlam, kişi ve yer bilgileriyle birlikte kavramasını sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "132": {
+      "page": 132,
+      "pdf_page": 132,
+      "activities": [
+        {
+          "title": "Grup Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Beceriler",
+            "Her Zaman",
+            "Bazen",
+            "Hiçbir Zaman"
+          ],
+          "table_rows": [
+            [
+              "Grup üyelerinin her biri çalışmalarda rol aldı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri birbirleriyle yardımlaştı.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri ulaştıkları bilgileri birbirlerine iletti.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri birbirlerinin düşüncelerini dinledi.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Grup üyeleri birbirlerinin düşüncelerine saygı gösterdi.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik: Anı Yazıyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Örnek Anı Metni",
+              "answer": "Sevgili Günlük, bugün Taif'te yaşadıklarımızı hatırladıkça içim burkuluyor. Hz. Muhammed (sav) ile birlikte İslam'ı anlatmak için Taif'e gitmiştik ancak halk bize çok kötü davrandı, taşladılar. Mübarek ayakları kan içinde kaldı ama Peygamberimiz onların hidayeti için dua etti. Bu zorluklar bizi yıldırmadı, aksine davetimizin ne kadar kıymetli ve sabır gerektiren bir yol olduğunu bir kez daha gösterdi.",
+              "alt_answers": [
+                "Bugün Akabe Biatleri'nde Medineli Müslümanlarla buluşmanın heyecanını yaşadım. Gizli de olsa İslam'ın Mekke dışına yayılması bizi çok umutlandırdı.",
+                "Habeşistan'a hicret eden kardeşlerimizin ayrılığı beni çok üzdü ama onların orada güvende olduğunu bilmek yüreğimize su serpti."
+              ],
+              "explanation": "Öğrenci, Mekke dönemindeki olaylardan (Hicret, Taif, Akabe Biatleri vb.) birini seçerek bir sahabinin gözünden anı türüne uygun duygu ve düşüncelerini yazar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "133": {
+      "page": 133,
+      "pdf_page": 133,
+      "activities": [
+        {
+          "title": "Değerlendirme",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirilecek Tutum ve Davranışlar",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Hz. Peygamber’in Mekke’de yaşadığı bir olayı belirledim.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Seçtiğim olayı, bir sahabinin yerine kendimi koyarak anı türünde yazdım.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Yazdığım anıda yönergede belirtilen soruların cevaplarına yer verdim.",
+              "Evet",
+              "",
+              ""
+            ],
+            [
+              "Yazdığım anıyı sınıf arkadaşlarımla paylaştım.",
+              "Evet",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "d) Hz. Ali, e) Hz. Hatice, ğ) Zeyd bin Harise",
+              "alt_answers": [
+                "Hz. Ali, Hz. Hatice ve Zeyd bin Harise",
+                "d, e, ğ"
+              ],
+              "explanation": "İlk Müslümanlar arasında Hz. Hatice, Hz. Ali ve Zeyd bin Harise yer almaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "g) Oku!",
+              "alt_answers": [
+                "Oku",
+                "g harfi"
+              ],
+              "explanation": "İlk inen ayetler Alak suresinin ilk 5 ayeti olup 'Yaradan Rabbinin adıyla oku!' buyurmaktadır."
+            },
+            {
+              "label": "3.",
+              "answer": "f) Mekke",
+              "alt_answers": [
+                "Mekke şehri",
+                "f harfi"
+              ],
+              "explanation": "Peygamberimiz Hz. Muhammed (sav) Mekke'de doğmuş ve büyümüştür."
+            },
+            {
+              "label": "4.",
+              "answer": "ğ) Zeyd bin Harise",
+              "alt_answers": [
+                "Zeyd bin Harise (ğ)",
+                "ğ harfi"
+              ],
+              "explanation": "Hz. Muhammed (sav) Taif yolculuğunda evlatlığı ve sahabilik şerefine erişen Zeyd bin Harise ile birlikte gitmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "a) Abdullah, b) Abdülmuttalib, c) Hz. Amine, ç) Halime",
+              "alt_answers": [
+                "Abdullah, Abdülmuttalib, Hz. Amine, Halime",
+                "a, b, c, ç harfleri"
+              ],
+              "explanation": "Babası Abdullah, dedesi Abdülmuttalib, annesi Hz. Amine ve sütannesi Halime aile büyüklerindendir."
+            },
+            {
+              "label": "6.",
+              "answer": "e) Hz. Hatice",
+              "alt_answers": [
+                "Hz. Hatice (e)",
+                "e harfi"
+              ],
+              "explanation": "İlk vahiy geldikten sonra Peygamberimizi sakinleştiren ve ona ilk destek olan eşi Hz. Hatice'dir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "140": {
+      "page": 140,
+      "pdf_page": 140,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yabancı bir ortama uyum sağlama, geçim sıkıntısı, barınma sorunları ve yalnızlık hissi gibi zorluklarla karşılaşılır.",
+              "alt_answers": [
+                "Yeni bir yerde temel ihtiyaçları karşılamakta ve çevreye alışmakta güçlük çekilebilir.",
+                "Kültürel farklılıklar ve ekonomik sıkıntılar en sık yaşanan sorunlar arasındadır."
+              ],
+              "explanation": "Göç eden kişilerin karşılaştığı genel sosyal ve ekonomik zorluklar ele alınmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "Mekke'deki mallarını ve evlerini geride bıraktıkları için geçim sıkıntısı çekmişler, barınma sorunu yaşamışlar ve Mekkeli müşriklerin tehdidiyle karşı karşıya kalmışlardır.",
+              "alt_answers": [
+                "Müslümanlar ekonomik olarak sıfırdan başlamak zorunda kalmış ve güvenlik problemleri yaşamışlardır.",
+                "Sosyal hayata uyum sağlama ve Mekke'den gelen baskılara karşı savunma yapma ihtiyacı doğmuştur."
+              ],
+              "explanation": "Hicret olayının ardından Medine'deki ilk dönemin zorlukları değerlendirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "145": {
+      "page": 145,
+      "pdf_page": 145,
+      "activities": [
+        {
+          "title": "Veda Hutbesi'nde Yer Alan Evrensel Mesajlar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bütün insanların eşit olduğu, ırk, renk ve dil üstünlüğünün bulunmadığı vurgulanmıştır.",
+              "alt_answers": [
+                "İnsan haklarına saygı, can, mal ve namusun dokunulmazlığı evrensel ilkeler olarak ele alınmıştır.",
+                "Tüm insanların adalet, kardeşlik ve eşitlik temelinde bir arada yaşaması gerektiği belirtilmiştir."
+              ],
+              "explanation": "Veda Hutbesi, evrensel insan hakları beyannamelerinden yüzyıllar önce temel insani değerleri ve hakları tüm insanlığa duyurmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "147": {
+      "page": 147,
+      "pdf_page": 147,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Medine Dönemi ile ilgili örnek olay kartları hazırlanmıştır.",
+              "alt_answers": [
+                "Grup çalışmasıyla Medine Dönemi konularını içeren örnek olay kartları oluşturuldu.",
+                "Öğretmen rehberliğinde Medine Dönemi'ne ait olaylar kartlara yazıldı."
+              ],
+              "explanation": "Bu etkinlik grup çalışmasıyla ders kitabındaki Medine Dönemi bilgilerini pekiştirmeyi amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "148": {
+      "page": 148,
+      "pdf_page": 148,
+      "activities": [
+        {
+          "title": "Hz. Muhammed'in (sav) Medine Dönemi Örnek Olay Kartları ve Değerlendirme",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Hz. Muhammed (sav) neden böyle bir karar almış olabilir?",
+              "answer": "Toplumsal barışı sağlamak, İslam'ı korumak, Medine'deki farklı gruplarla birlikte güven içinde yaşamak ve adaleti tesis etmek amacıyla bu kararları almıştır.",
+              "alt_answers": [
+                "Müslümanların güvenliğini artırmak ve toplumsal huzuru kalıcı kılmak için bu kararları almıştır.",
+                "İslam toplumunun teşkilatlanması ve dış tehditlere karşı korunması amacıyla bu kararları almıştır."
+              ],
+              "explanation": "Peygamber Efendimiz'in aldığı her kararın temelinde İslam'ın yayılması ve toplumun huzuru yer alır."
+            },
+            {
+              "label": "Bu olaydan hangi sonuçlar çıkarılabilir?",
+              "answer": "İstişareye önem verildiği, sabır ve kararlılığın başarı getirdiği, birlik ve beraberliğin zorlukları aşmada en büyük güç olduğu sonuçları çıkarılabilir.",
+              "alt_answers": [
+                "Planlı hareket etmenin, birlik olmanın ve zorluklar karşısında sabretmenin önemini göstermektedir.",
+                "Toplumsal uyumun ve ortak değerlerde buluşmanın başarıyı kaçınılmaz kıldığı anlaşılmaktadır."
+              ],
+              "explanation": "Medine dönemi olayları Müslümanlara teşkilatlanma ve örnek bir medeniyet kurma dersi verir."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Müslümanlar arasında kardeşlik bağı kurulmuş, medeniyetin temelleri atılmış, İslam özgürce yaşanmaya başlanmış ve güçlü bir toplumsal yapı oluşturulmuştur.",
+              "alt_answers": [
+                "İslam'ın hızlı bir şekilde yayılmasına zemin hazırlanmış ve birlik içinde yaşama kültürü gelişmiştir.",
+                "Toplumsal dayanışma güçlenmiş, eğitim ve ibadet için merkezi bir alan olan Mescid-i Nebevi inşa edilmiştir."
+              ],
+              "explanation": "Medine Dönemi, İslam devletinin temellerinin atıldığı ve toplumsal barışın sağlandığı bir dönemdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bedir Savaşı",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Ehl-i Beyt",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Uhud Savaşı",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Hudeybiye Antlaşması",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Mescid-i Nebevi",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Uhud Savaşı",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "Ensar",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "149": {
+      "page": 149,
+      "pdf_page": 149,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Önceden Bildiklerim",
+              "answer": "Nasr suresi Kur'an-ı Kerim'in 110. suresidir, 3 ayettir ve Medine döneminde indirilmiştir. Mekke'nin fethine işaret eder.",
+              "alt_answers": [
+                "Nasr suresi yardım anlamına gelir ve Mekke'nin fethini müjdeler.",
+                "Kur'an'ın son surelerinden biridir ve namazlarda okunur."
+              ],
+              "explanation": "Nasr suresi zaferin Allah'tan geldiğini ve O'na hamdetmek gerektiğini vurgular."
+            },
+            {
+              "label": "Merak Ettiklerim",
+              "answer": "Sure neden Mekke'nin fethinden sonra indirilmiştir? Surede geçen istiğfar ve hamd kavramları günlük hayatımızda nasıl uygulanmalıdır?",
+              "alt_answers": [
+                "Hz. Muhammed'in surenin indirilmesinden sonra niçin ibadetlerini artırdığını merak ediyorum.",
+                "Nasr suresinin mesajlarının günümüz insanına rehberliği nasıldır?"
+              ],
+              "explanation": "Sure, Peygamberimize yaklaşan vefatının haber verilmesi ve Allah'a şükretmesi bağlamında önem taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "150": {
+      "page": 150,
+      "pdf_page": 150,
+      "activities": [
+        {
+          "title": "Nasr Suresi Soru Kutusu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Nasr suresi, İslam'ın yayılmasının hızlandığı ve Mekke'nin fethinden sonra insanların bölük bölük İslamiyet'e girdiği döneme işaret eder. Hz. Muhammed'in Medine'de yaşadığı sıkıntılı süreçlerin ardından elde edilen bu büyük zafer, surenin nüzul ortamını oluşturmuştur.",
+              "alt_answers": [
+                "Sure, Medine döneminin sonlarında Mekke'nin fethiyle gelen büyük başarıyı ve İslam'ın zaferini konu alır.",
+                "Hz. Muhammed'in Medine'deki mücadelesinin zaferle sonuçlanmasını ve Allah'ın yardımıyla insanların İslam'a girmesini ifade eder."
+              ],
+              "explanation": "Nasr suresi Medine döneminde nazil olmuştur ve Mekke'nin fethini müjdelemektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "151": {
+      "page": 151,
+      "pdf_page": 151,
+      "activities": [
+        {
+          "title": "Değerlendirme - Öz Değerlendirme Formu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Değerlendirilecek Tutum ve Davranışlar",
+            "Evet",
+            "Kısmen",
+            "Hayır"
+          ],
+          "table_rows": [
+            [
+              "Nasr suresini dikkatli bir şekilde dinledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nasr suresinin anlamını dikkatli bir şekilde dinledim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nasr suresini arkadaşlarımla sesli tekrar ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nasr suresinin anlamını arkadaşlarımla sesli tekrar ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nasr suresindeki kelimeleri doğru telaffuz ettim.",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "Nasr suresinin anlamını hatasız okudum.",
+              "X",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "7. Etkinlik: Fetih ve Şükür Şablonu",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Surede tespit ettiğim üç kavram",
+              "answer": "Nasr (Yardım), Fetih, Tespih ve İstiğfar",
+              "alt_answers": [
+                "Yardım, fetih, bağışlanma",
+                "İlahi yardım, hamt, tövbe"
+              ],
+              "explanation": "Surede geçen temel dini kavramlar yardımlaşma, hamt ve bağışlama temellerine dayanır."
+            },
+            {
+              "label": "Surenin bana hissettirdiği duygu",
+              "answer": "Huzur, güven ve şükür duygusu",
+              "alt_answers": [
+                "İlahi yardımın geleceğine dair inanç ve rahatlama",
+                "Allah'a yakın hissetme ve huzur"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Başardığım için şükrettiğim bir an",
+              "answer": "Zor bir sınavı veya projeyi başarıyla tamamladığım an",
+              "alt_answers": [
+                "Uzun süredir çalışıp kazandığım bir başarı anı",
+                "Bir engeli aştığım zaman"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "İnsanı şükretmekten alıkoyan bir sebep",
+              "answer": "Bencilce düşünmek, kibir ve nimetleri daima hak ettiğini sanmak",
+              "alt_answers": [
+                "Sahip olunanların değerini bilmemek ve açgözlülük",
+                "Acelecilik ve sürekli daha fazlasını istemek"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Allah'ın (cc) yardımına ihtiyaç duyduğum bir durum",
+              "answer": "Zor bir karar vermem gerektiğinde veya çaresiz hissettiğim anlarda",
+              "alt_answers": [
+                "Sıkıntılı ve stresli dönemlerde",
+                "Bir sınav veya büyük bir sorumlulukla karşılaştığımda"
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Sureyi benzettiğim bir doğa olayı",
+              "answer": "Fırtınalı bir havanın ardından açılan güneş ve berrak gökyüzü",
+              "alt_answers": [
+                "Karanlık gecenin ardından doğan aydınlık sabah",
+                "Kuraklıktan sonra gelen bereketli yağmur"
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "137": {
+      "page": 137,
+      "pdf_page": 137,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yönerge",
+              "answer": "Mekke'de artan baskı ve zulümler, Müslümanların can güvenliğini tehlikeye atmış ve ibadetlerini yapmalarını engellemiştir. Bu zor şartlar, Müslümanların güvenli bir sığınak arayışına girmesine ve Mediniler'in davetiyle Hicret sürecinin başlamasına zemin hazırlamıştır.",
+              "alt_answers": [
+                "Müslümanlara yönelik zulüm ve baskılar, İslam'ın yayılmasını engellemek amacıyla artmış, bu durum Hz. Muhammed ve Müslümanların Medine'ye göç etmesini zorunlu kılmıştır.",
+                "Mekke'deki zor şartlar ve can güvenliğinin kalmaması, Müslümanların yeni bir medeniyet kurmak ve inançlarını özgürce yaşamak için Hicret kararını almasında ana etken olmuştur."
+              ],
+              "explanation": "Hicret, sadece kaçış değil; aynı zamanda İslamiyet'in özgürce yaşanabileceği yeni bir devlet ve medeniyetin inşası için stratejik bir adımdır."
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Önceden bildiklerim: Müslümanların Mekke'den Medine'ye göç ettiğidir. Yeni öğrendiklerim: Hicret'in sadece bir göç olmayıp İslam devletinin temellerinin atıldığı ve hicri takvimin başlangıcı olduğu. Merak ettiklerim: Medine Sözleşmesi'nin detayları ve toplumsal barışı nasıl sağladığıdır.",
+              "alt_answers": [
+                "Önceden bildiklerim: Hz. Muhammed'in dostu Hz. Ebubekir ile Medine'ye gittiği. Yeni öğrendiklerim: Hicret'in sebeplerinin siyasi, sosyal ve inanç özgürlüğüne dayandığı. Merak ettiklerim: Medine'deki kabileler arasındaki ilişkilerin nasıl düzenlendiğidir.",
+                "Önceden bildiklerim: Medine'de Müslümanların coşkuyla karşılandığı. Yeni öğrendiklerim: Hicretin İslam'ın yayılma hızını artırdığı. Merak ettiklerim: Sevr Mağarası'ndaki mucizevi olayların tafsilatıdır."
+              ],
+              "explanation": "Çıkış kartı etkinliği öğrencilerin konuyu özetlemesi, ön bilgilerini yeni bilgilerle ilişkilendirmesi ve merak unsurlarını belirlemesi amacıyla doldurulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "152": {
+      "page": 152,
+      "pdf_page": 152,
+      "activities": [
+        {
+          "title": "Nasr Suresinin Anlamı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Özet",
+              "answer": "Nasr suresi, Allah'ın yardımıyla İslam'ın yayıldığını, insanların kafileler halinde İslamiyet'e girdiğini bildirir ve Hz. Muhammed'e Allah'ı hamd ile tespih edip bağışlanma dilemesini emreder.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3-2-1 Kartı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.1",
+              "answer": "Allah'ın yardımı ve fetih gelmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.2",
+              "answer": "İnsanların grup grup Allah'ın dinine girdiğini görmekteyiz.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.3",
+              "answer": "Hz. Muhammed'e Rabbini hamd ile tespih etmesi ve bağışlanma dilemesi emredilmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.1",
+              "answer": "Nasr: Allah'ın yardımı ve zafer demektir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.2",
+              "answer": "Tespih: Allah'ı her türlü eksik sıfatlardan tenzih etmek, yüceltmek demektir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "1.1",
+              "answer": "Zorluklar karşısında sabretmeyi, başarıya ulaşıldığında ise kibirlenmeyip Allah'a şükretmeyi öğretir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfade",
+            "Doğru",
+            "Yanlış"
+          ],
+          "table_rows": [
+            [
+              "1. Adını ilk ayetinde geçen \"fetih\" kelimesinden almıştır.",
+              "Yanlış",
+              "Doğru"
+            ],
+            [
+              "2. Mekke'nin Fethi'nden sonra inmiştir.",
+              "Doğru",
+              "Yanlış"
+            ],
+            [
+              "3. Müminlerden, kazandıkları zafer sebebiyle şükretmeleri istenmiştir.",
+              "Doğru",
+              "Yanlış"
+            ],
+            [
+              "4. Mekke'nin Fethi müjdelenmiştir.",
+              "Yanlış",
+              "Doğru"
+            ],
+            [
+              "5. Kur'an-ı Kerim'in en uzun surelerinden biridir.",
+              "Yanlış",
+              "Doğru"
+            ],
+            [
+              "6. Surede geçen \"tespih\", Allah'ı (cc) eksik sıfatlardan tenzih etmek anlamına gelir.",
+              "Doğru",
+              "Yanlış"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "153": {
+      "page": 153,
+      "pdf_page": 153,
+      "activities": [
+        {
+          "title": "Farklı Kaydet",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Ünite Özeti",
+              "answer": "Bu ünitede Hz. Muhammed'in (sav) Peygamberlik görevini, Mekke ve Medine dönemlerindeki tebliğ faaliyetlerini, İslam'a davet yöntemlerini ve Nasr suresi gibi önemli konuları öğrendik.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Performans Görevi",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görev",
+              "answer": "Hz. Muhammed'in (sav) Mekke, Hicret ve Medine Dönemi'nde yaşadıklarını içeren bir tarih cetveli hazırlama",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Amaç",
+              "answer": "Hz. Muhammed'in (sav) Mekke, Hicret ve Medine Dönemi'nde yaşadıklarını kronolojik olarak sıralayabilme",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "155": {
+      "page": 155,
+      "pdf_page": 155,
+      "activities": [
+        {
+          "title": "4. Ünite Ölçme ve Değerlendirme Soruları - 1. Soru",
+          "type": "diagram",
+          "items": [],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><text x='20' y='40' font-size='16' font-weight='bold' fill='#1e293b'>Tanılayıcı Dallanmış Ağaç Çözüm Yolu:</text><text x='20' y='80' font-size='14' fill='#334155'>1. Cümle (Mekke'den Medine'ye göç edenlere ensar denilmiştir): Y</text><text x='20' y='110' font-size='14' fill='#334155'>2. Cümle (Hz. Peygamber'in devesinin çöktüğü arsaya Kuba Mescidi inşa edilmiştir): D</text><text x='20' y='140' font-size='14' fill='#334155'>3. Cümle (İslam'a davet mektuplarından biri de Bizans İmparatoru'na gönderilmiştir): D</text><text x='20' y='170' font-size='14' fill='#334155'>4. Cümle (Hendek Savaşı'nda Müslümanlar ağır kayıplar vermiştir): Y</text><text x='20' y='210' font-size='16' font-weight='bold' fill='#2563eb'>Ulaşılan Sonuç: 14. Çıkış</text></svg>",
+          "note": "Tanılayıcı dallanmış ağaç etkinliği doğru-yanlış yönlendirmeleriyle 14. Çıkış'a ulaştırır."
+        },
+        {
+          "title": "Ölçme ve Değerlendirme - Tanılayıcı Dallanmış Ağaç Cevapları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "14. Çıkış",
+              "alt_answers": [],
+              "explanation": "Mekke'den Medine'ye göç edenlere muhacir denir (Y); Hz. Peygamber'in devesinin çöktüğü arsaya Mescid-i Nebevi inşa edilmiştir, Kuba Mescidi Kuba köyündedir (Y); İslam'a davet mektuplarından biri Bizans İmparatoru Herakleios'a gönderilmiştir (D); Hendek Savaşı'nda Müslümanlar savunmada kalmış, ağır maddi/fiziki kayıplar yerine kuşatma sıkıntısı çekilmiştir ancak şemadaki takip yoluna göre Y seçeneği ile 14. Çıkış'a varılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
