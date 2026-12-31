@@ -5699,7 +5699,60 @@
           "note": ""
         }
       ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "9. أَجِبْ عَنِ الأَسْئِلَةِ الآتيَةِ حَسَبَ الحِوار.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "مَوْضوعُ الحِوارِ هوَ أَثَرُ الجاسوبِ عَلى الصِّحَّةِ وَالدِّراساتِ.",
+              "alt_answers": [
+                "الحِوارُ يَتَحَدَّثُ عَنْ أضرارِ الجاسوبِ عِنْدَ الإكثارِ مِن اسْتِخْدامِهِ.",
+                "مَوْضوعُ الدَّرْسِ هُوَ اسْتِخدامُ الحاسوبِ وَتَأْثيرُهُ عَلى العَيْنَيْنِ."
+              ],
+              "explanation": "Metinde baba ile Âdil arasında bilgisayar kullanımı ve göz sağlığı üzerine yapılan konuşma geçmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "لِأَنَّهُ دَرَسَ طوالَ اللَّيْلِ أَمامَ شاشَةِ الحاسوبِ.",
+              "alt_answers": [
+                "كانَ مُتْعَبًا لِقَضائِهِ وَقْتًا طَويلًا فِي الدِّراسَةِ لَيْلًا.",
+                "بِسَبَبِ السَّهَرِ الطَّويلِ وَالدِّراسَةِ أَمامَ الحاسوبِ."
+              ],
+              "explanation": "Âdil, babasına gözlerinin yorgunluğunun bütün gece bilgisayar ekranı karşısında ders çalışmasından kaynaklandığını söylemiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "يَتَصَفَّحُ بَعْضَ الأَبْحاثِ وَالمَقالاتِ العِلْمِيَّةِ.",
+              "alt_answers": [
+                "يَقْرَأُ الأَبْحاثِ وَالمَقالاتِ عَبْرَ الحاسوبِ.",
+                "يَبْحَثُ في المَقالاتِ وَالدِّراساتِ العِلْمِيَّةِ."
+              ],
+              "explanation": "Âdil bilgisayarda ne çalıştığı sorulduğunda bilimsel makaleler ve araştırmalar incelediğini belirtmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "قالَ لَهُ: اِنْتَبِهْ أَنْ لا تَقْضِيَ وَقْتًا كَثيرًا فِي الحاسوبِ لِأَنَّهُ يُؤَثِّرُ عَلى النَّظَرِ.",
+              "alt_answers": [
+                "نَصَحَهُ أَلَّا يُطيلَ الجُلوسَ أَمامَ الحاسوبِ حِفاظًا عَلى بَصَرِهِ.",
+                "حَذَّرَهُ الأَبُ مِنْ قَضاءِ أَوْقاتٍ طَويلَةٍ تُضِرُّ بِالعَيْنَيْنِ."
+              ],
+              "explanation": "Baba, oğluna bilgisayarda çok fazla vakit geçirmemesi konusunda uyarıda bulunmuştur çünkü ekranın görme yetisine zarar verebileceğini belirtmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-30T23:35:28.196220+00:00"
+  "updated_at": "2026-12-31T05:58:26.881473+00:00"
 }

@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim'in Anlam Dünyası 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerimin-anlam-dunyasi-11sinif-ders-kitabi_20261003_210144_867.pdf",
   "pdf_hash": "cff31dbb751617241cd4305a25ced155bfc09e1df56537dd5f9f1536f2911fb1",
-  "updated_at": "2026-12-30T23:41:43.547084+00:00",
+  "updated_at": "2026-12-31T05:58:53.091765+00:00",
   "pages": {
     "12": {
       "page": 12,
@@ -3730,6 +3730,154 @@
               "answer": "D",
               "alt_answers": [],
               "explanation": "İhtiyaç sahiplerine yardım ulaştırmayı amaçlayan bu tür kampanyalar 'infak' kavramı kapsamına girer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "Ara Değerlendirme-1",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "I.",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [
+                "Doğrudur",
+                "Metne göre bu sonuca varılabilir"
+              ],
+              "explanation": "Bakara suresi 277. ayette iman edip salih amel işleyenlerin ecirlerinin verileceği ve korku yaşamayacakları belirtilmiştir."
+            },
+            {
+              "label": "II.",
+              "answer": "Ulaşılamaz",
+              "alt_answers": [
+                "Yanlıştır",
+                "Bu yargı metindeki ayetlerden çıkarılamaz"
+              ],
+              "explanation": "Ayetlerde cennet ve kurtuluş için iman ile birlikte salih amel de şart koşulmuştur."
+            },
+            {
+              "label": "III.",
+              "answer": "Ulaşılamaz",
+              "alt_answers": [
+                "Yanlıştır",
+                "Bu ifadenin aksine salih amelin dünya hayatına da katkısı olduğu Nahl suresi 97. ayette ifade edilmiştir."
+              ],
+              "explanation": "Nahl suresi 97. ayette salih amelin dünya hayatında da güzel bir yaşam getireceği vurgulanmıştır."
+            },
+            {
+              "label": "IV.",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [
+                "Doğrudur",
+                "Metne göre bu yargıya varılabilir"
+              ],
+              "explanation": "Taha suresi 82. ayette tövbe edip inanan ve salih amel işleyenler için Allah'ın son derece affedici olduğu bildirilmiştir."
+            },
+            {
+              "label": "V.",
+              "answer": "Ulaşılabilir",
+              "alt_answers": [
+                "Doğrudur",
+                "Bu sonuca ulaşmak mümkündür"
+              ],
+              "explanation": "Nahl suresi 97. ayette dünya hayatının güzelleşeceği, diğer ayetlerde ise ahiret yurdunun güzelliği müjdelenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "9. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "9.",
+              "answer": "Hamt, Allah'a her durumda övgüde bulunmak; şükür ise O'nun verdiği nimetlere hem sözle hem de davranışlarla karşılık vermektir. İnsanlara teşekkür etmek, Allah'ın nimetine aracı olan kullarına vefa göstergesi olup Allah'a şükretmenin bir gereğidir.",
+              "alt_answers": [
+                "İnsanlara teşekkür etmeyen kimse, onlardaki nimetin gerçek sahibi olan Allah'a karşı şükür görevini de tam anlamıyla yerine getirmiş sayılmaz.",
+                "Hamt ve şükür bilinci, insanlara duyulan minnettarlıkla tamamlanır; çünkü iyiliğe teşekkür etmek ahlaki bir sorumluluktur."
+              ],
+              "explanation": "Hadis, toplumsal yardımlaşma ve iyiliklerin kadrini bilmenin, ilahi şükür bilinciyle doğrudan bağlantılı olduğunu gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "10.",
+              "answer": "Takva",
+              "alt_answers": [
+                "Takva kavramı",
+                "Takva"
+              ],
+              "explanation": "Verilen şemadaki özellikler; Allah'ın emirlerine uyma, yasaklardan kaçınma ve günahlardan sakınma gibi takva kavramının temel unsurlarını yansıtmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Takvayı sıradan insanların ulaşamayacağı kadar yüksek, imkansız ve erişilemez bir dindarlık seviyesi olarak görerek ideal olan ile yaşanan hayat arasında keskin ve yanlış bir ayrım yapılması eleştirilmektedir.",
+              "alt_answers": [
+                "İnsanların takvayı sadece en üst derecesiyle sınırlandırıp bunu sıradan bir Müslüman için ulaşılmaz sanması yanlıştır.",
+                "Takvanın erişilemez bir ideal olarak görülmesi ve günlük hayatla bağının koparılması eleştirilen tutumdur."
+              ],
+              "explanation": "Metinde takvanın Müslümanların tabii hâli olduğu ve en üst dereceyle sınırlandırılmaması gerektiği vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Allah Teala kullarının imkan ve kapasitelerini bildiği için onlardan güçlerinin üstünde bir sorumluluk istemez; her müminin kendi imkanları ölçüsünde samimiyetle takva üzere olmasını emreder.",
+              "alt_answers": [
+                "Bu ayet, dinin insanlara asla taşıyamayacakları bir yük yüklemediğini ve herkesin gücü yettiğince kulluk yapabileceğini ifade eder.",
+                "İslam'da sorumluluklar kişilerin güç yetirebilme sınırına bağlanmıştır, dolayısıyla herkes elinden gelen takva bilinciyle hareket etmelidir."
+              ],
+              "explanation": "Tegabün suresi 16. ayet, ibadet ve takvada kulun gücünün esas alındığını, aşırıya kaçıp imkansızı zorlamamak gerektiğini gösterir."
             }
           ],
           "table_headers": [],

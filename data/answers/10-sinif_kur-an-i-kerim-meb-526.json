@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 10.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-10sinif-ders-kitabi_20261003_193404_636.pdf",
   "pdf_hash": "8a088289f09147c2f1197315d0171ded49d754fcf0f4d59d36c19e77f287c599",
-  "updated_at": "2026-12-30T23:32:40.188378+00:00",
+  "updated_at": "2026-12-31T05:58:01.474523+00:00",
   "pages": {
     "84": {
       "page": 84,
@@ -5432,6 +5432,73 @@
               "answer": "D",
               "alt_answers": [],
               "explanation": "Hay, Kayyum gibi Allah'ın güzel isimleri (esmayıhüsna) zikredilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "Uygulayınız",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kelime Uygulamaları",
+              "answer": "Verilen kelimelerin sonunda vakıf yapılarak (durularak) meddiarız kuralı uygulanır; med harflerinden sonra gelen harfin Hareketi sükûnu ârıza dönüşür ve harf dört elif miktarı uzatılarak seslendirilir.",
+              "alt_answers": [
+                "Kelime sonlarında durulduğunda meddiarız kuralına uyularak uzatma yapılır.",
+                "Vakıf yapılarak meddiarız kuralına uygun telaffuz gerçekleştirilir."
+              ],
+              "explanation": "Med harfinden sonra arızi sükûn oluştuğunda kelime sonunda durulursa meddiarız gerçekleşir ve 4 elif miktarı uzatılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2 Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Fil suresinin okunması dinlenerek meddiarız tecvit kuralının geçtiği yerler tespit edilir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Meddiarız kuralı olan yerlerde telaffuz özelliklerine ve uzatma miktarına odaklanılır.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Ayetlerdeki meddiarız tecvit kuralının ses özellikleri ve telaffuz biçimi belirlenir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Öğretmenin okuduğu kelime veya ifadeler meddiarız kurallarına dikkat edilerek tekrar edilir.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Kelime ve ifadeler meddiarız kuralına uygun olarak seslendirilir, geri bildirimler doğrultusunda tekrar edilir.",
+              "alt_answers": [],
+              "explanation": ""
             }
           ],
           "table_headers": [],

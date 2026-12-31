@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 11.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-11sinif-ders-kitabi_20261003_204913_494.pdf",
   "pdf_hash": "5eb181262fb5334c90fcc2a23259efdeb4ee58b470afd30c9cce3b90f2de4f75",
-  "updated_at": "2026-12-30T23:39:17.053454+00:00",
+  "updated_at": "2026-12-31T05:58:45.464534+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -4190,6 +4190,207 @@
               "answer": "E",
               "alt_answers": [],
               "explanation": "Verilen açıklamada Allah'ın ilminin sonsuzluğu (I), irade ve seçim özgürlüğü (II), Kur'an'ın gaybi haberleri vermesiyle ilahi kelam oluşu (III) ve ibretlik uyarı niteliği (IV) yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Konuya Başlarken",
+              "answer": "Toplumsal ihtiyaçlar ve ortaya çıkan problemler yeni kuralların ve düzenlemelerin konulmasına sebep olduğu gibi, Kur'an-ı Kerim'deki bazı ayetler de yaşanan olaylar, sorunlar veya sorular üzerine (sebeb-i nüzul) indirilmiştir.",
+              "alt_answers": [
+                "Nasıl ki sosyal hayattaki gelişmeler yeni hukuki düzenlemeleri zorunlu kılıyorsa, toplumsal olaylar da ayetlerin inmesine zemin hazırlamıştır.",
+                "Olayların arka planındaki sebeplerin bilinmesi hayatı kolaylaştırdığı gibi, ayetlerin nüzul sebeplerini bilmek de onların hikmetini kavramayı sağlar."
+              ],
+              "explanation": "Ayetlerin inşâ veya ihbar ediliş arka planını bilmek, ilahi mesajın doğru anlaşılmasını ve yaşanan olaylarla kurulan bağı kolaylaştırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik - Ayetlerin İndiriliş Sebeplerini Öğreniyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bakara suresi 115. ayet yorumu",
+              "answer": "Allah'ın mekândan münezzeh olduğu, her yerin O'nun mülkü ve zatının tecelligâhı bulunduğu, yönlerin ve mekânların O'nu kuşatamayacağı vurgulanmıştır.",
+              "alt_answers": [
+                "Yeryüzünün tamamının Allah'a ait olduğu ve kulun samimi yönelişle her yerde ibadet edebileceği belirtilmiştir.",
+                "Cenab-ı Hakk'ın ilmi ve rahmetiyle her yeri kuşattığı ifade edilmiştir."
+              ],
+              "explanation": "Ayet, ibadetlerde kıbleye yönelmenin temel bir ilke olduğunu ancak mutlak zorunluluk hallerinde Allah'ın her yerde hâzır ve nâzır olduğunu bildirir."
+            },
+            {
+              "label": "1.",
+              "answer": "Yolculuk sırasında gece karanlığında kıble yönünün tayin edilememesi ve namazın yanlışlıkla kıble dışındaki bir yöne kılınması.",
+              "alt_answers": [
+                "Sahabelerin gece karanlığından dolayı kıblenin tam olarak nerede olduğunu bilemeyip farklı bir tarafa yönelerek namaz kılması.",
+                "Karanlıkta yön bulma imkânı olmadığı için kıble yönünde hata yapılması."
+              ],
+              "explanation": "Sahabe efendilerimiz hüsn-i niyetle ibadet etmiş ancak şartların elvermemesi sebebiyle istikameti şaşırmışlardır."
+            },
+            {
+              "label": "2.",
+              "answer": "Durumu fark ettikten sonra Hz. Peygamber'e giderek durumu bildirmişler ve Hz. Peygamber'in rehberliğine başvurmuşlardır.",
+              "alt_answers": [
+                "Sabah olunca hatalarını fark edip Hz. Muhammed'e (sav) giderek durumu arz etmişlerdir.",
+                "Peygamberimize durumu dürüstçe aktararak konunun aydınlığa kavuşmasını sağlamışlardır."
+              ],
+              "explanation": "Sahabeler karşılaştıkları dini ve pratik sorunları doğrudan Hz. Peygamber'e sorarak çözüm aramışlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "Ayetlerde Adalet ve Cehalet Kavramları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Şûra suresi 15. ayet",
+              "answer": "İnsanlar arasında hakkaniyetle hükmetmek, adaleti ve hakikati ayakta tutmak anlamında kullanılmıştır.",
+              "alt_answers": [
+                "İlahi emirlere bağlı kalarak tarafsız ve adil davranmak.",
+                "Hak ve adaletten sapmadan dosdoğru hareket etmek."
+              ],
+              "explanation": "Adalet, hak sahibine hakkını vermek ve taraflar arasında eşitliği gözetmektir."
+            },
+            {
+              "label": "Maide suresi 42. ayet",
+              "answer": "Yargılama ve karar verme süreçlerinde dürüstlükten ayrılmamak, adil hüküm vermek.",
+              "alt_answers": [
+                "Anlaşmazlıklarda hakkaniyet ölçülerine göre karar kılmak.",
+                "Hüküm verirken adaleti gözetmek."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Hucurat suresi 85. ayet",
+              "answer": "Toplumsal ilişkilerde ve anlaşmazlıklarda taraflar arasında adaletle barışı tesis etmek.",
+              "alt_answers": [
+                "Hak ve adalet ölçüsüne göre uzlaştırma yapmak."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Hadid suresi 25. ayet",
+              "answer": "İnsanların hakkaniyetle, dengeli ve adil bir yaşam sürmelerini sağlamak için ilahi ölçülerin gönderilmesi.",
+              "alt_answers": [
+                "Toplumsal düzenin adalet temeli üzerine kurulması."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Al-i İmran suresi 154. ayet",
+              "answer": "İlahi hikmeti ve gerçekleri tam kavrayamayarak yanlış zanda bulunma, cahilane düşünce anlamında.",
+              "alt_answers": [
+                "Gerçekleri bilmeyerek yanılgıya düşmek."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Ahzab suresi 33. ayet",
+              "answer": "İslam öncesi dönemdeki (cahiliye) tutum ve davranış biçimlerini sürdürmemek.",
+              "alt_answers": [
+                "Cahiliye devri geleneklerine ve anlayışına geri dönmemek."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Fetih suresi 26. ayet",
+              "answer": "İslam'dan önceki döneme ait taassup, gurur ve öfke hali (cahiliye taassubu).",
+              "alt_answers": [
+                "Bilgisizliğin ve öfkenin doğurduğu bağnazlık."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Kasas suresi 55. ayet",
+              "answer": "Hakikatten habersiz olanların sergilediği tutumlara karşı ilim ve hikmetle mukabele etmek, cahillerle tartışmaktan kaçınmak.",
+              "alt_answers": [
+                "Anlayışsız ve bilgisiz kimselerin kaba davranışlarına olgunlukla yaklaşmak."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "Değerlendirme",
+              "answer": "Adalet kavramı; hak, hakkaniyet, dürüstlük ve tarafsızlık anlamlarında kullanılırken; cehalet kavramı ise hem bilgi eksikliği hem de İslam öncesi dönemin bağnaz tutum ve davranışları anlamlarında kullanılmıştır.",
+              "alt_answers": [
+                "Kur'an'da adalet dengeli ve hakkaniyetli davranmayı ifade ederken, cehalet bilmemezlik veya dini ölçülere aykırı tutumları ifade eder.",
+                "Adalet hak ve hukuka riayet etmeyi, cehalet ise gerçeği örtbas etmeyi veya bilmemeyi temsil eder."
+              ],
+              "explanation": "Kavramlar bağlamlarına göre hem hukuki/ahlaki bir ilkeyi hem de zihniyet durumunu ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "81": {
+      "page": 81,
+      "pdf_page": 81,
+      "activities": [
+        {
+          "title": "28. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ra harfinin kalın okunduğu kelimeler",
+            "Ra harfinin ince okunduğu kelimere"
+          ],
+          "table_rows": [
+            [
+              "الْقَارِعَةُ, الْقَارِعَةُ, الْقَارِعَةُ, كَالْفِرَاشِ, رَاضِيَةٍ, نَارٌ",
+              "رَحْمَةِ, رَحِيمِ (Besmele içindeki), رَأْرَأَ (varsa metindeki diğer ince okunanlar)"
+            ],
+            [
+              "الْمَبْثُوثِ, حَامِيَةٌ",
+              "الرَّحْمَٰنِ, الرَّحِيمِ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek kelime dağılımı"
+        },
+        {
+          "title": "29. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "29.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Nisa suresi 7. ayette ihfai şefevî (mim sâkininden sonra be harfinin gelmesi durumu) kuralı yer almamaktadır. Kalkale (وَالْقَرْبُونَ), izharı kamerîyye (الْوَالِدَانِ), idgam şemsîyye (لِلرِّجَالِ) ve idgam misleyn mealgunne kuralları ayette mevcuttur."
             }
           ],
           "table_headers": [],

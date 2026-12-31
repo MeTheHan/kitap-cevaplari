@@ -11,7 +11,7 @@
   "title": "Arapça 12.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/arapca-12sinif-ders-kitabi_20261003_182822_180.pdf",
   "pdf_hash": "a420c5aa3fe35d15d51b700e68cf65e321f77b7fee039e87067d201dc94d23e1",
-  "updated_at": "2026-12-30T23:47:34.139221+00:00",
+  "updated_at": "2026-12-31T05:59:13.248124+00:00",
   "pages": {
     "8": {
       "page": 8,
@@ -6162,6 +6162,201 @@
               "ذِكْرَيات"
             ]
           ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Dinleme metnindeki cümleler ve zamirler (هم, هن, أنتم, أنتُن) ile bağlaçların (لكن, ما) kullanımı incelenir ve deftere yazılır.",
+              "alt_answers": [
+                "Metindeki cümleler dinlenir, aralarındaki farklar incelenerek deftere kaydedilir.",
+                "Zamirler ve olumsuzluk edatlarının cümle yapısına etkisi gözlemlenip yazılır."
+              ],
+              "explanation": "Bu etkinlikte Arapçadaki kişi zamirleri (munfasıl zamirler) ile fiil çekimlerinin ve istidrak (fakat) manasındaki لكن edatının cümledeki kullanım farklılıkları dinleme yoluyla pekiştirilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "مَنْ كَاتِبُ كِتَابِ الكَامِلِ فِي اللُّغَةِ وَالأَدَبِ؟ - كَاتِبُهُ أَبُو العَبَّاسِ المُبَرِّدُ.",
+              "alt_answers": [
+                "أَبُو العَبَّاسِ المُبَرِّدُ هُوَ مُؤَلِّفُ كِتَابِ الكَامِلِ فِي اللُّغَةِ وَالأَدَبِ.",
+                "كِتَابُ الكَامِلِ فِي اللُّغَةِ وَالأَدَبِ لِأَبِي العَبَّاسِ المُبَرِّدِ."
+              ],
+              "explanation": "Kitap adı ve yazar eşleştirme alıştırmasıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "مَنْ كَاتِبُ كِتَابِ الأَمَالِي؟ - كَاتِبُهُ أَبُو عَلِيٍّ القَالِيُّ.",
+              "alt_answers": [
+                "أَبُو عَلِيٍّ القَالِيُّ هُوَ مُؤَلِّفُ كِتَابِ الأَمَالِي.",
+                "كِتَابُ الأَمَالِي لِأَبِي عَلِيٍّ القَالِيِّ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "مَنْ كَاتِبُ كِتَابِ أَدَبِ Kَاتِبِ؟ - كَاتِبُهُ ابْنُ قُتَيْبَةَ.",
+              "alt_answers": [
+                "ابْنُ قُتَيْبَةَ هُوَ مُؤَلِّفُ كِتَابِ أَدَبِ الكَاتِبِ.",
+                "كِتَابُ أَدَبِ الكَاتِبِ لِابْنِ قُتَيْبَةَ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "مَنْ كَاتِبُ كِتَابِ البَيَانِ وَالتَّبْيِينِ؟ - كَاتِبُهُ الجَاحِظُ.",
+              "alt_answers": [
+                "الجَاحِظُ هُوَ مُؤَلِّفُ كِتَابِ البَيَانِ وَالتَّبْيِينِ.",
+                "كِتَابُ البَيَانِ وَالتَّبْيِينِ لِلجَاحِظِ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "مَنْ كَاتِبُ كِتَابِ الأَغَانِي؟ - كَاتِبُهُ الأَصْفَهَانِيُّ.",
+              "alt_answers": [
+                "الأَصْفَهَانِيُّ هُوَ مُؤَلِّفُ كِتَابِ الأَغَانِي.",
+                "كِتَابُ الأَغَانِي لِلأَصْفَهَانِيِّ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "مَنْ كَاتِبُ كِتَابِ بَهْجَةِ المَجَالِسِ وَأُنْسِ المَجَالِسِ؟ - كَاتِبُهُ ابْنُ عَبْدِ البَرٍّ.",
+              "alt_answers": [
+                "ابْنُ عَبْدِ البَرٍّ هُوَ مُؤَلِّفُ كِتَابِ بَهْجَةِ المَجَالِسِ وَأُنْسِ المَجَالِسِ.",
+                "كِتَابُ بَهْجَةِ المَجَالِسِ لِابْنِ عَبْدِ البَرٍّ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "مَنْ كَاتِبُ كِتَابِ العِقْدِ Fَرِيدِ؟ - كَاتِبُهُ ابْنُ عَبْدِ رَبِّهِ.",
+              "alt_answers": [
+                "ابْنُ عَبْدِ رَبِّهِ هُوَ مُؤَلِّفُ كِتَابِ العِقْدِ الفَرِيدِ.",
+                "كِتَابُ العِقْدِ الفَرِيدِ لِابْنِ عَبْدِ رَبِّهِ."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "حُسْنُ الخَطِّ (Güzel yazı / Hat sanatı)",
+              "alt_answers": [
+                "فَنُّ الخَطِّ الجَمِيلِ.",
+                "كِتَابَةُ الحُرُوفِ بِأُسْلُوبٍ فَنِّيٍّ."
+              ],
+              "explanation": "Görseldeki el sanatları ve mesleklerin Arapça adlarını öğrenme etkinliğidir."
+            },
+            {
+              "label": "2.",
+              "answer": "الحَكَّاكُ (Oymacı / Ahşap veya taş oymacısı)",
+              "alt_answers": [
+                "الحِرْفِيُّ الَّذِي يَنْحِتُ الخَشَبَ أَوِ الحَجَرَ.",
+                "عَامِلُ النَّحْتِ وَالحَفْرِ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "الخَطَّاطُ (Hattat)",
+              "alt_answers": [
+                "الشَّخْصُ الَّذِي يُمْهِرُ فِي كِتَابَةِ الخَطِّ العَرَبِيِّ.",
+                "كَاتِبُ الخَطُّ الفَنِّيُّ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "فَنُّ التَّذْهِيبِ (Tezhip sanatı)",
+              "alt_answers": [
+                "الزَّخْرَفَةُ بِالمَاءِ الذَّهَبِيِّ.",
+                "فَنُّ تَزْيِينِ الصَّفَحَاتِ بِالذَّهَبِ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "الزَّخْرَفَةُ (Süsleme / Tezhip)",
+              "alt_answers": [
+                "تَزْيِينُ الأَسْطُحِ بِالنُّقُوشِ.",
+                "الفَنُّ التَّدْيِينِيُّ لِلتَّرَاتِيبِ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "فَنُّ النَّحْتِ (Heykel / Yontma sanatı)",
+              "alt_answers": [
+                "تَكْوِينُ أَشْكَالٍ مُجَسَّمَةٍ مِنَ الصَّخْرِ أَوِ الحَجَرِ.",
+                "نَحْتُ الأَحْجَارِ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "7.",
+              "answer": "الحِرَفُ اليَدَوِيَّةُ (El sanatları)",
+              "alt_answers": [
+                "الصِّناعاتُ التَّقْلِيدِيَّةُ الَّتِي تَعْتَمِدُ عَلَى اليَدِ.",
+                "الأَعْمَالُ الحِرْفِيَّةُ البَسِيطَةُ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "8.",
+              "answer": "فَنُّ الحَكِّ (Kazıma / Oymacılık sanatı)",
+              "alt_answers": [
+                "فَنُّ الحَفْرِ عَلَى الخَشَبِ أَوِ المَعَادِنِ.",
+                "طَرِيقَةُ تَعْلِيمِ النُّقُوشِ بِالحَكِّ."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
           "chart": null,
           "svg_diagram": "",
           "note": ""

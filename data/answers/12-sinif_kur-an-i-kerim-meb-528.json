@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 12.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-12sinif-ders-kitabi_20261003_205510_487.pdf",
   "pdf_hash": "44869fb17c29c2cf671d7df5c14c4ff0907317076e6cff644685d445b91f843b",
-  "updated_at": "2026-12-30T23:49:46.500206+00:00",
+  "updated_at": "2026-12-31T05:59:27.141167+00:00",
   "pages": {
     "17": {
       "page": 17,
@@ -1666,6 +1666,78 @@
               "answer": "E",
               "alt_answers": [],
               "explanation": "Yandaki kenar işareti secde işareti olup hizasındaki secde ayetlerini okuyan veya dinleyen kimselerin tilavet secdesi yapması vaciptir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "101": {
+      "page": 101,
+      "pdf_page": 101,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kella bel ran (Mutaffifin suresi, 14. ayet) ve ve kıyle men rak (Kıyamet suresi, 27. ayet) kelimelerinde sekte kuralları uygulanır; bu geçişlerde nefes almadan ses kesilerek okuma yapılır.",
+              "alt_answers": [
+                "Verilen ayetlerde sekte işaretinin olduğu yerlerde nefes almadan kısa süre ses kesilerek kıraate devam edilir.",
+                "Sekte kurallarına uyularak belirtilen kelimelerde ses kesilir ancak nefes tazelenmeden sonraki kelimeye geçilir."
+              ],
+              "explanation": "Sekte, harflerin birbirine karışmasını önlemek ve anlam bütünlüğünü korumak amacıyla nefes almadan sesi çok kısa bir süre kesme kuralıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Uygulayınız",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yükezzibu biddin ve Rabbül alemin örnek kelimeleri vakıf kurallarına uygun olarak kelime sonlarında durularak ve ses ile nefes tamamen kesilerek okunur.",
+              "alt_answers": [
+                "Örnek kelimelerin son harflerinde ses ve nefes kesilerek vakıf yapılır.",
+                "Vakıf kurallarına dikkat edilerek kelime sonlarında duraklama yapılır."
+              ],
+              "explanation": "Vakıf yaparken kelime ortasından bölünmez, kelime sonunda durulur ve ses ile nefes tamamen kesilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Sıra Sende",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Çeşitli tefsir kaynaklarından Tin suresinin tefsiri okunarak ayetlerin nüzul sebebi ve ana teması öğrenilmiştir.",
+              "alt_answers": [
+                "Tin suresinin tefsiri güvenilir kaynaklardan incelenerek ayetlerin anlam derinliği kavranmıştır.",
+                "Farklı tefsirlerden Tin suresi okunup açıklamaları taranmıştır."
+              ],
+              "explanation": "Tefsir kaynakları, ayetlerin detaylı anlamını ve arka planını öğrenmek için başvurulan temel eserlerdir."
             }
           ],
           "table_headers": [],

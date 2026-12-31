@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 9.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-9sinif-ders-kitabi_20261003_192716_339.pdf",
   "pdf_hash": "3b7496653b73bd7e2b661265994c57196f309126d9509589ac913cf3c4063d88",
-  "updated_at": "2026-12-30T23:31:17.525561+00:00",
+  "updated_at": "2026-12-31T05:57:51.532921+00:00",
   "pages": {
     "138": {
       "page": 138,
@@ -7157,6 +7157,177 @@
           "chart": null,
           "svg_diagram": "",
           "note": "Tabloda verilen kelimelerdeki tecvit kuralları ve uzatılacak harfler belirtilmiştir."
+        }
+      ]
+    },
+    "83": {
+      "page": 83,
+      "pdf_page": 83,
+      "activities": [
+        {
+          "title": "17. Soru",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kelime",
+            "Harflerin Ayrılmış ve Harekeli Hali"
+          ],
+          "table_rows": [
+            [
+              "كَتَبَ",
+              "ك - ت - ب"
+            ],
+            [
+              "نَزَلَ",
+              "ن - ز - ل"
+            ],
+            [
+              "فَسَدَ",
+              "ف - س - د"
+            ],
+            [
+              "جَمَعَ",
+              "ج - م - ع"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Frayer Diyagramı ve Doğru-Yanlış Soruları (18-24)",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "18.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Meddimuttasıl kuralında med harfi ve hemze aynı kelimede bulunur."
+            },
+            {
+              "label": "19.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Med sebebi olan hemze genel olarak kısa hemze olarak yazılır, bu bilgide hata yoktur."
+            },
+            {
+              "label": "20.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Meddimuttasıl normal okuyuşta dört elif miktarı uzatılır."
+            },
+            {
+              "label": "21.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Meddimuttasılın uzatılması hükmü vaciptir."
+            },
+            {
+              "label": "22.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Örnekler 1 ve Örnek olmayanlar 3 yer değiştirmemelidir, her ikisi de kendi gruplarına uygundur."
+            },
+            {
+              "label": "23.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Örnekler 2 ve Örnek olmayanlar 2 kendi kategorilerinde doğru yerdedir."
+            },
+            {
+              "label": "24.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Örnekler 4 (simae) meddimuttasıl örneğidir, örnek olmayanlar 4 ise meddimunfasıl örneğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "D) Med Çeşitleri Örnekleri",
+          "type": "qa",
+          "items": [
+            {
+              "label": "25.",
+              "answer": "a, b, c, ç, d, e, f, g, ğ",
+              "alt_answers": [],
+              "explanation": "Medditabii, med harflerinden (elif, vav, ya) birinin kendinden önceki harfin harekesine uygun uzatmasıyla oluşur ve verilen tüm kutularda medditabii vardır."
+            },
+            {
+              "label": "26.",
+              "answer": "ç, f, g",
+              "alt_answers": [],
+              "explanation": "Meddimuttasıl, med harfi ile med sebebi olan hemzenin aynı kelimede yan yana gelmesiyle oluşur."
+            },
+            {
+              "label": "27.",
+              "answer": "a, c, e",
+              "alt_answers": [],
+              "explanation": "Meddimunfasıl, med harfi ile med sebebi olan hemzenin farklı kelimelerde yan yana gelmesiyle oluşur."
+            },
+            {
+              "label": "28.",
+              "answer": "c, e",
+              "alt_answers": [],
+              "explanation": "C ve e kutularında hem meddimuttasıl hem de meddimunfasıl örnekleri birlikte bulunmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "E) Tecvit Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "29.",
+              "answer": "Elif'ten önceki harfin harekesinin üstün, vav'dan öncekinin ötre, ya'dan öncekinin ise esre olması ve bu harflerin cezimli veya harekesiz bulunması gerekir.",
+              "alt_answers": [
+                "Med harflerinin okunabilmesi için kendilerinden önceki harflerin uygun harekeye sahip olması ve kendilerinin sakin (cezimli) olması şarttır.",
+                "Elif üstünten, vav ötreden, ya ise esreden sonra gelmeli ve med harfleri harekesiz olmalıdır."
+              ],
+              "explanation": "Med harfleri kendi cinsinden hareke ile uzatma görevi yapar."
+            },
+            {
+              "label": "30.",
+              "answer": "Meddi tabii, meddi muttasıl, meddi munfasıl, meddi lazım, meddi arıd ve meddi lin.",
+              "alt_answers": [],
+              "explanation": "Kur'an okurken harfleri uzatma miktarlarına ve sebeplerine göre med çeşitleri asıl ve feri olarak ayrılır."
+            },
+            {
+              "label": "31.",
+              "answer": "Mim (م), be (ب), vav (و) ve fe (ف) harfleridir.",
+              "alt_answers": [],
+              "explanation": "Bu harfler dudaklardan çıkış yaptığı için dudak harfleri olarak adlandırılır."
+            },
+            {
+              "label": "32.",
+              "answer": "Zamirden önceki harfler harekeli ise zamir bir elif miktarı uzatılır (Sıla kuralı); önceki veya sonraki harf sakin ise uzatılmadan geçilir.",
+              "alt_answers": [
+                "Zamirden önceki ve sonraki harflerin harekesine bağlı olarak zamirin uzatılıp uzatılmayacağı sıla kuralı ile belirlenir.",
+                "Kelime sonundaki he zamirinin (zamiri müfret gâib) çekinik veya harekeli oluşuna göre uzatma yapılır veya yapılmaz."
+              ],
+              "explanation": "Zamir harfi olan he'nin okunuşu kendinden önceki ve sonraki harflerin durumuna göre kurala bağlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
         }
       ]
     }

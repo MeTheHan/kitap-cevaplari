@@ -11,7 +11,7 @@
   "title": "Arapça 9.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/arapca-9sinif-ders-kitabi_20261003_180523_786.pdf",
   "pdf_hash": "5c672b9ed1e1f9458ba33ffca0ee1ca801ab440c6939e7af568f6ff358837cc3",
-  "updated_at": "2026-12-30T23:30:06.719200+00:00",
+  "updated_at": "2026-12-31T05:57:35.933663+00:00",
   "pages": {
     "10": {
       "page": 10,
@@ -11252,6 +11252,77 @@
               "answer": "Öğrenci kendisini tanıtan kısa bir video hazırlar ve sınıfta arkadaşlarıyla paylaşır.",
               "alt_answers": [],
               "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "93": {
+      "page": 93,
+      "pdf_page": 93,
+      "activities": [
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Görsel",
+              "answer": "أنا أحمد.",
+              "alt_answers": [
+                "Ben Ahmed'im.",
+                "Adım Ahmed."
+              ],
+              "explanation": "Erkek çocuğun kendisini tanıttığı ifadedir."
+            },
+            {
+              "label": "2. Görsel",
+              "answer": "هذه أسرتي.",
+              "alt_answers": [
+                "Bu benim ailemdir.",
+                "İşte benim ailem."
+              ],
+              "explanation": "Ailesini tanıtan işaret zamiri ve isim tamlaması yapısıdır."
+            },
+            {
+              "label": "3. Görsel",
+              "answer": "هذا والدي، وهذه والدتي.",
+              "alt_answers": [
+                "Bu babam, bu da annemdir.",
+                "Babam ve annem buradadır."
+              ],
+              "explanation": "Erkek ve dişi yakın işaret zamirlerinin aile bireyleri için kullanımıdır."
+            },
+            {
+              "label": "4. Görsel",
+              "answer": "هذا أخي، وهذه أختي.",
+              "alt_answers": [
+                "Bu erkek kardeşim, bu da kız kardeşimdir.",
+                "Erkek ve kız kardeşim."
+              ],
+              "explanation": "Kardeşleri tanıtan müekked ve müennes işaret zamirleridir."
+            },
+            {
+              "label": "5. Görsel",
+              "answer": "هو وَلَدي، واسْمُهُ فاتِح.",
+              "alt_answers": [
+                "O benim oğlumdur, adı Fatih'tir.",
+                "Oğlum Fatih."
+              ],
+              "explanation": "Erkek evladı tanıtan ifade ve onun ismidir."
+            },
+            {
+              "label": "6. Görsel",
+              "answer": "هي بِنتي، واسْمُها عائِشة.",
+              "alt_answers": [
+                "O benim kızımdır, adı Ayşe'dir.",
+                "Kızım Ayşe."
+              ],
+              "explanation": "Kız evladı tanıtan ifade ve onun ismidir."
             }
           ],
           "table_headers": [],
