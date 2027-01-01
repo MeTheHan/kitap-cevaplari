@@ -192,6 +192,9 @@ def should_preskip_page(doc, page_index: int) -> bool:
 def rebuild_books_index() -> None:
     """data/answers/*.json dosyalarından web sitesi için data/books.json kataloğunu üretir."""
     ANSWERS_DIR.mkdir(parents=True, exist_ok=True)
+    sources_data = load_json(SOURCES_PATH, {"sources": []})
+    active_ids = {s["book_id"] for s in sources_data.get("sources", []) if "book_id" in s}
+
     books = []
     for ans_file in sorted(ANSWERS_DIR.glob("*.json")):
         data = load_json(ans_file, {})
@@ -214,6 +217,7 @@ def rebuild_books_index() -> None:
                 "title": data["title"],
                 "answer_page_count": len(pages),
                 "pages": pages,
+                "archived": bool(active_ids and data["book_id"] not in active_ids),
                 "updated_at": data.get("updated_at"),
             }
         )

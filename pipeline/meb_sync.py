@@ -218,6 +218,13 @@ def discover_tymm_books() -> list[dict]:
         print(f"  ✓ {grade}. Sınıf: {grade_count} öğrenci kitabı bulundu.")
 
     ordered = sorted(discovered.values(), key=priority_key)
+    if len(ordered) < 20:
+        print(
+            f"[UYARI] TYMM'den beklenenden az kitap döndü ({len(ordered)}). "
+            "Mevcut data/sources.json korundu (MEB geçici kesintisine karşı güvenlik kilidi)."
+        )
+        return existing_data.get("sources", [])
+
     save_json(
         SOURCES_PATH,
         {
@@ -286,11 +293,12 @@ def download_pending_pdfs(
 
         # Zaten aynı URL ile tamamen cevaplandıysa ASLA tekrar indirme!
         m_entry = manifest.get("books", {}).get(book_id)
-        if m_entry and m_entry.get("completed") is True and m_entry.get("pdf_url") == pdf_url:
+        url_changed = bool(m_entry and m_entry.get("pdf_url") and m_entry.get("pdf_url") != pdf_url)
+        if m_entry and m_entry.get("completed") is True and not url_changed:
             continue
 
-        # Yerelde zaten indirilmişse tekrar indirme
-        if target.exists() and target.stat().st_size > 10_000:
+        # Yerelde zaten indirilmişse (ve MEB PDF linkini değiştirmediyse) tekrar indirme
+        if target.exists() and target.stat().st_size > 10_000 and not url_changed:
             continue
 
         to_download.append(item)

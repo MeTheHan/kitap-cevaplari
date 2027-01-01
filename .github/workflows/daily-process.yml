@@ -22,6 +22,11 @@ on:
         description: "Baştan yenilenmesini istediğiniz kitap ID'si (opsiyonel, ör: 10-sinif_cografya-meb-72)"
         required: false
         default: ""
+      refresh_catalog:
+        description: "MEB (tymm.meb.gov.tr) kitap listesini hemen yeniden tara"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -60,8 +65,23 @@ jobs:
             meb-pdfs-${{ hashFiles('data/sources.json') }}-
             meb-pdfs-
 
-      - name: Sync TYMM MEB PDFs (next unfinished books)
-        run: python pipeline/meb_sync.py --skip-discover --max-download ${{ github.event.inputs.max_download || '5' }}
+      - name: Sync TYMM MEB PDFs (auto-discover weekly & daily during Aug 15 - Sep 30)
+        run: |
+          DOW=$(date -u +%u)
+          HOUR=$(date -u +%H)
+          MD=$(date -u +%m%d)
+          SKIP_FLAG="--skip-discover"
+          if [ "${{ github.event.inputs.refresh_catalog }}" = "true" ]; then
+            echo "[KEŞİF] Manuel katalog yenileme istendi."
+            SKIP_FLAG=""
+          elif (( 10#$HOUR < 6 && 10#$MD >= 815 && 10#$MD <= 930 )); then
+            echo "[KEŞİF] Yeni öğretim yılı dönemi (15 Ağu - 30 Eyl): günlük TYMM taraması yapılıyor."
+            SKIP_FLAG=""
+          elif (( 10#$DOW == 7 && 10#$HOUR < 6 )); then
+            echo "[KEŞİF] Haftalık Pazar TYMM taraması yapılıyor."
+            SKIP_FLAG=""
+          fi
+          python pipeline/meb_sync.py $SKIP_FLAG --max-download ${{ github.event.inputs.max_download || '5' }}
 
       - name: Process pages with Gemini 3 Flash + Multi-Key Rotation (exact tables & SVG diagrams)
         env:

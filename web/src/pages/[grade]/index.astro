@@ -10,7 +10,9 @@ export function getStaticPaths() {
 }
 
 const { gradeInfo } = Astro.props;
-const books = getBooksByGrade(gradeInfo.slug);
+const allBooks = getBooksByGrade(gradeInfo.slug);
+const books = allBooks.filter((b) => !b.archived);
+const archivedBooks = allBooks.filter((b) => b.archived);
 const durumUrl = withBase('/durum/');
 ---
 
@@ -57,6 +59,25 @@ const durumUrl = withBase('/durum/');
           </a>
         ))}
       </div>
+    )}
+    {archivedBooks.length > 0 && (
+      <details class="archived-box">
+        <summary>Eski Baskılar ({archivedBooks.length} kitap)</summary>
+        <div class="book-list archived-list">
+          {archivedBooks.map((book) => (
+            <a href={withBase(`/${book.grade_slug}/${book.book_slug}/`)} class="book-row">
+              <div class="book-info">
+                <strong>{book.title}</strong>
+                <span class="book-meta">{book.publisher} · Eski Baskı</span>
+              </div>
+              <div class="book-right">
+                <span class="page-count mono">{book.answer_page_count} sayfa</span>
+                <span class="row-arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </details>
     )}
   </section>
 </BaseLayout>
@@ -128,5 +149,28 @@ const durumUrl = withBase('/durum/');
   .row-arrow {
     color: var(--muted);
     font-weight: 600;
+  }
+
+  .archived-box {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--border-strong);
+  }
+
+  .archived-box summary {
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--muted);
+    user-select: none;
+  }
+
+  .archived-box summary:hover {
+    color: var(--text);
+  }
+
+  .archived-list {
+    margin-top: 10px;
+    opacity: 0.85;
   }
 </style>

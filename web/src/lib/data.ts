@@ -49,6 +49,7 @@ export interface BookSummary {
   title: string;
   answer_page_count: number;
   pages: number[];
+  archived?: boolean;
   updated_at?: string;
 }
 
