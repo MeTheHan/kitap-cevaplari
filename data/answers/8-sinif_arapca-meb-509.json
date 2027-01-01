@@ -1,0 +1,4873 @@
+{
+  "grade": 8,
+  "grade_slug": "8-sinif",
+  "grade_label": "8. Sınıf",
+  "subject_slug": "arapca",
+  "subject": "Arapça",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "arapca-meb-509",
+  "book_id": "8-sinif_arapca-meb-509",
+  "title": "Arapça 8.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/arapca-8sinif-ders-kitabi_20261003_175728_466.pdf",
+  "pdf_hash": "b761c13382f8206b396e9b592699e08f5948d5ca2a530ec3cbc9ac123c252659",
+  "updated_at": "2027-01-01T20:04:10.267942+00:00",
+  "pages": {
+    "8": {
+      "page": 8,
+      "pdf_page": 8,
+      "activities": [
+        {
+          "title": "Kitap Açıklama Şeması ve Alıştırmalar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bu sayfa ders kitabının kullanım kılavuzunu ve sayfa yapısını tanıtmaktadır.",
+              "alt_answers": [],
+              "explanation": "Kitapta yer alan ünite numarası, ders isimleri, etkinlikler ve simgelerin yerleşim yerleri gösterilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "10": {
+      "page": 10,
+      "pdf_page": 10,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dinleme etkinliğidir, öğrenci diyaloğu dinler ve arkadaşıyla uygular.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Ferid resim kulübünü seçtiğini söylemektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "✗",
+              "alt_answers": [],
+              "explanation": "Büşra satranç kulübünü tercih etmektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Meral spor yapmayı sevdiği için spor kulübünü seçer."
+            },
+            {
+              "label": "4.",
+              "answer": "✗",
+              "alt_answers": [],
+              "explanation": "Büşra resim kulübünü değil satranç kulübünü tercih etmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "11": {
+      "page": 11,
+      "pdf_page": 11,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Görsellerdeki kulüp isimleri dinlenir ve tekrar edilir: نادي المُوسيقَى (Müzik Kulübü), نادي الرَّسْم (Resim Kulübü), نادي النَّظَافَة (Temizlik Kulübü), نادي الشَّطْرَنْج (Satranç Kulübü), نادي الرِّيَاضَة (Spor Kulübü), نادي الطَّبِيعَة (Doğa Kulübü), نادي المَكْتَبَة (Kütüphane Kulübü), نادي التِّكْنُولُوجْيَا (Teknoloji Kulübü), نادي المَسْرَحِيَّة (Tiyatro Kulübü).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَنَا أَخْتَارُ نَادِي الطَّبِيعَةِ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "صَدِيقِي أَحْمَدُ يَخْتَارُ نَادِي الرِّيَاضَةِ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "صَدِيقَتِي أَلِيفْ تَخْتَارُ نَادِي النَّظَافَةِ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "وَصَدِيقَتِي مَرْوَةُ تَخْتَارُ نَادِي الشَّطْرَنْجِ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "12": {
+      "page": 12,
+      "pdf_page": 12,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "نَادِي الرَّسْم (Orta resim/çizim yapan çocukların olduğu görsel)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "نَادِي المَسْرَحِيَّة (Tiyatro sahnesindeki çocukların görseli)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "نَادِي المَكْتَبَة (Kütüphanede kitap okuyan öğrencinin görseli)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "نَادِي الرِّيَاضَة (Futbol oynayan çocukların görseli)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "لِكِن",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "لِذَلِكَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "لِكِن",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "لِذَلِكَ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "13": {
+      "page": 13,
+      "pdf_page": 13,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "7.",
+              "answer": "Dinleme ve okuma etkinliği, karşılıklı konuşma çalışması.",
+              "alt_answers": [],
+              "explanation": "Metinde geçen diyalog, öğrencilerin kulüp seçimleri ve sorumlulukları üzerinedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "X",
+              "alt_answers": [],
+              "explanation": "Metne göre Elif, doğa kulübünü değil temizlik kulübünü seçmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Muhammed spor kulübünü seçmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "X",
+              "alt_answers": [],
+              "explanation": "Elif sınıf temizliğinden sorumludur."
+            },
+            {
+              "label": "4.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Muhammed spor malzemelerinden sorumludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "نَادِي الرِّيَاضَة",
+              "alt_answers": [],
+              "explanation": "Resimde spor kulübü (futbol topu tutan öğrenci) gösterilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "نَادِي المُوسِيقَى",
+              "alt_answers": [],
+              "explanation": "Resimde müzik kulübü (gitar çalan öğrenci) gösterilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "نَادِي المَكْتَبَة",
+              "alt_answers": [],
+              "explanation": "Resimde kütüphane kulübü (kitaplığın önündeki öğrenci) gösterilmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "لَيْلَى",
+              "alt_answers": [],
+              "explanation": "Örnekte verilmiş olduğu gibi tahtayı silen öğrenci."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "10. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İsimler",
+            "nādī el-Mektebe",
+            "nādī en-Nezāfe",
+            "nādī er-Resm",
+            "nādī er-Riyāde"
+          ],
+          "table_rows": [
+            [
+              "Kerem",
+              "X",
+              "X",
+              "X",
+              "✓"
+            ],
+            [
+              "Āişe",
+              "X",
+              "X",
+              "✓",
+              "X"
+            ],
+            [
+              "Hasan",
+              "✓",
+              "X",
+              "X",
+              "X"
+            ],
+            [
+              "Elif",
+              "X",
+              "✓",
+              "X",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "نَادِي الشَّطْرَنج",
+              "alt_answers": [],
+              "explanation": "Metinde Sümeyye'nin satrancı sevdiği belirtilir."
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "نَادِي المَسْرَحِيَّة",
+              "alt_answers": [],
+              "explanation": "Meryem'in tiyatro kulübünü seçtiği ifade edilir."
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "نَادِي المُوسِيقَى",
+              "alt_answers": [],
+              "explanation": "Müziği sevdiği ancak farklı bir kulüp seçtiği cümle yapısından anlaşılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Örnek diyaloga göre karşılıklı soru-cevap ve kulüp tahmini yapma etkinliğidir.",
+              "alt_answers": [],
+              "explanation": "Öğrenciler birbirlerine sorumluluklarını sorarak hangi kulüpte olduklarını tahmin ederler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "15": {
+      "page": 15,
+      "pdf_page": 15,
+      "activities": [
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "زَيْنَبُ تُحِبُّ الرِّياضَةَ، وَلَكِنْ تُفَضِّلُ نادي الموسيقى.",
+              "alt_answers": [
+                "زَيْنَبُ تُحِبُّ الرِّياضَةَ لَكِنَّها تُفَضِّلُ نادي الموسيقى.",
+                "تُحِبُّ زَيْنَبُ الرِّياضَةَ وَلَكِنَّها تختار نادي الموسيقى."
+              ],
+              "explanation": "Tablodaki kelimeler sırasıyla birleştirilerek örnekteki gibi anlamlı cümleler oluşturulur."
+            },
+            {
+              "label": "2.",
+              "answer": "رَيْحانُ تُحِبُّ المَسْرَحِيَّةَ، وَلَكِنْ تُفَضِّلُ نادي الطَّبِيعَةِ.",
+              "alt_answers": [
+                "تُحِبُّ رَيْحانُ المَسْرَحِيَّةَ لَكِنَّها تُفَضِّلُ نادي الطَّبِيعَةِ.",
+                "رَيْحانُ تُحِبُّ المَسْرَحِيَّةَ وَتُفَضِّلُ نادي الطَّبِيعَةِ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "حَسَنٌ يُحِبُّ الشَّطْرَنْجَ، وَلَكِنْ يُفَضِّلُ نادي المَكْتَبَةِ.",
+              "alt_answers": [
+                "يُحِبُّ حَسَنٌ الشَّطْرَنْجَ لَكِنَّهُ يُفَضِّلُ نادي المَكْتَبَةِ.",
+                "حَسَنٌ يُحِبُّ الشَّطْرَنْجَ وَلَكِنَّهُ يَخْتارُ نادي المَكْتَبَةِ."
+              ],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "كَرَمُ يُحِبُّ الرَّسْمَ، وَلَكِنْ يُفَضِّلُ نادي التَّكْنُولوجيا.",
+              "alt_answers": [
+                "كَرَمُ يُحِبُّ الرَّسْمَ لَكِنَّهُ يُفَضِّلُ نادي التَّكْنُولوجيا.",
+                "يُحِبُّ كَرَمُ الرَّسْمَ وَلَكِنَّهُ يُفَضِّلُ نادي التَّكْنُولوجيا."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "جهّز ملصقاً عن الأندية في مدرستك واعْرِضْه في الصَّفِّ.",
+              "alt_answers": [
+                "اصنع ملصقاً يوضح أنشطة الأندية في المدرسة وعرضه أمام أصدقائك.",
+                "أعد لوحة مدرسية عن الأندية وعرضها في الفصل."
+              ],
+              "explanation": "Öğrencinin okulundaki kulüpler hakkında bir poster hazırlayıp sınıfta sergilemesi beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "16": {
+      "page": 16,
+      "pdf_page": 16,
+      "activities": [
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "استمع إلى النَّصِّ، وتَأَمَّلْ مَعْناهُ، ثُمَّ اقْرَأْهُ.",
+              "alt_answers": [
+                "Metni dinle, anlamını düşün ve ardından oku.",
+                "Ses kaydındaki metni dinleyip kavradıktan sonra sesli okuyunuz."
+              ],
+              "explanation": "Dinleme ve okuma metnini anlama etkinliğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "أنا مَسْؤول عَنْ...",
+            "في البَيْتِ",
+            "في المَدْرَسَةِ"
+          ],
+          "table_rows": [
+            [
+              "احْتِرام المُدَرِّسِينَ",
+              "",
+              "✓"
+            ],
+            [
+              "مُساعَدَة الوالِدَيْنِ",
+              "✓",
+              ""
+            ],
+            [
+              "الحِفاظ على نَظافَة الصَّفّ",
+              "",
+              "✓"
+            ],
+            [
+              "تَرْتيب الغُرْفَة",
+              "✓",
+              ""
+            ],
+            [
+              "مُساعَدَة الأَصْدِقاء في الصَّفّ",
+              "",
+              "✓"
+            ],
+            [
+              "الاسْتِماع إلى المُدَرِّس في الدَّرْس",
+              "",
+              "✓"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Sorumlulukların evde mi yoksa okulda mı olduğuna göre tablo işaretlenmiştir."
+        },
+        {
+          "title": "17. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "جهّز عَرْضاً عَن ناديك المُفَضَّل واعْرِضْه في الصَّفِّ.",
+              "alt_answers": [
+                "أعد برزنتيشن عن ناديك المفضل واعرضه أمام زملائك.",
+                "قم بتحضير عرض مرئي عن ناديك المفضل وقدمه في الفصل."
+              ],
+              "explanation": "Öğrencinin favori kulübü hakkında bir sunum hazırlayıp sınıfa sunması istenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "17": {
+      "page": 17,
+      "pdf_page": 17,
+      "activities": [
+        {
+          "title": "1. İḫtari’l-kelimâti’l-münâsibe lil-ferâğât",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "b) limâzâ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "a) limâzâ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "t) hel",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "t) metâ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Sil beyne’l-ibârât ve’s-suver",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Nâdiyü’r-riyâda (Futbol görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Nâdiyü’l-mesrahiyye (Tiyatro sahnesi görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Nâdiyü’t-tabîa (Doğa/fidan dikme görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Nâdiyü’r-resm (Resim kulübü görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Nâdiyü’ş-şitranç (Satranç oynayan kız görseli ile eşleşir)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. İmlâi’l-ferâğâte bil-kelimâti’l-âtiyye",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ev (أو)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "ve (و)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "sümme (ثم)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "18": {
+      "page": 18,
+      "pdf_page": 18,
+      "activities": [
+        {
+          "title": "2. İkra’l-cümel ve de‘ alâmete (✔) ev (✘) hasebe’l-hivâr",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "✘",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "✘",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "✔",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "✘",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "pdf_page": 19,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Kelimeler görsellere göre dinlendi, anlamları incelendi ve tekrar edildi.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "المَسْرَح",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "السِّينَارْيُو",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "الدِّيكُور",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Cümleler görsellere göre dinlendi ve okundu.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Öğrenci tiyatro hakkında bir afiş hazırlar ve sınıfta sunar.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Sıralama (Üstten alta, soldan sağa)",
+              "answer": "1. Okulun önünde duran kız (1), 2. Senaryoyu okuyan kız (3), 3. Dekor hazırlayan kızlar (4), 4. Zeynep ile çalışılan sahne (5), 5. Arkadaşıyla afiş hazırlayan kız (6), 6. Evine dönen kız (2)",
+              "alt_answers": [],
+              "explanation": "Metindeki olayların oluş sırasına göre resimler sırasıyla 4, 3, 5, 6, 2, 1 şeklinde numaralandırılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Metin Etkinliği",
+              "answer": "Fıkranın sınıfta arkadaşlarla karşılıklı rollere göre canlandırılması etkinliğidir.",
+              "alt_answers": [],
+              "explanation": "Nasreddin Hoca fıkrasının (Cüha fıkrası) rollere ayrılarak canlandırılması amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Üçüncü satırdaki üçüncü resim (Afiş asan kız)",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine uygun olan resim seçilir."
+            },
+            {
+              "label": "2.",
+              "answer": "İkinci satırdaki birinci resim (Ağaç dekoru hazırlayan erkek)",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine uygun olan resim seçilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Birinci satırdaki üçüncü resim (Kostümlü oyuncu)",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine uygun olan resim seçilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Dördüncü satırdaki birinci resim (Masada oturan kız)",
+              "alt_answers": [],
+              "explanation": "Dinleme metnine uygun olan resim seçilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "10. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Canlandırma",
+              "answer": "Öğrencinin günlük aktivitelerini sınıfta pandomim veya konuşarak canlandırması ve arkadaşlarının tahmin etmesi sağlanır.",
+              "alt_answers": [],
+              "explanation": "Günlük rutinlerin Arapça ifade edilerek canlandırılması amaçlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "23": {
+      "page": 23,
+      "pdf_page": 23,
+      "activities": [
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "السَّاعَةُ الوَاحِدَةُ.",
+              "alt_answers": [],
+              "explanation": "Saat tam 1:00'i göstermektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "السَّاعَةُ الوَاحِدَةُ وَالرُّبْعُ.",
+              "alt_answers": [],
+              "explanation": "Saat 1:15'i (biri çeyrek geçe) göstermektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "السَّاعَةُ الوَاحِدَةُ وَالنِّصْفُ.",
+              "alt_answers": [],
+              "explanation": "Saat 1:30'u (buçuğu) göstermektedir."
+            },
+            {
+              "label": "4.",
+              "answer": "السَّاعَةُ الثَّانِيَةُ إِلَّا رُبْعًا.",
+              "alt_answers": [],
+              "explanation": "Saat 1:45'i (ikimize çeyrek kala) göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Etkinlik",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "السَّاعَةُ الرَّابِعَةُ وَالنِّصْفُ",
+              "alt_answers": [],
+              "explanation": "Saat 4:30 olarak akrep ve yelkovan çizilir."
+            },
+            {
+              "label": "2.",
+              "answer": "السَّاعَةُ الخَامِسَةُ وَالرُّبْعُ",
+              "alt_answers": [],
+              "explanation": "Saat 5:15 olarak akrep ve yelkovan çizilir."
+            },
+            {
+              "label": "3.",
+              "answer": "السَّاعَةُ السَّادِسَةُ إِلَّا رُبْعًا",
+              "alt_answers": [],
+              "explanation": "Saat 5:45 olarak akrep ve yelkovan çizilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><circle cx='100' cy='160' r='50' fill='none' stroke='#1e293b' stroke-width='2'/><circle cx='280' cy='160' r='50' fill='none' stroke='#1e293b' stroke-width='2'/><circle cx='460' cy='160' r='50' fill='none' stroke='#1e293b' stroke-width='2'/><line x1='100' y1='160' x2='100' y2='130' stroke='#2563eb' stroke-width='2'/><line x1='100' y1='160' x2='130' y2='160' stroke='#dc2626' stroke-width='2'/><line x1='280' y1='160' x2='290' y2='130' stroke='#2563eb' stroke-width='2'/><line x1='280' y1='160' x2='305' y2='160' stroke='#dc2626' stroke-width='2'/><line x1='460' y1='160' x2='450' y2='135' stroke='#2563eb' stroke-width='2'/><line x1='460' y1='160' x2='435' y2='160' stroke='#dc2626' stroke-width='2'/><text x='70' y='235' font-size='12' fill='#1e293b'>4:30 (السَّاعَةُ الرَّابِعَةُ وَالنِّصْفُ)</text><text x='245' y='235' font-size='12' fill='#1e293b'>5:15 (السَّاعَةُ الخَامِسَةُ وَالرُّبْعُ)</text><text x='420' y='235' font-size='12' fill='#1e293b'>5:45 (السَّاعَةُ السَّادِسَةُ إِلَّا رُبْعًا)</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "13. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "السَّاعَةُ الثَّانِيَةُ وَالْأَرْبَعُونَ وَالْخَمْسُونَ (أو السَّاعَةُ الثَّالِثَةُ إِلَّا خَمْسَةَ عَشَرَ دَقِيقَةً / السَّاعَةُ الثَّالِثَةُ إِلَّا رُبْعًا)",
+              "alt_answers": [],
+              "explanation": "Dijital saat 2:45'i göstermektedir: السَّاعَةُ الثَّالِثَةُ إِلَّا رُبْعًا"
+            },
+            {
+              "label": "2.",
+              "answer": "السَّاعَةُ السَّادِسَةُ وَالرُّبْعُ",
+              "alt_answers": [],
+              "explanation": "Dijital saat 6:15'i göstermektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "السَّاعَةُ الثَّامِنَةُ وَالنِّصْفُ",
+              "alt_answers": [],
+              "explanation": "Dijital saat 8:30'u göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "24": {
+      "page": 24,
+      "pdf_page": 24,
+      "activities": [
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Eşleştirme",
+              "answer": "Görsellerdeki sahneler sırasıyla 4:15, 7:15, 8:45, 12:00 ve 10:30 dijital saatleriyle eşleştirilir.",
+              "alt_answers": [],
+              "explanation": "Metne göre uygun saatler ilgili görsellerle eşleştirilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Etkinlik",
+            "زَيْنَب",
+            "أَحْمَد"
+          ],
+          "table_rows": [
+            [
+              "يَقْرَأُ السِّينَارْيُو",
+              "١ : ٣٠",
+              "٢ : ٤٥"
+            ],
+            [
+              "يَقُومُ بِالتَّدْرِيبِ",
+              "٤ : ١٥",
+              "٤ : ٤٥"
+            ],
+            [
+              "يُجَهِّزُ مُلْصَقًا",
+              "٥ : ٣٠",
+              "٥ : ٤٥"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "16. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cevap",
+              "answer": "أُسْتَيْقِظُ فِي السَّاعَةِ السَّابِعَةِ. أَذْهَبُ إِلَى المَدْرَسَةِ فِي السَّاعَةِ الثَّامِنَةِ.",
+              "alt_answers": [
+                "أذهب إلى المدرسة في الساعة الثامنة وأعود في الساعة الثالثة.",
+                "أبدأ دراستي في الساعة الثامنة صباحا."
+              ],
+              "explanation": "Öğrencinin kendi günlük programını saatleri belirterek Arapça ifade etmesi beklenir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "1. İmlaü'l-ferâgât bi'l-kelimâti'l-münâsibe",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "دَوْر",
+              "alt_answers": [],
+              "explanation": "Boşluk doldurma sorusu: 'O, oyunda bir roldedir.'"
+            },
+            {
+              "label": "2.",
+              "answer": "السِّينَارْيُو",
+              "alt_answers": [],
+              "explanation": "Boşluk doldurma sorusu: 'Her gün senaryoyu okuyorum.'"
+            },
+            {
+              "label": "3.",
+              "answer": "الدِّيكُور",
+              "alt_answers": [],
+              "explanation": "Boşluk doldurma sorusu: 'Sahne için dekor hazırlıyoruz.'"
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Eda' alâmete 'sah' ev 'hata'",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "×",
+              "alt_answers": [],
+              "explanation": "Saat 5:45 (السَّادِسَة إِلَّا رُبُعًا) gösteriyor ancak görseldeki kadın uyanma/esneme saatini farklı gösteriyor; ifade yanlıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Sabah namazı saat 6:00'da kılınıyor; saat görseli ve ifade uyuşmaktadır."
+            },
+            {
+              "label": "3.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Kahvaltı saat 7:15'te yapılıyor; saat görseli ve ifade uyuşmaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "✓",
+              "alt_answers": [],
+              "explanation": "Okula gidiş saat 8:30'da gerçekleşiyor; saat görseli ve ifade uyuşmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Sal beyne'l-kelimâti ve's-suveri'l-münâsibe",
+          "type": "matching",
+          "items": [
+            {
+              "label": "مُمَثِّل",
+              "answer": "Elinde senaryo tutan erkek öğrenci görseli ile eşleşir.",
+              "alt_answers": [],
+              "explanation": "Oyuncu anlamına gelir."
+            },
+            {
+              "label": "مَشْهَد",
+              "answer": "Tiyatro sahnesinde duran aktör görseli ile eşleşir.",
+              "alt_answers": [],
+              "explanation": "Sahne / bölüm anlamına gelir."
+            },
+            {
+              "label": "مُلْصَق",
+              "answer": "Afiş anlamına gelir.",
+              "alt_answers": [],
+              "explanation": "Afiş/poster görseli ile eşleşir."
+            },
+            {
+              "label": "دِيكُور",
+              "answer": "Tiyatro sahne dekoru görseli ile eşleşir.",
+              "alt_answers": [],
+              "explanation": "Dekor anlamına gelir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Ektübü's-sââte tahte's-suver",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "٥:١٥",
+              "alt_answers": [],
+              "explanation": "Saat 5'i çeyrek geçiyor (الخَامِسَة وَالرُّبُع)."
+            },
+            {
+              "label": "2.",
+              "answer": "٤:٤٥",
+              "alt_answers": [],
+              "explanation": "Saat 5'e çeyrek var (الخَامِسَة إِلَّا رُبُعًا)."
+            },
+            {
+              "label": "3.",
+              "answer": "٧:٣٠",
+              "alt_answers": [],
+              "explanation": "Saat 7 buçuk (السَّابِعَة وَالنِّصْف)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "26": {
+      "page": 26,
+      "pdf_page": 26,
+      "activities": [
+        {
+          "title": "1. Estemi' ile'l-hivâr...",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Dinleme",
+              "answer": "Dinleme metni ve karşılıklı konuşma etkinliğidir.",
+              "alt_answers": [],
+              "explanation": "Öğrencilerin ses kaydını dinleyip metni takip etmesi sağlanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Ecib 'ani's-sü'âleyn hasebe'l-hivâr",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أ) إِسْطَنْبُول",
+              "alt_answers": [],
+              "explanation": "Hangi şehri ziyaret etti? Metne göre İstanbultur."
+            },
+            {
+              "label": "2.",
+              "answer": "ب) مُتْحَف مَوْلَانَا",
+              "alt_answers": [],
+              "explanation": "İstanbul'da bulunmayan yer Konya'daki Mevlana Müzesidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "Kelimeler görsel desteğiyle okunur ve anlamları incelenir: Şimal (Kuzey), Cenub (Güney), Şark (Doğu), Garip (Batı).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tegaü medinetü Sinop fî şemali Türkiya. (Sinop kenti Türkiye'nin kuzeyindedir.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Tegaü medinetü Ağrı fî şerki Türkiya. (Ağrı kenti Türkiye'nin doğusundadır.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Tegaü medinetü Antalya fî cenubi Türkiya. (Antalya kenti Türkiye'nin güneyindedir.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Tegaü medinetü Izmir fî garbi Türkiya. (İzmir kenti Türkiye'nin batısındadır.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Tegaü medinetü Ankara fî vesatil Enadolu. (Ankara kenti İç Anadolu'dadır.)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Eyne tegaü hazihil medinetü fî Türkiya? (Bu şehir Türkiye'nin neresindedir?)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Hel hazihil medinetü kebîratün em sağîratün? (Bu şehir büyük mü yoksa küçük mü?)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "El cevvü fî hazihil medineti baridün em harrun? (Bu şehirde hava soğuk mu yoksa sıcak mı?)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Hel tegaü hazihil medinetü fî şerki Mersin? (Bu şehir Mersin'in doğusunda mı yer alıyor?)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "10. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Üsâfiru ila medinatin muhtelifetin külle âm. (Her yıl farklı bir şehre seyahat ederim.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Lâ esteykizu müteahhiren ebeden. (Asla geç uyanmam.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Ezhebu iles sûki mea ehiyye ehyanen. (Bazen erkek kardeşimle çarşıya giderim.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Ezûrul metâHife fî külli utletin âdeten. (Adeten her tatilde müzeleri ziyaret ederim.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Eltekıtu suveran fî külli rihletin dâimen. (Her gezide daima fotoğraflar çekerim.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "Ezûru ekaribî fîl garyeti külle âm. (Her yıl köydeki akrabalarımı ziyaret ederim.)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "dâimen (veya ehyanen)",
+              "alt_answers": [],
+              "explanation": "Amşiyü mea ebî dâimen cümlesi tamamlanır."
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "külle üsbûu",
+              "alt_answers": [],
+              "explanation": "El'abu mea asdikâi külle üsbûu."
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "âdeten",
+              "alt_answers": [],
+              "explanation": "Ezhebu ilel hadikati mea üsrati âdeten."
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "külle âm",
+              "alt_answers": [],
+              "explanation": "Ezûru ceddiy külle âm."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görsel 1",
+              "answer": "طَرِيق",
+              "alt_answers": [],
+              "explanation": "Yol anlamına gelir."
+            },
+            {
+              "label": "Görsel 2",
+              "answer": "بَعِيد",
+              "alt_answers": [],
+              "explanation": "Uzak anlamına gelir."
+            },
+            {
+              "label": "Görsel 3",
+              "answer": "قَرِيب",
+              "alt_answers": [],
+              "explanation": "Yakın anlamına gelir."
+            },
+            {
+              "label": "Görsel 4",
+              "answer": "اليَسار",
+              "alt_answers": [],
+              "explanation": "Sol anlamına gelir."
+            },
+            {
+              "label": "Görsel 5",
+              "answer": "اليَمِين",
+              "alt_answers": [],
+              "explanation": "Sağ anlamına gelir."
+            },
+            {
+              "label": "Görsel 6",
+              "answer": "أُعْبُرُ الطَّرِيق",
+              "alt_answers": [],
+              "explanation": "Yolun karşısına geçiyorum demek."
+            },
+            {
+              "label": "Görsel 7",
+              "answer": "اِذْهَبْ إِلَى الأَمام",
+              "alt_answers": [],
+              "explanation": "İleriye git demek."
+            },
+            {
+              "label": "Görsel 8",
+              "answer": "اِتَّجِهْ نَحْوَ اليَمِين",
+              "alt_answers": [],
+              "explanation": "Sağa yönel demek."
+            },
+            {
+              "label": "Görsel 9",
+              "answer": "اِتَّجِهْ نَحْوَ اليَسار",
+              "alt_answers": [],
+              "explanation": "Sola yönel demek."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "بَعِيدَة",
+              "alt_answers": [],
+              "explanation": "Okulun buradan uzak olduğunu belirtir."
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "اِذْهَبْ",
+              "alt_answers": [],
+              "explanation": "Emir kipi olarak 'git' anlamında."
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "اليَمِين",
+              "alt_answers": [],
+              "explanation": "Sağa yönelme durumunu ifade eder."
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "الأَوَّل",
+              "alt_answers": [],
+              "explanation": "Birinci yoldan dönmeyi belirtir."
+            },
+            {
+              "label": "5. Boşluk",
+              "answer": "سَتَرَى",
+              "alt_answers": [],
+              "explanation": "Göreceksin anlamında gelecek zaman fiili."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "28": {
+      "page": 28,
+      "pdf_page": 28,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أُعْبُرُ الطَّرِيق.",
+              "alt_answers": [],
+              "explanation": "Yolun karşısına geç cümlesinin görseldeki numarası."
+            },
+            {
+              "label": "2.",
+              "answer": "سَتَجِدُهَا عَلَى يَمِينِكَ.",
+              "alt_answers": [],
+              "explanation": "Onu sağında bulacaksın."
+            },
+            {
+              "label": "3.",
+              "answer": "اِتَّجِهْ نَحْوَ اليَمِين.",
+              "alt_answers": [],
+              "explanation": "Sağa yönel."
+            },
+            {
+              "label": "4.",
+              "answer": "اِتَّجِهْ نَحْوَ اليَسار.",
+              "alt_answers": [],
+              "explanation": "Sola yönel."
+            },
+            {
+              "label": "5.",
+              "answer": "اِذْهَبْ إِلَى الأَمام.",
+              "alt_answers": [],
+              "explanation": "İleriye git."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "اِذْهَبْ إِلَى الأَمامِ، ثُمَّ اِتَّجِهْ نَحْوَ اليَمِينِ، ثُمَّ اتَّجِهْ نَحْوَ اليَسَارِ، سَتَجِدُهُ أَمَامَكَ.",
+              "alt_answers": [],
+              "explanation": "Müzeden hastaneye gidiş tarifi."
+            },
+            {
+              "label": "2.",
+              "answer": "اِذْهَبْ إِلَى الأَمامِ، ثُمَّ اِتَّجِهْ نَحْوَ اليَمِينِ، سَتَجِدُهَا أَمَامَكَ.",
+              "alt_answers": [],
+              "explanation": "Kütüphaneden okula gidiş tarifi."
+            },
+            {
+              "label": "3.",
+              "answer": "اِذْهَبْ إِلَى الأَمامِ، ثُمَّ اِتَّجِهْ نَحْوَ اليَسَارِ، ثُمَّ اتَّجِهْ نَحْوَ اليَمِينِ، سَتَجِدُهُ أَمَامَكَ.",
+              "alt_answers": [],
+              "explanation": "Spor salonundan mescide gidiş tarifi."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "36": {
+      "page": 36,
+      "pdf_page": 36,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "يَقْرَأُ قِصَّةَ أَلْفِ لَيْلَةٍ وَلَيْلَةٍ.",
+              "alt_answers": [],
+              "explanation": "Diyalogda Münir'in söylediği \"أَقْرَأُ قِصَّة أَلْف لَيْلَة وَلَيْلَة\" ifadesine dayanmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "أَمِيرَةُ تَقْرَأُ كِتَابَ \"نُكْتَة جُحَا\".",
+              "alt_answers": [],
+              "explanation": "Diyalogda Amire'nin söylediği \"أَنَا أَقْرَأُ كِتَاب نُكْتَة جُحَا\" cümlesine dayanmaktadır."
+            },
+            {
+              "label": "3.",
+              "answer": "لِأَنَّهُ يُحِبُّ الْقِرَاءَةَ.",
+              "alt_answers": [],
+              "explanation": "Münir'in \"نَعَمْ، لِأَنَّنِي أُحِبُّ الْقِرَاءَة\" cevabından anlaşılmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "1. صِلْ بَيْنَ الجُمَلِ والصُّوَرِ.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "اتَّجِهْ نَحْوَ اليَسَار.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "سَتَجِدُ أَمَامَكَ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "اِذْهَبْ İLَ الأَمَام.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "اتَّجِهْ نَحْوَ اليَمِين.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. اِمْلَأِ الفَرَاغَاتِ بِالكَلِمَاتِ الآتِيَةِ.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "شَمَال",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "شَرْق",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "جَنوب",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "غَرْب",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. اِخْتَرِ الكَلِمَةَ المُنَاسِبَةَ حَسَبَ الصُّورَةِ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "اِذْهَبْ İLَ الأَمَام، ثُمَّ اتَّجِهْ نَحْوَ اليَسَار، عِنْدَ التَّقَاطُعِ الثَّانِي اتَّجِهْ نَحْوَ اليَمِين سَتَجِدُ/سَتَصِلُ المَسْجِدَ عَلَى يَسَارِكَ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. اِمْلَأِ الفَرَاغَاتِ بِالكَلِمَاتِ الآتِيَةِ.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "مِنْ ... İLَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "عَنْ ... البَيْت",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "فِي",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "1. اِمْلَأِ الفَرَاغَاتِ بِالكَلِمَاتِ الآتِيَةِ.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَيْنَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "مَتَى",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "كَيْفَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "هَلْ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. اِمْلَأِ الفَرَاغَاتِ بِـ \"لِذَلِكَ\" أَوْ \"لَكِنْ\".",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "لَكِنْ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "لِذَلِكَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "لَكِنْ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "لِذَلِكَ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. رَتِّبِ الجُمَلَ حَسَبَ حُدُوثِهَا.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَسْتَيْقِظُ فِي السَّاعَةِ السَّادِسَةِ وَالنِّصْف.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "أُصَلِّي صَلَاةَ الفَجْرِ فِي السَّاعَةِ السَّابِعَة.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "أَتَنَاوَلُ الفُطُورَ فِي السَّاعَةِ الثَّامِنَةِ إِلَّا رُبُعًا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "أَذْهَبُ İLَ المَدْرَسَةِ فِي السَّاعَةِ الثَّامِنَةِ وَالرُّبْع.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. صِلْ بَيْنَ السَّاعَاتِ وَالعِبَارَاتِ.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "6:15",
+              "answer": "السَّاعَةُ الوَاحِدَةُ وَالرُّبْع",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4:45",
+              "answer": "السَّاعَةُ الخَامِسَةُ إِلَّا رُبُعًا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4:30",
+              "answer": "السَّاعَةُ الرَّابِعَةُ وَالنِّصْف",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Ek",
+              "answer": "السَّاعَةُ السَّادِسَةُ وَالرُّبْع",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. أَكْتُبُ أَسْمَاءَ الجِهَاتِ فِي الفَرَاغَاتِ.",
+          "type": "diagram",
+          "items": [
+            {
+              "label": "Üst",
+              "answer": "الشَّمَال",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Alt",
+              "answer": "الجَنوب",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Sağ",
+              "answer": "الشَّرْق",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "Sol",
+              "answer": "الغَرْب",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 320'><circle cx='280' cy='160' r='60' fill='none' stroke='#1e293b' stroke-width='2'/><path d='M280 90 L280 230 M210 160 L350 160' stroke='#2563eb' stroke-width='2'/><polygon points='280,80 275,95 285,95' fill='#dc2626'/><text x='270' y='65' font-size='14' fill='#1e293b' font-weight='bold'>شمال</text><text x='268' y='255' font-size='14' fill='#1e293b' font-weight='bold'>جنوب</text><text x='360' y='165' font-size='14' fill='#1e293b' font-weight='bold'>شرق</text><text x='170' y='165' font-size='14' fill='#1e293b' font-weight='bold'>غرب</text></svg>",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Öğrenciler sınıfta zarf veya kartlardaki sıklık zarflarını (أحيانًا، غالبًا، دائمًا، كُلّ يَوْم، أَبَدًا، كُلّ أُسْبُوع، عادة، كُلّ عام) kullanarak örnek cümleler kurar ve oyun oynar.",
+              "alt_answers": [],
+              "explanation": "Bu etkinlik verilen sıklık zarflarının konuşma içinde pratik edilmesini sağlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "13.",
+              "answer": "- أَنْتَ سَتَقُومُ بِرِحْلَةٍ فِي إِجازَتِكَ. إِلى ماذا تَحْتاجُ؟ - أَحْتاجُ إلى تَذْكِرَةٍ / حاسوب / مَلابس / كِتاب / دَفْتَر / نُقود / خَرِيطَة / حَقِيبَة في رِحْلَتِي.",
+              "alt_answers": [],
+              "explanation": "Örnek diyalog model alınarak verilen kelimelerle (تذكرة، حاسوب، ملابس، كتاب، دفتر، نقود، خريطة، حقيبة) yeni soru-cevap cümleleri oluşturulur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "32": {
+      "page": 32,
+      "pdf_page": 32,
+      "activities": [
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "أنطاليا مدينة سياحية جميلة. تقع في جنوب تركيا. هناك العديد من الأماكن للزيارة مثل مدينة أسبندوس القديمة ومتحف أنطاليا وشلال دودن وكهف داملاتاش.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "سافَرْتُ إلى إِسْطَنْبُولَ قَبْلَ يَوْمَيْنِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "وزُرْتُ مُتْحَفَ توب قابي في الصَّباحِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "ثمَّ صَلَّيْتُ صلاةَ الظُّهْرِ في مَسْجِدِ آيا صوفيا الكَبيرِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "بَعْدَ صلاةِ الظُّهْرِ، زُرْتُ حَديقةَ كُلْخانة.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "صَلَّيْتُ صلاةَ العَصْرِ في مَسْجِدِ السُّلْطان أَحْمَد.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "ذَهَبْتُ إلى البازار الكبير بَعْدَ صلاةِ المَغْرِبِ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "الشَّخْصِيَّات في القِصَّة",
+              "answer": "علاء الدين، المِصْبَح السِّحْرِيّ، الأميرة",
+              "alt_answers": [
+                "علاء الدين وعمه الشرير",
+                "علاء الدين ومصباحه السحري"
+              ],
+              "explanation": "Görselde verilen 'علاء الدين والمصباح السحري' (Alaaddin ve Sihirli Lamba) hikayesine göre ana karakterler yazılmıştır."
+            },
+            {
+              "label": "المَكان في القِصَّة",
+              "answer": "المدينة القَدِيمَة، الكَهْف، القَصْر",
+              "alt_answers": [
+                "السوق والقصور القديمة",
+                "المدينة والكهف السحري"
+              ],
+              "explanation": "Hikayenin genel mekanları eski şehir ve sihirli mağaradır."
+            },
+            {
+              "label": "الزَّمَن في القِصَّة",
+              "answer": "العُصُور القَدِيمَة (الزَّمَن القَدِيم)",
+              "alt_answers": [
+                "الزمان القديم والأسطوري",
+                "العصور القديمة"
+              ],
+              "explanation": "Masal ve efsane türündeki bu hikayeler eski zamanlarda geçmektedir."
+            },
+            {
+              "label": "مَوْضُوع القِصَّة",
+              "answer": "المُجَامَرَة والمِصْبَاح السِّحْرِيّ",
+              "alt_answers": [
+                "مغامرات علاء الدين مع المصباح",
+                "قصة سحرية عن المصباح القديم"
+              ],
+              "explanation": "Hikayenin ana teması sihirli lamba ve maceralardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Görsel",
+              "answer": "حُحَا",
+              "alt_answers": [],
+              "explanation": "Görselde Nasrettin Hoca (Cüha) figürü yer almaktadır."
+            },
+            {
+              "label": "2. Görsel",
+              "answer": "شَاعِر",
+              "alt_answers": [],
+              "explanation": "Görselde şair Mehmet Akif Ersoy'un portresi bulunmaktadır."
+            },
+            {
+              "label": "3. Görsel",
+              "answer": "علاء الدين والمصباح السحري",
+              "alt_answers": [],
+              "explanation": "Görselde Alaaddin ve sihirli lamba kitabı yer almaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "40": {
+      "page": 40,
+      "pdf_page": 40,
+      "activities": [
+        {
+          "title": "10. Etkinlik",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ت) شَهْرِيَار",
+              "alt_answers": [],
+              "explanation": "Metne göre kralın adı Şehriyar'dır."
+            },
+            {
+              "label": "2.",
+              "answer": "أ) تَحْكِي قِصَصًا.",
+              "alt_answers": [],
+              "explanation": "Kralın eşi Şehrazat ona her gece masallar ve hikayeler anlatır."
+            },
+            {
+              "label": "3.",
+              "answer": "ب) فِي سَمَرْقَنْد",
+              "alt_answers": [],
+              "explanation": "Metinde 'شَهْرِيَار مَلِك فِي سَمَرْقَنْد' ifadesi yer almaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "ت) أَلْف لَيْلَة وَلَيْلَة",
+              "alt_answers": [],
+              "explanation": "Metnin başlığı ve konusu Binbir Gece Masalları'dır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görsel 1",
+              "answer": "أَقْرَأُ قِصَّةً كُلَّ يَوْمٍ.",
+              "alt_answers": [],
+              "explanation": "Her gün bir hikaye okuyorum."
+            },
+            {
+              "label": "Görsel 2",
+              "answer": "أُحِبُّ قِصَّةَ أَلْفِ لَيْلَةٍ وَلَيْلَةٍ.",
+              "alt_answers": [],
+              "explanation": "Binbir Gece Masalları'nı seviyorum."
+            },
+            {
+              "label": "Görsel 3",
+              "answer": "هِيَ تُحِبُّ قِرَاءَةَ نُكْتَةِ جُحَا.",
+              "alt_answers": [],
+              "explanation": "O (kız), Nasreddin Hoca fıkraları okumayı seviyor."
+            },
+            {
+              "label": "Görsel 4",
+              "answer": "أَقْرَأُ الرِّوَايَةَ مَعَ أَخِي كُلَّ مَسَاءٍ.",
+              "alt_answers": [],
+              "explanation": "Her akşam erkek kardeşimle roman okuyorum."
+            },
+            {
+              "label": "Görsel 5",
+              "answer": "أُفَضِّلُ قِرَاءَةَ كُتُبِ الشِّعْرِ.",
+              "alt_answers": [],
+              "explanation": "Şiir kitapları okumayı tercih ediyorum."
+            },
+            {
+              "label": "Görsel 6",
+              "answer": "كَتَبْتُ حِكَايَةً فِي دَرْسِ اللُّغَةِ العَرَبِيَّةِ.",
+              "alt_answers": [],
+              "explanation": "Arapça dersinde bir hikaye yazdım."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "نَشِيطٌ",
+              "alt_answers": [],
+              "explanation": "Münir, kütüphane kulübünde aktiftir."
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "البَاصِلِي",
+              "alt_answers": [],
+              "explanation": "Öğrenci okul kütüphanesine gider."
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "مَعَ",
+              "alt_answers": [],
+              "explanation": "Her gün arkadaşlarıyla birlikte."
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "يُنَظِّمُ",
+              "alt_answers": [],
+              "explanation": "O, kitapları düzenler."
+            },
+            {
+              "label": "5. Boşluk",
+              "answer": "وَيَقْرَأُ",
+              "alt_answers": [],
+              "explanation": "Hikaye kitapları okur."
+            },
+            {
+              "label": "6. Boşluk",
+              "answer": "وَالنُّكْتَةَ",
+              "alt_answers": [],
+              "explanation": "Ve fıkraları okur."
+            },
+            {
+              "label": "7. Boşluk",
+              "answer": "قَبْلَ",
+              "alt_answers": [],
+              "explanation": "Kütüphaneden çıkmadan önce temizler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "38": {
+      "page": 38,
+      "pdf_page": 38,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Metin 1",
+              "answer": "... سَأَلَ الرَّجُلُ جُحَا عَنْ عُمْرِهِ فَأَجَابَهُ \"أَرْبَعُونَ\" قَالَ الرَّجُلُ \"قُلْتُ أَرْبَعُونَ قَبْلَ عَشْرِ سَنَوَاتٍ.\" فَقَالَ جُحَا \"نَعَمْ، أَنَا صَادِقٌ فِي كَلَامِي دَائِمًا.\"",
+              "alt_answers": [],
+              "explanation": "Metindeki eksik kısımlar Nasreddin Hoca'nın mizahi diyaloğu ile tamamlanmıştır."
+            },
+            {
+              "label": "Metin 2",
+              "answer": "... شَهْرِيَارُ مَلِكٌ فِي سَمَرْقَنْدَ. وَزَوْجَتُهُ شَهْرَزَادُ تَحْكِي لَهُ قِصَصًا لِمُدَّةِ أَلْفِ لَيْلَةٍ وَلَيْلَةٍ.",
+              "alt_answers": [],
+              "explanation": "Binbir Gece Masalları'nın temel karakterleri ile tamamlanmıştır."
+            },
+            {
+              "label": "Metin 3",
+              "answer": "... الصُّنْدُوقُ فِي زَاوِيَةِ الغُرْفَةِ. وَفِيهِ مِصْبَاحٌ قَدِيمٌ. أَنَا أُرِيدُ مِنْكَ هَذَا المِصْبَاحَ.",
+              "alt_answers": [],
+              "explanation": "Alaaddin'in Sihirli Lambası masalından alınan kesit tamamlanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "عَرْضُ المُلْصَقِ وَالتَّحَدُّثُ عَنْ قِصَّةِ الجَحْشِ وَالرَّجُلِ فِي الصَّفِّ.",
+              "alt_answers": [],
+              "explanation": "Öğrenci sevdiği bir hikaye hakkında hazırladığı afeti sınıfta tanıtır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sol üstteki resim (Eşeğin görünümü)",
+              "alt_answers": [],
+              "explanation": "Metinde geçen eşeğin varlığını ve sesini temsil eden ilk sahnedir."
+            },
+            {
+              "label": "2.",
+              "answer": "Orta üstteki resim (Komşunun kapıya gelmesi)",
+              "alt_answers": [],
+              "explanation": "Komşunun gelip eşeği istemesi olayını gösterir."
+            },
+            {
+              "label": "3.",
+              "answer": "Sağ üstteki resim (Cüha'nın komşuya cevap vermesi)",
+              "alt_answers": [],
+              "explanation": "Cüha'nın 'Eşek burada yok' dediği andır."
+            },
+            {
+              "label": "4.",
+              "answer": "Sol alttaki resim (Eşek sesinin duyulması)",
+              "alt_answers": [],
+              "explanation": "Komşunun içeriden gelen eşek sesini duyduğu andır."
+            },
+            {
+              "label": "5.",
+              "answer": "Orta alttteki resim (Komşunun sesin geldiğini söylemesi)",
+              "alt_answers": [],
+              "explanation": "Komşunun 'İşte eşek ses geliyor' dediği sahnedir."
+            },
+            {
+              "label": "6.",
+              "answer": "Sağ alttaki resim (Cüha'nın kızması)",
+              "alt_answers": [],
+              "explanation": "Cüha'nın komşuya 'Bana değil eşeğe inanıyorsun' diye tepki gösterdiği son sahnedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dinleme ve okuma etkinliğidir, metin karşılıklı konuşma (diyalog) olarak sınıfta incelenir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Örnek diyalog: - ماذا تود أنხص تصبح في المستقبل؟ - سأكون كاتباً مثل أحمد حقي. - لماذا تتخذه قدوة لك؟ - لأنه كاتب شهير ومن أهم أعماله... (Öğrenci benzer bir yazarı seçerek diyalog oluşturur.)",
+              "alt_answers": [
+                "Öğrencinin arkadaşıyla birlikte ünlü bir yazar hakkında hazırladığı örnek konuşma metnidir.",
+                "Karşılıklı soru-cevap şeklinde başka bir yazar seçilerek yapılan diyalog."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mehmet Âkif Ersoy hakkında hazırlanan sunum veya poster sınıfta sergilenir.",
+              "alt_answers": [
+                "Öğrencinin hazırladığı şair biyografisi sunumu.",
+                "Mehmet Âkif'in hayatı ve İstiklal Marşı konulu pano çalışması."
+              ],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أُحِبُّ الكُتُبَ الدِّينيَّةَ. (Dinî kitapları severim.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "أُفَضِّلُ قِرَاءَةَ كُتُبِ الشِّعْرِ. (Şiir kitapları okumayı tercih ederim.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "هُوَ يَقْرَأُ كُتُبَ الخَيَالِ العِلْمِيِّ. (O, bilimkurgu kitapları okur.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "هِيَ تُحِبُّ كُتُبَ المُغَامَرَاتِ. (O, macera kitaplarını sever.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "لَا أُحِبُّ الكُتُبَ التَّارِيخِيَّةَ. (Tarih kitaplarını sevmem.)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "هِيَ لَا تُحِبُّ كُتُبَ الدِّرَامَا. (O, drama kitaplarını sevmez.)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Kişi",
+            "Kütübü't-Tarihiyye",
+            "Kütübü'd-Diniyye",
+            "Kütübü'l-Hayali'l-İlmi",
+            "Kütübü'ş-Şiir",
+            "Kütübü'l-Mugamerat"
+          ],
+          "table_rows": [
+            [
+              "Halil",
+              "Y",
+              "D",
+              "Y",
+              "Y",
+              "Y"
+            ],
+            [
+              "Afif",
+              "Y",
+              "Y",
+              "Y",
+              "D",
+              "Y"
+            ],
+            [
+              "İrem",
+              "Y",
+              "Y",
+              "Y",
+              "Y",
+              "D"
+            ],
+            [
+              "Ali",
+              "Y",
+              "Y",
+              "D",
+              "Y",
+              "Y"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Dinleme metnine göre tablo doldurulmuştur (D: Doğru/İşaretli, Y: Yanlış/Boş)."
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görseller",
+              "answer": "Zıt anlamlı kelimeler (Hafif-Ağır, Küçük-Büyük, Kısa-Uzun, Eski-Yeni, Yakın-Uzak, Geniş-Dar, Soğuk-Sıcak, Çok-Az, Güzel-Çirkin).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "الصَّغِيرُ",
+              "alt_answers": [],
+              "explanation": "Lâyla küçük köpeği sever."
+            },
+            {
+              "label": "2.",
+              "answer": "الجَدِيدَةُ",
+              "alt_answers": [],
+              "explanation": "Yeni kitaplar kütüphanededir."
+            },
+            {
+              "label": "3.",
+              "answer": "الطَّوِيلَةُ",
+              "alt_answers": [],
+              "explanation": "Uzun ağaç evin önündedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "1. İmlâü’l-ferāgāti bi’l-kelimâti’l-münâsibe.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "لِذَلِكَ",
+              "alt_answers": [],
+              "explanation": "Ahmet okumayı seviyor, bu yüzden kütüphane kulübünü seçiyor."
+            },
+            {
+              "label": "2.",
+              "answer": "لأَنَّهُ",
+              "alt_answers": [],
+              "explanation": "Mehmet Akif millî bir şairdir çünkü İstiklâl Marşı’nı bestelemiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "إِذَنْ",
+              "alt_answers": [],
+              "explanation": "Münir bir hikâye okuyor, o hâlde âmira bir fıkra okuyor."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. İḫtari’l-kelimete’l-münâsibe lil-ferāg.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ب) ثُمَّ",
+              "alt_answers": [],
+              "explanation": "Dersten sonra sınıftan çıktık."
+            },
+            {
+              "label": "2.",
+              "answer": "أ) و",
+              "alt_answers": [],
+              "explanation": "Ve okula gittik, ders (öncesi/sonrası)."
+            },
+            {
+              "label": "3.",
+              "answer": "ب) بَعْدَ",
+              "alt_answers": [],
+              "explanation": "Müdür ile öğretmen sınıfa birlikte girdi."
+            },
+            {
+              "label": "4.",
+              "answer": "ب) ثُمَّ",
+              "alt_answers": [],
+              "explanation": "Evden çıktım, sonra okula gittim."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Sil beyne’l-es’ile ve’l-ecvibe.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "فِي الصَّباحِ",
+              "alt_answers": [],
+              "explanation": "Alâeddin maymunla ne zaman oynuyor? - Sabahleyin."
+            },
+            {
+              "label": "2.",
+              "answer": "الصُّنْدُوقُ فِي زَاوِيَةِ الْغُرْفَةِ.",
+              "alt_answers": [],
+              "explanation": "Sandık nerede? - Sandık odanın köşesinde."
+            },
+            {
+              "label": "3.",
+              "answer": "يُريدُ مِنْهُ الْمِصْبَاحَ الْقَدِيمَ.",
+              "alt_answers": [],
+              "explanation": "Adam Alâeddin'den ne istiyor? - Ondan eski lambayı istiyor."
+            },
+            {
+              "label": "4.",
+              "answer": "لَا، هُوَ طِفْلٌ صَغِيرٌ.",
+              "alt_answers": [],
+              "explanation": "Alâeddin büyük bir adam mı? - Hayır, o küçük bir çocuk."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Rattibi’l-cümele’l-آtiyete litekûne neṣṣā.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "مُنير طالب مُجْتَهِد في المَدْرَسَة.",
+              "alt_answers": [],
+              "explanation": "Cümlelerin anlam bütünlüğüne göre sıralaması: Münir okulda çalışkan bir öğrencidir."
+            },
+            {
+              "label": "2.",
+              "answer": "وهو يُحِبّ القِراءة كَثِيرًا.",
+              "alt_answers": [],
+              "explanation": "Ve okumayı çok sever."
+            },
+            {
+              "label": "3.",
+              "answer": "ولذلك إختار نادي المَكْتَبَة.",
+              "alt_answers": [],
+              "explanation": "Bu yüzden kütüphane kulübünü seçti."
+            },
+            {
+              "label": "4.",
+              "answer": "لأَنَّهُ مَسْؤول عَن نَظافَتِها.",
+              "alt_answers": [],
+              "explanation": "Çünkü onun temizliğinden sorumludur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "47": {
+      "page": 47,
+      "pdf_page": 47,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Görseller",
+              "answer": "Sıfat ve isim tamlaması örnekleri: As-Sayyaratü's-seriati (Hızlı araba), et-Tariqu'l-vasi (Geniş yol), es-Sanduku'l-esved (Siyah sandık), el-Mistara'l-kasıra (Kısa cetvel), el-Kütübü'l-kadime (Eski kitaplar), el-Kitabü'l-cedid (Yeni kitap), el-Kıttatü's-sagira (Küçük kedi), el-Kelbü'l-kebir (Büyük köpek), eş-Şeceratü't-tavile (Uzun ağaç).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "ba‘de'z-zuhr",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "li-ennehâ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "rakibet",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "fi'l-mesâ'",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "10. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tezhebu Betül ila ma'ridi'l-kitab.",
+              "alt_answers": [
+                "Betül kitap fuarına gidiyor.",
+                "İla ma'ridi'l-kitab."
+              ],
+              "explanation": "Diyalogda Betül'ün 'Ana zahibeten ila ma'ridi'l-kitab' (Ben kitap fuarına gidiyorum) ifadesine dayanmaktadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Li-enne'l-yevme iydu miladi sadikatiha Nur.",
+              "alt_answers": [
+                "Çünkü bugün arkadaşı Nur'un doğum günüdür.",
+                "Li-annehü iydu miladi Nur."
+              ],
+              "explanation": "Metinde Betül, arkadaşı Nur'un doğum günü olduğunu ve ona bu yüzden kitap alacağını belirtmektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "Tetahaddüsu Leyla ma'a Betül fi'l-mevkıf.",
+              "alt_answers": [
+                "Leyla, otobüs duragında Betül ile konuşuyor.",
+                "Ma'a Betül."
+              ],
+              "explanation": "Diyalog başlığında ve konuşmada Leyla ile Betül'ün durakta karşılaştığı görülmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "11.",
+              "answer": "Görsellerdeki diyaloglar okunur ve anlamları sınıf içinde arkadaşlarla paylaşılır.",
+              "alt_answers": [
+                "Metindeki diyaloglar doğru telaffuzla okunur ve anlamları müzakere edilir.",
+                "Görseller eşliğinde karşılıklı konuşma pratikleri yapılır."
+              ],
+              "explanation": "Diyalog okuma ve anlama etkinliğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "12. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "كَيْفَ حَالُكَ؟ -> اَلْحَمْدُ للهِ، أَنَا بِخَيْرٍ.",
+              "alt_answers": [],
+              "explanation": "Hal hatır sorma sorusuna verilen standart yanıttır."
+            },
+            {
+              "label": "2.",
+              "answer": "كَيْفَ الْأُمُورُ؟ -> كُلُّ شَيْءٍ عَلَى مَا يُرَامُ.",
+              "alt_answers": [],
+              "explanation": "İşlerin nasıl gittiğini sormaya verilen yanıttır."
+            },
+            {
+              "label": "3.",
+              "answer": "اَلْيَوْمَ عِيدُ مِيلَادِي. -> كُلُّ عَامٍ وَأَنْتَ بِخَيْرٍ.",
+              "alt_answers": [],
+              "explanation": "Doğum günü kutlamasına verilen iyi dilek yanıtıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "أَنَا مَرِيضٌ. -> سَلَامَتُكَ، إِنْ شَاءَ اللَّهُ.",
+              "alt_answers": [],
+              "explanation": "Hastalık bildirimine verilen geçmiş olsun dileğidir."
+            },
+            {
+              "label": "5.",
+              "answer": "كَمْ عُمْرُكَ الْآنَ؟ -> عُمْرِي عِشْرُونَ سَنَةً.",
+              "alt_answers": [],
+              "explanation": "Yaş sorma sorusuna verilen yanıttır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "13. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ضَيِّقَةٌ",
+              "alt_answers": [],
+              "explanation": "Görseldeki odanın dar olduğunu belirtmek için ضَيِّقَةٌ seçilir."
+            },
+            {
+              "label": "2.",
+              "answer": "الْجَدِيدُ",
+              "alt_answers": [],
+              "explanation": "Görseldeki kitabın yeni olduğunu belirtmek için الْجَدِيدُ seçilir."
+            },
+            {
+              "label": "3.",
+              "answer": "كَبِيرٌ",
+              "alt_answers": [],
+              "explanation": "Görseldeki köpeğin büyük olduğunu belirtmek için كَبِيرٌ seçilir."
+            },
+            {
+              "label": "4.",
+              "answer": "الطَّوِيلَةُ",
+              "alt_answers": [],
+              "explanation": "Sonbaharda yaprakların döküldüğünü ifade eden ifadedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "Öğrenciler sınıfta kitap fuarı canlandırması yapar ve arkadaşlarıyla konuşur.",
+              "alt_answers": [
+                "Sınıf ortamında kitap sergisi rol yapma etkinliği gerçekleştirilir.",
+                "Arkadaşlarla birlikte kitap fuarı temalı diyaloglar canlandırılır."
+              ],
+              "explanation": "Canlandırma ve konuşma becerisini geliştiren pratik etkinliğidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "2.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Y (Yanlış)",
+              "alt_answers": [],
+              "explanation": "Süleyman şu an evde değil, kitap fuarındadır."
+            },
+            {
+              "label": "2.",
+              "answer": "Y (Yanlış)",
+              "alt_answers": [],
+              "explanation": "Süleyman dinî kitapları sevdiğini söylemektedir."
+            },
+            {
+              "label": "3.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": "Metinde tarihî romanları sevdiğini belirtmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "D (Doğru)",
+              "alt_answers": [],
+              "explanation": "Satıcının yönlendirmesiyle bu bölüme bakmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "51": {
+      "page": 51,
+      "pdf_page": 51,
+      "activities": [
+        {
+          "title": "1. رَتِّبِ الجُمَلَ الآتِيَةَ لِتَكُونَ نَصًّا.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "اليَوْمَ عيدُ ميلادِ نور.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "لأنَّ نور تُحِبُّ قراءةَ الكُتُبِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "سأذْهَبُ إلى مَعْرِضِ الكتابِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "ولذلك أُريدُ أنْ أُشْتَرِيَ لها كتابًا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "وسأشْتَرِي لها كتابًا مِنَ المَعْرِضِ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. إِخْتَرِ الصُّورَةَ لِلْكِلْمَةِ المُنَاسِبَةِ لِلْكِلْمَةِ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "بَعيد",
+              "answer": "الصورة اليمنى (المنزل البعيد عبر الطريق المنحني)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "كبير",
+              "answer": "الصورة اليمنى (كرة القدم الكبيرة مقارنة بكرة البيسبول)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "قليل",
+              "answer": "الصورة اليمنى (سلة التفاح التي بها تفاح قليل)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "واسِع",
+              "answer": "الصورة اليمنى (الممر الواسع)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. صِلْ بَيْنَ الكَلِمَاتِ وَأَضْدَادِهَا.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "جَميل",
+              "answer": "قَبِيح",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "بارِد",
+              "answer": "حارّ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "جَدِيد",
+              "answer": "قَدِيم",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "بَعيد",
+              "answer": "قَرِيب",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "ثَقيل",
+              "answer": "خَفِيف",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. أُكْتُبِ الكَلِمَاتِ المُنَاسِبَةِ لِلأَجْوِبَةِ.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "مَنْ هِي؟ - هي صَديقَتي.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "أَيْنَ المَعْرِض؟ - في المَدْرَسة.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "كَمِ السّاعَة؟ - السّاعَة الواحِدة.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "كَيْفَ أَتَيْتَ؟ - أَتَيْتُ بِالحافِلَة.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "2. إِقْرَأِ الجُمَلَ، وَضَعْ عَلامَةَ \"✓\" أَوْ \"✗\" حَسَبَ الحِوارِ.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "✓ (حليمة تتسوق في معرض الفنون اليدوية)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "✓ (حليمة تريد أن تشتري طبقًا)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "✗ (الخزافة تصنع هذه الأشياء)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "✓ (فن الخزف التركي من هوايات الخزافة)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "12.",
+              "answer": "Görsellerdeki sanat dalları ve sanatçılar dinlenir ve incelenir: Müzehhibe (Tezhip sanatçısı), Ressame (Kadın ressam), Ressam (Erkek ressam), Fannanü'l-ebro (Ebru sanatçısı), Mücellit (Cilt sanatçısı), Hattat (Hat sanatçısı).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "13. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أُحِبُّ فَـنَّ التَّذْهِيبِ لِأَنَّهُ جَمِيلٌ.",
+              "alt_answers": [],
+              "explanation": "Örnek cümleye göre tablo kullanılarak oluşturulan cümle."
+            },
+            {
+              "label": "2.",
+              "answer": "أُفَضِّلُ فَـنَّ الْأَبْرُو لِأَنَّهُ مُمْتِعٌ.",
+              "alt_answers": [],
+              "explanation": "Tablodaki kelimeler birleştirilerek anlamlı cümle kuruldu."
+            },
+            {
+              "label": "3.",
+              "answer": "لَا أُحِبُّ فَـنَّ التَّجْلِيدِ لِأَنَّهُ صَعْبٌ.",
+              "alt_answers": [],
+              "explanation": "Tablodaki olumsuz ifade kalıbı kullanıldı."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 58,
+      "activities": [
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "14.",
+              "answer": "الْعَمَلُ خَيْرٌ مِنَ التَّسُولِ. مَنْ لَا يَعْمَلْ لَا يُنْتِجْ.",
+              "alt_answers": [],
+              "explanation": "Çalışmanın önemi ile ilgili afiş hazırlanır ve sloganlar yazılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "15.",
+              "answer": "قُمْ بِتَمْثِيلِ دَوْرِ فَنَّانٍ، وَلْيُخَمِّنْ أَصْدِقَاؤُكَ هَذَا الْفَنَّانَ.",
+              "alt_answers": [],
+              "explanation": "Sınıf içinde 'Kim O?' oyunu oynanarak sanatçı rolleri canlandırılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "فَنُّ الأَبْرُو -> Mavi vazo / Ebru sanatı görseli (sağ üstteki mavi vazo)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "فَنُّ التَّذْهِيب -> Altın yaldızlı lale motifi tablosu (sol ortadaki lale tablosu)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "فَنُّ الخَطّ العَرَبِيّ -> 'اقرأ' yazılı hat levhası (sol üstteki yazı tablosu)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "فَنُّ الخَزَف التَّرْكِيّ -> Yuvarlak çini tabağı (sol alttaki çini görseli)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "فَنُّ الزُّجَاج -> (Sayfada doğrudan bu eşleşmenin açık görseli verilmiştir)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "فَنُّ التَّجْلِيد -> Mavi süslemeli kapaklı kitap (sağ ortadaki kitap)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7",
+              "answer": "فَنُّ الحَكّ -> Geometrik süslemeli tablo (sağ alttaki tablo)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "الطَّبَق",
+              "alt_answers": [],
+              "explanation": "Türk çini sanatı tabak üzerine yapılan işlemedir."
+            },
+            {
+              "label": "2.",
+              "answer": "الدَّهَب",
+              "alt_answers": [],
+              "explanation": "Tezhip sanatında altın kullanılır."
+            },
+            {
+              "label": "3.",
+              "answer": "مُمْتِع",
+              "alt_answers": [],
+              "explanation": "Hat sanatı zevkli ve eğlencelidir."
+            },
+            {
+              "label": "4.",
+              "answer": "غَالٍ",
+              "alt_answers": [],
+              "explanation": "Ebrû sanatı kıymetli/değerlidir."
+            },
+            {
+              "label": "5.",
+              "answer": "مُهِمّ",
+              "alt_answers": [],
+              "explanation": "Kitap ciltleme kitapları korumak için önemlidir."
+            },
+            {
+              "label": "6.",
+              "answer": "مُمْتِعَة",
+              "alt_answers": [],
+              "explanation": "El sanatları eğlencelidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "10. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "لأنَّها تَبْدأ اليَوْم دَوْرَة التَّذْهِيب.",
+              "alt_answers": [
+                "الأمُّ سَعيدة لأنَّها تبدأ دورة التذهيب اليوم.",
+                "لأنَّ اليوم هو بداية دورة التذهيب للأم."
+              ],
+              "explanation": "Diyaloğun ilk cümlesinde anne tezhip kursuna başladığı için mutlu olduğunu belirtmektedir."
+            },
+            {
+              "label": "2.",
+              "answer": "سَتُصْبِحُ مُجَلِّدَةً.",
+              "alt_answers": [
+                "ستكون مجلِّدة للكتب.",
+                "بتول سَتُصْبِحُ مُجَلِّدَةً."
+              ],
+              "explanation": "Betül ciltçilik kursunu bitirince ciltçi olacağını söyler."
+            },
+            {
+              "label": "3.",
+              "answer": "تُريدُ دَوْرَةَ التَّجْلِيد.",
+              "alt_answers": [
+                "تُريْدُ بَتول دَوْرة التَّجليد.",
+                "دورة التجليد هي التي تريدها بتول."
+              ],
+              "explanation": "Betül, annesine ciltçilik kursuna gitmek istediğini ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "11. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ذَهَبْتُ إلى مَعْرِض الأَعْمال اليَدَوِيَّة وَجَهَّزْتُ فِيلمًا عَنْه ثُمَّ عَرَضْتُهُ في الصَّفِّ.",
+              "alt_answers": [],
+              "explanation": "Yönergede el sanatları sergisine gidip bir film hazırlayıp sınıfta sunulması istenmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "pdf_page": 53,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "فَنُّ الخَزَفِ التُّرْكِيِّ مُمْتِعٌ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "فَنُّ الزُّجَاجِ هُوَ النَّقْشُ عَلَى الزُّجَاجِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "فَنُّ الخَطِّ العَرَبِيِّ جَمِيلٌ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "فَنُّ الأَبْرُو هُوَ الرَّسْمُ عَلَى المَاءِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "التَّذْهِيبُ فَنٌّ غَالٍ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6.",
+              "answer": "تَجْلِيدُ الكُتُبِ عَمَلٌ دَقِيقٌ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "التَّذْهِيبُ",
+            "الخَطُّ العَرَبِيُّ",
+            "الخَزَفُ التُّرْكِيُّ",
+            "فَنُّ الزُّجَاجِ",
+            "الأَبْرُو",
+            "التَّجْلِيدُ"
+          ],
+          "table_rows": [
+            [
+              "✓",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "✓",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "✓",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "✓",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "لِأَنَّهُ مَرِيضٌ",
+              "alt_answers": [
+                "سَيَزُورُ صَدِيقَهُ لِأَنَّهُ مَرِيضٌ",
+                "لِمَرَضِ صَدِيقِهِ أَحْمَدَ"
+              ],
+              "explanation": "Metinde Cemil'in annesine arkadaşı Ahmed'in hasta olduğunu söylemesi temel alınmıştır."
+            },
+            {
+              "label": "2.",
+              "answer": "سَيَشْتَرِي لَهُ عُلْبَةَ شوكولَاتَةٍ",
+              "alt_answers": [
+                "عُلْبَةَ شوكولَاتَةٍ",
+                "سَيَشْتَرِي هَدِيَّةً وَهِيَ عُلْبَةُ شوكولَاتَةٍ"
+              ],
+              "explanation": "Cemil, annesinin hediyeyle ilgili sorusuna çikolata kutusu alacağını söyleyerek yanıt vermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "1. رَتِّبِ الجُمَلَ الآتِيَةَ حَسَبَ حُدُوثِهَا.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أُرِيدُ أَنْ أَتَعَلَّمَ فَنًّا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "وَلِذَلِكَ أَبَحَثُ عَنْ دَوْرَةٍ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "وَأَخِيرًا وَجَدْتُ دَوْرَةً سَتَبْدَأُ قَرِيبًا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "سَأَبْدَأُ الدَّوْرَةَ فِي الأُسْبُوعِ القَادِمِ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. اخْتَرِ الكَلِمَةَ المُنَاسِبَةَ لِلصُّورَةِ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "الخَطّ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "التَّجْلِيد",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "التَّذْهِيب",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "الزُّجَاج",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. صِلْ بَيْنَ الفَنّ وَفَنَّانِهِ.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "التَّذْهِيب",
+              "answer": "المُذَهِّب",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "التَّجْلِيد",
+              "answer": "المُجَلِّد",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "الخَطّ",
+              "answer": "الخَطَّاط",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. ضَعِ الأَرْقَامَ المُنَاسِبَةَ أَمَامَ الجُمَلِ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1",
+              "answer": "إِذْهَبْ إِلَى الأَمَامِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "اتَّجِهْ إِلَى اليَسَارِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "اتَّجِهْ إِلَى اليَمِينِ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "1. اخْتَرِ الكَلِمَاتِ الصَّحِيحَةَ لِلفْرَاغَاتِ.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أ) أَلْفَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "ب) جُحَا",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "ت) ثُمَّ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. أُكْتُبْ أَضْدَادَ الكَلِمَاتِ مِنَ القَائِمَةِ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "طَوِيل",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "صَغِير",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "ثَقِيل",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "قَرِيب",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. صِلْ بَيْنَ الصُّوَرِ وَالعِبَارَاتِ المُنَاسِبَةِ.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "الخَطّ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "فَنُّ الزُّجَاج",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "الأَبْرُو",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "التَّذْهِيب",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. صَنِّفِ العِبَارَاتِ حَسَبَ نَوْعِهَا.",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "الكُتُب",
+            "الفُنُون"
+          ],
+          "table_rows": [
+            [
+              "النُّكْتَة",
+              "الخَطّ"
+            ],
+            [
+              "الدِّينِيَّة",
+              "الأَبْرُو"
+            ],
+            [
+              "التَّارِيخِيَّة",
+              "التَّذْهِيب"
+            ],
+            [
+              "",
+              "الخَزَفُ التُّرْكِيّ"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Okuma parçası ve yönlendirmeleri anlama etkinliğidir. Haritaya göre okuldan kütüphaneye gitmek için düz gidilir, birinci kavşakta sağa, ikinci kavşakta sola dönülür ve biraz yüründüğünde kütüphane sağda bulunur.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk",
+              "answer": "İzhab (اِذْهَبْ)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2. Boşluk",
+              "answer": "İtceh (اِتَّجِهْ)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3. Boşluk",
+              "answer": "Yesar (اليَسَار)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4. Boşluk",
+              "answer": "Yemin (اليَمِين)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5. Boşluk",
+              "answer": "Yemin (يَمِينِكَ)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "3. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Kelime İncelemesi",
+              "answer": "Görsellerdeki kelimeler ve anlamları: Atasıl (Telefon etmek), El-ab (Oynamak), A'teziru (Özür dilemek), Saade (Mutluluk), Müşareke (Paylaşım), Mehabbet (Sevgi), İhtiram (Saygı), El-lika (Buluşma), Sadaka (Arkadaşlık).",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "4. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَرْبَع / ثَلَاث -> ثَلَاث",
+              "alt_answers": [],
+              "explanation": "Metne göre üç kız arkadaş vardır."
+            },
+            {
+              "label": "2.",
+              "answer": "أَلْتَقِي / أَقْرَأُ -> أَلْتَقِي",
+              "alt_answers": [],
+              "explanation": "Arkadaşlarımla buluşurum."
+            },
+            {
+              "label": "3.",
+              "answer": "الْعُطْلَة / الْجُمْعَة -> الْجُمْعَة",
+              "alt_answers": [],
+              "explanation": "Cuma günü buluşurlar."
+            },
+            {
+              "label": "4.",
+              "answer": "الْمَدْرَسَة / الْمَكْتَبَة -> الْمَكْتَبَة",
+              "alt_answers": [],
+              "explanation": "Kütüphaneye giderler."
+            },
+            {
+              "label": "5.",
+              "answer": "أُحِبُّ / أَتَصَلُّ -> أُحِبُّ",
+              "alt_answers": [],
+              "explanation": "Arkadaşlarımı çok severim."
+            },
+            {
+              "label": "6.",
+              "answer": "لِأَنَّ / لَكِنْ -> لِأَنَّ",
+              "alt_answers": [],
+              "explanation": "Çünkü arkadaşlarım mutluluk kaynağımdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Cümle Dinleme ve Okuma",
+              "answer": "Etkinlikteki cümleler: أَتَصَلُّ بِصَدِيقِي وَأَعْتَذِرُ مِنْهُ (Arkadaşımı arar ve ondan özür dilerim.), اَلْإِحْتِرَامُ بَيْنَ الْأَصْدِقَاءِ مُهِمٌّ (Arkadaşlar arasında saygı önemlidir.), لِقَاءُ الْأَصْدِقَاءِ سِرُّ السَّعَادَةِ (Arkadaşlarla buluşmak mutluluğun sırrıdır.), مُشَارَكَةُ الْأَلْعَابِ تَزِيدُ مِنَ الْمَحَبَّةِ (Oyunları paylaşmak sevgiyi artırır.), أُحِبُّ صَدِيقِي لِذَلِكَ أَلْعَبُ مَعَهُ دَائِمًا (Arkadaşımı severim bu yüzden onunla sürekli oynarım.)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "6. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Âyet-i Kerîme",
+              "answer": "اَلْأَخِلَّاءُ يَوْمَئِذٍ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ إِلَّا الْمُتَّقِينَ (O gün, takva sahipleri hariç dostlar birbirine düşmandır. Zuhruf Suresi, 67)",
+              "alt_answers": [],
+              "explanation": "Bu ayet, Allah rızası için olmayan dostlukların kıyamet günü pişmanlığa dönüşeceğini, ancak takva üzere kurulan dostlukların baki kalacağını ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "11. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İfadeler",
+            "Zeynep",
+            "Muhammed",
+            "Sümeyye"
+          ],
+          "table_rows": [
+            [
+              "1. 13 yaşında",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "2. 14 yaşında",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "3. Şiir okumak",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "4. Dini kitaplar",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "5. Tarihi romanlar",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "6. Müzik",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "7. Satranç",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "8. Basketbol",
+              "",
+              "X",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Dinleme metnine göre tablo doldurulmuştur."
+        },
+        {
+          "title": "12. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "اتَّصَلْتُ بِصَدِيقِي صَبَاحًا.",
+              "alt_answers": [
+                "صَبَاحًا اتَّصَلْتُ بِصَدِيقِي.",
+                "بِصَدِيقِي اتَّصَلْتُ صَبَاحًا."
+              ],
+              "explanation": "Sabah arkadaşımı aradım. (Gün içerisindeki olayların ilk sırasıdır.)"
+            },
+            {
+              "label": "2.",
+              "answer": "ثُمَّ الْتَقَيْتُ بِصَدِيقِي ظُهْرًا.",
+              "alt_answers": [
+                "ظُهْرًا الْتَقَيْتُ بِصَدِيقِي ثُمَّ.",
+                "ثُمَّ ظُهْرًا الْتَقَيْتُ بِصَدِيقِي."
+              ],
+              "explanation": "Sonra öğle vakti arkadaşımla buluştum."
+            },
+            {
+              "label": "3.",
+              "answer": "ذَهَبْنَا إِلَى الْمَلْعَبِ.",
+              "alt_answers": [
+                "إِلَى الْمَلْعَبِ ذَهَبْنَا.",
+                "ذَهَبْنَا لِلْمَلْعَبِ."
+              ],
+              "explanation": "Stadyuma/sahaya gittik."
+            },
+            {
+              "label": "4.",
+              "answer": "وَلَعِبْنَا كُرَةَ الْقَدَمِ.",
+              "alt_answers": [
+                "كُرَةَ الْقَدَمِ لَعِبْنَا.",
+                "لَعِبْنَا كُرَةَ الْقَدَمِ مَعًا."
+              ],
+              "explanation": "Ve futbol oynadık."
+            },
+            {
+              "label": "5.",
+              "answer": "شَرِبْنَا الْعَصِيرَ بَعْدَ الْمُبَارَاةِ.",
+              "alt_answers": [
+                "بَعْدَ الْمُبَارَاةِ شَرِبْنَا الْعَصِيرَ.",
+                "شَرِبْنَا الْعَصِيرَ بَعْدَ اللِّعْبِ."
+              ],
+              "explanation": "Maçtan sonra meyve suyu içtik."
+            },
+            {
+              "label": "6.",
+              "answer": "ثُمَّ رَجَعْنَا إِلَى الْبَيْتِ مَسَاءً.",
+              "alt_answers": [
+                "مَسَاءً رَجَعْنَا إِلَى الْبَيْتِ ثُمَّ.",
+                "ثُمَّ مَسَاءً رَجَعْنَا لِلْبَيْتِ."
+              ],
+              "explanation": "Sonra akşam eve döndük."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "13. Etkinlik",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Etkinlikler",
+            "Ali",
+            "Öğrenci 1",
+            "Öğrenci 2",
+            "Öğrenci 3"
+          ],
+          "table_rows": [
+            [
+              "الرِّيَاضَة",
+              "",
+              "",
+              "X",
+              ""
+            ],
+            [
+              "قِرَاءَة الْكُتُب",
+              "X",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "الْفُنُون الْيَدَوِيَّة",
+              "",
+              "",
+              "",
+              "X"
+            ],
+            [
+              "مُشَاهَدَة الْأَفْلَام",
+              "",
+              "X",
+              "",
+              ""
+            ],
+            [
+              "الذَّهَاب إِلَى الْمَسْرَح",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "الِاسْتِمَاع إِلَى الْمُوسِيقَى",
+              "X",
+              "",
+              "X",
+              "X"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek diyaloga ve arkadaşların ilgi alanlarına göre doldurulmuştur."
+        },
+        {
+          "title": "14. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "يُعَرِّفُ كُلُّ طَالِبٍ عَنْ صَدِيقِ لَهُ مِنْ دونِ ذِكْرِ اسْمِهِ فِي الصَّفِّ وَيُخَمِّنُ الطُّلَابُ مَنْ هُوَ.",
+              "alt_answers": [],
+              "explanation": "Öğrenciler isim vermeden arkadaşını tanıtır, sınıftakiler kim olduğunu tahmin eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "15. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Açıklama",
+              "answer": "جَهِّزْ فِيدِيو عَنْ يَوْمِكَ مَعَ الْأَصْدِقَاءِ، ثُمَّ اعْرِضْهُ، وَتَحَدَّثْ عَنْهُ فِي الصَّفِّ.",
+              "alt_answers": [],
+              "explanation": "Arkadaşlarla geçirilen gün hakkında video hazırlayıp sınıfta sunma etkinliği."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "7. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَحْتَرِمُ صَدِيقَاتِي",
+              "alt_answers": [
+                "أُحْتَرِمُ صَدِيقَاتِي",
+                "أحترم صديقاتي"
+              ],
+              "explanation": "Sağ üst köşedeki görselde kız öğrenciler bir arada gösterilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "أَتَصَلُّ بِصَدِيقِي",
+              "alt_answers": [
+                "أنا أتصل بصديقي",
+                "أتصل بصديقي عبر الهاتِف"
+              ],
+              "explanation": "Üst orta görselde telefonla konuşan erkek öğrenci vardır."
+            },
+            {
+              "label": "3.",
+              "answer": "أُسَاعِدُ أُمِّي",
+              "alt_answers": [
+                "أنا أساعد أمي في المطبخ",
+                "أساعد أمي"
+              ],
+              "explanation": "Sol alt görselde mutfakta annesine yardım eden çocuk yer alır."
+            },
+            {
+              "label": "4.",
+              "answer": "أُشَارِكُ كُتُبِي",
+              "alt_answers": [
+                "أنا أشارك صديقي في كتبـي",
+                "أشارك كتبـي"
+              ],
+              "explanation": "Orta alt görselde iki arkadaş nesne paylaşmaktadır."
+            },
+            {
+              "label": "5.",
+              "answer": "أَلْعَبُ مَعَ صَدِيقِي",
+              "alt_answers": [
+                "أنا ألعـب مع صديقي",
+                "ألعب مع صديقي باللعـب"
+              ],
+              "explanation": "Sağ alt görselde oyuncaklarla oynayan iki çocuk görülmektedir."
+            },
+            {
+              "label": "6.",
+              "answer": "أَعْتَذِرُ مِنْ أَخِي",
+              "alt_answers": [
+                "أنا أعتذر من أخي",
+                "أعتذر لأخي"
+              ],
+              "explanation": "Sol üst görselde iki erkek çocuk arasında özür dileme anı vardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "8. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "بِالسَّعَادَةِ",
+              "alt_answers": [],
+              "explanation": "Metinde 'وَأَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا نَلْتَقِي' ifadesi geçer."
+            },
+            {
+              "label": "2.",
+              "answer": "صَادِقٌ",
+              "alt_answers": [],
+              "explanation": "Metinde 'هُوَ إِنْسَانٌ صَادِقٌ' olarak belirtilmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "كُلُّ أُسْبُوعٍ",
+              "alt_answers": [],
+              "explanation": "Metinde 'نَحْنُ نَتَكَلَّمُ كُلَّ يَوْمٍ / أُسْبُوعٍ' ifadesine göre doğru cevap kulla uyumludur."
+            },
+            {
+              "label": "4.",
+              "answer": "نَلْعَبُ",
+              "alt_answers": [],
+              "explanation": "Metinde 'نَكْتُبُ / نَلْعَبُ كُرَةَ الْقَدَمِ' içerisinden doğru fiil seçilir."
+            },
+            {
+              "label": "5.",
+              "answer": "أُحِبُّ",
+              "alt_answers": [],
+              "explanation": "Metnin sonunda 'أَعْتَذِرُ / أُحِبُّ صَدِيقِي كَثِيرًا' cümlesi yer alır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "9. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yönerge",
+              "answer": "أَلْعَبُ لُعْبَةَ عَجَلَةِ الصَّدَاقَةِ مَعَ أَصْدِقَائِكَ",
+              "alt_answers": [],
+              "explanation": "Arkadaşlık çarkı oyunu sınıfta grup halinde soruları yanıtlayarak oynanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 320\"><circle cx=\"280\" cy=\"160\" r=\"120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M280 40 L280 280 M160 160 L400 160 M195 75 L365 245 M195 245 L365 75\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"160\" r=\"20\" fill=\"#1e293b\"/><text x=\"276\" y=\"165\" fill=\"#ffffff\" font-size=\"14\">Çark</text><text x=\"275\" y=\"90\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">1</text><text x=\"340\" y=\"125\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">2</text><text x=\"340\" y=\"205\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">3</text><text x=\"275\" y=\"235\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">4</text><text x=\"210\" y=\"205\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">5</text><text x=\"210\" y=\"125\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">6</text></svg>",
+          "note": ""
+        },
+        {
+          "title": "10. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1. Boşluk (الأمـ)",
+              "answer": "هَلْ تُرِيدُ",
+              "alt_answers": [
+                "هَلْ تُرِيدُ بَعْضَ الْعَصِيرِ",
+                "أَتُرِيدُ الْعَصِيرَ"
+              ],
+              "explanation": "Diyaloğun başında anne Ömer'e meyve suyu teklif etmektedir."
+            },
+            {
+              "label": "2. Boşluk (الأمـ)",
+              "answer": "تَفَضَّلْ",
+              "alt_answers": [
+                "خُذْ هَذَا",
+                "تَفَضَّلْ يَا بُنَيَّ"
+              ],
+              "explanation": "Süt ikram edilirken söylenecek kibar ifadedir."
+            },
+            {
+              "label": "3. Boşluk (عمر)",
+              "answer": "لَوْ سَمَحْتَ",
+              "alt_answers": [
+                "مِنْ فَضْلِكَ",
+                "إِذَا سَمَحْتَ"
+              ],
+              "explanation": "Ömer bal isterken kibarlık ifadesi kullanmaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "69": {
+      "page": 69,
+      "pdf_page": 69,
+      "activities": [
+        {
+          "title": "1. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "هَل",
+              "alt_answers": [],
+              "explanation": "Soru cümlesi 'هل' (mi/mı) edatıyla başlar."
+            },
+            {
+              "label": "2.",
+              "answer": "مَاذَا",
+              "alt_answers": [],
+              "explanation": "Soru cümlesi 'ماذا' (ne) ile başlar."
+            },
+            {
+              "label": "3.",
+              "answer": "لِكِن",
+              "alt_answers": [],
+              "explanation": "Zıtlık bildiren durumlar için 'لكن' (fakat/ama) kullanılır."
+            },
+            {
+              "label": "4.",
+              "answer": "لِذَلِكَ",
+              "alt_answers": [],
+              "explanation": "Sonuç bildiren durumlar için 'لذلك' (bu yüzden) kullanılır."
+            },
+            {
+              "label": "5.",
+              "answer": "لِأَنَّ",
+              "alt_answers": [],
+              "explanation": "Gerekçe bildiren durumlar için 'لأن' (çünkü) kullanılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Etkinlik",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "صَدَاقَة",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            },
+            {
+              "label": "2.",
+              "answer": "أَلْعَاب",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            },
+            {
+              "label": "3.",
+              "answer": "سَعَادَة",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            },
+            {
+              "label": "4.",
+              "answer": "مُشَارَكَة",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            },
+            {
+              "label": "5.",
+              "answer": "احْتِرَام",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            },
+            {
+              "label": "6.",
+              "answer": "مَحَبَّة",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            },
+            {
+              "label": "7.",
+              "answer": "الْتِقَاء",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            },
+            {
+              "label": "8.",
+              "answer": "اعتِذَار",
+              "alt_answers": [],
+              "explanation": "Bulmacada gizli kelimelerden biri."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "3. Etkinlik",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أَعْتَذِرُ - مِنْ صَدِيقي",
+              "alt_answers": [],
+              "explanation": "Fiiller uygun tamlamalarla eşleştirilir."
+            },
+            {
+              "label": "2.",
+              "answer": "أَلْعَبُ - مَعَ صَدِيقَتي",
+              "alt_answers": [],
+              "explanation": "Fiiller uygun tamlamalarla eşleştirilir."
+            },
+            {
+              "label": "3.",
+              "answer": "أَحْتَرِمُ - أَمي",
+              "alt_answers": [],
+              "explanation": "Fiiller uygun tamlamalarla eşleştirilir."
+            },
+            {
+              "label": "4.",
+              "answer": "أَتَّصِلُ - بِأُمِّي",
+              "alt_answers": [],
+              "explanation": "Fiiller uygun tamlamalarla eşleştirilir."
+            },
+            {
+              "label": "5.",
+              "answer": "أَكْتُبُ - كُتُبي",
+              "alt_answers": [],
+              "explanation": "Fiiller uygun tamlamalarla eşleştirilir."
+            },
+            {
+              "label": "6.",
+              "answer": "أُشَارِكُ - أَصْدِقَائي",
+              "alt_answers": [],
+              "explanation": "Fiiller uygun tamlamalarla eşleştirilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "2. Soru",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "سَتَمْسَحُ المَقَاعِدَ.",
+              "alt_answers": [
+                "مَرْيَمُ وَآيْنُور سَتَمْسَحَانِ المَقَاعِدَ.",
+                "تَمْسَحُ مَرْيَمُ وَآيْنُور المقاعد."
+              ],
+              "explanation": "Metne göre Meryem ve Aynur sıraları sili."
+            },
+            {
+              "label": "2.",
+              "answer": "حَسَنٌ وَأَحْمَدُ وَيَاسِرٌ سَيُنَظِّفُونَ الأَرْضَ.",
+              "alt_answers": [
+                "يُنَظِّفُ الأَرْضَ حَسَنٌ وَأَحْمَدُ وَيَاسِرٌ.",
+                "ينظف الأرض الطلاب الثلاثة."
+              ],
+              "explanation": "Metne göre Hasan, Ahmet ve Yâsir yerleri temizliyor."
+            },
+            {
+              "label": "3.",
+              "answer": "سَتُعْطِينَا أَدَوَاتَ النَّظَافَةِ.",
+              "alt_answers": [
+                "تُعْطِي خَدِيجَةُ أَدَوَاتِ النَّظَافَةِ.",
+                "تُشَارِكُ خَدِيجَةُ بِإِعْطَاءِ أَدَوَاتِ النَّظَافَةِ."
+              ],
+              "explanation": "Metne göre Hatice temizlik malzemelerini dağıtarak katılıyor."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "8. رَتِّبِ الصُّوَرَ حَسَبَ الجُمَلِ الآتِيَةِ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sol üstteki görsel (Öğrencilerin toprağı kazması)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "Sol alttaki görsel (Öğrencilerin fidanı çukura yerleştirmesi)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "Sağ üstteki görsel (Öğrencilerin çukuru toprakla doldurması)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Sağ alttaki görsel (Öğrencilerin fidanı sulaması)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "9. اِمْلَأِ الفَرَاغَاتِ بِالعِبَارَاتِ المُنَاسِبَةِ لِلْمَوَاقِفِ الآتِيَةِ، كَمَا فِي المِثَالِ.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "لَوْ سَمَحْتَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "كَيْفَ حَالُكَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "شُكْرًا لَكَ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "أَعْتَذِرُ",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "أَرْجُو أَنْ تَكُونَ بِخَيْرٍ",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "١٠. صِلْ بَيْنَ الجُمَلِ وَالصُّوَرِ المُنَاسِبَةِ.",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "تَزُورُ زَيْنَبُ صَدِيقَتَهَا المَرِيضَةَ. -> 1. Görsel (Hastanedeki hasta ve ziyaretçi)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "يُنَظِّفُ الطُّلَّابُ الصَّفَّ. -> 2. Görsel (Sınıfı temizleyen öğrenciler)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "يُسَاعِدُ أَحْمَدُ عَمَّهُ فِي البَقَّالَةِ. -> 5. Görsel (Market/bakkalda çalışan çocuk)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "يُصَلِّي خَلِيلٌ العِشَاءَ فِي المَسْجِدِ. -> (Metinle eşleşen diğer görsel)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "يَفْعَلُ المُسْلِمُ الخَيْرَ دَائِمًا. -> 3. Görsel (Yaşlı kadına yardım eden kişi)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "١١. كَوِّنْ حِوَارًا مَعَ أَصْدِقَائِكَ فِي الصَّفِّ مُسْتَخْدِمًا الأَسْئِلَةَ الآتِيَةَ.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "أُسَاعِدُهَا بِتَقْدِيمِ الطَّعَامِ وَتَنْظِيفِ البَيْتِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2.",
+              "answer": "أَزُورُهُ وَأَدْعُو لَهُ بِالشِّفَاءِ العَاجِلِ.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3.",
+              "answer": "أَعْتَذِرُ مِنْ أُخْتِي وَأَطْلُبُ عَفْوَهَا.",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "أُسَاعِدُهُ فِي عُبُورِ الشَّارِعِ بِأَمَانٍ.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

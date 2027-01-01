@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 5.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-5sinif-ders-kitabi_20261003_191114_704.pdf",
   "pdf_hash": "27c0345324c93d205f1de1862dfdcf0f3f17b8638dc77121c502f5116f9b1500",
-  "updated_at": "2027-01-01T06:27:25.999613+00:00",
+  "updated_at": "2027-01-01T19:43:56.798291+00:00",
   "pages": {
     "11": {
       "page": 11,
@@ -6668,6 +6668,93 @@
           "chart": null,
           "svg_diagram": "",
           "note": "Kameri harflerle başlayan Elif-Lâm takılı kelimelerin seslendirme uygulaması tablosu."
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "Çalışma Yaprağı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tabloda verilen kelimeler med harflerine (elif, vav, ye) dikkat edilerek seslendirilmiştir.",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "95": {
+      "page": 95,
+      "pdf_page": 95,
+      "activities": [
+        {
+          "title": "Uygulama: Şemsi Harfler ve Elif Lâm Takısı Okuma Çalışması",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Harf 1",
+            "Kelime 1",
+            "Harf 2",
+            "Kelime 2",
+            "Harf 3",
+            "Kelime 3"
+          ],
+          "table_rows": [
+            [
+              "ت",
+              "التَّوَّابُ",
+              "ث",
+              "اَلتَّلْجُ",
+              "د",
+              "اَلدُّنْيَا"
+            ],
+            [
+              "ذ",
+              "اَلذِّكْرُ",
+              "ر",
+              "اَلرَّجُلُ",
+              "ز",
+              "اَلزُّورُ"
+            ],
+            [
+              "س",
+              "اَلسَّلَامُ",
+              "ش",
+              "اَلشَّجَرَةُ",
+              "ص",
+              "اَلصِّرَاطُ"
+            ],
+            [
+              "ض",
+              "اَلضُّرُّ",
+              "ط",
+              "اَلطَّبِيبُ",
+              "ظ",
+              "اَلظَّالِمُ"
+            ],
+            [
+              "ل",
+              "اَلَّذِينَ",
+              "ن",
+              "اَلنُّورُ",
+              "",
+              ""
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Şemsi harflerde Elif-Lâm takısının lâm (ل) harfi okunmaz ve sonraki şemsi harf şedde ile okunur."
         }
       ]
     }
