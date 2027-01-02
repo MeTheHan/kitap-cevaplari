@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 7.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-7sinif-ders-kitabi_20261003_192100_953.pdf",
   "pdf_hash": "1241043b26a4d75a87c492fef2dc62ef2bb5a22ca782d4d228a95f6b143f6201",
-  "updated_at": "2027-01-01T20:00:07.453901+00:00",
+  "updated_at": "2027-01-02T05:49:11.536516+00:00",
   "pages": {
     "134": {
       "page": 134,
@@ -6276,6 +6276,93 @@
           ],
           "table_headers": [],
           "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "103": {
+      "page": 103,
+      "pdf_page": 103,
+      "activities": [
+        {
+          "title": "2. Etkinlik - İdgam Mütekaribeyn Kuralını Öğreniyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1. Adım",
+              "answer": "Kutucuklarda verilen ifadelerin okunuşunu dinleyiniz.",
+              "alt_answers": [],
+              "explanation": "Öğretmen rehberliğinde sesli dinleme ve takip çalışmasıdır."
+            },
+            {
+              "label": "2. Adım",
+              "answer": "İfadeleri arkadaşlarınızla koro hâlinde seslendiriniz.",
+              "alt_answers": [],
+              "explanation": "Telaffuzun pekiştirilmesi amacıyla toplu okuma yapılır."
+            },
+            {
+              "label": "3. Adım",
+              "answer": "Kutucuklardaki ifadelerde yer alan idgam mütekaribeyn harflerini belirleyiniz.",
+              "alt_answers": [],
+              "explanation": "Örnek kelimelerdeki yakın mahreçli harfler tespit edilir."
+            },
+            {
+              "label": "4. Adım",
+              "answer": "İdgam mütekaribeyn kuralının bu ifadelerde nasıl oluştuğunu açıklayınız.",
+              "alt_answers": [],
+              "explanation": "Sakin harfin Harekeli harfe katılması kuralı açıklanır."
+            },
+            {
+              "label": "5. Adım",
+              "answer": "İfadeleri öğretmeninizin önerileri doğrultusunda tekrar okuyunuz.",
+              "alt_answers": [],
+              "explanation": "Doğru telaffuz için tekrar yapılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "2. Çalışma Yaprağı Tablosu",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "İdgamın Oluşma Şekli",
+            "İdgam Edilen Harfler",
+            "İdgam Kuralının Adı",
+            "Ayetler"
+          ],
+          "table_rows": [
+            [
+              "Sakin ق harfinden sonra harekeli ك gelmiştir. Bu durumda ق harfi okunmaz, ك harfi şedde varmış gibi okunur.",
+              "ق - ك",
+              "İdgam mütekaribeyn",
+              "Elem nexlukküm min mâin mehîn"
+            ],
+            [
+              "Sakin ل harfinden sonra harekeli ر gelmiştir. Bu durumda ل harfi okunmaz, ر harfi şedde varmış gibi okunur.",
+              "ل - ر",
+              "İdgam mütekaribeyn",
+              "Bel rafeahullâhu ileyhi ve kânallâhu azîzen hakîmâ"
+            ],
+            [
+              "Sakin د harfinden sonra harekeli ت gelmiştir. Bu durumda د harfi okunmaz, ت harfi şedde varmış gibi okunur.",
+              "د - ت",
+              "İdgam mütecaniseyn",
+              "Ve lev lâ en sebbetnâke lekad şedete türken ileyhin şeyen kalîlâ"
+            ],
+            [
+              "Sakin ب harfinden sonra harekeli م gelmiştir. Bu durumda ب harfi okunmaz, م harfi şedde varmış gibi okunur.",
+              "ب - م",
+              "İdgam mütecaniseyn",
+              "Ve kâne fî mevzilin yâ büneyyerkeb meânâ ve lâ tekün meal kâfirîn"
+            ]
+          ],
           "chart": null,
           "svg_diagram": "",
           "note": ""

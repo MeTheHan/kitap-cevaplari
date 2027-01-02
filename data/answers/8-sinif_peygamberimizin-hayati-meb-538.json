@@ -1,0 +1,3117 @@
+{
+  "grade": 8,
+  "grade_slug": "8-sinif",
+  "grade_label": "8. Sınıf",
+  "subject_slug": "peygamberimizin-hayati",
+  "subject": "Peygamberimizin Hayatı",
+  "publisher_slug": "meb",
+  "publisher": "MEB Yayınları",
+  "book_slug": "peygamberimizin-hayati-meb-538",
+  "book_id": "8-sinif_peygamberimizin-hayati-meb-538",
+  "title": "Peygamberimizin Hayatı 8.Sınıf Ders Kitabı",
+  "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/peygamberimizin-hayati-8sinif-ders-kitabi_20261003_214948_763.pdf",
+  "pdf_hash": "b992c2e9dbf94028522c15e2fc7c22cd1483c7bce6278ffc5860b5d4fcc0bbe1",
+  "updated_at": "2027-01-02T05:54:49.370039+00:00",
+  "pages": {
+    "8": {
+      "page": 8,
+      "pdf_page": 8,
+      "activities": [
+        {
+          "title": "A. Doğru-Yanlış Soruları",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hz. Muhammed, yaşamı boyunca aşırılıktan uzak, sade ve mütevazı bir hayat sürmüştür."
+            },
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İlmi bir eser bırakan veya salih evlat yetiştiren kimselerin amel defteri vefatlarından sonra da kapanmaz."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamberimiz hem dünya işlerinde hem de ahiret hazırlığında her zaman ölçülü ve dengeli olmuştur."
+            },
+            {
+              "label": "4.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "İnfak; Allah rızası için servetten harcama yapmak, muhtaçlara maddi ve manevi yardımdan bulunmaktır."
+            },
+            {
+              "label": "5.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamber Efendimizin cömertliği, merhameti ve güzel ahlakı insanların İslam'a ısınmasında büyük rol oynamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Boşluk Doldurma Soruları",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "sadakayıcariye",
+              "alt_answers": [],
+              "explanation": "İnsanın ölümünden sonra da sevap kazanmaya devam etmesini sağlayan kalıcı hayırlara sadakayıcariye denir."
+            },
+            {
+              "label": "2.",
+              "answer": "tefrit",
+              "alt_answers": [],
+              "explanation": "Dinî veya ahlaki konularda ölçüyü kaçırıp ihmalkâr davranmak tefrit olarak adlandırılır."
+            },
+            {
+              "label": "3.",
+              "answer": "itidal",
+              "alt_answers": [],
+              "explanation": "İtidal, her iş ve ibadette aşırılıktan kaçınıp dengeli ve orta bir yol izlemek demektir."
+            },
+            {
+              "label": "4.",
+              "answer": "infak",
+              "alt_answers": [],
+              "explanation": "Yüce Allah, Müslümanların mallarından ve rızıklarından ihtiyaç sahipleriyle paylaşarak infakta bulunmalarını emreder."
+            },
+            {
+              "label": "5.",
+              "answer": "salih amel",
+              "alt_answers": [],
+              "explanation": "İslam'ın ölçülerine uygun, Allah'ın rızasını kazandıran her türlü faydalı işe salih amel denir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "14": {
+      "page": 14,
+      "pdf_page": 14,
+      "activities": [
+        {
+          "title": "Sizce Hz. Muhammed'in (sav) peygamberliğinin ilk yıllarında yaşadığı zorluklar neler olmuştur?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yakın çevresi dahil insanların büyük kısmının ilk başta tebliğe karşı çıkması, Mekke'nin ileri gelen müşriklerinin alay etmesi ve baskı yapması.",
+              "alt_answers": [
+                "Müşriklerin İslam'ın yayılmasını engellemek için alay etmeleri ve Müslümanlara zorluk çıkarmaları.",
+                "Toplumun geleneksel putperest yapısından dolayı peygamberimizin tebliğ sürecinde yalnız kalma tehlikesi ve inatçı muhalefetle karşılaşması."
+              ],
+              "explanation": "Peygamber efendimizin ilk vahiy sonrasında Mekke toplumunun inanç kalıplarına karşı çıkmasıyla birlikte toplumsal direnç ve baskılar başlamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "10": {
+      "page": 10,
+      "pdf_page": 10,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Uhuvvet: Kardeşlik. İsar: Kendi ihtiyacı varken kardeşini kendine tercih etme, misafirperverlik ve fedakarlık. Cihat: Allah yolunda çaba sarf etmek, gayret göstermek, hak dini yaymak ve savunmak için mücadele etmek.",
+              "alt_answers": [
+                "Uhuvvet kardeşlik demektir; isar başkasını kendine tercih etmektir; cihat ise İslam uğruna yapılan her türlü çaba ve gayrettir.",
+                "Sözlükte uhuvvet kardeşlik, isar fedakarlık ve başkasına öncelik tanıma, cihat ise gayret etme ve mücadele anlamlarına gelir."
+              ],
+              "explanation": "Bu kavramlar ünitenin temelini oluşturduğu için sözlük anlamları ile dini terminolojideki karşılıkları bilinmelidir."
+            },
+            {
+              "label": "2.",
+              "answer": "İlk Müslümanlar Mekke döneminde müşriklerin boykotuna, hakaretlerine, sosyal ve ekonomik baskılarına, hatta fiziksel işkencelerine maruz kalmışlardır.",
+              "alt_answers": [
+                "Müslümanlığın ilk yıllarında Kureyş müşrikleri inananlara boykot uygulamış, işkence etmiş ve onları Mekke'de yaşayamaz hâle getirmiştir.",
+                "İlk Müslümanlar inkârcıların zulmü, boykotu ve şiddeti nedeniyle çok zor günler geçirmişler, hatta bazıları bu yüzden Habeşistan'a hicret etmek zorunda kalmıştır."
+              ],
+              "explanation": "İlk Müslümanların çektiği sıkıntılar, İslam'ın ilk yıllarındaki sabır ve sebat bilincini anlamak açısından önemlidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Mekke, ilk insan Hz. Âdem'den beri ibadet merkezi olan Kâbe'nin ve Mescid-i Haram'ın bulunduğu, İslam'ın doğduğu şehirdir. Medine ise Hicret sonrası İslam devletinin kurulduğu, Mescid-i Nebevi'nin yer aldığı ve Hz. Muhammed'in kabrinin bulunduğu mukaddes bir şehirdir.",
+              "alt_answers": [
+                "Mekke Kâbe'nin ev sahibi ve İslam'ın doğuş yeri iken, Medine Peygamberimizi bağrına basan, medeniyetin kurulduğu ve Mescid-i Nebevi'nin bulunduğu şehirdir.",
+                "Mekke inancın ilk merkezidir; Medine ise İslam'ın devletleştiği, huzur bulduğu ve Peygamberimizin vefat ettiği mübarek beldedir."
+              ],
+              "explanation": "Haremeyn olarak bilinen bu iki şehir, tüm Müslümanlar için manevi ve tarihi açıdan en değerli coğrafi konumlardır."
+            },
+            {
+              "label": "4.",
+              "answer": "Hicret, Müslümanların baskı ve zulümlerden kurtularak inançlarını özgürce yaşayabilmek ve İslam'ı yaymak için Mekke'den Medine'ye göç etmesidir. Aynı zamanda İslam tarih takviminin (Hicri Takvim) başlangıcı kabul edilir.",
+              "alt_answers": [
+                "Hicret, Müslümanlar için bir dönüm noktası olup özgürlüğe ve medeniyete açılan bir kapıdır; ayrıca hicri takvimin miladıdır.",
+                "Mekke'deki baskılardan kaçış ve Medine'de yeni bir devlet kurma hareketi olan hicret, İslam'ın yayılmasında anahtar rol oynamıştır."
+              ],
+              "explanation": "Hicret sadece coğrafi bir yer değiştirme değil, yeni bir medeniyetin ve kardeşlik toplumunun inşasıdır."
+            },
+            {
+              "label": "5.",
+              "answer": "Veda Hutbesi; insan haklarını, ırkçılığın reddini, kadın haklarının gözetilmesini, kan davalarının kaldırılmasını ve toplumsal barışın korunmasını evrensel ilkeler olarak güvence altına almıştır.",
+              "alt_answers": [
+                "Veda Hutbesi toplumsal hayatta eşitliği, adaleti, emanetlerin korunmasını ve kardeşlik hukukunun yaşatılmasını öğütler.",
+                "Bu hutbe, tüm insanlığa evrensel insan hakları beyannamesi niteliğinde rehberlik eder ve toplumsal barışı hedefler."
+              ],
+              "explanation": "Hz. Muhammed'in vefatından kısa süre önce yüz binlerce sahabilere yaptığı bu konuşma evrensel ahlak ilkeleri içerir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "20": {
+      "page": 20,
+      "pdf_page": 20,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Takva üzerine kurulu mescit, Allah rızasını gözeterek, samimiyetle, takvaya ve İslam'ın özüne uygun olarak inşa edilen ibadethaneyi ifade eder.",
+              "alt_answers": [
+                "Samimiyetin ve Allah'a olan derin saygının esas alındığı kutsal mekân anlamını taşır.",
+                "Gösterişten uzak, tamamen takva ve ibadet bilinciyle temelleri atılan mescittir."
+              ],
+              "explanation": "Tevbe suresi 108. ayette geçen bu ifade, ibadethanelerin maddi görkeminden ziyade orayı yapanların ve kullananların niyetindeki takva ve arınma çabasının önemini vurgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "21": {
+      "page": 21,
+      "pdf_page": 21,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hicret; İslamiyet'in özgürce yaşanıp yayılabileceği bir devletin kurulmasını sağlamış, Müslümanlara siyasi ve sosyal güç kazandırmış ve İslam takviminin başlangıcı kabul edilerek tarihi bir dönüm noktası olmuştur.",
+              "alt_answers": [
+                "Müslümanların baskıdan kurtulup teşkilatlandığı, İslam'ın coğrafi ve kültürel olarak hızla yayıldığı tarihi bir milattır.",
+                "İslam medeniyetinin inşasında temel taş olup, Müslümanların kendi yönetimlerini kurmalarına zemin hazırlamıştır."
+              ],
+              "explanation": "Hicret sadece mekânsal bir göç değil, aynı zamanda İslam toplumu için yeni bir medeniyetin, kardeşlik hukukunun ve bağımsızlığın başlangıcıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "22": {
+      "page": 22,
+      "pdf_page": 22,
+      "activities": [
+        {
+          "title": "Toplumda birlik ve beraberliği sağlayan unsurlar sizce nelerdir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sevgi, saygı, adalet, ortak değerler, yardımlaşma ve dayanışmadır.",
+              "alt_answers": [
+                "Toplumsal birlik; karşılıklı güven, hoşgörü ve adaletin sağlanmasıyla güçlenir.",
+                "İnsanlar arasındaki bağları güçlendiren en temel unsurlar ortak kültür, inanç ve yardımlaşmadır."
+              ],
+              "explanation": "Toplumun huzur ve barış içinde yaşayabilmesi için bireylerin birbirine destek olması ve ortak değerleri paylaşması gerekir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "25": {
+      "page": 25,
+      "pdf_page": 25,
+      "activities": [
+        {
+          "title": "DEĞERLENDİRELİM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirme",
+              "answer": "Hz. Peygamber hicret sonrasında Mescid-i Nebevi'yi inşa ederek toplumsal birliği sağlamış, Muhacir ve Ensar arasında muahat (kardeşlik) kurarak dayanışmayı artırmıştır. Medine Sözleşmesi ile toplumsal huzur ve güvenliği hukuki güvenceye almış, Medine Pazarını kurarak Müslümanların ekonomik bağımsızlığını kazanmasına öncülük etmiştir.",
+              "alt_answers": [
+                "Peygamberimiz Medine'de mescit inşa ederek dini hayatı canlandırmış, kardeşlik hukuku ve Medine Sözleşmesi ile toplumsal barışı ve güvenliği tesis etmiştir.",
+                "Hicret sonrasında gerçekleştirilen sosyal, hukuki ve ekonomik faaliyetlerle Medine'de güçlü, dayanışma içinde ve teşkilatlı bir toplum yapısı oluşturulmuştur."
+              ],
+              "explanation": "Bu değerlendirme, Hz. Muhammed'in Medine'de gerçekleştirdiği Mescid-i Nebevi'nin inşası, kardeşlik hukuku (muahat), Medine Sözleşmesi ve ekonomik adımları (Medine Pazarı) kapsayan toplumsal inşa faaliyetlerinin özetidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "29": {
+      "page": 29,
+      "pdf_page": 29,
+      "activities": [
+        {
+          "title": "PAYLAŞALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Gazveler, İslam'ı korumak, Medine Sözleşmesi'ni ve İslam toplumunun güvenliğini sağlamak, müşriklerin baskı ve saldırılarını bertaraf etmek amacıyla yapılan savunma veya meşru müdafaa savaşlarıdır.",
+              "alt_answers": [
+                "Müslümanların varlıklarını sürdürebilmeleri ve haklarını savunabilmeleri için hayati birer savunma stratejisidir.",
+                "İslam'ın yayılmasını ve Medine toplumunun dış tehditlere karşı korunmasını sağlamıştır."
+              ],
+              "explanation": "Hz. Peygamber dönemindeki gazveler saldırı amaçlı değil, İslam topluluğunu yok etmeye çalışan düşmanlara karşı savunma ve var olma mücadelesidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "pdf_page": 30,
+      "activities": [
+        {
+          "title": "3.3. Yahudi ve Hristiyanlarla İlişkiler",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Hz. Peygamber, İslam'a davet etmek ve İslam esaslarını duyurmak amacıyla Bizans İmparatoru Heraklius gibi dönemin diğer devlet başkanlarına elçiler vasıtasıyla davet mektupları göndermiştir.",
+              "alt_answers": [
+                "Peygamberimiz, komşu devletlerin liderlerine İslam'ı tanıtan ve onları hak dinine çağıran mektuplar göndermiştir.",
+                "Hz. Muhammed, İslam mesajını ulaştırmak için çeşitli ülkelerin hükümdarlarına davet mektupları göndermiştir."
+              ],
+              "explanation": "Hudeybiye Antlaşması'ndan sonra İslam'ın yayılması ve diğer liderlerin İslam'a davet edilmesi amacıyla resmi mektuplar gönderilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "31": {
+      "page": 31,
+      "pdf_page": 31,
+      "activities": [
+        {
+          "title": "DEĞERLENDİRELİM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Değerlendirelim",
+              "answer": "Al-i İmran suresi 70 ve 71. ayetlerinde Ehl-i kitabın gerçeği bildikleri halde bile yalan söylemeleri ve hakkı batıl ile örtbas etmeye çalışmaları eleştirilmektedir.",
+              "alt_answers": [
+                "Ayetlerde Ehl-i kitaptan bazılarının bile bile gerçeği gizlemesi ve insanları haktan saptırmaya çalışması vurgulanmaktadır.",
+                "Kur'an, Ehl-i kitabı bilerek hakkı gizlememeleri ve gerçeği örtmemeleri konusunda uyarmaktadır."
+              ],
+              "explanation": "Ayetler, Ehl-i kitabın dini konularda bile bile yanlışa sapmalarını ve gerçeği gizlemelerinin vehametini ortaya koymaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "pdf_page": 33,
+      "activities": [
+        {
+          "title": "Değerlendirelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber inancı ne olursa olsun insana insan olduğu için değer vermiş, din farkı gözetmeksizin her bireyin cenazesine dahi hürmet göstermiştir.",
+              "alt_answers": [
+                "Peygamberimiz Ehlikitap ile ilişkilerde bile insani değerleri ön planda tutmuş, ölüm karşısında dahi ayrımcılık yapmamıştır.",
+                "Hz. Muhammed'in bu davranışı, İslam'ın insan onuruna verdiği evrensel değeri ve gayrimüslimlere karşı gösterilen hoşgörünün en somut örneğidir."
+              ],
+              "explanation": "Hz. Peygamber'in bu tutumu, İslam dininin insana verdiği değeri ve Müslümanların gayrimüslimlere karşı adaletli, merhametli ve saygılı olması gerektiğini gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "37": {
+      "page": 37,
+      "pdf_page": 37,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Peygamber Efendimiz vefatından önceki son tavsiyelerinde Allah'a karşı sorumluluk bilinciyle hareket etmeyi, ibadetleri eksiksiz yerine getirmeyi, insan haklarına riayet etmeyi, kadınların haklarını gözetmeyi, faiz ve kan davaları gibi cahiliye adetlerinden uzak durmayı, Kur'an'a ve Sünnet'e sımsıkı sarılmayı öğütlemiştir.",
+              "alt_answers": [
+                "Efendimiz veda hutbesinde ve son günlerinde ümmetine emanet olarak Kur'an'ı ve Sünnet'i bırakmış, adaletli olmayı, kardeşliği ve temel insani değerleri korumayı tavsiye etmiştir.",
+                "Son hutbesinde birlik ve beraberliği korumalarını, birbirlerinin haklarına ve canlarına saygı göstermelerini, İslam kardeşliğine sıkıca sarılmalarını öğütlemiştir."
+              ],
+              "explanation": "Veda Hutbesi'nde Hz. Muhammed (sav) temel İslam ilkelerini, evrensel insan haklarını ve ibadet esaslarını özetleyerek ümmetine veda etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "34": {
+      "page": 34,
+      "pdf_page": 34,
+      "activities": [
+        {
+          "title": "Sizce Mekke şehrinin İslam tarihi açısından önemi nedir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mekke; İslam'ın doğduğu, ilk vahyin geldiği, kıblemiz Kâbe'nin ve Mescid-i Haram'ın bulunduğu mukaddes bir şehir olması nedeniyle İslam tarihi açısından merkezi ve hayati bir öneme sahiptir.",
+              "alt_answers": [
+                "Mekke, İslamiyet'in doğduğu topraklar olması ve Kâbe'yi barındırması sebebiyle tüm Müslümanlar için manevi bir merkezdir.",
+                "Kâbe'nin ev sahibi olan Mekke şehri, İslam medeniyetinin doğuş noktası ve tevhit inancının ilk merkezidir."
+              ],
+              "explanation": "Mekke, Hz. Muhammed'in doğduğu ve İslam'ın ilk yıllarını geçirdiği yerdir. Kâbe'nin burada bulunması onu İslam inancının merkezi yapar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "39": {
+      "page": 39,
+      "pdf_page": 39,
+      "activities": [
+        {
+          "title": "Peygamber Efendimizin Vefatı",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Peygamber Efendimiz Veda Haccı'ndan sonra Medine'ye dönmüş, bir süre hastalandıktan sonra 8 Haziran 632 (Hicri 11. yıl, Rebiülevvel ayının 12'si) tarihinde Medine'de vefat etmiştir.",
+              "alt_answers": [
+                "Hz. Muhammed (sav) Hicri 11. yılda Medine'de rahatsızlanmış ve Hz. Aişe'nin odasında vefat etmiştir.",
+                "Veda Haccı dönüşü hastalanan Peygamberimiz, 632 yılında Medine'de vefat etmiştir."
+              ],
+              "explanation": "Hz. Muhammed'in vefatı İslam tarihi kaynaklarında hicri on birinci yılda pazartesi günü olarak nakledilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "41": {
+      "page": 41,
+      "pdf_page": 41,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ayet, tüm müminlerin kardeş olduğunu vurgulayarak aralarındaki bağın sevgi, saygı, birlik ve dayanışma üzerine kurulması gerektiğini bildirir.",
+              "alt_answers": [
+                "Müslümanların aralarındaki bağın din kardeşliğine dayandığını ve her koşulda birbirlerine destek olmaları gerektiğini ifade eder.",
+                "Toplumsal huzurun ve kardeşlik bilincinin korunması için müminlerin birlik içinde hareket etmesini öğütler."
+              ],
+              "explanation": "Hucurat suresi 10. ayet, İslam toplumunda kardeşlik hukukunun temelini oluşturan birlik ve dayanışma bilincini açıklar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Poster Hazırlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Müslümanların yardımlaşmasını, birlik ve beraberliğini simgeleyen ayet ve hadislerin yer aldığı, dayanışma görselleriyle desteklenmiş bir poster hazırlanır.",
+              "alt_answers": [
+                "Tek bir vücudun organları gibi birbirini düşünen müminlerin yardımlaşma temalı fotoğraflarının bulunduğu bir çalışma yapılabilir.",
+                "Kardeşlik, sevgi ve yardımlaşma kavramlarını öne çıkaran ayet mealleriyle süslenmiş görsel bir pano tasarlanır."
+              ],
+              "explanation": "Bu etkinlik öğrencilerin din kardeşliği ve yardımlaşma bilincini görsel materyallerle ifade etmelerini amaçlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "44": {
+      "page": 44,
+      "pdf_page": 44,
+      "activities": [
+        {
+          "title": "D. Aşağıdaki soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Mekkeli müşrikler, İslam'ın yayılmasını engellemek için ilk Müslümanlara hakaret etmiş, boykot uygulamış, fiziksel işkenceler yapmış ve hatta bazı Müslümanları şehit etmişlerdir.",
+              "alt_answers": [
+                "Müşrikler ilk Müslümanlara ekonomik boykot, psikolojik baskı ve fiziksel şiddet uygulamışlardır.",
+                "Müslümanlar Mekke döneminde müşriklerin ağır zulüm, boykot ve işkencelerine maruz kalmışlardır."
+              ],
+              "explanation": "Müslümanların artan baskılar nedeniyle önce Habeşistan'a, ardından Medine'ye hicret etmek zorunda kalmaları bu zulümlerin sonucudur."
+            },
+            {
+              "label": "2.",
+              "answer": "Mekkeli müşriklerin baskı ve zulümleri, İslam'ı özgürce yaşama isteği, Medinelilerin Hz. Muhammed'i (sav) koruyacaklarına dair söz vermesi (Akabe Biatları) ve tebliğ faaliyetlerini daha rahat sürdürme düşüncesidir.",
+              "alt_answers": [
+                "Müslümanlara yapılan işkenceler, Akabe Biatları ile Medine'den gelen davet ve İslam'ı yayma amacı hicretin temel sebepleridir.",
+                "Mekke'de ibadet edemez hale gelen Müslümanların Medine'ye davet edilmesi ve can güvenliği hicreti zorunlu kılmıştır."
+              ],
+              "explanation": "Hicret, 622 yılında Müslümanların Mekke'den Medine'ye göç etmesiyle gerçekleşmiş ve İslam tarihi için bir dönüm noktası olmuştur."
+            },
+            {
+              "label": "3.",
+              "answer": "Mescid-i Nebevi inşa edildi, Muhacir ile Ensar kardeş ilan edildi, Medine Sözleşmesi yapılarak toplumsal barış ve huzur sağlandı.",
+              "alt_answers": [
+                "Mescid-i Nebevi'nin yapımı, kardeşlik hukuku (muhacir-ensar) ve Medine Sözleşmesi'nin imzalanması en önemli toplumsal faaliyetlerdir.",
+                "Medine'de birlik ve beraberliği sağlamak için kardeşlik bağı kurulmuş, mescit inşa edilmiş ve vatandaşlık sözleşmesi imzalanmıştır."
+              ],
+              "explanation": "Hz. Muhammed (sav) Medine'de toplumu kaynaştırmak ve güçlü bir şehir devleti temeli atmak için bu faaliyetleri gerçekleştirmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "\"Kendilerine savaş açılan müslümanlara, zulme uğramış olmaları sebebiyle (savaş konusunda) izin verildi.\" (Hac suresi, 39. ayet) Bu ayet, müşriklerin baskı ve saldırılarına karşı Müslümanların meşru müdafaa hakkını ve mücadelesini desteklemektedir.",
+              "alt_answers": [
+                "Hac suresi 39. ayette belirtildiği üzere, zulme uğrayan Müslümanlara müşriklere karşı savunma hakkı tanınmıştır.",
+                "Müşriklerin saldırılarına karşı Kur'an-ı Kerim'de savaş izni verilmiş, Hz. Muhammed ve Müslümanlar haklı bir savunma mücadelesi yürütmüştür."
+              ],
+              "explanation": "Müslümanlar uzun süre Mekke'de baskılara sabretmiş, Medine'ye göç ettikten sonra ise kendilerini korumak ve İslam'ı savunmak için müşriklerle mücadele etmek zorunda kalmışlardır."
+            },
+            {
+              "label": "5.",
+              "answer": "Medine'nin etrafına hendekler kazılarak şehir savunulmuş, taarruz yerine savunma stratejisi uygulanmış ve Selman-ı Farisi'nin önerisiyle bu taktik hayata geçirilmiştir.",
+              "alt_answers": [
+                "Müslümanlar Medine çevresine büyük hendekler kazarak düşmanın şehre girmesini engellemiş ve savunma savaşı yapmışlardır.",
+                "Hendek Gazvesi'nde şehir içi savunma taktiği uygulanmış, stratejik bölgelere hendekler kazılarak müşriklerin süvari birlikleri etkisiz kılınmıştır."
+              ],
+              "explanation": "Hendek savaşı, askeri taktik açısından Türk ve İslam savaş tarihinde başarılı bir savunma örneği olarak kabul edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "45": {
+      "page": 45,
+      "pdf_page": 45,
+      "activities": [
+        {
+          "title": "E. Kelime Bulmaca ve Anlamları",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "KELİME",
+            "TANİMİ"
+          ],
+          "table_rows": [
+            [
+              "HİCRET",
+              "Hz. Muhammed ve Müslümanların 622 yılında Mekke'den Medine'ye göç etmesi."
+            ],
+            [
+              "ENSAR",
+              "Mekke'den gelen muhacirlere yardım eden Medineli Müslümanlar."
+            ],
+            [
+              "GAZVE",
+              "Hz. Muhammed'in (sav) bizzat katıldığı askerî seferler."
+            ],
+            [
+              "TEVHİT",
+              "Allah'ın varlığına ve birliğine inanmak, O'ndan başka ilah olmadığını kabul etmek."
+            ],
+            [
+              "SAHABİ",
+              "Hz. Muhammed'i (sav) sağlığında görüp iman eden ve Müslüman olarak ölen kimse."
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "46": {
+      "page": 46,
+      "pdf_page": 46,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hüküm: Yargı, karar, buyruk. Emir: Yapılması istenen iş, buyruk. Nehiy: Yasaklama, sakındırma. İtaat: Boyun eğme, uyma, emre itaat etme.",
+              "alt_answers": [
+                "Hüküm ve emir kelimeleri yasal/dini bağlamda buyruk anlamını taşırken, nehiy yasaklama, itaat ise boyun eğme demektir.",
+                "Sözlük anlamlarıyla hüküm karar, emir buyruk, nehiy yasak ve itaat emre uyma demektir."
+              ],
+              "explanation": "Bu kavramlar ünitenin temel dini ve hukuki çerçevesini anlamak için sözlükten öğrenilmelidir."
+            },
+            {
+              "label": "2.",
+              "answer": "İnsanların dünya ve ahiret mutluluğunu sağlamak, doğru yolu göstermek, ilahi mesajları tebliğ etmek ve iyi ile kötüyü ayırt etmelerini sağlamak amacıyla peygamberler gönderilmiştir.",
+              "alt_answers": [
+                "Allah insanlara rehberlik etmek, hak yolu göstermek ve ilahi emirleri bildirmek için peygamberler görevlendirmiştir.",
+                "Kulların ibadetleri nasıl yapacağını öğrenmesi ve ahlaki değerleri kazanması için peygamber gönderilmesine ihtiyaç vardır."
+              ],
+              "explanation": "İnsan akıl ile her şeyi tek başına bulamayacağı için ilahi rehberliğe yani peygamberlere ihtiyacı vardır."
+            },
+            {
+              "label": "3.",
+              "answer": "Hz. Muhammed (sav), Kur'an-ı Kerim'in ayetlerini açıklayarak (tebyin), uygulayarak (temsil) ve hayata geçirerek insanların onu doğru anlamasını ve yaşamasını sağlamıştır.",
+              "alt_answers": [
+                "Peygamberimiz Kur'an'ı hem sözlü olarak açıklamış hem de yaşantısıyla en güzel örnekliği sergileyerek anlaşılmasını kolaylaştırmıştır.",
+                "O, ilahi kelamın hayata nasıl aktarılacağını gösteren yaşayan Kur'an konumundadır."
+              ],
+              "explanation": "Hz. Muhammed'in sünneti Kur'an'ın en doğru ve pratik açıklamasıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "Bu ayetlerde Allah'a ve Resulü'ne itaat etmenin önemi, peygamberlerin insanlara rehber olarak gönderildiği ve Hz. Muhammed'in hükümlerine uymanın zarureti vurgulanmaktadır.",
+              "alt_answers": [
+                "Ayeti kerimelerde peygamberimizin yolundan gitmenin ve onun emirlerine uyarak ilahi rızayı kazanmanın gerekliliği ifade edilmektedir.",
+                "İslam'da Peygamberimize itaatin doğrudan Allah'a itaat demek olduğu bu ayetlerin temel mesajıdır."
+              ],
+              "explanation": "İlgili ayetler peygamberin dindeki yetki ve konumunu net bir şekilde ortaya koyar."
+            },
+            {
+              "label": "5.",
+              "answer": "Hz. Muhammed (sav) inanç, ibadet, ahlak, sosyal ilişkiler, adalet ve toplumsal düzen gibi hayatın her alanında insanlara rehberlik etmiştir.",
+              "alt_answers": [
+                "Peygamberimiz hem bireysel ahlak hem de toplumsal huzur ve adalet konularında insanlığa en mükemmel rehberliği sunmuştur.",
+                "Ahlaki erdemler, ibadetlerin yapılışı ve insan hakları gibi konularda O'nun rehberliği temel alınmıştır."
+              ],
+              "explanation": "Peygamberimiz rahmet elçisi olarak her konuda ümmetine önderlik etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "50": {
+      "page": 50,
+      "pdf_page": 50,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Şair bu dizelerde Peygamberimizin insanlığa rehberlik eden, toplumu inşa eden ve ilahi mesajı eksiksiz tebliğ eden önder yönlerini vurgulamıştır.",
+              "alt_answers": [
+                "Peygamberimizin insan ve toplum hayatındaki kurucu ve yol gösterici rolü dile getirilmiştir.",
+                "Hz. Muhammed'in getirdiği ilahi ilkelerin birey ve toplum üzerindeki dönüştürücü etkisi vurgulanmıştır."
+              ],
+              "explanation": "Necip Fazıl Kısakürek'in bu dizelerinde Hz. Muhammed'in (sav) insanlığa getirdiği inanç ve ahlak esaslarıyla toplumu yeniden yapılandırdığı ifade edilmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "42": {
+      "page": 42,
+      "pdf_page": 42,
+      "activities": [
+        {
+          "title": "A. Doğru-Yanlış Etkinliği",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Mekke Dönemi 610 yılındaki ilk vahiy ile başlar, 622 yılındaki Hicret ile sona erer."
+            },
+            {
+              "label": "2.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Medine Sözleşmesi, Medine'deki Müslümanlar ile Yahudiler ve diğer kabileler arasında yapılmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Müslümanların müşriklerle yaptığı ilk büyük askerî mücadele Bedir Gazvesi'dir."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İslam terminolojisinde kendilerine ilahi kitap verilen Yahudi ve Hristiyanlara Ehl-i kitap denir."
+            },
+            {
+              "label": "5.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Mekke'nin fethi hicretin 8. yılında (miladi 630) gerçekleşmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "hanif",
+              "alt_answers": [],
+              "explanation": "Cahiliye döneminde Hz. İbrahim'in tevhîd inancını sürdüren kişilere hanif denirdi."
+            },
+            {
+              "label": "2.",
+              "answer": "isar",
+              "alt_answers": [],
+              "explanation": "İsar, kişinin kendi ihtiyacı varken bile kardeşini kendine tercih etmesi erdemidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Mescid-i Kıbleteyn",
+              "alt_answers": [],
+              "explanation": "İki kıbleli mescit anlamına gelen Mescid-i Kıbleteyn'de namaz kılarken kıble Kâbe olarak değiştirilmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Veda Hutbesi",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber'in hicretin 10. yılında yaptığı Veda Haccı'nda irat ettiği evrensel hutbedir."
+            },
+            {
+              "label": "5.",
+              "answer": "Medine",
+              "alt_answers": [],
+              "explanation": "Hz. Muhammed'in kabri Mescid-i Nebevi'nin içinde bulunan Ravza-i Mutahhara'dadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "C. Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Akabe Biatleri peygamberlik sonrasında, Medine'ye göç öncesinde gerçekleşmiştir. Diğerleri peygamberlik öncesi olaylardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "pdf_page": 43,
+      "activities": [
+        {
+          "title": "C. Çoktan Seçmeli Sorular (Devamı)",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Müslümanların baskılardan dolayı ilk hicret ettiği yer Habeşistan'dır."
+            },
+            {
+              "label": "3.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Darülerkâm, Mekke Dönemi'nde İslam'ın ilk yıllarında eğitim ve gizli faaliyetler için kullanılmıştır."
+            },
+            {
+              "label": "4.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Hudeybiye Antlaşması'na göre Arap kabileleri istedikleri tarafın ittifakına katılabileceklerdi, sadece müşriklerle sınırlı değildi."
+            },
+            {
+              "label": "5.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Veda Hutbesi'ndeki maddelerde faiz, ırkçılık, emanetler ve aile hakları ele alınmıştır; devlet yönetimiyle ilgili doğrudan bir esas yoktur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "52": {
+      "page": 52,
+      "pdf_page": 52,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Hayır, tam olarak anlayamayız. Çünkü Kur'an-ı Kerim'de namaz, oruç, zekât gibi ibadetlerin temel esasları bildirilmiş ancak uygulamanın ayrıntıları, rekat sayıları ve kuralları Hz. Peygamber'in açıklamalarıyla (tebyin) öğretilmiştir.",
+              "alt_answers": [
+                "Peygamberimizin sünneti ve açıklamaları olmadan Kur'an'daki bazı ibadetlerin nasıl yapılacağını ve kapalı ayetlerin ne anlama geldiğini tam olarak kavrayamayız.",
+                "Hz. Peygamber vahyi açıklamakla görevlendirildiği için O'nun rehberliği olmadan Kur'an'ı eksiksiz uygulamamız mümkün değildir."
+              ],
+              "explanation": "Peygamberlerin görevlerinden biri de tebyin, yani Allah'tan gelen vahyi insanlara açıklamak ve uygulamalı olarak göstermektir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "pdf_page": 54,
+      "activities": [
+        {
+          "title": "YORUMLAYALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber, Kur'an'daki genel veya kapalı ifadeleri (örneğin ayette geçen siyah ve beyaz iplik ifadesini gecenin karanlığı ve gündüzün aydınlığı olarak) açıklayarak tebyin görevini yerine getirmiştir.",
+              "alt_answers": [
+                "Peygamberimiz, ayetlerdeki mecazi veya anlaşılması güç durumları somutlaştırarak insanların vahyi doğru anlamasını sağlamıştır.",
+                "Adî bin Hatim'in sorusu üzerine Hz. Muhammed, ayetin ne anlama geldiğini açıklıkla beyan ederek tebyin vazifesini icra etmiştir."
+              ],
+              "explanation": "Tebyin, Peygamberimizin Kur'an ayetlerini açıklama ve yorumlama görevidir. Bu hadis, Resulullah'ın kapalı görünen ayetleri nasıl netleştirdiğini gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "pdf_page": 55,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed, ibadetlerin uygulanışı, toplumsal ilişkiler, helal ve haramlar gibi konularda Allah'ın izniyle hüküm koymuş olabilir.",
+              "alt_answers": [
+                "Peygamberimiz Kur'an'da ayrıntısı bulunmayan ibadetlerin yapılışı ve günlük hayattaki bazı düzenlemeler hususunda hüküm koymuştur.",
+                "İslam'ın yaşanmasında rehberlik etmek üzere ibadetler ve sosyal hayatla ilgili konularda bağlayıcı kurallar belirlemiştir."
+              ],
+              "explanation": "Dinî hüküm koyma yetkisi asıl olarak Yüce Allah'a aittir, ancak Allah peygamberine de bu konuda yetki vermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "YORUMLAYALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Müslümanlar, Hz. Peygamber'in koyduğu hükümlere ve verdiği emirlere 'işittik ve itaat ettik' diyerek tereddütsüz uymakla yükümlüdür.",
+              "alt_answers": [
+                "Ayet ve hadisler, Peygamberimizin emir ve yasaklarına uymanın imanî bir sorumluluk olduğunu ve kurtuluşun buna bağlı olduğunu göstermektedir.",
+                "Müminler, aralarındaki meselelerde Hz. Peygamber'in verdiği hükme boyun eğmek ve gücü yettiğince emirlerini yerine getirmek zorundadır."
+              ],
+              "explanation": "Ahzab suresi 36. ayet ve diğer deliller, Hz. Peygamber'in koyduğu kuralların bağlayıcı olduğunu ve itaatin zorunlu kılındığını vurgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "48": {
+      "page": 48,
+      "pdf_page": 48,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Peygamberler, Allah'ın (cc) mesajlarını, emir ve yasaklarını insanlara hiçbir eksiltme veya ekleme yapmadan doğru bir şekilde ulaştırmakla görevlidir.",
+              "alt_answers": [
+                "Peygamberlerin temel görevi, ilahi hükümleri insanlığa aracısız ve eksiksiz bir şekilde aktarmaktır.",
+                "Allah'ın buyruklarının insanlara iletilmesinde peygamberler elçi rolü üstlenmiştir."
+              ],
+              "explanation": "Peygamberlerin en önemli vazifesi olan tebliğ görevi, Allah'tan aldıkları vahiyleri insanlara eksiksiz ulaştırmaktır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "49": {
+      "page": 49,
+      "pdf_page": 49,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ayetlerde peygamberlerin Allah'tan aldıkları emirleri kınamalardan veya zorluklardan çekinmeden cesaretle duyurdukları, yalnızca Allah'tan korktukları ve insanlara düşenin de bu elçiliğe itaat etmek olduğu vurgulanmaktadır.",
+              "alt_answers": [
+                "Hz. Muhammed'in tebliğ görevini yerine getirirken sadece Allah'ın rızasını gözeterek kimseden korkmadığı ve insanlara bu ilahi çağrıya uymalarının emredildiği belirtilmektedir.",
+                "Peygamberlerin tebliğ vazifesindeki kararlılığı ve bu görevde sadece O'ndan korkarak hakkı duyurmaları gerektiği ifade edilmiştir."
+              ],
+              "explanation": "Ahzab suresi 39. ayet tebliğcilerin cesaretini ve yalnız Allah'tan korkması gerektiğini, Tegabün suresi 12. ayet ise Peygambere itaatin önemini açıklamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "pdf_page": 56,
+      "activities": [
+        {
+          "title": "TARTIŞALIM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber, vahyi açıklayan ve uygulayan en yetkili kişi olduğu; onun koyduğu hüküm ve yönlendirmelerin doğrudan Allah'ın katından aldığı ilham ve yetkiyle olduğu için O'na itaat etmek, Allah'a itaat etmekle eş tutulmuştur.",
+              "alt_answers": [
+                "Peygamberimiz dinin yaşantıdaki uygulayıcısı olduğundan, O'na uymak ilahi emirleri yerine getirmenin tek yoludur.",
+                "Hz. Muhammed'in tebliğ ve hüküm yetkisi ilahi temele dayandığı için O'na itaat etmek doğrudan Allah'a itaattir."
+              ],
+              "explanation": "Nisa suresi 80. ayette açıkça belirtildiği üzere Peygamber'e itaat eden kişi Allah'a itaat etmiş sayılmaktadır çünkü peygamberler kendi heva ve heveslerine göre değil, vahiy doğrultusunda hüküm koyarlar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "57": {
+      "page": 57,
+      "pdf_page": 57,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed'in örnekliği, İslam dinini sadece teorik olarak değil, günlük yaşamda nasıl uygulayacağımızı gösteren somut bir rehber olduğu için çok önemlidir.",
+              "alt_answers": [
+                "Peygamberimizin yaşantısı dinin pratik hayata nasıl geçirileceğini gösteren en güvenilir kılavuzdur.",
+                "O'nun örnekliği sayesinde dini yanlış anlamalardan uzak, doğru ve dengeli bir şekilde yaşayabiliriz."
+              ],
+              "explanation": "Kur'an'ın genel ilkelerinin hayata nasıl aktarılacağı Peygamberimizin sözleri ve uygulamaları (sünneti) ile anlaşılır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "58": {
+      "page": 58,
+      "pdf_page": 58,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yorumlayalım",
+              "answer": "Hz. Muhammed (sav) ibadetlerin nasıl yapılacağını bizzat uygulayarak göstererek vahyi yaşatmış ve ümmetine rehberlik etme görevini (temsil) en güzel şekilde yerine getirmiştir.",
+              "alt_answers": [
+                "Peygamberimiz ibadetleri yaşayarak ve göstererek öğreterek sözlerini bizzat uygulamaya dönüştürmüştür.",
+                "Hz. Muhammed'in ibadet uygulamaları, Müslümanların dini doğru öğrenmesi için pratik birer örnektir."
+              ],
+              "explanation": "Peygamberimiz dini sadece sözle anlatmamış, bizzat yaşayarak ve uygulayarak ümmetine model olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "59": {
+      "page": 59,
+      "pdf_page": 59,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Yazalım",
+              "answer": "Kur'an-ı Kerim en doğru ve hakiki rehberdir; Hz. Muhammed (sav) ise bu rehberliği en iyi anlayan ve uygulayan önderdir.",
+              "alt_answers": [
+                "İlahi kelam olan Kur'an hayatımızın en temel rehberi, Peygamberimizin sünneti ise bu rehberliğin yaşantıya dökülmüş halidir.",
+                "Mutlu ve huzurlu bir yaşam sürmek için Allah'ın kitabına ve Peygamberin rehberliğine uymamız gerekir."
+              ],
+              "explanation": "Hadis, İslam'ın ana kaynağı olan Kur'an ile onu en iyi yaşayan Hz. Muhammed'in sünnetinin önemini vurgulamaktadır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "62": {
+      "page": 62,
+      "pdf_page": 62,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kur'an-ı Kerim ilahi mesajları içeren temel kaynağımızdır; sünnet ise bu mesajların uygulamalı açıklamasıdır. Dinimizi doğru yaşamak için bu ikisine sımsıkı sarılmalıyız.",
+              "alt_answers": [
+                "İslam'ı doğru yaşamak ancak Allah'ın kitabı ve Peygamberimizin sünnetini rehber edinmekle mümkündür.",
+                "Kurtuluşa ermek için Kur'an ve sünnet rehberliğinden ayrılmamamız gerekir."
+              ],
+              "explanation": "Peygamberimiz veda hutbesinde ve çeşitli hadislerinde Kur'an ve sünnete sarılmayı, sapkınlığa düşmemenin tek yolu olarak göstermiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "63": {
+      "page": 63,
+      "pdf_page": 63,
+      "activities": [
+        {
+          "title": "A. Aşağıdaki ifadelerden doğru olanlarının başına \"D\", yanlış olanlarının başına \"Y\" yazınız.",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamberler Allah'ın vahiylerini insanlara ulaştırmakla görevli elçilerdir."
+            },
+            {
+              "label": "2.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Hz. Muhammed (sav) tebliğ vazifesine yakın çevresinden ve ailesinden başlamıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Müslümanlar Hz. Peygamber'i örnek alarak onun yolundan gitmekle yükümlüdür."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamberimiz ibadetlerin nasıl yapılacağını sahabeye bizzat göstererek öğretmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Münker, akıl ve dinin kötü gördüğü, yasakladığı şeylerdir; maruf ise iyi olan şeylerdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Yukarıda verilen kelimelerden uygun olanlarıyla cümleleri tamamlayınız.",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Tebyin",
+              "alt_answers": [],
+              "explanation": "Tebyin kavramı, peygamberlerin vahiyleri açıklama görevini ifade eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Teşri",
+              "alt_answers": [],
+              "explanation": "Teşri, dinî konularda yasa koyma ve hüküm bildirme yetkisidir."
+            },
+            {
+              "label": "3.",
+              "answer": "Temsil",
+              "alt_answers": [],
+              "explanation": "Temsil, sözlükte benzemek ve örnek olmak anlamlarına gelir."
+            },
+            {
+              "label": "4.",
+              "answer": "Tezkiye",
+              "alt_answers": [],
+              "explanation": "Tezkiye, insanları manevi kirlerden ve kötülüklerden arındırmak demektir."
+            },
+            {
+              "label": "5.",
+              "answer": "Tebliğ",
+              "alt_answers": [],
+              "explanation": "Tebliğ, ilahi mesajların eksiksiz olarak insanlara ulaştırılmasıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "60": {
+      "page": 60,
+      "pdf_page": 60,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed, peygamberlik görevinin bir gereği olarak insanları şirk, küfür ve her türlü kötülükten arındırmak (tezkiye) için çalışmış, onlara iyiliği emredip kötülükten sakındırmıştır.",
+              "alt_answers": [
+                "Ayetler, Hz. Peygamber'in insanları kötü alışkanlıklardan temizleyerek onlara dinî ve ahlaki değerleri öğrettiğini vurgulamaktadır.",
+                "Peygamber Efendimiz ilahi mesajları insanlara ulaştırarak onların manevi arınmasını ve doğru yolu bulmasını sağlamıştır."
+              ],
+              "explanation": "Tezkiye kavramı, kişiyi manevi kirlerden arındırma ve ahlaki olarak olgunlaştırma anlamını taşır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "61": {
+      "page": 61,
+      "pdf_page": 61,
+      "activities": [
+        {
+          "title": "6. Bir Hadis Öğreniyorum",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Hz. Peygamber, Allah'ın vahiylerini bize ulaştıran, hayatı ile örnek olan ve doğru yolu gösteren bir rehber olduğu için ona itaat etmeliyiz.",
+              "alt_answers": [
+                "O, Allah'ın elçisi olarak bize en güzel yaşam modelini sunduğu ve dünya-ahiret mutluluğumuzu amaçladığı için ona uymalıyız.",
+                "Peygamberimizin emirleri ilahi hikmete dayandığı ve bizi yanlıştan koruduğu için ona itaat etmek dinî bir zorunluluktur."
+              ],
+              "explanation": "Peygamberlere itaat etmek, Allah'a itaat etmekle eşdeğer kabul edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Ayetlerde Hz. Muhammed'in şahit, müjdeleyici, uyarıcı ve aydınlatıcı bir kandil olarak gönderildiği belirtilerek onun peygamberlik görevleri vurgulanmıştır.",
+              "alt_answers": [
+                "Peygamberimiz insanları hakka çağıran bir davetçi ve manen aydınlatan bir önder olarak nitelendirilmiştir.",
+                "Ahzab suresi bu ayetleriyle Hz. Peygamber'in tebliğ ve irşat görevlerinin çok yönlü olduğunu açıklamaktadır."
+              ],
+              "explanation": "Ahzab suresi 45-46. ayetler Peygamberimizin sıfatlarını ve görev alanını kapsamlı bir şekilde özetler."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Paylaşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Allah'a ve Resulü'ne itaat etmeyenler doğru yoldan saparak hem dünya huzurlarını kaybederler hem de ahirette ilahi azaba maruz kalırlar.",
+              "alt_answers": [
+                "İtaatsizlik edenler yalnızca kendi nefislerine zulmeder ve manevi boşluğa düşerler.",
+                "Hak yoldan uzaklaşmak insanın ahlaki yozlaşmasına ve nihayetinde pişmanlık yaşamasına yol açar."
+              ],
+              "explanation": "Hadis-i şerifte isyan edenlerin Allah'a hiçbir zarar veremeyeceği, aksine zararın bizzat kişinin kendisine döneceği açıkça ifade edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "64": {
+      "page": 64,
+      "pdf_page": 64,
+      "activities": [
+        {
+          "title": "C. Aşağıdaki soruları dikkatlice okuyunuz ve doğru seçeneği işaretleyiniz.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Verilen I. ayette Peygamberimizin insanlara yumuşak davrandığı, II. ayette ise hikmet ve güzel öğütle çağrıda bulunması gerektiği vurgulanmıştır. Bu durum metindeki güzel üslup ve nezaketle ilgilidir."
+            },
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "I numaralı ayette Peygamberin verdiklerinin alınması ve yasakladıklarından sakınılması emredilerek teşri (hüküm koyma) yetkisine değinilmiştir. III numaralı ayette ise Allah ve Resulü hüküm verdiğinde müminlerin başka tercih hakkı olmadığı belirtilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "pdf_page": 65,
+      "activities": [
+        {
+          "title": "Ölçme ve Değerlendirme Testi",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Gaşiye suresi 21-22. ayetlerde 'Artık sen öğüt ver! Sen ancak bir öğüt vericisin. Onların üzerinde bir zorba değilsin.' denilerek baskı yapılmaması gerektiği vurgulanmıştır."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "I. ayet emirleri duyurmayı (tebliğ), II. ayet indirilenleri açıklamayı (tebyin), III. ayet ise Resulullah'ta güzel örnek bulunmasını (temsil) ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "70": {
+      "page": 70,
+      "pdf_page": 70,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İyi bir yönetici adil olmalı, hukuka uygun davranmalı, işi ehline vermeli, halkla istişare etmeli ve kul haklarına kesinlikle riayet etmelidir.",
+              "alt_answers": [
+                "Yöneticilik vasıflarına sahip bir kimse dürüst, adaletli, merhametli ve toplumun haklarını koruyan biri olmalıdır.",
+                "İyi bir idareci insanlara eşit yaklaşmalı, istişareye önem vermeli ve görevini adaletle yürütmelidir."
+              ],
+              "explanation": "Peygamber Efendimizin yöneticilik anlayışı temel alınarak iyi bir yöneticide bulunması gereken temel vasıflar sıralanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "66": {
+      "page": 66,
+      "pdf_page": 66,
+      "activities": [
+        {
+          "title": "5. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Ayetlerde geçen 'şahit, müjdeleyici, uyarıcı, davetçi' ifadeleri vahyin tebliğ edilmesine ve insanlara rehberlik edilmesine (I ve II) işaret etmektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "D. Aşağıdaki soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed (sav) tebliğ vazifesini yerine getirirken hiçbir zaman baskı ve zorlamaya başvurmamış, İslam'ı en güzel bir şekilde anlatarak insanları hikmetle ve güzel öğütle hak duvara davet etmiştir.",
+              "alt_answers": [
+                "Peygamberimiz tebliğ görevinde asla zorlama yapmamış, hakkı sabırla ve en güzel üslupla insanlara ulaştırmıştır.",
+                "Hz. Muhammed İslam'ı tebliğ ederken insanları irşat etmek için sevgi, hoşgörü ve ikna yolunu tercih etmiştir."
+              ],
+              "explanation": "Tebliğ, Allah'ın emirlerini eksiksiz duyurmaktır; bu süreçte baskı olamayacağı ayetlerle sabittir."
+            },
+            {
+              "label": "2.",
+              "answer": "Kur'an-ı Kerim'de yer alan namazın kılınması ve zekatın verilmesi gibi emirlerin nasıl uygulanacağını (kaç rekat kılınacağı, nasıl eda edileceğini) Hz. Muhammed (sav) uygulamalı olarak açıklayarak tebyin etmiştir.",
+              "alt_answers": [
+                "Peygamberimizin, Kur'an'daki genel hükümleri ve ibadetlerin detaylarını sünnetiyle açıklaması tebyin görevine örnektir.",
+                "Örneğin namazın ne zaman ve nasıl kılınacağını Hz. Muhammed sözleri ve fiilleriyle açıklamıştır."
+              ],
+              "explanation": "Tebyin, Kur'an'ın anlaşılmayan veya kapalı kısımlarını açıklamak, Hz. Peygamber'in temel görevlerindendir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "67": {
+      "page": 67,
+      "pdf_page": 67,
+      "activities": [
+        {
+          "title": "Değerlendirme Soruları",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Dinî konularda asıl hüküm koyma yetkisi yalnızca Yüce Allah'a aittir. Kur'an'da 'Hüküm ancak Allah'a aittir...' (Yusuf suresi, 40. ayet) buyrulmaktadır. Peygamberimiz ise Allah'ın verdiği yetki ve ilhamla hüküm açıklamıştır.",
+              "alt_answers": [
+                "Hakimiyet ve mutlak hüküm koyma yetkisi Yüce Allah'ındır; En'am suresi 57. ayette 'Hüküm yalnızca Allah'ındır' denilmektedir.",
+                "Dinî konularda yasa koyucu ve hüküm sahibi yalnızca Allah'tır."
+              ],
+              "explanation": "Teşri (hüküm koyma) yetkisi asli olarak Yüce Allah'a mahsustur."
+            },
+            {
+              "label": "4.",
+              "answer": "Peygamberimizi ibadetlerinde, ahlakında, insanlarla olan ilişkilerinde, adaletinde, merhametinde, eş ve baba olarak aile hayatında örnek almalıyız.",
+              "alt_answers": [
+                "Hz. Muhammed'i güzel ahlakında, merhametinde, güvenilirliğinde ve hayatımızın her alanındaki örnekliğinde rehber edinmeliyiz.",
+                "O'nu ibadet bilincinde, toplumsal ilişkilerde ve ahlaki erdemlerde örnek almalıyız."
+              ],
+              "explanation": "Ahzab suresi 21. ayette Hz. Muhammed'in müminler için en güzel örnek olduğu vurgulanmaktadır."
+            },
+            {
+              "label": "5.",
+              "answer": "'Emir bilmaruf nehiy anilmünker', iyiliği emretmek ve kötülükten sakındırmak anlamına gelir. Hz. Peygamber bir hadisinde 'Kim bir kötülük görürse onu eliyle düzeltsin; buna gücü yetmezse diliyle düzeltsin...' buyurmuştur.",
+              "alt_answers": [
+                "Bu ilke toplumsal barışı korumak için iyilikleri yaymayı ve kötülüklere engel olmayı ifade eder. Hadislerde de Müslümanların bu sorumluluğu vurgulanmıştır.",
+                "İyiliği tavsiye edip kötülükten sakındırma prensibidir; Peygamberimiz bu konuda Müslümanların duyarlı olmasını istemiştir."
+              ],
+              "explanation": "Toplumun huzuru ve ahlaki yapısının korunması bu temel dinî ilkenin yaşatılmasına bağlıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "68": {
+      "page": 68,
+      "pdf_page": 68,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Adalet: Hak ve hukuka uygunluk, hakkı gözetme. Kul hakkı: Kişinin başkasına ait maddi veya manevi haklarına haksız yere tecavüz etmesi. Hukuk: Toplumu düzenleyen ve devletin yaptırım gücünü belirleyen kurallar bütünü.",
+              "alt_answers": [
+                "Adalet hakkaniyet demektir, kul hakkı başkasının hakkını yemektir, hukuk ise yasal düzenlemelerdir.",
+                "Terim olarak adalet her şeye hak ettiğini vermektir; kul hakkı ihlali ve hukuk kuralları toplumsal düzeni sağlar."
+              ],
+              "explanation": "Bu kavramlar ünitenin temelini oluşturur ve sözlük anlamlarıyla birlikte İslami açıdan hak gözetme bilincini ifade eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Peygamberimiz Hz. Muhammed (s.a.v.) hayatı boyunca zengin-fakir, güçlü-zayıf ayrımı yapmaksızın herkese eşit davranmış, suç kimden gelirse gelsin adaletten taviz vermemiştir (Örn: Mahzum kabilesinden bir kadının hırsızlık yapması olayında söylediği adalet vurgusu).",
+              "alt_answers": [
+                "Hz. Muhammed'in hayatında adaletin en somut örneği, yakınları dâhil hiç kimseye ayrıcalık tanımamış olmasıdır.",
+                "Peygamberimiz hakkaniyeti her şeyin üstünde tutmuş ve toplumda mazlumların yanında yer almıştır."
+              ],
+              "explanation": "Hz. Muhammed'in adaleti kişisel çıkarlara göre değişmez, ilahi ölçülere ve hakkaniyete dayanır."
+            },
+            {
+              "label": "3.",
+              "answer": "İslamiyet zekât, sadaka, infak ve kurban gibi ibadetler ile zenginlerden alınıp fakirlere verilecek yardımlarla gelir adaletsizliğini azaltmayı hedefler; ayrıca faizi yasaklayarak sömürüyü önler.",
+              "alt_answers": [
+                "Gelir uçurumunu kapatmak için zekât ve sadaka müesseseleri kurulmuş, faiz gibi haksız kazançlar yasaklanmıştır.",
+                "İslam toplumsal yardımlaşmayı teşvik ederek ve zenginlerin mallarında yoksulların hakkı olduğunu belirterek yoksulluğu önlemeye çalışır."
+              ],
+              "explanation": "İslam ekonomisi yardımlaşma ve dayanışma esasına dayanır, servetin sadece zenginler arasında dolaşan bir güç olmasını engeller."
+            },
+            {
+              "label": "4.",
+              "answer": "1. 'Hiç kimse asla kendi elinin emeğiyle kazandığından daha hayırlı bir rızık yememiştir.' 2. 'İşçiye ücretini, alnının teri kurumadan veriniz.' 3. 'Rızkınızı sabahın erken saatlerinde arayın.'",
+              "alt_answers": [
+                "Çalışma hayatı ile ilgili hadislerde emeğin kutsallığına ve hak edilen ücretin zamanında verilmesine vurgu yapılır.",
+                "Peygamberimiz helal kazanç elde etmek için alın teri dökmenin önemini çeşitli hadislerinde belirtmiştir."
+              ],
+              "explanation": "Hadisler, İslam'ın tembelliği yerdiğini ve alın teriyle yapılan meşru çalışmayı ibadet saydığını gösterir."
+            },
+            {
+              "label": "5.",
+              "answer": "Ekolojik denge, canlıların doğadaki yaşamlarını sürdürebilmeleri için gerekli olan doğal uyum ve dengedir. Bu dengeyi korumak için doğal kaynaklar israf edilmemeli, çevre kirletilmeli ve ağaçlandırmaya önem verilmelidir.",
+              "alt_answers": [
+                "Doğadaki canlı ve cansız varlıkların uyum içinde yaşama düzeni olan ekolojik dengeyi korumak için aşırı tüketimden kaçınmalıyız.",
+                "Çevreyi ve doğayı korumak, gelecek nesillere yaşanabilir bir dünya bırakmak için ekolojik dengenin bozulmaması gerekir."
+              ],
+              "explanation": "İslam dininde çevre bilinci ve tabiat sevgisi, emanet bilinciyle doğrudan ilişkilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "73": {
+      "page": 73,
+      "pdf_page": 73,
+      "activities": [
+        {
+          "title": "DEĞERLENDİRELİM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yöneticiler halka adil, merhametli ve kolaylaştırıcı olmalıdır; aksi takdirde ilahi adaletin tecellisiyle zorluklarla karşılaşacaklardır.",
+              "alt_answers": [
+                "Devlet görevlileri insanlara karşı hoşgörülü davranmalı, onlara asla haksızlık ve zorluk yapmamalıdır.",
+                "Peygamberimizin bu duası yöneticilerin halkına iyi davranmasının ve adaletle muamele etmesinin önemini vurgular."
+              ],
+              "explanation": "Hadis, yöneticilik makamının bir ayrıcalık değil ağır bir kul hakkı ve sorumluluk olduğunu, halka iyi davrananların ilahi mükafata nail olacağını belirtir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "74": {
+      "page": 74,
+      "pdf_page": 74,
+      "activities": [
+        {
+          "title": "Toplumsal Sorunlar",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Toplumsal hayatta yoksulluk, adaletsizlik, iletişim eksikliği ve çevre kirliliği gibi sorunlarla karşılaşılabilir. Bu sorunlar adalet, yardımlaşma, istişare ve toplumsal duyarlılık ilkeleriyle çözülmelidir.",
+              "alt_answers": [
+                "Toplumda görülen anlaşmazlıklar ve ekonomik sıkıntılar, dinimizin yardımlaşma ve adalet ilkeleri temel alınarak giderilebilir.",
+                "Karşılaşılan sosyal problemler, toplumsal dayanışma ve doğru kuralların uygulanmasıyla çözüme kavuşturulabilir."
+              ],
+              "explanation": "Peygamberimizin sünneti ve Kur'an ilkeleri toplumsal sorunların çözümünde rehberdir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "81": {
+      "page": 81,
+      "pdf_page": 81,
+      "activities": [
+        {
+          "title": "Konuşalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Alışveriş yaparken dürüst olunmalı, aldatıcı ve hileli pazarlık yöntemlerinden kaçınılmalıdır.",
+              "alt_answers": [
+                "Ticarette net ve şeffaf olunmalı, karşı tarafı yanıltacak fiyat oyunları yapılmamalıdır.",
+                "Pazarlıkta dürüstlükten ödün verilmemeli, ne alırken ne satarken karşı taraf kandırılmamalıdır."
+              ],
+              "explanation": "Kayle isimli sahabi örneğinde Hz. Peygamber, mal alırken veya satarken gerçek düşünülmeyen fiyatlar üzerinden pazarlık yapılmamasını, her zaman net ve doğru fiyatın söylenmesini tavsiye etmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Soru",
+              "answer": "Doğayı ve çevreyi korumak, hayvanlara ve bitkilere merhametle yaklaşmak, ortak yaşam alanlarına zarar vermemek ve bu emaneti gelecek nesillere aktarmaktır.",
+              "alt_answers": [
+                "Çevremizdeki tüm canlıların haklarına riayet etmek ve doğal dengenin bozulmaması için duyarlı davranmak gerekir.",
+                "Doğal kaynakları israf etmeden kullanmak ve yeryüzünü imar edip güzelleştirmek temel sorumluluklarımızdandır."
+              ],
+              "explanation": "İslam dini, insanın yeryüzünde halife olarak yaratıldığını ve çevresindeki tüm canlı-cansız varlıklara karşı koruyucu bir sorumluluk taşıdığını vurgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "78": {
+      "page": 78,
+      "pdf_page": 78,
+      "activities": [
+        {
+          "title": "DEĞERLENDİRELİM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Peygamber Efendimiz, toplumsal ve sosyal sorunların çözümünde dinî hükümleri açıklayan, hakemlik yapan ve tarafları uzlaştıran rehber bir konuma sahiptir.",
+              "alt_answers": [
+                "Hz. Muhammed, sosyal hayatın düzenlenmesinde hem ilahi ilkeleri tebliğ eden bir rehber hem de sorunları adaletle çözen bir lider olmuştur.",
+                "Toplumsal anlaşmazlıklarda Peygamberimiz adil birhakem olarak uzlaştırıcı rol üstlenmiştir."
+              ],
+              "explanation": "Haşr suresi 7. ayetinde Peygamber'in emirlerine uyulması gerektiği vurgulanmakta, bu da onun toplumsal hayatı düzenlemedeki otoritesini ve rehberliğini göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "86": {
+      "page": 86,
+      "pdf_page": 86,
+      "activities": [
+        {
+          "title": "A. Doğru-Yanlış",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Adaletli bir yönetici hukuka uyar ve işleri istişareyle yürütür."
+            },
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamberimiz toplumsal ilişkilerde ve sorunların çözümünde kardeşlik bağını ön planda tutmuştur."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İslam dini alın terine, helal kazanca ve üretime büyük önem verir."
+            },
+            {
+              "label": "4.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Tabiat ve çevre imkânları sınırsız değildir; israf edilmeden ve gelecek nesiller düşünülerek özenle kullanılmalıdır."
+            },
+            {
+              "label": "5.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "İslam, çalışma hayatında dürüstlüğü, adaleti ve hakkaniyeti emreder; kuralları kişilerin tamamen keyfine bırakmamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Adalet",
+              "alt_answers": [],
+              "explanation": "Adalet kavramı hukuka uygun davranmayı ve herkesin hakkını gözetmeyi ifade eder."
+            },
+            {
+              "label": "2.",
+              "answer": "Kul hakkı",
+              "alt_answers": [],
+              "explanation": "Bireylerin birbirleri üzerindeki hak ve sorumlulukları kul hakkı olarak tanımlanır."
+            },
+            {
+              "label": "3.",
+              "answer": "Çevre",
+              "alt_answers": [],
+              "explanation": "Çevre, canlı ve cansız tüm doğal unsurları kapsayan yaşam alanıdır."
+            },
+            {
+              "label": "4.",
+              "answer": "Hukuk",
+              "alt_answers": [],
+              "explanation": "Hukuk, toplum düzenini sağlayan kurallar bütünüdür."
+            },
+            {
+              "label": "5.",
+              "answer": "Sosyal",
+              "alt_answers": [],
+              "explanation": "İnsanların bir arada, etkileşim içinde yaşadığı alan sosyal hayattır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "C. Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamberimizin adalet anlayışında hukuka uygunluk, kul hakkı ve liyakat temeldir; akrabayı kayırma yoktur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "87": {
+      "page": 87,
+      "pdf_page": 87,
+      "activities": [
+        {
+          "title": "C. Çoktan Seçmeli Sorular (Devamı)",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Verilen hadisler sırasıyla kişiler arası ilişkiler, çalışma hayatı ve eşler arası münasebetlerle ilgilidir; kaynakların kullanımıyla ilgili bir mesaj içermez."
+            },
+            {
+              "label": "3.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "I, II ve III numaralı maddeler İslam'ın çalışma hayatına getirdiği düzenlemelerdendir. IV numaralı madde ise aile hayatı ve eşler arası ilişkilerle ilgilidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "84": {
+      "page": 84,
+      "pdf_page": 84,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bu hadis, İslam dininin çevreye ve tabiata verdiği büyük önemi vurgulamaktadır. Kıyamet kopmak üzere olsa dahi elimizdeki fidanı dikmemiz emredilerek, hayatın son anına kadar çevreye faydalı olma ve doğayı koruma bilinci aşılanmıştır.",
+              "alt_answers": [
+                "Hadis, dünyadaki yaşamın sonuna yaklaşsak bile ağaç dikme ve tabiatı güzelleştirme sorumluluğumuzun devam ettiğini gösterir.",
+                "Peygamberimiz bu sözüyle, şartlar ne kadar zor olursa olsun her zaman çevreye iyilik yapmamız gerektiğini belirtmiştir."
+              ],
+              "explanation": "Hadis, Müslümanların yeşili koruma ve hayırlı kalıcı eserler bırakma konusunda hiçbir zaman umutsuzluğa kapılmadan çalışması gerektiğini ifade eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "85": {
+      "page": 85,
+      "pdf_page": 85,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yerlere çöp atmam, çevreyi kirletmem.",
+              "alt_answers": [
+                "Çöpleri asla yere bırakmaz, her zaman çöp kutusuna atarım.",
+                "Çevre temizliğine dikkat eder ve çöpleri ayrıştırarak atarım."
+              ],
+              "explanation": "Temiz bir çevre için ilk adım kişisel olarak çöpleri yerlere atmamaktır."
+            },
+            {
+              "label": "2.",
+              "answer": "Uygun alanlara yeni fidanlar diker ve mevcut yeşil alanları korurum.",
+              "alt_answers": [
+                "Okulumuzun ve mahallemizin bahçesine ağaç dikerim.",
+                "Bitkilerin ve ağaçların zarar görmesini önlerim."
+              ],
+              "explanation": "Ağaçlandırma doğanın oksijen dengesini korur ve ekosisteme katkı sağlar."
+            },
+            {
+              "label": "3.",
+              "answer": "Su, elektrik ve doğal kaynakları tasarruflu kullanırım.",
+              "alt_answers": [
+                "Gereksiz yere su harcamaz, muslukları açık bırakmam.",
+                "Enerji tasarrufu yaparak doğal kaynakların tükenmesini engellemeye çalışırım."
+              ],
+              "explanation": "Kaynakların israf edilmemesi dinimizin ve çevre bilincinin bir gereğidir."
+            },
+            {
+              "label": "4.",
+              "answer": "Geri dönüştürülebilir atıkları (kâğıt, plastik, cam) ilgili kutulara atarım.",
+              "alt_answers": [
+                "Atıkların geri dönüşüme kazandırılması için ayrıştırma yaparım.",
+                "Kâğıt ve plastik atıkları çöpe değil geri dönüşüm kutularına atarım."
+              ],
+              "explanation": "Geri dönüşüm atık miktarını azaltır ve doğanın kirlenmesini önler."
+            },
+            {
+              "label": "5.",
+              "answer": "Sokak hayvanları için uygun yerlere su ve yiyecek bırakırım.",
+              "alt_answers": [
+                "Canlıların yaşam hakkına saygı duyar, sokak hayvanlarını korurum.",
+                "Özellikle kış aylarında hayvanların beslenmesine yardımcı olurum."
+              ],
+              "explanation": "Tabiatın korunması sadece bitkileri değil, tüm hayvanları merhametle korumayı da kapsar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "88": {
+      "page": 88,
+      "pdf_page": 88,
+      "activities": [
+        {
+          "title": "4. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "4.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Tablodaki öncüller sırasıyla Doğru, Doğru, Doğru ve Yanlış şeklindedir (1. Doğru, 2. Doğru, 3. Yanlış, 4. Doğru olduğu için D-D-Y-D değil; doğal kaynaklar sınırsız değildir, yanlış ifadedir. Bu nedenle sıralama D-D-Y-D şeklindedir)."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "5. Soru",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "İslam dininde doğa ve doğal kaynaklar emanet olarak görülmüştür, bunların sınırsızca ve israf edilerek tüketilmesi yasaklanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "89": {
+      "page": 89,
+      "pdf_page": 89,
+      "activities": [
+        {
+          "title": "D. Aşağıdaki soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Peygamberimiz adalete büyük önem vermiş ve 'Şerîf (soylu ve zengin bir aileden) bir kadın hırsızlık yapmıştı. Hz. Muhammed (s.a.v.) onun cezalandırılmasını istemeyenlere hitaben: \"...Kızım Fatıma hırsızlık yapsaydı onun da elini keserdim.\" buyurarak adaletteki eşitliği vurgulamıştır.'",
+              "alt_answers": [
+                "Hz. Muhammed adaletin herkes için eşit olduğunu belirtmiş ve suçlu kim olursa olsun ayrım yapmamıştır.",
+                "Peygamberimiz her durumda hukukun üstünlüğünü ve adaleti gözetmiştir."
+              ],
+              "explanation": "Hz. Muhammed'in adalet anlayışı, yakınları veya soylu kişiler dahil hiç kimseye ayrıcalık tanınmamasını esas alırdı."
+            },
+            {
+              "label": "2.",
+              "answer": "Peygamberimiz sosyal sorunları çözerken uzlaştırma, istişare, kardeşlik hukuku (muahat) ve hakkaniyet ilkelerini uygulamıştır; örneğin Medine'de Muhacir ile Ensar'ı kardeş ilan ederek toplumsal dayanışmayı sağlamıştır.",
+              "alt_answers": [
+                "Problemleri şiddetle değil, diyalog, adalet ve toplumsal barışı gözeterek barışçıl yollarla çözmüştür.",
+                "İnsanlar arası anlaşmazlıklarda tarafları dinleyerek hakkaniyetli çözümler üretmiş ve kardeşliği teşvik etmiştir."
+              ],
+              "explanation": "Peygamberimiz toplumsal huzuru bozacak olaylarda önleyici tedbirler almış, kabilecilik ve intikam gibi zararlı âdetleri ortadan kaldırmıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "İslam'da çalışma hayatı helal kazanca, emeğe ve üretime dayanır. Peygamberimiz işçinin hakkının alınteri kurumadan verilmesini emretmiş, haksız kazancı, faizi ve karaborsacılığı yasaklamıştır.",
+              "alt_answers": [
+                "Çalışanların haklarının gözetilmesini, dürüst ticaret yapılmasını ve emeğin karşılığının eksiksiz verilmesini istemiştir.",
+                "Peygamberimiz dürüst kazancı övmüş, işveren ile çalışan arasında adil ilişkiler kurulmasını tavsiye etmiştir."
+              ],
+              "explanation": "Çalışma hayatında dürüstlük, sözleşmelere bağlılık ve başkasının hakkına girmemek temel prensiplerdir."
+            },
+            {
+              "label": "4.",
+              "answer": "Müslümanlar doğal dengeyi korumakla, suyu ve çevreyi kirletmemekle, ormanları ve yeşil alanları korumakla ve hayvanlara merhamet etmekle yükümlüdür.",
+              "alt_answers": [
+                "Çevreyi temiz tutmak, bitki ve hayvanları korumak, doğal kaynakları israf etmeden kullanmak Müslümanın sorumluluğudur.",
+                "İnsana ve diğer canlılara zarar vermeden, ekosisteme saygılı bir yaşam sürmek gerekir."
+              ],
+              "explanation": "Çevre emanettir; gelecek nesillere yaşanabilir bir dünya bırakmak dinî ve insani bir sorumluluktur."
+            },
+            {
+              "label": "5.",
+              "answer": "Hadis, ağaç dikmenin ve doğayı yeşillendirmenin sadece insana değil tüm canlılara fayda sağlayan sadaka niteliğinde hayırlı bir iş olduğunu vurgulayarak tabiat sevgisini teşvik etmektedir.",
+              "alt_answers": [
+                "Doğaya yapılan her güzel katkının ve dikilen her fidanın tüm canlılar için sadaka sayılması tabiata verilen değeri gösterir.",
+                "Ağaç dikmek ve doğayı korumak İslam'da hem çevre bilinci hem de sadaka olarak değerlendirilen sevaplı bir davranıştır."
+              ],
+              "explanation": "İslam dininde çevre bilinci ibadet bilinciyle bütünleştirilmiş, canlılara fayda sağlamak hayır olarak kabul edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "92": {
+      "page": 92,
+      "pdf_page": 92,
+      "activities": [
+        {
+          "title": "\"Dünya ahiretin tarlasıdır.\" sözünden ne anlıyorsunuz?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dünya hayatında ne ekersek (ne ameller işlersek) ahirette onun karşılığını (hasadını) alacağımızı ifade eder.",
+              "alt_answers": [
+                "Dünya, ahireti kazanmak için bir imtihan ve hazırlık yeridir.",
+                "Bu dünyada yapılan her iyi veya kötü davranışın ahirette karşılığı görülecektir."
+              ],
+              "explanation": "Dünya ve ahiret arasındaki sebep-sonuç ilişkisini ve amel-mükâfat dengesini açıklar."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Dünya hayatına sadece maddi bir varlık olarak bakılmamalı, ahireti kazanma aracı olarak görülmeli; hem dünya hem de ahiret dengeli bir şekilde gözetilmelidir.",
+              "alt_answers": [
+                "Müslümanlar dünya için çalışırken ahireti asla unutmamalı ve her iki hayat için de Allah'tan hayır istemelidir.",
+                "Dünya nimetlerinden meşru ölçülerde yararlanırken asıl amacın ahiret yurdunu kazanmak olduğu unutulmamalıdır."
+              ],
+              "explanation": "Bakara suresi 201. ve Âl-i İmrân suresi 145. ayetleri ışığında ifrat ve tefritten kaçınarak itidalli bir yaşam sürülmesi gerektiğini vurgular."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "90": {
+      "page": 90,
+      "pdf_page": 90,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İnfak: Kişinin Allah rızası için kendi servetinden harcama yapması, ihtiyaç sahiplerine maddi yardımda bulunmasıdır. Sadaka: Allah rızası için yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranıştır.",
+              "alt_answers": [
+                "İnfak Allah rızası için harcamak, sadaka ise her türlü iyiliktir.",
+                "Maddi yardım infak kelimesiyle, genel iyilikler ise sadaka ile ifade edilir."
+              ],
+              "explanation": "Bu kavramlar İslam'da yardımlaşmanın temelini oluşturur."
+            },
+            {
+              "label": "2.",
+              "answer": "Hz. Peygamber ailesinin geçimine katkı sağlamış, ev işlerine yardım etmiş, ibadet etmiş, ticaretle uğraşmış ve toplumsal meselelerle ilgilenmiştir.",
+              "alt_answers": [
+                "Peygamberimiz hem ibadet etmiş hem de günlük ev ve ticaret işleriyle ilgilenmiştir.",
+                "Gündelik hayatta ailesine yardım eden, çalışan ve ibadete vakit ayıran dengeli bir yaşam sürmüştür."
+              ],
+              "explanation": "Hz. Muhammed (s.a.v.) örnek bir aile babası ve çalışkan bir birey olarak yaşamıştır."
+            },
+            {
+              "label": "3.",
+              "answer": "Peygamberimiz sade bir hayat yaşamış, gururdan kaçınmış, kendisini başkalarından üstün görmemiş ve her zaman mütevazı davranmıştır.",
+              "alt_answers": [
+                "Asla büyüklenmemiş, herkese alçak gönüllü ve sade bir tutum sergilemiştir.",
+                "Mütevazılığı sayesinde insanlarla her zaman samimi ve eşit ilişkiler kurmuştur."
+              ],
+              "explanation": "Mütevazılık ahlakın en güzel göstergelerindendir."
+            },
+            {
+              "label": "4.",
+              "answer": "Hz. Peygamber Mekke'nin fethinde kendisine zulmedenleri affetmiş, Taif'te taşlandığında bile beddua etmeyip merhamet dilemiştir.",
+              "alt_answers": [
+                "Mekke fethinde kendisine kötülük yapan müşrikleri affetmesi en büyük örnektir.",
+                "Zorluklar karşısında dahi intikam almamış, affedici ve bağışlayıcı olmuştur."
+              ],
+              "explanation": "Affedicilik onun merhamet peygamberi olmasının bir gereğidir."
+            },
+            {
+              "label": "5.",
+              "answer": "Güzel davranışlar toplumsal huzuru sağlar, insanları birbirine yakınlaştırır ve Allah'ın rızasını kazanmaya vesile olur.",
+              "alt_answers": [
+                "İyilikler toplumsal bağları güçlendirir ve sevgi ortamı oluşturur.",
+                "Dinimiz güzel ahlakı ve iyiliği emrederek huzurlu bir toplum hedefler."
+              ],
+              "explanation": "İyilik yapmak hem bireysel hem toplumsal huzurun anahtarıdır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "94": {
+      "page": 94,
+      "pdf_page": 94,
+      "activities": [
+        {
+          "title": "Sıra Sizde",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Yardımlaşmanın arttığı toplumlarda bencilce davranışlar, kıskançlık, düşmanlık ve suç oranları azalır.",
+              "alt_answers": [
+                "Toplumda yardımlaşma yaygınlaştıkça insanlardaki bireycilik ve merhametsizlik duyguları azalır.",
+                "İyiliğin ve paylaşmanın arttığı ortamlarda kin, nefret ve hırsızlık gibi olumsuzluklar geriler."
+              ],
+              "explanation": "Yardımlaşma ve infak, toplum bireyleri arasındaki bağları güçlendirerek bencilliği ve olumsuz davranışları ortadan kaldırır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "95": {
+      "page": 95,
+      "pdf_page": 95,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Peygamberimiz ihtiyaç sahiplerine dağıtılan malın asıl değerinin ahirete gönderilen sevap olduğunu, elden çıkarılan malların aslında kaybolmadığını, aksine ahiret yatırımına dönüştüğünü vurgulamıştır.",
+              "alt_answers": [
+                "Hz. Muhammed infak edilen malın gerçekte zayi olmadığını, aksine kalıcı ve ebedi bir kazanç olarak kendilerine döneceğini ifade etmiştir.",
+                "Bu olay Peygamberimizin dünya malına değer vermediğini ve yapılan her hayrın kat kat karşılığını ahirette bulacağına inandığını gösterir."
+              ],
+              "explanation": "İnfak edilen malların Allah katında birer azık olarak saklandığı inancı İslam kültüründe esastır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Değerlendirelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Maddi yardımların yanı sıra insanlara tebessüm etmek, çevreye zarar vermemek, sokaktaki hayvanları beslemek, birinin işini kolaylaştırmak ve güzel söz söylemek de sadaka olarak kabul edilir.",
+              "alt_answers": [
+                "İyilik yapmak için sadece zengin olmak gerekmez; insanlara güler yüz göstermek, ağır bir yükü taşımasına yardım etmek veya bir canlının su ihtiyacını gidermek de sadakadır.",
+                "Çevreyi korumak, insanlara merhametle yaklaşmak ve her türlü güzel, faydalı iş sadaka kapsamında değerlendirilir."
+              ],
+              "explanation": "Hadislerde sadakanın sadece maddiyattan ibaret olmadığı, her türlü iyilik ve güzel davranışın sadaka sayıldığı belirtilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "96": {
+      "page": 96,
+      "pdf_page": 96,
+      "activities": [
+        {
+          "title": "Pano Hazırlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sadaka vermek malı eksiltmez aksine bereketlendirir; sadaka Rabbin hoşnutsuzluğunu giderir ve kötü bir şekilde ölmeyi önler.",
+              "alt_answers": [
+                "Sadaka infak bilincini geliştirerek hem malımızı hem ruhumuzu arındırır.",
+                "Peygamberimiz sadakanın malı azaltmadığını, aksine manevi koruma sağladığını belirtmiştir."
+              ],
+              "explanation": "Hadis-i şeriflerden yola çıkarak sadakanın maddi ve manevi faydaları pano için özetlenmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Yaşantıda sadeliği gözetmenin kişiye kazandırıkları sizce nelerdir?",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Kişiyi israftan korur, tevazu kazandırır, dünya hırsından uzaklaştırarak manevi huzur sağlar.",
+              "alt_answers": [
+                "Sadelik insanı aşırı tüketimden ve gösterişten alıkoyarak dengeli bir hayat sunar.",
+                "Maddi varlıklar karşısında kul bilincini korumayı ve şükretmeyi öğretir."
+              ],
+              "explanation": "Sadelik İslam'da ölçülü yaşamanın ve israftan kaçınmanın temel göstergesidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "97": {
+      "page": 97,
+      "pdf_page": 97,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Muhammed (sav) hayatı boyunca düz, gösterişsiz, süssüz ve yalın bir yaşam sürmüştür. Sahip olduğu imkânlara rağmen gösterişten uzak durarak sadeliğin imandan geldiğini hem sözleriyle hem de yaşantısıyla göstermiştir.",
+              "alt_answers": [
+                "Peygamber Efendimiz ev eşyalarından giyimine kadar her zaman düz, süssüz ve yalın bir hayatı tercih etmiş, gösterişli ve lüks yaşamdan kaçınmıştır.",
+                "İslam'ın öngördüğü ölçülü hayat tarzına uygun olarak Hz. Peygamber her daim gösterişten uzak, süssüz ve yalın bir duruş sergilemiştir."
+              ],
+              "explanation": "Metinde geçen istenen anahtar kelimeler (\"düz, gösterişsiz, süssüz, yalın\") kullanılarak örnek bir öğrenci metni oluşturulmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "100": {
+      "page": 100,
+      "pdf_page": 100,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Uhud Savaşı'nda kendisini yaralayan ve beddua etmesini isteyen sahabilere beddua etmemiş, \"Ben lanetçi olarak gönderilmedim. Ancak rahmet olarak gönderildim.\" buyurmuştur.",
+              "alt_answers": [
+                "Uhud'da kendisine kötülük edenlere rahmet dileyerek lanet etmekten kaçınmıştır.",
+                "Savaş meydanında dahi düşmanlarına beddua etmeyip rahmet vesilesi olmuştur."
+              ],
+              "explanation": "Hz. Muhammed'in (s.a.v.) savaşlarda bile merhametli ve affedici davrandığına dair önemli bir sünnetidir."
+            },
+            {
+              "label": "2.",
+              "answer": "Kendisini öldürmeye kalkışan Sümâme'yi affetmiş ve bu güzel tutumu sayesinde Sümâme'nin Müslüman olmasını sağlamıştır.",
+              "alt_answers": [
+                "Canına kasteden Sümâme bin Üsâl'i serbest bırakarak İslam'a ısınmasını sağlamıştır.",
+                "Kendisinden intikam alabilecek güce sahipken Sümâme'yi bağışlamıştır."
+              ],
+              "explanation": "Affedici tavrın insan kalbini yumuşattığı ve hidayete vesile olduğu en somut örneklerdendir."
+            },
+            {
+              "label": "3.",
+              "answer": "Mekke'nin fethinde kendisine ve Müslümanlara yıllarca eziyet eden Mekkeli müşrikleri \"Bugün size kınama yok. Allah sizi bağışlasın.\" diyerek affetmiştir.",
+              "alt_answers": [
+                "Mekkeli müşriklerin geçmişteki zulümlerine rağmen fetih günü genel af ilan etmiştir.",
+                "Mekke fethinde intikam almak yerine düşmanlarını serbest bırakmıştır."
+              ],
+              "explanation": "En zor anlarda dahi intikam duygusu gütmeyip genel affı seçtiğinin en büyük göstergesidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "104": {
+      "page": 104,
+      "pdf_page": 104,
+      "activities": [
+        {
+          "title": "C. Aşağıdaki soruları dikkatlice okuyunuz ve doğru seçeneği işaretleyiniz.",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Parçada din ve dünya işlerinde denge, Hz. Peygamber'in ölçülü davranması ve ibadetlerin düzenli yerine getirilmesi vurgulanmıştır. III numaralı yargıya (zorluklara karşı sabırlı olmak) parça üzerinden ulaşılamaz."
+            },
+            {
+              "label": "2.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Sevilen şeylerden Allah yolunda harcanması, İslam terminolojisinde 'infak' kavramı ile ifade edilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "105": {
+      "page": 105,
+      "pdf_page": 105,
+      "activities": [
+        {
+          "title": "Ölçme ve Değerlendirme",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Parçada evin eşyalarının gösterişten uzak olması, mala mülke değer verilmemesi ve mütevazı hayat anlatıldığı için Hz. Peygamber'in 'sadeliği' vurgulanmaktadır."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "İkrime'nin Hz. Peygamber'in merhameti ve affediciliği sayesinde İslam'a ısınması ve Müslüman olması, affediciliğin İslam'ın yayılmasındaki etkisini göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "102": {
+      "page": 102,
+      "pdf_page": 102,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Sadakayıcariye",
+            "Niçin Tercih Edersiniz?"
+          ],
+          "table_rows": [
+            [
+              "Sağlık kuruluşu yaptırmak",
+              "İnsanların şifa bulmasına ve sağlıklı yaşamasına vesile olmak için"
+            ],
+            [
+              "Su kuyusu açtırmak",
+              "Temiz suya ulaşamayan insanlara hayatî bir destek sağlamak için"
+            ],
+            [
+              "Cami yaptırmak",
+              "İnsanların ibadet etmesine ve toplumsal birlikteliğe katkı sunmak için"
+            ],
+            [
+              "Öğrenci yetiştirmek",
+              "Ülkeye ve bilime faydalı nesillerin yetişmesini sağlamak için"
+            ],
+            [
+              "Meyve ağaçları dikmek",
+              "Hem insanların hem de hayvanların beslenmesine ve doğaya katkı sunmak için"
+            ],
+            [
+              "Kuşlar için yuvalar yapmak",
+              "Canlılara merhamet etmek ve onların barınmasını sağlamak için"
+            ],
+            [
+              "Buluş yapmak",
+              "İnsanlığın hayatını kolaylaştıracak kalıcı bir eser bırakmak için"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": "Örnek tablo doldurmasıdır."
+        }
+      ]
+    },
+    "103": {
+      "page": 103,
+      "pdf_page": 103,
+      "activities": [
+        {
+          "title": "A. Doğru Yanlış Soruları",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber hayatı boyunca sade bir yaşamı benimsemiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hayırlı evlat duası ve iyi amelleri nedeniyle vefat sonrası sevap kazandırmaya devam eder."
+            },
+            {
+              "label": "3.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamberimiz dünya ve ahiret dengesini her zaman gözetmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "İnfak, kişinin Allah rızası için malından ihtiyaç sahiplerine harcama yapmasıdır; ifade itidal veya israf açıklamasıyla karışmıştır."
+            },
+            {
+              "label": "5.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Peygamberimizin ahlakı ve cömertliği insanların İslam'a ısınmasında etkili olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Boşluk Doldurma Soruları",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "sadakayıcariye",
+              "alt_answers": [],
+              "explanation": "Ölümden sonra da sevap kazandırmaya devam eden kalıcı hayırlara sadakayıcariye denir."
+            },
+            {
+              "label": "2.",
+              "answer": "ifrat",
+              "alt_answers": [],
+              "explanation": "Dinde aşırı gitme ve sınırları aşma durumu ifrat olarak adlandırılır."
+            },
+            {
+              "label": "3.",
+              "answer": "itidal",
+              "alt_answers": [],
+              "explanation": "İtidal, aşırılıktan uzak, dengeli ve ölçülü hayat tarzını ifade eder."
+            },
+            {
+              "label": "4.",
+              "answer": "infak",
+              "alt_answers": [],
+              "explanation": "Müslümanların mallarını Allah yolunda harcaması ve ihtiyaç sahipleriyle paylaşması infaktır."
+            },
+            {
+              "label": "5.",
+              "answer": "salih amel",
+              "alt_answers": [],
+              "explanation": "İyi, güzel ve faydalı işlerin tamamı salih amel kapsamına girer."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "106": {
+      "page": 106,
+      "pdf_page": 106,
+      "activities": [
+        {
+          "title": "Test Sorusu 5",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Beş vakit namaz kılmak farz bir ibadettir; sadaka-i cariye ise ölümden sonra da sevap kazandırmaya devam eden kalıcı hayırlardır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "D. Aşağıdaki soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Hz. Peygamber ibadetlerini ve ahiret hazırlığını hiç aksatmazken aynı zamanda dünya işleriyle de ilgilenmiş, ticaret yapmış ve ailesinin geçimini sağlamıştır.",
+              "alt_answers": [
+                "Efendimiz dünya için hiç ölmecekmiş gibi çalışırken ahiret için de yarın ölecekmiş gibi dengeli bir yaşam sürmüştür.",
+                "Hem dünya hayatının gereklerini yerine getirmiş hem de ibadete ve ahirete gereken önemi vermiştir."
+              ],
+              "explanation": "Peygamber Efendimiz ne dünya ne de ahiret lehine diğerini tamamen terk etmiş, ikisi arasında kusursuz bir denge kurmuştur."
+            },
+            {
+              "label": "2.",
+              "answer": "Hz. Peygamber sadaka ve infakta gösterişten uzak durmuş, ihtiyaç sahiplerini gözetmiş, verilecek şeyin helal kazançtan olmasına özen göstermiştir.",
+              "alt_answers": [
+                "İnfak ederken samimiyete önem vermiş, kimseyi incitmemiş ve en güzel mallarından vermiştir.",
+                "Yardımlarında gizliliğe dikkat etmiş ve helal olanı paylaşmıştır."
+              ],
+              "explanation": "İslam'da sadaka ve infak gizli, samimi ve helal kazançtan yapılmalıdır; Hz. Muhammed (s.a.v.) bu konuda en güzel örnektir."
+            },
+            {
+              "label": "3.",
+              "answer": "Evindeki eşyaların gösterişten uzak ve sade olması, hasır üzerinde yatıp kalkması onun sade yaşantısına örnektir.",
+              "alt_answers": [
+                "Süslü ve konforlu bir hayat yerine mütevazı bir ev hayatını tercih etmiştir.",
+                "Mala mülke değer vermemiş, yiyecek ve giyecekte her zaman sade davranmıştır."
+              ],
+              "explanation": "Peygamberimiz dünyanın geçici olduğunu bilerek son derece mütevazı bir hayat sürmüştür."
+            },
+            {
+              "label": "4.",
+              "answer": "Hz. Peygamber kendisinden af dileyenlere karşı daima bağışlayıcı olmuş, büyüklük göstererek onları affetmiştir.",
+              "alt_answers": [
+                "İntikam almak yerine affetmeyi seçmiş, kendisine kötülük edenleri bile hoşgörüyle karşılamıştır.",
+                "Engin bir merhamet göstererek af dile yen insanlara kucak açmıştır."
+              ],
+              "explanation": "Mekke'nin fethinde ve ömrünün diğer dönemlerinde affedici yönüyle insanlara örnek olmuştur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "107": {
+      "page": 107,
+      "pdf_page": 107,
+      "activities": [
+        {
+          "title": "Ünite Değerlendirme 5",
+          "type": "qa",
+          "items": [
+            {
+              "label": "5.",
+              "answer": "Sadaka-i cariye adı verilir. İnsanın ölümünden sonra da amel defterinin kapanmamasını ve sürekli sevap kazanmasını sağlayan kesintisiz hayır ve hizmetlerdir.",
+              "alt_answers": [
+                "Kesintisiz sadaka anlamına gelen sadaka-i cariye denir; okul, cami, çeşme gibi kalıcı eserler buna örnektir.",
+                "Ölümden sonra da sevap getirmeye devam eden hayırlara sadaka-i cariye denilmektedir."
+              ],
+              "explanation": "Hadis-i şerifte bildirildiği üzere insan ölünce amelleri kesilir; ancak sadaka-i cariye, faydalı ilim ve hayırlı evlat bırakanların sevapları devam eder."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "111": {
+      "page": 111,
+      "pdf_page": 111,
+      "activities": [
+        {
+          "title": "Yorumlayalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sahabiler Hz. Peygamber'den ilim öğrenirken büyük bir edep, saygı ve istek göstermişler; kadın erkek demeden ilim meclislerine katılmak için büyük bir hassasiyet ve gayret ortaya koymuşlardır.",
+              "alt_answers": [
+                "Ashab-ı kiram Hz. Peygamber'in sözlerini dinlerken olağanüstü bir dikkat ve hürmet göstermiş, ilim elde etme hususunda kadını ve erkeğiyle büyük bir iştiyak duymuştur.",
+                "Sahabiler Resulullah'ın öğrettiklerini anlamak için büyük bir titizlik göstermiş ve ilim öğrenmeyi her şeyin üstünde tutmuşlardır."
+              ],
+              "explanation": "Hadislerde ashabın Hz. Peygamber'i dinlerken gösterdiği sükûnet ve hanımların ilim talebindeki ısrarcı gayretleri onların ilme verdiği değeri açıkça göstermektedir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "113": {
+      "page": 113,
+      "pdf_page": 113,
+      "activities": [
+        {
+          "title": "Değerlendirelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Sahabiler, Peygamberimizden aldıkları ilim mirasını en doğru şekilde öğrenip sonraki nesillere aktararak İslam'ın yayılmasında ve yaşatılmasında öncülük etmişlerdir.",
+              "alt_answers": [
+                "Hadisleri ve ilmi kimseden saklamadan başkalarına ulaştıran sahabeler, dinin sonraki nesillere ulaşmasında köprü olmuştur.",
+                "Peygamberimizin ilim mirasini devralan sahabiler, öğrendiklerini eksiksiz aktararak İslam'ın geniş coğrafyalara yayılmasını sağlamıştır."
+              ],
+              "explanation": "Hadislerde ilmin peygamber mirası olduğu ve işitilenlerin başkalarına ulaştırılmasının önemi vurgulanmaktadır; sahabiler de hayatlarını bu doğrultuda adamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "pdf_page": 108,
+      "activities": [
+        {
+          "title": "Ünitemize Hazırlanalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İlim: Bilgi, bilme, gerçeği öğrenme. Âlim: Bilgi sahibi, bilgin kimse. Şehitlik: Allah yolunda veya kutsal değerler uğruna can verme mertebesi.",
+              "alt_answers": [
+                "İlim öğrenme ve hakikate ulaşma yolu, âlim bu yolda yürüyen kişi, şehitlik ise en yüksek manevi makamdır.",
+                "Sözlük anlamlarına göre ilim her türlü bilgi, âlim ilim sahibi kimse, şehitlik ise kutsal değerler için canını feda etmektir."
+              ],
+              "explanation": "Bu soru ünite başındaki temel kavramların sözlük anlamlarını öğrenmek amacıyla hazırlanan bir hazırlık çalışmasıdır."
+            },
+            {
+              "label": "2.",
+              "answer": "Hz. Ebubekir, Hz. Ömer, Hz. Osman, Hz. Ali, Mus'ab bin Umeyr, Hz. Hatice ve Ebu Ubeyde bin Cerrah gibi önde gelen sahabiler İslam tarihine yön vermiştir.",
+              "alt_answers": [
+                "İslam'ın yayılmasında ve korunmasında Hz. Ebubekir, Hz. Ömer ve Mus'ab bin Umeyr gibi sahabeler ön plana çıkmıştır.",
+                "Ashab-ı kiramdan önde gelen isimler arasında Dört Halife ve ilk Müslümanlar yer alır."
+              ],
+              "explanation": "İslam tarihinin ilk dönemlerinde Peygamberimize destek olan ve İslam'ı yayan önemli şahsiyetler büyüklerimize sorarak veya kaynaklardan araştırılarak öğrenilir."
+            },
+            {
+              "label": "3.",
+              "answer": "Türkiye'de Ebu Eyyûb el-Ensârî (Eyüp Sultan - İstanbul), Vehb bin Kebşe (Trabzon) ve Hz. Ka'b (Çorum) gibi sahabilerin türbeleri bulunmaktadır.",
+              "alt_answers": [
+                "İstanbul'da Eyüp Sultan Hazretleri başta olmak üzere ülkemizin çeşitli şehirlerinde sahabe kabirleri mevcuttur.",
+                "Anadolu topraklarında manevi büyüklerimizden olan pek çok sahabinin kabri ve makamı ziyaret edilmektedir."
+              ],
+              "explanation": "İstanbul ve Anadolu'daki sahabe kabirleri tarihî ve kültürel kaynaklardan araştırılarak tespit edilir."
+            },
+            {
+              "label": "4.",
+              "answer": "Mus'ab bin Umeyr'in İslam'ı tebliğ etmek için ailesinin tüm imkânlarını elinin tersiyle itip Medine'ye gitmesi ve fedakârlığı örnek gösterilebilir.",
+              "alt_answers": [
+                "Hz. Ebubekir'in malını ve canını Allah yolunda hiç çekinmeden feda etmesi beni en çok etkileyen davranıştır.",
+                "Bilal-i Habşi'nin tüm işkencelere rağmen imanından asla vazgeçmemesi örnek bir duruştur."
+              ],
+              "explanation": "Sahabe hayatından seçilen örnek bir davranışın paylaşılması, onların ahlakının benimsenmesine katkı sağlar."
+            },
+            {
+              "label": "5.",
+              "answer": "\"İlim öğrenmek her Müslüman kadına ve erkeğe farzdır.\" (İbn Mâce, Sünnet, 17)",
+              "alt_answers": [
+                "\"Beşikten mezara kadar ilim arayınız.\"",
+                "\"Âlimlerin mürekkebi, şehitlerin kanından üstündür.\" (Hadis kaynaklı rivayet)"
+              ],
+              "explanation": "Diyanet İşleri Başkanlığı'nın Hadislerle İslam kaynağı taranarak ilim konusundaki güvenilir bir hadis deftere kaydedilir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "115": {
+      "page": 115,
+      "pdf_page": 115,
+      "activities": [
+        {
+          "title": "DEĞERLENDİRELİM",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Bu ilke, eğitim ve öğretimde muhatabın yaş, bilgi düzeyi, kavrama kapasitesi ve psikolojik durumunun gözetilmesi gerektiğini vurgular. Bilgi aktarılırken karmaşık ifadelerden kaçınılmalı, herkesin anlayabileceği sade bir dil kullanılmalı ve konular basitten karmaşığa doğru öğretilmelidir.",
+              "alt_answers": [
+                "Eğitimde başarılı olabilmek için hitap edilen kitlenin algı seviyesine uygun bir anlatım dili ve yöntemi seçilmesi şarttır.",
+                "Hz. Ali'nin bu sözü, öğretmenlerin öğrencilerin anlama kapasitelerini dikkate alarak bilgi vermesinin önemini ortaya koymaktadır."
+              ],
+              "explanation": "Hz. Ali, insanların yanlış anlamalarını veya bilgiyi reddetmelerini önlemek adına iletişimin ve eğitimin karşı tarafın seviyesine göre şekillendirilmesi gerektiğini belirtmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "118": {
+      "page": 118,
+      "pdf_page": 118,
+      "activities": [
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Âlim sahabiler, Hz. Peygamber’den öğrendikleri sünneti ve hadisleri sonraki nesillere aktarmış, Kur’an-ı Kerim’in korunması ve anlaşılmasında öncülük etmişlerdir. İnsanların dinî meseleleri öğrenmesine ve İslam’ın doğru bir şekilde yayılmasına rehberlik etmişlerdir.",
+              "alt_answers": [
+                "Sahabiler, Hz. Peygamber’in ilmini ve ahlâkını yürüttükleri ilmî faaliyetlerle halka anlatmış, İslam'ın kökleşmesini sağlamışlardır.",
+                "İslam'ın temel kaynaklarının sonraki kuşaklara aktarılmasında köprü görevi görerek dinî bilgilerin yayılmasına büyük katkı sunmuşlardır."
+              ],
+              "explanation": "Âlim sahabiler hem vahyin yazılması ve muhafazasında hem de fethedilen bölgelerde halkı İslam konusunda bilgilendirmede kilit rol oynamıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "122": {
+      "page": 122,
+      "pdf_page": 122,
+      "activities": [
+        {
+          "title": "Eşleştirelim",
+          "type": "matching",
+          "items": [
+            {
+              "label": "1",
+              "answer": "Zeyd bin Harise (ra)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "2",
+              "answer": "Cafer bin Ebu Talib (ra)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "3",
+              "answer": "Zeyd bin Sabit (ra)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4",
+              "answer": "Hz. Ali",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5",
+              "answer": "Abdullah bin Revaha (ra)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "6",
+              "answer": "Sümeyye (ra)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "7",
+              "answer": "Musab bin Umeyr (ra)",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "8",
+              "answer": "Enes bin Malik (ra)",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "123": {
+      "page": 123,
+      "pdf_page": 123,
+      "activities": [
+        {
+          "title": "Konuya Başlarken",
+          "type": "qa",
+          "items": [
+            {
+              "label": "İlim öğrenmenin amacı sizce nedir?",
+              "answer": "İlim öğrenmenin amacı; doğruyu yanlıştan ayırt etmek, insanın kendisini ve Yüce Allah'ı tanıyarak O'na layıkıyla kulluk etmesidir.",
+              "alt_answers": [
+                "İlim öğrenmek, dünyada ve ahirette faydalı işler yaparak Allah'ın rızasını kazanmayı sağlar.",
+                "Bilgi edinmek, hem kişinin kendisini geliştirmesine hem de topluma faydalı olmasına vesile olur."
+              ],
+              "explanation": "İslam'da ilim, insanın ahlakını güzelleştirmesi ve Rabbine yakınlaşması için en temel araçtır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Yazalım",
+          "type": "qa",
+          "items": [
+            {
+              "label": "Bu hadisten hareketle ilim öğrenmenin Allah (cc) katındaki önemi hakkındaki düşünceleriniz",
+              "answer": "İlim yolculuğu, Allah katında çok değerli ve kutsal bir ibadet olarak kabul edilmiştir; ilim öğrenen kimse dönesiye kadar Allah yolunda sayılmaktadır.",
+              "alt_answers": [
+                "Bilgi almak amacıyla yola çıkmak, Allah'ın rızasını kazandıran büyük bir gayret ve ibadettir.",
+                "İlim yolunda harcanan her çaba, Yüce Allah'ın katında yüksek bir değere sahiptir."
+              ],
+              "explanation": "Hadis-i şerifte ilim tahsil etmek için yola koyulan kişinin manevi derecesinin yüksekliği vurgulanmıştır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Listeleyelim",
+          "type": "qa",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "Sağlık ve tıp alanında araştırmalar yapmak",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "4.",
+              "answer": "Ahlaki ve insani değerleri öğrenip yaşamak",
+              "alt_answers": [],
+              "explanation": ""
+            },
+            {
+              "label": "5.",
+              "answer": "Topluma ve insanlığa yararlı meslek becerileri kazanmak",
+              "alt_answers": [],
+              "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "124": {
+      "page": 124,
+      "pdf_page": 124,
+      "activities": [
+        {
+          "title": "A. Doğru-Yanlış",
+          "type": "true_false",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Davet kelimesi terim olarak İslam'a ve esaslarına çağrı anlamı taşır."
+            },
+            {
+              "label": "2.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Hz. Muhammed'in vefatından sonra da sahabiler İslam'ı yaymaya devam etmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Hz. Peygamber, Medinelilere İslam'ı öğretmek için Musab bin Umeyr'i göndermiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Bir ilim dalında uzmanlaşan kişilere âlim denir."
+            },
+            {
+              "label": "5.",
+              "answer": "Y",
+              "alt_answers": [],
+              "explanation": "Musab bin Umeyr Uhud Savaşı'nda şehit olmuştur; Mute Savaşı komutanlarındandır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "B. Boşluk Doldurma",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "ilim",
+              "alt_answers": [],
+              "explanation": "Kesinliği olan doğru bilgi ilim kavramıyla ifade edilir."
+            },
+            {
+              "label": "2.",
+              "answer": "Zeyd bin Sabit (ra)",
+              "alt_answers": [],
+              "explanation": "Zeyd bin Sabit Kur'an'ın kitap haline getirilmesi komisyonuna başkanlık etmiştir."
+            },
+            {
+              "label": "3.",
+              "answer": "cihat",
+              "alt_answers": [],
+              "explanation": "Din uğruna çaba göstermek cihat olarak adlandırılır."
+            },
+            {
+              "label": "4.",
+              "answer": "Musab bin Umeyr (ra)",
+              "alt_answers": [],
+              "explanation": "Medine'ye öğretmen olarak Musab bin Umeyr gönderilmiştir."
+            },
+            {
+              "label": "5.",
+              "answer": "Cafer bin Ebu Talib (ra)",
+              "alt_answers": [],
+              "explanation": "Cafer bin Ebu Talib, Hz. Ali'nin ağabeyidir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "125": {
+      "page": 125,
+      "pdf_page": 125,
+      "activities": [
+        {
+          "title": "C. Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Musab bin Umeyr, Birinci Akabe Biati'nde değil, Biat sonrasında Medine'ye öğretmen olarak gönderilmiştir."
+            },
+            {
+              "label": "2.",
+              "answer": "C",
+              "alt_answers": [],
+              "explanation": "Medine çevresindeki kabilelerin tamamının İslam'ı kabul ettiği söylenemez; bu nedenle II numaralı öncül yanlıştır, I ve III doğrudur."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "126": {
+      "page": 126,
+      "pdf_page": 126,
+      "activities": [
+        {
+          "title": "C. Çoktan Seçmeli Sorular",
+          "type": "multiple_choice",
+          "items": [
+            {
+              "label": "3.",
+              "answer": "B",
+              "alt_answers": [],
+              "explanation": "Hz. Aişe validemiz güçlü hafızası ve 2210 rivayetiyle en çok hadis rivayet eden sahabelerdendir."
+            },
+            {
+              "label": "4.",
+              "answer": "D",
+              "alt_answers": [],
+              "explanation": "Allah yolunda, din ve vatan uğruna can vermek şehitlik makamıdır."
+            },
+            {
+              "label": "5.",
+              "answer": "A",
+              "alt_answers": [],
+              "explanation": "Hadislerde faydalı ilim istenmesi, bilginin bireyin gelişimine ve hayatına katkı sağlaması gerektiğini gösterir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "127": {
+      "page": 127,
+      "pdf_page": 127,
+      "activities": [
+        {
+          "title": "D. Aşağıdaki soruları cevaplayınız.",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "İslam'ın inanç esaslarının akla ve mantığa hitap etmesi, adalet, eşitlik ve kardeşlik ilkelerini barındırması, Müslümanların samimi ve fedakâr çalışmaları ile Medine'ye hicretin ardından sağlanan huzur ortamı.",
+              "alt_answers": [
+                "İslam'ın adalet ve eşitlik anlayışı, Müslümanların gayretli tebliğ faaliyetleri ve inanç esaslarının anlaşılır olması.",
+                "Müslümanların güzel ahlakı, İslam'ın barış ve kardeşlik mesajlarının insanları etkilemesi."
+              ],
+              "explanation": "İslam'ın hızlı yayılması hem tebliğ faaliyetlerinin başarısına hem de dinin evrensel değerlerine dayanır."
+            },
+            {
+              "label": "2.",
+              "answer": "Bilal-i Habeşi (ra), Hz. Sümeyye (ra) ve Musab bin Umeyr (ra) gibi sahabeler İslam'ı seçtikleri için ağır işkencelere ve boykotlara maruz kalmış ancak inançlarından asla vazgeçmemişlerdir.",
+              "alt_answers": [
+                "İlk Müslümanların, müşriklerin tüm baskı ve işkencelerine rağmen inançlarını savunarak büyük fedakârlıklar göstermesi.",
+                "Sahabelerin varlıklarını ve ailelerini geride bırakarak İslam uğruna göze aldıkları zorluklar."
+              ],
+              "explanation": "Sahabe dönemi fedakârlık ve sadakatin en güzel örnekleriyle doludur."
+            },
+            {
+              "label": "3.",
+              "answer": "Hz. Peygamber \"Âlimler peygamberlerin varisleridir.\" buyurarak ilim öğrenenlere ve öğretenlere büyük bir değer vermiştir.",
+              "alt_answers": [
+                "Peygamberimiz ilim öğrenmenin her Müslüman kadın ve erkek üzerine farz olduğunu belirtmiştir.",
+                "Hz. Muhammed, ilim meclislerini teşvik etmiş ve âlimlerin toplumdaki saygın konumunu vurgulamıştır."
+              ],
+              "explanation": "İslamiyet ilme ve bilgiye büyük bir önem atfetmiştir."
+            },
+            {
+              "label": "4.",
+              "answer": "Cihat, İslam'ın hakikatlerini insanlara ulaştırmak, iyiliği emredip kötülükten sakındırmak ve gerektiğinde vatanı savunmak için inançla ve gayretle çalışmaktır.",
+              "alt_answers": [
+                "Cihat, Allah'ın rızasını kazanmak amacıyla maddi ve manevi her türlü zorluğa karşı gösterilen çaba ve gayrettir.",
+                "İslam'ı yaşamak ve yaymak için yapılan fedakârlıkların tümü cihat kavramı içinde değerlendirilir."
+              ],
+              "explanation": "Cihat sadece savaşmak değil, İslam'ı yaşama ve anlatma mücadelesidir."
+            },
+            {
+              "label": "5.",
+              "answer": "Bu hadis, ilim yolculuğunun kutsallığını ve Allah katındaki değerini vurgulayarak İslam'ın eğitime verdiği yüce değeri gözler önüne serer.",
+              "alt_answers": [
+                "İlim öğrenmek amacıyla yola çıkmanın, manevi olarak Allah yolunda cihad etmek kadar değerli olduğunu ifade eder.",
+                "İslam'ın bilgiye ulaşma çabasını ibadet derecesinde değerlendirdiğini gösterir."
+              ],
+              "explanation": "İlim yolculuğu İslam'da en faziletli amellerden biri kabul edilmiştir."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
