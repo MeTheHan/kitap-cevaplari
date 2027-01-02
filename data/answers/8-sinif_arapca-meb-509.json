@@ -11,7 +11,7 @@
   "title": "Arapça 8.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/arapca-8sinif-ders-kitabi_20261003_175728_466.pdf",
   "pdf_hash": "b761c13382f8206b396e9b592699e08f5948d5ca2a530ec3cbc9ac123c252659",
-  "updated_at": "2027-01-02T05:51:23.634418+00:00",
+  "updated_at": "2027-01-02T13:27:47.784995+00:00",
   "pages": {
     "8": {
       "page": 8,
@@ -12394,6 +12394,47 @@
               "answer": "الأَيَادِي",
               "alt_answers": [],
               "explanation": ""
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "162": {
+      "page": 162,
+      "pdf_page": 162,
+      "activities": [
+        {
+          "title": "5. Etkinlik",
+          "type": "fill_blank",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "صَيْدُ الأَسْمَاكِ",
+              "alt_answers": [],
+              "explanation": "Görselde teknede balık tutan bir kişi olduğu için boşluğa 'balık tutmak' anlamına gelen صَيْDُ الأَسْمَاكِ ifadesi yazılır."
+            },
+            {
+              "label": "2.",
+              "answer": "السِّبَاحَةُ",
+              "alt_answers": [],
+              "explanation": "Görselde elinde paletle denize doğru yürüyen çocuk olduğu için boşluğa 'yüzmek' anlamına gelen السِّبَاحَةُ kelimesi yazılır."
+            },
+            {
+              "label": "3.",
+              "answer": "لِزِيَارَةِ الأَقَارِبِ",
+              "alt_answers": [],
+              "explanation": "Görselde akraba ziyareti/aile buluşması olduğu için boşluğa 'akrabaları ziyaret etmeye' anlamına gelen لِزِيَارَةِ الأَقَارِبِ ifadesi yazılır."
+            },
+            {
+              "label": "4.",
+              "answer": "الْتِقَاطُ الصُّوَرِ",
+              "alt_answers": [],
+              "explanation": "Görselde doğada fotoğraf çeken biri olduğu için boşluğa 'fotoğraf çekmek' anlamına gelen الْتِقَاطُ الصُّوَرِ ifadesi yazılır."
             }
           ],
           "table_headers": [],

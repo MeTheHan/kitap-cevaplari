@@ -11,7 +11,7 @@
   "title": "Kur'an-ı Kerim 6.Sınıf Ders Kitabı",
   "pdf_url": "https://tymm.meb.gov.tr/assets/pdf/kuran-i-kerim-6sinif-ders-kitabi_20261003_191402_828.pdf",
   "pdf_hash": "e5ce961f927a8f96d49062d29ed16a3bbdabdd1729e3f78dffb81c516e6eb534",
-  "updated_at": "2027-01-02T05:48:57.329661+00:00",
+  "updated_at": "2027-01-02T13:27:39.921078+00:00",
   "pages": {
     "14": {
       "page": 14,
@@ -5944,6 +5944,117 @@
                 "Vakıf anında sükûnuarız kuralına uyularak harfi lin yumuşak bir şekilde uzatılmalıdır."
               ],
               "explanation": "Meddilin harfleri olan vav (و) ve ye (ي) sakin bir harften sonra gelip üzerlerine vakıf yapıldığında meddi lin uygulanır."
+            }
+          ],
+          "table_headers": [],
+          "table_rows": [],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        }
+      ]
+    },
+    "27": {
+      "page": 27,
+      "pdf_page": 27,
+      "activities": [
+        {
+          "title": "3. Çalışma Yaprağı - Ayetlerde Peltek Harfler",
+          "type": "table",
+          "items": [],
+          "table_headers": [
+            "Ayet",
+            "ث",
+            "ذ",
+            "ظ"
+          ],
+          "table_rows": [
+            [
+              "ثُمَّ نَظَرَ",
+              "✓",
+              "",
+              "✓"
+            ],
+            [
+              "إِذْ انْبَعَثَ أَشْقَاهَا",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "فَأَنْذَرْتُكُمْ نَارًا تَلَظَّى",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "الَّذِي أَنْقَضَ ظَهْرَكَ",
+              "",
+              "✓",
+              "✓"
+            ],
+            [
+              "وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+              "✓",
+              "✓",
+              ""
+            ],
+            [
+              "انْطَلِقُوا إِلَى ظِلٍّ ذِي ثَلَاثِ شُعَبٍ",
+              "✓",
+              "✓",
+              "✓"
+            ],
+            [
+              "قَالَ رَبِّ فَأَنْظِرْنِي إِلَى يَوْمِ يُبْعَثُونَ",
+              "",
+              "✓",
+              "✓"
+            ]
+          ],
+          "chart": null,
+          "svg_diagram": "",
+          "note": ""
+        },
+        {
+          "title": "Kontrol Noktası",
+          "type": "qa",
+          "items": [
+            {
+              "label": "1.",
+              "answer": "Peltek harfler ث (se), ذ (zel) ve ظ (zı) harfleridir.",
+              "alt_answers": [
+                "Peltek harfler Arap alfabesinde yer alan se, zel ve zı sesleridir.",
+                "ث, ذ ve ظ harfleri peltek harf olarak adlandırılır."
+              ],
+              "explanation": "Kur'an-ı Kerim okuyuşunda (tecvid) dilin ucu iki ön dişin arasına hafifçe dokundurularak çıkarılan üç harf vardır."
+            },
+            {
+              "label": "2.",
+              "answer": "Dil ucunun üst ön dişlerin ucuna temas etmesiyle çıkarılır.",
+              "alt_answers": [
+                "İki ön dişin ucu ile dil ucunun birleştiği bölgeden çıkar.",
+                "Peltek harflerin mahreci dil ucu ve kesici ön dişlerdir."
+              ],
+              "explanation": "Bu harfler telaffuz edilirken dilin ucu dişlerin arasına hafifçe çıkarılır."
+            },
+            {
+              "label": "3.",
+              "answer": "ث (se) ve ذ (zel) harfleri ince sesli harflerdir.",
+              "alt_answers": [
+                "Se ve zel harfleri ince okunur.",
+                "Peltek harflerden ث ve ذ kalınlık özelliği taşımaz, incedir."
+              ],
+              "explanation": "Kalınlık (istila) sıfatına sahip olmayan se ve zel ince okunur."
+            },
+            {
+              "label": "4.",
+              "answer": "ظ (zı) harfi kalın seslidir.",
+              "alt_answers": [
+                "Peltek harfler içinde kalın olanı ظ (zı) harfidir.",
+                "Zı harfi kalın ve dolgun bir sesle telaffuz edilir."
+              ],
+              "explanation": "ظ harfi hem peltek hem de istila (kalınlık) sıfatına sahip bir harftir."
             }
           ],
           "table_headers": [],
